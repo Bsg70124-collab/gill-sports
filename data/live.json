@@ -6380,9 +6380,9 @@
       "away_id": "18",
       "home": "Cincinnati Bengals",
       "away": "New Orleans Saints",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 19.0,
+      "away_score": 9.0,
+      "completed": true
     },
     "nfl-401873088": {
       "id": "nfl-401873088",
@@ -6392,9 +6392,9 @@
       "away_id": "19",
       "home": "Indianapolis Colts",
       "away": "New York Giants",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 30.0,
+      "away_score": 34.0,
+      "completed": true
     },
     "nfl-401873089": {
       "id": "nfl-401873089",
@@ -6404,9 +6404,9 @@
       "away_id": "20",
       "home": "Miami Dolphins",
       "away": "New York Jets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 12.0,
+      "away_score": 23.0,
+      "completed": true
     },
     "nfl-401873084": {
       "id": "nfl-401873084",
@@ -6416,9 +6416,9 @@
       "away_id": "1",
       "home": "Minnesota Vikings",
       "away": "Atlanta Falcons",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 28.0,
+      "away_score": 14.0,
+      "completed": true
     },
     "nfl-401873090": {
       "id": "nfl-401873090",
@@ -6428,9 +6428,9 @@
       "away_id": "10",
       "home": "Jacksonville Jaguars",
       "away": "Tennessee Titans",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 37.0,
+      "away_score": 20.0,
+      "completed": true
     },
     "nfl-401873085": {
       "id": "nfl-401873085",
@@ -6440,9 +6440,9 @@
       "away_id": "33",
       "home": "Houston Texans",
       "away": "Baltimore Ravens",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 26.0,
+      "away_score": 23.0,
+      "completed": true
     },
     "nfl-401873093": {
       "id": "nfl-401873093",
@@ -8282,7 +8282,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "New Orleans Saints 9 – Cincinnati Bengals 19"
     },
     "nfl-401873088": {
       "id": "nfl-401873088",
@@ -8302,7 +8304,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "New York Giants 34 – Indianapolis Colts 30"
     },
     "nfl-401873089": {
       "id": "nfl-401873089",
@@ -8322,7 +8326,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "New York Jets 23 – Miami Dolphins 12"
     },
     "nfl-401873084": {
       "id": "nfl-401873084",
@@ -8342,7 +8348,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "Atlanta Falcons 14 – Minnesota Vikings 28"
     },
     "nfl-401873090": {
       "id": "nfl-401873090",
@@ -8362,7 +8370,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "Tennessee Titans 20 – Jacksonville Jaguars 37"
     },
     "nfl-401873085": {
       "id": "nfl-401873085",
@@ -8382,7 +8392,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-11-28T00:04:05.090794+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T22:41:20.810938+00:00",
+      "final_score": "Baltimore Ravens 23 – Houston Texans 26"
     },
     "nfl-401873093": {
       "id": "nfl-401873093",
@@ -8626,5 +8638,5 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-11-29T13:26:33.812973+00:00"
+  "last_refresh": "2026-11-29T22:41:20.810938+00:00"
 }
