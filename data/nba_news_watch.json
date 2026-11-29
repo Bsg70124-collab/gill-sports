@@ -1,18 +1,19 @@
 {
-  "updated_at_utc": "2026-11-28T17:50:25.411413+00:00",
+  "updated_at_utc": "2026-11-29T00:06:18.430897+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
   "matched_headline_count": 8,
-  "forecast_rows": 1586,
+  "forecast_rows": 1940,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -21,6 +22,24 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Austin Reaves shakes off rust in return to Lakers’ lineup vs Spurs",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-shakes-off-rust-210817469.html",
+      "published_at_utc": "2026-11-28T21:08:17+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks udpate Miles McBride’s injury in concerning development",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-udpate-miles-mcbride-injury-185845345.html",
+      "published_at_utc": "2026-11-28T18:58:45+00:00",
+      "matched_players": [
+        "Miles McBride"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Victor Wembanyama delivers message against Luka Dončić and the Lakers in MVP showdown",
       "url": "https://sports.yahoo.com/nba/article/victor-wembanyama-delivers-message-against-luka-doncic-and-the-lakers-in-mvp-showdown-141026388.html",
@@ -40,7 +59,7 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephon Castle leads Spurs in second-half comeback win over the Lakers",
+      "title": "Highlights: Stephon Castle leads Spurs in second-half comeback win over the Lakers",
       "url": "https://sports.yahoo.com/nba/articles/stephon-castle-leads-spurs-second-100000544.html",
       "published_at_utc": "2026-11-28T10:00:00+00:00",
       "matched_players": [
@@ -74,31 +93,171 @@
         "Mikel Brown Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yaxel Lendeborg, Warriors fail to overcome abysmal start in loss to Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-fail-overcome-050727646.html",
-      "published_at_utc": "2026-11-28T05:07:27+00:00",
-      "matched_players": [
-        "Yaxel Lendeborg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grant Nelson making impact amid Nets injuries",
-      "url": "https://sports.yahoo.com/nba/articles/grant-nelson-making-impact-amid-043924040.html",
-      "published_at_utc": "2026-11-28T04:39:24+00:00",
-      "matched_players": [
-        "Grant Nelson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
+      "title": "Lakers remain near top in California Post’s NBA Power Rankings",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-remain-near-top-california-231209316.html",
+      "published_at_utc": "2026-11-28T23:12:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers not overreacting to loss to Spurs: ‘Measured up well’",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-not-overreacting-loss-spurs-220850934.html",
+      "published_at_utc": "2026-11-28T22:08:50+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Magic Johnson gets honest on Lakers reaching NBA Finals after Spurs loss",
+      "url": "https://sports.yahoo.com/nba/articles/magic-johnson-gets-honest-lakers-214017919.html",
+      "published_at_utc": "2026-11-28T21:40:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves shakes off rust in return to Lakers’ lineup vs Spurs",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-shakes-off-rust-210817469.html",
+      "published_at_utc": "2026-11-28T21:08:17+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "When does the Suns’ starting lineup officially become a liability?",
+      "url": "https://sports.yahoo.com/nba/articles/does-suns-starting-lineup-officially-210007688.html",
+      "published_at_utc": "2026-11-28T21:00:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards vs. Magic Discussion",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-magic-discussion-203637798.html",
+      "published_at_utc": "2026-11-28T20:36:37+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA fans divided on Luka Doncic altercation after Lakers loss to Spurs",
+      "url": "https://sports.yahoo.com/nba/articles/nba-fans-divided-luka-doncic-201332824.html",
+      "published_at_utc": "2026-11-28T20:13:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron, Embiid, Brown among several Sixers out vs. Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-embiid-brown-among-several-192213201.html",
+      "published_at_utc": "2026-11-28T19:22:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks udpate Miles McBride’s injury in concerning development",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-udpate-miles-mcbride-injury-185845345.html",
+      "published_at_utc": "2026-11-28T18:58:45+00:00",
+      "matched_players": [
+        "Miles McBride"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What we learned from the Spurs win over the Lakers",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-lakers-185344102.html",
+      "published_at_utc": "2026-11-28T18:53:44+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA reviewing fan shoving Luka Doncic after Lakers-Spurs",
+      "url": "https://sports.yahoo.com/nba/articles/nba-reviewing-fan-shoving-luka-182453266.html",
+      "published_at_utc": "2026-11-28T18:24:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after James posts triple-double, Sixers beat Heat in NBA Cup",
+      "url": "https://sports.yahoo.com/nba/articles/observations-james-posts-triple-double-152000904.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets' top-ranked offense puts Sixers' dominant road start at risk",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-top-ranked-offense-puts-150644528.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James can still take over ‘any given moment,' and Sixers trust he'll pick right spots",
+      "url": "https://sports.yahoo.com/nba/articles/james-still-over-given-moment-085206036.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers sorely shorthanded to finish back-to-back against Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-sorely-shorthanded-finish-back-142602745.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brown out again with hamstring injury for Sixers' last NBA Cup group game",
+      "url": "https://sports.yahoo.com/nba/articles/brown-again-hamstring-injury-sixers-192207841.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers smoke Pacers, advance to NBA Cup quarterfinals",
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
+      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
+      "published_at_utc": "2026-11-28T18:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers schedule filled out after getting knocked out of NBA Cup",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-schedule-filled-getting-knocked-174319472.html",
+      "published_at_utc": "2026-11-28T17:43:19+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets vs. Hornets Preview: Brooklyn hits the road again",
+      "url": "https://sports.yahoo.com/nba/articles/nets-vs-hornets-preview-brooklyn-173724677.html",
+      "published_at_utc": "2026-11-28T17:37:24+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Cup results finalize Phoenix’s remaining regular season schedule",
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-results-finalize-phoenix-170000941.html",
+      "published_at_utc": "2026-11-28T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Westchester Knicks guard gets sucker-punched, sparks on-court fracas in wild scene",
       "url": "https://sports.yahoo.com/wnba/articles/westchester-knicks-guard-gets-sucker-163639363.html",
       "published_at_utc": "2026-11-28T16:36:39+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Final Five: Breaking down the clutch 113-109 Emirates Cup win over the Suns",
+      "url": "https://sports.yahoo.com/nba/articles/final-five-breaking-down-clutch-161839187.html",
+      "published_at_utc": "2026-11-28T16:18:39+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -113,172 +272,6 @@
       "title": "Lakers' Luka Doncic pushed by fan as he walks off court after loss to Spurs",
       "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-shoved-fan-153853903.html",
       "published_at_utc": "2026-11-28T15:38:53+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers get right back to work visiting red-hot Rockets to close back-to-back",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-back-visiting-red-hot-153611259.html",
-      "published_at_utc": "2026-11-28T15:36:11+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Bulletin: ‘Some of the things I did tonight were frustrating’",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-things-did-tonight-153000050.html",
-      "published_at_utc": "2026-11-28T15:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Milwaukee Bucks vs. Oklahoma City Thunder Preview & Game Thread: Back to basics?",
-      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-oklahoma-city-150000942.html",
-      "published_at_utc": "2026-11-28T15:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama delivers message against Luka Dončić and the Lakers in MVP showdown",
-      "url": "https://sports.yahoo.com/nba/article/victor-wembanyama-delivers-message-against-luka-doncic-and-the-lakers-in-mvp-showdown-141026388.html",
-      "published_at_utc": "2026-11-28T14:10:26+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks vs. Pistons Player Grades: Burries shows fight, rest of team lays down",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-vs-pistons-player-grades-130000861.html",
-      "published_at_utc": "2026-11-28T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Week Preview: November 29 – December 5",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-november-29-125529276.html",
-      "published_at_utc": "2026-11-28T12:55:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "10 Takeaways from the Celtics Disappointing NBA Cup loss to the Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-disappointing-nba-120100321.html",
-      "published_at_utc": "2026-11-28T12:01:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Spurs lock in Emirates cup berth after second half comeback against the Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-spurs-lock-emirates-120000756.html",
-      "published_at_utc": "2026-11-28T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Suns spent three quarters building a lead and one giving it away",
-      "url": "https://sports.yahoo.com/nba/articles/suns-spent-three-quarters-building-120000651.html",
-      "published_at_utc": "2026-11-28T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics’ Jayson Tatum on late turnover, ongoing slump: ‘Gotta be more focused’",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-turnover-ongoing-120000523.html",
-      "published_at_utc": "2026-11-28T12:00:00+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics offense collapses (again) in loss to Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-offense-collapses-again-loss-110000936.html",
-      "published_at_utc": "2026-11-28T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephon Castle leads Spurs in second-half comeback win over the Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/stephon-castle-leads-spurs-second-100000544.html",
-      "published_at_utc": "2026-11-28T10:00:00+00:00",
-      "matched_players": [
-        "Stephon Castle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Needing Neemias Queta",
-      "url": "https://sports.yahoo.com/nba/articles/needing-neemias-queta-100000065.html",
-      "published_at_utc": "2026-11-28T10:00:00+00:00",
-      "matched_players": [
-        "Neemias Queta"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers are ‘real’ deal — even Victor Wembanyama thinks so",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-real-deal-even-victor-094109093.html",
-      "published_at_utc": "2026-11-28T09:41:09+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets’ Mikel Brown Jr. may be set to play first back-to-back of career",
-      "url": "https://sports.yahoo.com/general/articles/nets-mikel-brown-jr-may-090401359.html",
-      "published_at_utc": "2026-11-28T09:04:01+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after James posts triple-double, Sixers beat Heat in NBA Cup",
-      "url": "https://sports.yahoo.com/nba/articles/observations-james-posts-triple-double-152000904.html",
-      "published_at_utc": "2026-11-28T09:01:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "James can still take over ‘any given moment,' and Sixers trust he'll pick right spots",
-      "url": "https://sports.yahoo.com/nba/articles/james-still-over-given-moment-085206036.html",
-      "published_at_utc": "2026-11-28T09:01:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Brown out again with hamstring injury for Sixers' last NBA Cup group game",
-      "url": "https://sports.yahoo.com/nba/articles/brown-again-hamstring-injury-sixers-192207841.html",
-      "published_at_utc": "2026-11-28T09:01:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers smoke Pacers, advance to NBA Cup quarterfinals",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
-      "published_at_utc": "2026-11-28T09:01:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
-      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
-      "published_at_utc": "2026-11-28T09:01:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz vs Denver Nuggets: Recap and final score",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-denver-nuggets-090015517.html",
-      "published_at_utc": "2026-11-28T09:00:15+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs use strong second half to rally for win over Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-strong-second-half-rally-080640809.html",
-      "published_at_utc": "2026-11-28T08:06:40+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
