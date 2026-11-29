@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T20:49:27.699107+00:00",
+  "generated_at_utc": "2026-11-29T22:48:27.535851+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
     "independent_settled_dates": 6,
@@ -18,7 +18,7 @@
     "verified_player_availability": false,
     "fresh_odds_snapshot": false
   },
-  "odds_quote_age_minutes": 3935.5,
+  "odds_quote_age_minutes": 4054.5,
   "residual_correlations": {
     "points_vs_rebounds": {
       "paired_player_games": 965,
