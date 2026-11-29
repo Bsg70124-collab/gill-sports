@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-11-29T08:00:01.371548+00:00",
+  "updated_at_utc": "2026-11-29T18:21:06.805697+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 4,
+  "matched_headline_count": 5,
   "forecast_rows": 1940,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -22,6 +22,24 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "At least we know Jaylen Brown wasn’t the problem—The Week in Green",
+      "url": "https://sports.yahoo.com/nba/articles/least-know-jaylen-brown-wasn-120000332.html",
+      "published_at_utc": "2026-11-29T12:00:00+00:00",
+      "matched_players": [
+        "Jaylen Brown"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Inside the Suns: Suns’ best 5-man lineup, defense, Oso Ighodaro",
+      "url": "https://sports.yahoo.com/nba/articles/inside-suns-suns-best-5-120000501.html",
+      "published_at_utc": "2026-11-29T12:00:00+00:00",
+      "matched_players": [
+        "Oso Ighodaro"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Mikel Brown Jr.’s now freed up to play back-to-back games for Nets",
       "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-now-freed-070653975.html",
@@ -48,18 +66,160 @@
         "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks udpate Miles McBride’s injury in concerning development",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-udpate-miles-mcbride-injury-185845345.html",
-      "published_at_utc": "2026-11-28T18:58:45+00:00",
-      "matched_players": [
-        "Miles McBride"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "Save 50% on a subscription to DAZN during this Cyber Monday sale",
+      "url": "https://sports.yahoo.com/nba/article/save-50-on-a-subscription-to-dazn-during-this-cyber-monday-sale-172534051.html",
+      "published_at_utc": "2026-11-29T17:25:34+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards fire head coach Brian Keefe hours after ugly loss",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-fire-head-coach-brian-164515604.html",
+      "published_at_utc": "2026-11-29T16:45:15+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Winners & Sinners, Week 6: Youth Rises",
+      "url": "https://sports.yahoo.com/nba/articles/winners-sinners-week-6-youth-150000221.html",
+      "published_at_utc": "2026-11-29T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘I’ve never been a steal guy’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ve-never-steal-150000637.html",
+      "published_at_utc": "2026-11-29T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after undermanned Sixers fall to blowout loss to Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/observations-undermanned-sixers-fall-blowout-190000409.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets' top-ranked offense puts Sixers' dominant road start at risk",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-top-ranked-offense-puts-150644528.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James can still take over ‘any given moment,' and Sixers trust he'll pick right spots",
+      "url": "https://sports.yahoo.com/nba/articles/james-still-over-given-moment-085206036.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers sorely shorthanded to finish back-to-back against Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-sorely-shorthanded-finish-back-142602745.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brown out again with hamstring injury for Sixers' last NBA Cup group game",
+      "url": "https://sports.yahoo.com/nba/articles/brown-again-hamstring-injury-sixers-192207841.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards fire Brian Keefe after 7-13 start, name Adam Caporn interim head coach",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-fire-brian-keefe-7-230207070.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers smoke Pacers, advance to NBA Cup quarterfinals",
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
+      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
+      "published_at_utc": "2026-11-29T12:55:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets blow out shorthanded 76ers 131-93",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-blow-shorthanded-76ers-131-125221041.html",
+      "published_at_utc": "2026-11-29T12:52:21+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Luka Doncic’s postgame altercation",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-luka-doncic-postgame-120000104.html",
+      "published_at_utc": "2026-11-29T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "At least we know Jaylen Brown wasn’t the problem—The Week in Green",
+      "url": "https://sports.yahoo.com/nba/articles/least-know-jaylen-brown-wasn-120000332.html",
+      "published_at_utc": "2026-11-29T12:00:00+00:00",
+      "matched_players": [
+        "Jaylen Brown"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Inside the Suns: Suns’ best 5-man lineup, defense, Oso Ighodaro",
+      "url": "https://sports.yahoo.com/nba/articles/inside-suns-suns-best-5-120000501.html",
+      "published_at_utc": "2026-11-29T12:00:00+00:00",
+      "matched_players": [
+        "Oso Ighodaro"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "It’s a process, it’s a process, it’s a process",
+      "url": "https://sports.yahoo.com/nba/articles/process-process-process-110000544.html",
+      "published_at_utc": "2026-11-29T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Egor Demin’s flash of aggresiveness sparks Nets",
+      "url": "https://sports.yahoo.com/nba/articles/egor-demin-flash-aggresiveness-sparks-084959301.html",
+      "published_at_utc": "2026-11-29T08:49:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why NBA Cup elimination may be best thing for Knicks",
+      "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
+      "published_at_utc": "2026-11-29T08:15:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: San Antonio Spurs vs Boston Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000788.html",
+      "published_at_utc": "2026-11-29T08:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Grizzlies Preview: Learn and improve",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-grizzlies-preview-learn-071259302.html",
+      "published_at_utc": "2026-11-29T07:12:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Mikel Brown Jr.’s now freed up to play back-to-back games for Nets",
       "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-now-freed-070653975.html",
@@ -87,155 +247,6 @@
       "title": "Washington Wizards fire Brian Keefe just 20 games into season | Reports",
       "url": "https://sports.yahoo.com/nba/articles/washington-wizards-fire-brian-keefe-040808108.html",
       "published_at_utc": "2026-11-29T04:08:08+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks thriving with straightforward defensive style",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-thriving-straightforward-defensive-style-040437665.html",
-      "published_at_utc": "2026-11-29T04:04:37+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Shorthanded and road-weary Sixers no match for Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/shorthanded-road-weary-sixers-no-034301886.html",
-      "published_at_utc": "2026-11-29T03:43:01+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "These 3 players can fix 3 key problems the Warriors have",
-      "url": "https://sports.yahoo.com/nba/articles/3-players-fix-3-key-030000907.html",
-      "published_at_utc": "2026-11-29T03:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets hang on for tight win over Hornets after fourth-quarter collapse",
-      "url": "https://sports.yahoo.com/nba/articles/nets-hang-tight-win-over-023918620.html",
-      "published_at_utc": "2026-11-29T02:39:18+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama was surprised at how good the Lakers are",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-surprised-good-lakers-022907298.html",
-      "published_at_utc": "2026-11-29T02:29:07+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets nearly blow 27-point lead, hold off Hornets 118-116",
-      "url": "https://sports.yahoo.com/nba/articles/nets-nearly-blow-27-point-020554029.html",
-      "published_at_utc": "2026-11-29T02:05:54+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Phoenix Suns vs. Utah Jazz: Preview, start time, how to watch",
-      "url": "https://sports.yahoo.com/nba/articles/phoenix-suns-vs-utah-jazz-020331877.html",
-      "published_at_utc": "2026-11-29T02:03:31+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs vs. Heat: Preview, how to watch, odds, and injury report",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-heat-preview-watch-020000533.html",
-      "published_at_utc": "2026-11-29T02:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA’s Last 2 Minute Report shows Knicks biffed by the refs late in loss to Miami",
-      "url": "https://sports.yahoo.com/nba/articles/nba-last-2-minute-report-011550894.html",
-      "published_at_utc": "2026-11-29T01:15:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 win-now trades that could elevate the Phoenix Suns",
-      "url": "https://sports.yahoo.com/nba/articles/3-win-now-trades-could-010000777.html",
-      "published_at_utc": "2026-11-29T01:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs add two games to schedule after NBA Cup elimination",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-add-two-games-schedule-005136262.html",
-      "published_at_utc": "2026-11-29T00:51:36+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Recap: Wizards lose to Magic in 116-91 blowout",
-      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-lose-magic-116-003435473.html",
-      "published_at_utc": "2026-11-29T00:34:35+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks, Blazers would have Dec. 12 game in Portland rescheduled if both teams make NBA Cup final",
-      "url": "https://sports.yahoo.com/nba/article/hawks-blazers-would-have-dec-12-game-in-portland-rescheduled-if-both-teams-make-nba-cup-final-002736526.html",
-      "published_at_utc": "2026-11-29T00:27:25+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview #21: Wolves at Kings Thread",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-21-wolves-kings-000000769.html",
-      "published_at_utc": "2026-11-29T00:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Rockets taking on 76ers in H-town",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-taking-76ers-h-town-000000748.html",
-      "published_at_utc": "2026-11-29T00:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Barrett to miss fifth consecutive game vs. Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/barrett-miss-fifth-consecutive-game-232842380.html",
-      "published_at_utc": "2026-11-28T23:28:42+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers remain near top in California Post’s NBA Power Rankings",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-remain-near-top-california-231209316.html",
-      "published_at_utc": "2026-11-28T23:12:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LIVE DISCUSSION: Brooklyn Nets vs. Charlotte Hornets, 6:00 PM ET",
-      "url": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-222000252.html",
-      "published_at_utc": "2026-11-28T22:20:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers not overreacting to loss to Spurs: ‘Measured up well’",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-not-overreacting-loss-spurs-220850934.html",
-      "published_at_utc": "2026-11-28T22:08:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA cites only one incorrect call in Last 2 Minute report for Lakers-Spurs",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cites-only-one-incorrect-220539943.html",
-      "published_at_utc": "2026-11-28T22:05:39+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 11/28/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-11-215207826.html",
-      "published_at_utc": "2026-11-28T21:52:07+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
