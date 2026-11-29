@@ -6212,9 +6212,9 @@
       "away_id": "17",
       "home": "Charlotte Hornets",
       "away": "Brooklyn Nets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 116.0,
+      "away_score": 118.0,
+      "completed": true
     },
     "nba-401910048": {
       "id": "nba-401910048",
@@ -6224,9 +6224,9 @@
       "away_id": "11",
       "home": "Chicago Bulls",
       "away": "Indiana Pacers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 108.0,
+      "away_score": 107.0,
+      "completed": true
     },
     "nba-401910049": {
       "id": "nba-401910049",
@@ -6236,9 +6236,9 @@
       "away_id": "25",
       "home": "Milwaukee Bucks",
       "away": "Oklahoma City Thunder",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 119.0,
+      "away_score": 111.0,
+      "completed": true
     },
     "nba-401910050": {
       "id": "nba-401910050",
@@ -6248,9 +6248,9 @@
       "away_id": "20",
       "home": "Houston Rockets",
       "away": "Philadelphia 76ers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 131.0,
+      "away_score": 93.0,
+      "completed": true
     },
     "nba-401910054": {
       "id": "nba-401910054",
@@ -7994,7 +7994,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-11-27T00:37:15.886583+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-11-29T13:26:33.812973+00:00",
+      "final_score": "Brooklyn Nets 118 – Charlotte Hornets 116"
     },
     "nba-401910048": {
       "id": "nba-401910048",
@@ -8014,7 +8016,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-11-27T00:37:15.886583+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T13:26:33.812973+00:00",
+      "final_score": "Indiana Pacers 107 – Chicago Bulls 108"
     },
     "nba-401910049": {
       "id": "nba-401910049",
@@ -8034,7 +8038,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-11-27T00:37:15.886583+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-11-29T13:26:33.812973+00:00",
+      "final_score": "Oklahoma City Thunder 111 – Milwaukee Bucks 119"
     },
     "nba-401910050": {
       "id": "nba-401910050",
@@ -8054,7 +8060,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-11-27T00:37:15.886583+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-11-29T13:26:33.812973+00:00",
+      "final_score": "Philadelphia 76ers 93 – Houston Rockets 131"
     },
     "nba-401910054": {
       "id": "nba-401910054",
@@ -8618,5 +8626,5 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-11-29T01:18:53.528942+00:00"
+  "last_refresh": "2026-11-29T13:26:33.812973+00:00"
 }
