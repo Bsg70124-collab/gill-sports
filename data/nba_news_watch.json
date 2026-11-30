@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-11-30T09:19:08.649514+00:00",
+  "updated_at_utc": "2026-11-30T22:57:56.651004+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
-  "headline_count": 50,
-  "matched_headline_count": 9,
+  "headline_count": 49,
+  "matched_headline_count": 20,
   "forecast_rows": 2191,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -24,280 +24,392 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Former St. John’s basketball star Zuby Ejiofor stands out in MSG homecoming",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/former-st-john-basketball-star-060608348.html",
-      "published_at_utc": "2026-11-30T06:06:08+00:00",
+      "title": "Tyrese Haliburton officially available, set to return to Pacers Tuesday vs. Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-officially-available-set-205546388.html",
+      "published_at_utc": "2026-11-30T20:55:46+00:00",
       "matched_players": [
-        "Zuby Ejiofor"
+        "Tyrese Haliburton"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "OG Anunoby underwhelms in his Knicks injury return",
-      "url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
-      "published_at_utc": "2026-11-30T05:44:04+00:00",
+      "title": "Tyrese Haliburton to return from injury: Can he save Pacers' season?",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-return-injury-save-204540072.html",
+      "published_at_utc": "2026-11-30T20:45:40+00:00",
       "matched_players": [
-        "OG Anunoby"
+        "Tyrese Haliburton"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "MSG fans show Zuby Ejiofor love in return as ex-St. John’s star carves out Hawks role",
-      "url": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
-      "published_at_utc": "2026-11-30T05:23:11+00:00",
+      "title": "Fantasy Basketball Top 200 Rankings: Davion Mitchell flourishing as Miami's PG1",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-11-30T20:35:00+00:00",
       "matched_players": [
-        "Zuby Ejiofor"
+        "Davion Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
-      "published_at_utc": "2026-11-30T03:59:21+00:00",
+      "title": "Felix Okpara suspended five games for punch",
+      "url": "https://sports.yahoo.com/nba/articles/felix-okpara-suspended-five-games-202205593.html",
+      "published_at_utc": "2026-11-30T20:22:05+00:00",
       "matched_players": [
-        "Gui Santos",
-        "Yaxel Lendeborg"
+        "Felix Okpara"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry says he is targeting return on Dec. 7 or Dec. 10",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-says-targeting-return-032055406.html",
-      "published_at_utc": "2026-11-30T03:20:55+00:00",
+      "title": "Cade Cunningham (knee) to miss fourth straight game vs. Nuggets, Victor Wembanyama (back) out vs. Bucks",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cade-cunningham-knee-to-miss-fourth-straight-game-vs-nuggets-victor-wembanyama-back-out-vs-bucks-203007939.html",
+      "published_at_utc": "2026-11-30T20:21:23+00:00",
+      "matched_players": [
+        "Cade Cunningham",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Could Tony Bradley be the answer to the Sixers’ backup center question?",
+      "url": "https://sports.yahoo.com/nba/articles/could-tony-bradley-answer-sixers-195036742.html",
+      "published_at_utc": "2026-11-30T19:50:36+00:00",
+      "matched_players": [
+        "Tony Bradley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks center Myles Turner to miss at least 6 weeks with sprained MCL in right knee",
+      "url": "https://sports.yahoo.com/nba/article/bucks-center-myles-turner-to-miss-at-least-6-weeks-with-sprained-mcl-in-right-knee-200851733.html",
+      "published_at_utc": "2026-11-30T19:38:16+00:00",
+      "matched_players": [
+        "Myles Turner"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pacers' Tyrese Haliburton slated to return Tuesday vs. Cavaliers from 16-game absence",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/pacers-tyrese-haliburton-slated-to-return-tuesday-vs-cavaliers-from-16-game-absence-211145266.html",
+      "published_at_utc": "2026-11-30T19:22:45+00:00",
+      "matched_players": [
+        "Tyrese Haliburton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Podcaster doubles down on Lebron James-Kobe Bryant memorial drama after Vanessa blasts it as ‘gossip’",
+      "url": "https://sports.yahoo.com/nba/articles/pablo-torre-refuses-back-down-190555418.html",
+      "published_at_utc": "2026-11-30T19:05:55+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs announce Evan Mobley is progressing towards a return",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-announce-evan-mobley-progressing-184525501.html",
+      "published_at_utc": "2026-11-30T18:45:25+00:00",
+      "matched_players": [
+        "Evan Mobley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Dominick Barlow is already showing how important he can be for Sixers",
+      "url": "https://sports.yahoo.com/nba/articles/dominick-barlow-already-showing-important-184225962.html",
+      "published_at_utc": "2026-11-30T18:42:25+00:00",
+      "matched_players": [
+        "Dominick Barlow"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What does the Mavericks’ latest roster move mean for Moussa Cisse’s future with the team?",
+      "url": "https://sports.yahoo.com/nba/articles/does-mavericks-latest-roster-move-184209652.html",
+      "published_at_utc": "2026-11-30T18:42:09+00:00",
+      "matched_players": [
+        "Moussa Cisse"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers had interest in Haywood Highsmith during free agency before signing Ziaire Williams, Matisse Thybulle",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-had-interest-haywood-highsmith-183239504.html",
+      "published_at_utc": "2026-11-30T18:32:39+00:00",
+      "matched_players": [
+        "Matisse Thybulle",
+        "Ziaire Williams"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors' Stephen Curry targeting Dec. 7 vs. Pelicans for return from torn oblique muscle",
+      "url": "https://sports.yahoo.com/nba/article/warriors-stephen-curry-targeting-dec-7-vs-pelicans-for-return-from-torn-oblique-muscle-174708201.html",
+      "published_at_utc": "2026-11-30T17:47:08+00:00",
       "matched_players": [
         "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Scottie Barnes is Batman, puts Joker away as Raptors crush Nuggets at home",
-      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
-      "published_at_utc": "2026-11-30T01:36:15+00:00",
+      "title": "Fantasy Basketball Waiver Wire Week 7: Isaiah Joe is the guy to know",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-170439188.html",
+      "published_at_utc": "2026-11-30T17:04:39+00:00",
       "matched_players": [
-        "Scottie Barnes"
+        "Isaiah Joe"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Ja Morant returns to Trail Blazers' lineup; Deni Avdija leaves comeback win over Pelicans with quad injury",
-      "url": "https://sports.yahoo.com/nba/article/ja-morant-returns-to-trail-blazers-lineup-deni-avdija-leaves-comeback-win-over-pelicans-with-quad-injury-020921533.html",
-      "published_at_utc": "2026-11-30T01:22:42+00:00",
+      "title": "Fantasy Basketball Week 6 High Score Perfect Lineup: Cooper Flagg tops list amid Mavericks' five-game heater",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-week-6-high-score-perfect-lineup-cooper-flagg-tops-list-amid-mavericks-five-game-heater-165647676.html",
+      "published_at_utc": "2026-11-30T16:56:47+00:00",
       "matched_players": [
-        "Deni Avdija",
-        "Ja Morant"
+        "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Giannis Antetokounmpo sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/giannis-antetokounmpo-sets-heats-bench-record-with-36-points-after-late-scratch-achilles-from-starting-lineup-004821491.html",
-      "published_at_utc": "2026-11-30T00:48:21+00:00",
+      "title": "Anfernee Simons has delivered early on in his Sixers tenure",
+      "url": "https://sports.yahoo.com/nba/articles/anfernee-simons-delivered-early-sixers-163511449.html",
+      "published_at_utc": "2026-11-30T16:35:11+00:00",
       "matched_players": [
-        "Giannis Antetokounmpo"
+        "Anfernee Simons"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yaxel Lendeborg, Brandin Podziemski show signs of growth when Warriors needed it",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-brandin-podziemski-show-223858844.html",
-      "published_at_utc": "2026-11-29T22:38:58+00:00",
+      "title": "Stephen Curry IDs target date for Warriors return from oblique injury",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-ids-target-date-163204747.html",
+      "published_at_utc": "2026-11-30T16:32:04+00:00",
       "matched_players": [
-        "Brandin Podziemski",
-        "Yaxel Lendeborg"
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry gives encouraging injury update and possible return date",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-gives-encouraging-injury-153149569.html",
+      "published_at_utc": "2026-11-30T15:31:49+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘Nobody cares,’ Donovan Mitchell says the Cavs aren’t giving up",
+      "url": "https://sports.yahoo.com/nba/articles/nobody-cares-donovan-mitchell-says-150000456.html",
+      "published_at_utc": "2026-11-30T15:00:00+00:00",
+      "matched_players": [
+        "Donovan Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Wolves 116, Kings 98: Share the Load",
-      "url": "https://sports.yahoo.com/nba/articles/wolves-116-kings-98-share-065241752.html",
-      "published_at_utc": "2026-11-30T06:52:41+00:00",
+      "title": "Betr Promo Code YAHOOBONUS: Get $200 Betr Bucks and a Free $10 Pick When You Bet on Monday NBA",
+      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-get-200-betr-bucks-and-a-free-10-pick-when-you-bet-on-monday-nba-213000479.html",
+      "published_at_utc": "2026-11-30T21:30:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers vs. Rockets Preview: New Lakers, same Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-rockets-preview-lakers-063422958.html",
-      "published_at_utc": "2026-11-30T06:34:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Former St. John’s basketball star Zuby Ejiofor stands out in MSG homecoming",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/former-st-john-basketball-star-060608348.html",
-      "published_at_utc": "2026-11-30T06:06:08+00:00",
+      "title": "Tyrese Haliburton officially available, set to return to Pacers Tuesday vs. Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-officially-available-set-205546388.html",
+      "published_at_utc": "2026-11-30T20:55:46+00:00",
       "matched_players": [
-        "Zuby Ejiofor"
+        "Tyrese Haliburton"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "OG Anunoby underwhelms in his Knicks injury return",
-      "url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
-      "published_at_utc": "2026-11-30T05:44:04+00:00",
+      "title": "Tyrese Haliburton to return from injury: Can he save Pacers' season?",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-return-injury-save-204540072.html",
+      "published_at_utc": "2026-11-30T20:45:40+00:00",
       "matched_players": [
-        "OG Anunoby"
+        "Tyrese Haliburton"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yaxel and Podz star as Warriors shock Clippers with last-millisecond victory",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-podz-star-warriors-shock-054043696.html",
-      "published_at_utc": "2026-11-30T05:40:43+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "MSG fans show Zuby Ejiofor love in return as ex-St. John’s star carves out Hawks role",
-      "url": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
-      "published_at_utc": "2026-11-30T05:23:11+00:00",
+      "title": "Fantasy Basketball Top 200 Rankings: Davion Mitchell flourishing as Miami's PG1",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-11-30T20:35:00+00:00",
       "matched_players": [
-        "Zuby Ejiofor"
+        "Davion Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Spurs’ updated schedule after reaching NBA Emirates Cup knockout stage",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-updated-schedule-reaching-nba-050052800.html",
-      "published_at_utc": "2026-11-30T05:00:52+00:00",
+      "title": "Knicks reportedly will not visit White House in December celebrate NBA championship",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-reportedly-not-visit-white-202930441.html",
+      "published_at_utc": "2026-11-30T20:29:30+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Houston Rockets vs. Los Angeles Lakers game preview",
-      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-los-angeles-050000911.html",
-      "published_at_utc": "2026-11-30T05:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers players offer warning for opposing fans who trash-talk Luka Doncic",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-players-offer-warning-opposing-044104088.html",
-      "published_at_utc": "2026-11-30T04:41:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
-      "published_at_utc": "2026-11-30T03:59:21+00:00",
+      "title": "Felix Okpara suspended five games for punch",
+      "url": "https://sports.yahoo.com/nba/articles/felix-okpara-suspended-five-games-202205593.html",
+      "published_at_utc": "2026-11-30T20:22:05+00:00",
       "matched_players": [
-        "Gui Santos",
-        "Yaxel Lendeborg"
+        "Felix Okpara"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Utah Jazz make surprise guard signing",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-surprise-guard-signing-032304934.html",
-      "published_at_utc": "2026-11-30T03:23:04+00:00",
+      "title": "Cade Cunningham (knee) to miss fourth straight game vs. Nuggets, Victor Wembanyama (back) out vs. Bucks",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cade-cunningham-knee-to-miss-fourth-straight-game-vs-nuggets-victor-wembanyama-back-out-vs-bucks-203007939.html",
+      "published_at_utc": "2026-11-30T20:21:23+00:00",
+      "matched_players": [
+        "Cade Cunningham",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Could Tony Bradley be the answer to the Sixers’ backup center question?",
+      "url": "https://sports.yahoo.com/nba/articles/could-tony-bradley-answer-sixers-195036742.html",
+      "published_at_utc": "2026-11-30T19:50:36+00:00",
+      "matched_players": [
+        "Tony Bradley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks center Myles Turner to miss at least 6 weeks with sprained MCL in right knee",
+      "url": "https://sports.yahoo.com/nba/article/bucks-center-myles-turner-to-miss-at-least-6-weeks-with-sprained-mcl-in-right-knee-200851733.html",
+      "published_at_utc": "2026-11-30T19:38:16+00:00",
+      "matched_players": [
+        "Myles Turner"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Stock Up, Stock Down Nov. 30: Portland, Atlanta are climbing fast, but what is up with Cleveland?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-nov-193050496.html",
+      "published_at_utc": "2026-11-30T19:30:50+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry says he is targeting return on Dec. 7 or Dec. 10",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-says-targeting-return-032055406.html",
-      "published_at_utc": "2026-11-30T03:20:55+00:00",
+      "title": "Pacers' Tyrese Haliburton slated to return Tuesday vs. Cavaliers from 16-game absence",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/pacers-tyrese-haliburton-slated-to-return-tuesday-vs-cavaliers-from-16-game-absence-211145266.html",
+      "published_at_utc": "2026-11-30T19:22:45+00:00",
+      "matched_players": [
+        "Tyrese Haliburton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Power Rankings 2.0: How everyone stacks up so far",
+      "url": "https://sports.yahoo.com/nba/article/nba-power-rankings-20-how-everyone-stacks-up-so-far-191737170.html",
+      "published_at_utc": "2026-11-30T19:17:37+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks reportedly won't visit Donald Trump's White House to celebrate 2026 NBA title",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-reportedly-wont-visit-donald-trumps-white-house-to-celebrate-2026-nba-title-193121127.html",
+      "published_at_utc": "2026-11-30T19:16:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Week in Review: Spurs finally start showing some mettle against quality teams",
+      "url": "https://sports.yahoo.com/nba/articles/week-review-spurs-finally-start-191055063.html",
+      "published_at_utc": "2026-11-30T19:10:55+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks players decide against White House championship visit",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-players-decide-against-white-190936409.html",
+      "published_at_utc": "2026-11-30T19:09:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Podcaster doubles down on Lebron James-Kobe Bryant memorial drama after Vanessa blasts it as ‘gossip’",
+      "url": "https://sports.yahoo.com/nba/articles/pablo-torre-refuses-back-down-190555418.html",
+      "published_at_utc": "2026-11-30T19:05:55+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs announce Evan Mobley is progressing towards a return",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-announce-evan-mobley-progressing-184525501.html",
+      "published_at_utc": "2026-11-30T18:45:25+00:00",
+      "matched_players": [
+        "Evan Mobley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Dominick Barlow is already showing how important he can be for Sixers",
+      "url": "https://sports.yahoo.com/nba/articles/dominick-barlow-already-showing-important-184225962.html",
+      "published_at_utc": "2026-11-30T18:42:25+00:00",
+      "matched_players": [
+        "Dominick Barlow"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What does the Mavericks’ latest roster move mean for Moussa Cisse’s future with the team?",
+      "url": "https://sports.yahoo.com/nba/articles/does-mavericks-latest-roster-move-184209652.html",
+      "published_at_utc": "2026-11-30T18:42:09+00:00",
+      "matched_players": [
+        "Moussa Cisse"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers had interest in Haywood Highsmith during free agency before signing Ziaire Williams, Matisse Thybulle",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-had-interest-haywood-highsmith-183239504.html",
+      "published_at_utc": "2026-11-30T18:32:39+00:00",
+      "matched_players": [
+        "Matisse Thybulle",
+        "Ziaire Williams"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards HC candidates Part 3: Coaches with no NBA head coach experience",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-hc-candidates-part-3-174813372.html",
+      "published_at_utc": "2026-11-30T17:48:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors' Stephen Curry targeting Dec. 7 vs. Pelicans for return from torn oblique muscle",
+      "url": "https://sports.yahoo.com/nba/article/warriors-stephen-curry-targeting-dec-7-vs-pelicans-for-return-from-torn-oblique-muscle-174708201.html",
+      "published_at_utc": "2026-11-30T17:47:08+00:00",
       "matched_players": [
         "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Diving deeper into Cavs 124-119 loss to Heat: ‘The season’s not over’",
-      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-124-119-030000841.html",
-      "published_at_utc": "2026-11-30T03:00:00+00:00",
+      "title": "Wizards HC candidates Part 2: Coaches with NBA head coach experience",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-hc-candidates-part-2-173410292.html",
+      "published_at_utc": "2026-11-30T17:34:10+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jazz to sign Cam Thomas, looking for added scoring punch off bench",
-      "url": "https://sports.yahoo.com/nba/articles/jazz-sign-cam-thomas-looking-025349714.html",
-      "published_at_utc": "2026-11-30T02:53:49+00:00",
+      "title": "2026-27 NBA News, Injury Updates Nov. 30: Brian Keefe out as coach in Washington, Cam Boozer out injured",
+      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-news-injury-172732817.html",
+      "published_at_utc": "2026-11-30T17:27:32+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Wembanyama scores 40 as Spurs blow out Celtics at home",
-      "url": "https://sports.yahoo.com/nba/articles/wembanyama-scores-40-spurs-blow-024027295.html",
-      "published_at_utc": "2026-11-30T02:40:27+00:00",
+      "title": "Observations after undermanned Sixers fall to blowout loss to Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/observations-undermanned-sixers-fall-blowout-190000409.html",
+      "published_at_utc": "2026-11-30T17:21:56+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry targeting potential return in early December",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-targeting-potential-return-023720549.html",
-      "published_at_utc": "2026-11-30T02:37:20+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jazz reportedly sign free-agent guard Cam Thomas to 2-year contract",
-      "url": "https://sports.yahoo.com/nba/article/jazz-reportedly-sign-free-agent-guard-cam-thomas-to-2-year-contract-021622516.html",
-      "published_at_utc": "2026-11-30T02:16:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Player Grades: Cavs vs Heat – Another loss in the clutch",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-heat-021046374.html",
-      "published_at_utc": "2026-11-30T02:10:46+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pistons vs Magic final score: Shorthanded Detroit falls 108-101 in Orlando rematch",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-magic-final-score-015506695.html",
-      "published_at_utc": "2026-11-30T01:55:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks dominate Knicks 132–108 in playoff rematch",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-dominate-knicks-132-108-015313858.html",
-      "published_at_utc": "2026-11-30T01:53:13+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks show rare lack of fight in blowout loss to Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-show-rare-lack-fight-014807416.html",
-      "published_at_utc": "2026-11-30T01:48:07+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks 132, Knicks 108: Scenes from porous perimeter play and rotten rebounding",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-132-knicks-108-scenes-014547366.html",
-      "published_at_utc": "2026-11-30T01:45:47+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Scottie Barnes is Batman, puts Joker away as Raptors crush Nuggets at home",
-      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
-      "published_at_utc": "2026-11-30T01:36:15+00:00",
-      "matched_players": [
-        "Scottie Barnes"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 thoughts before the Dallas Mavericks play the Boston Celtics",
-      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-dallas-mavericks-play-012637907.html",
-      "published_at_utc": "2026-11-30T01:26:37+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ja Morant returns to Trail Blazers' lineup; Deni Avdija leaves comeback win over Pelicans with quad injury",
-      "url": "https://sports.yahoo.com/nba/article/ja-morant-returns-to-trail-blazers-lineup-deni-avdija-leaves-comeback-win-over-pelicans-with-quad-injury-020921533.html",
-      "published_at_utc": "2026-11-30T01:22:42+00:00",
-      "matched_players": [
-        "Deni Avdija",
-        "Ja Morant"
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
