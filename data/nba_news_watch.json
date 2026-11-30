@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-11-30T00:55:22.870811+00:00",
+  "updated_at_utc": "2026-11-30T09:19:08.649514+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 5,
+  "matched_headline_count": 9,
   "forecast_rows": 2191,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -24,6 +24,71 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Former St. John’s basketball star Zuby Ejiofor stands out in MSG homecoming",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/former-st-john-basketball-star-060608348.html",
+      "published_at_utc": "2026-11-30T06:06:08+00:00",
+      "matched_players": [
+        "Zuby Ejiofor"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "OG Anunoby underwhelms in his Knicks injury return",
+      "url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
+      "published_at_utc": "2026-11-30T05:44:04+00:00",
+      "matched_players": [
+        "OG Anunoby"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "MSG fans show Zuby Ejiofor love in return as ex-St. John’s star carves out Hawks role",
+      "url": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
+      "published_at_utc": "2026-11-30T05:23:11+00:00",
+      "matched_players": [
+        "Zuby Ejiofor"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
+      "published_at_utc": "2026-11-30T03:59:21+00:00",
+      "matched_players": [
+        "Gui Santos",
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry says he is targeting return on Dec. 7 or Dec. 10",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-says-targeting-return-032055406.html",
+      "published_at_utc": "2026-11-30T03:20:55+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scottie Barnes is Batman, puts Joker away as Raptors crush Nuggets at home",
+      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
+      "published_at_utc": "2026-11-30T01:36:15+00:00",
+      "matched_players": [
+        "Scottie Barnes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ja Morant returns to Trail Blazers' lineup; Deni Avdija leaves comeback win over Pelicans with quad injury",
+      "url": "https://sports.yahoo.com/nba/article/ja-morant-returns-to-trail-blazers-lineup-deni-avdija-leaves-comeback-win-over-pelicans-with-quad-injury-020921533.html",
+      "published_at_utc": "2026-11-30T01:22:42+00:00",
+      "matched_players": [
+        "Deni Avdija",
+        "Ja Morant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Giannis Antetokounmpo sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup",
       "url": "https://sports.yahoo.com/nba/breaking-news/article/giannis-antetokounmpo-sets-heats-bench-record-with-36-points-after-late-scratch-achilles-from-starting-lineup-004821491.html",
       "published_at_utc": "2026-11-30T00:48:21+00:00",
@@ -33,222 +98,206 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs provide injury update for Evan Mobley",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-210049149.html",
-      "published_at_utc": "2026-11-29T21:00:49+00:00",
+      "title": "Yaxel Lendeborg, Brandin Podziemski show signs of growth when Warriors needed it",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-brandin-podziemski-show-223858844.html",
+      "published_at_utc": "2026-11-29T22:38:58+00:00",
       "matched_players": [
-        "Evan Mobley"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers assign Bronny James to G League affiliate again for Tip-Off Tournament opener",
-      "url": "https://sports.yahoo.com/nba/article/lakers-assign-bronny-james-to-g-league-affiliate-again-for-tip-off-tournament-opener-201632904.html",
-      "published_at_utc": "2026-11-29T20:06:10+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "At least we know Jaylen Brown wasn’t the problem—The Week in Green",
-      "url": "https://sports.yahoo.com/nba/articles/least-know-jaylen-brown-wasn-120000332.html",
-      "published_at_utc": "2026-11-29T12:00:00+00:00",
-      "matched_players": [
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Inside the Suns: Suns’ best 5-man lineup, defense, Oso Ighodaro",
-      "url": "https://sports.yahoo.com/nba/articles/inside-suns-suns-best-5-120000501.html",
-      "published_at_utc": "2026-11-29T12:00:00+00:00",
-      "matched_players": [
-        "Oso Ighodaro"
+        "Brandin Podziemski",
+        "Yaxel Lendeborg"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Giannis Antetokounmpo sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/giannis-antetokounmpo-sets-heats-bench-record-with-36-points-after-late-scratch-achilles-from-starting-lineup-004821491.html",
-      "published_at_utc": "2026-11-30T00:48:21+00:00",
+      "title": "Wolves 116, Kings 98: Share the Load",
+      "url": "https://sports.yahoo.com/nba/articles/wolves-116-kings-98-share-065241752.html",
+      "published_at_utc": "2026-11-30T06:52:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Rockets Preview: New Lakers, same Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-rockets-preview-lakers-063422958.html",
+      "published_at_utc": "2026-11-30T06:34:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Former St. John’s basketball star Zuby Ejiofor stands out in MSG homecoming",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/former-st-john-basketball-star-060608348.html",
+      "published_at_utc": "2026-11-30T06:06:08+00:00",
       "matched_players": [
-        "Giannis Antetokounmpo"
+        "Zuby Ejiofor"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers hold off Grizzlies to avoid blowing another 20-point lead",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-hold-off-grizzlies-avoid-235744985.html",
-      "published_at_utc": "2026-11-29T23:57:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic helps Lakers hold off Grizzlies surge, earn win in Memphis",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-helps-lakers-hold-234411455.html",
-      "published_at_utc": "2026-11-29T23:44:11+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers star gets the ‘Simpsons’ treatment — with a surprise jersey twist",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/lakers-star-gets-simpsons-treatment-231629242.html",
-      "published_at_utc": "2026-11-29T23:16:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs lose nail-biter to Heat, Mitchell scores 27 points",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-lose-nail-biter-heat-230930850.html",
-      "published_at_utc": "2026-11-29T23:09:30+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Vanessa Bryant fires back at claim she wanted LeBron kept out of Kobe’s memorial",
-      "url": "https://sports.yahoo.com/nba/articles/vanessa-bryant-fires-back-claim-223650695.html",
-      "published_at_utc": "2026-11-29T22:36:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Discussion Thread: Knicks vs. Hawks, November 29, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000976.html",
-      "published_at_utc": "2026-11-29T22:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pistons vs. Magic Discussion: Game Time, TV, Odds, and More",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-magic-discussion-game-222726648.html",
-      "published_at_utc": "2026-11-29T22:27:26+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Checking in on the Nuggets before they visit Chase twice in December",
-      "url": "https://sports.yahoo.com/nba/articles/checking-nuggets-visit-chase-twice-221750872.html",
-      "published_at_utc": "2026-11-29T22:17:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks at Knicks: start time, TV, streaming, radio, game thread",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-knicks-start-time-tv-220000295.html",
-      "published_at_utc": "2026-11-29T22:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How to watch Warriors vs. Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
-      "published_at_utc": "2026-11-29T21:35:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Den Questions: Early Season Awards",
-      "url": "https://sports.yahoo.com/nba/articles/den-questions-early-season-awards-213000921.html",
-      "published_at_utc": "2026-11-29T21:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Views from the game: Rockets cruise to 38-point win",
-      "url": "https://sports.yahoo.com/nba/articles/views-game-rockets-cruise-38-212128945.html",
-      "published_at_utc": "2026-11-29T21:21:28+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Dwight Howard reveals his biggest regret about his year with Kobe Bryant’s Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/dwight-howard-reveals-biggest-regret-212045122.html",
-      "published_at_utc": "2026-11-29T21:20:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs provide injury update for Evan Mobley",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-210049149.html",
-      "published_at_utc": "2026-11-29T21:00:49+00:00",
+      "title": "OG Anunoby underwhelms in his Knicks injury return",
+      "url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
+      "published_at_utc": "2026-11-30T05:44:04+00:00",
       "matched_players": [
-        "Evan Mobley"
+        "OG Anunoby"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Checking in on the Blazers after they bounced the Warriors from the Cup",
-      "url": "https://sports.yahoo.com/nba/articles/checking-blazers-bounced-warriors-cup-210040983.html",
-      "published_at_utc": "2026-11-29T21:00:40+00:00",
+      "title": "Yaxel and Podz star as Warriors shock Clippers with last-millisecond victory",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-podz-star-warriors-shock-054043696.html",
+      "published_at_utc": "2026-11-30T05:40:43+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Thread: Suns vs. Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/game-thread-suns-vs-jazz-210000856.html",
-      "published_at_utc": "2026-11-29T21:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: Knicks vs. Hawks, November 29, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-hawks-203506626.html",
-      "published_at_utc": "2026-11-29T20:35:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "It’s time for Basketball: San Antonio Spurs vs Boston Celtics",
-      "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-203000157.html",
-      "published_at_utc": "2026-11-29T20:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs vs. Heat game thread",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-heat-game-thread-203000296.html",
-      "published_at_utc": "2026-11-29T20:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics will be without key rotation player against Spurs",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-without-key-rotation-player-202229659.html",
-      "published_at_utc": "2026-11-29T20:22:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers assign Bronny James to G League affiliate again for Tip-Off Tournament opener",
-      "url": "https://sports.yahoo.com/nba/article/lakers-assign-bronny-james-to-g-league-affiliate-again-for-tip-off-tournament-opener-201632904.html",
-      "published_at_utc": "2026-11-29T20:06:10+00:00",
+      "title": "MSG fans show Zuby Ejiofor love in return as ex-St. John’s star carves out Hawks role",
+      "url": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
+      "published_at_utc": "2026-11-30T05:23:11+00:00",
       "matched_players": [
-        "Bronny James"
+        "Zuby Ejiofor"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Checking in on the Thunder after all their bad injury luck",
-      "url": "https://sports.yahoo.com/nba/articles/checking-thunder-bad-injury-luck-195053817.html",
-      "published_at_utc": "2026-11-29T19:50:53+00:00",
+      "title": "Spurs’ updated schedule after reaching NBA Emirates Cup knockout stage",
+      "url": "https://sports.yahoo.com/nba/articles/spurs-updated-schedule-reaching-nba-050052800.html",
+      "published_at_utc": "2026-11-30T05:00:52+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper return",
-      "url": "https://sports.yahoo.com/fantasy/articles/week-7-fantasy-basketball-week-190000523.html",
-      "published_at_utc": "2026-11-29T19:00:00+00:00",
+      "title": "Houston Rockets vs. Los Angeles Lakers game preview",
+      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-los-angeles-050000911.html",
+      "published_at_utc": "2026-11-30T05:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Preview: Suns Look to Snap Two-Game Skid Against Shorthanded Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-look-snap-183249969.html",
-      "published_at_utc": "2026-11-29T18:32:49+00:00",
+      "title": "Lakers players offer warning for opposing fans who trash-talk Luka Doncic",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-players-offer-warning-opposing-044104088.html",
+      "published_at_utc": "2026-11-30T04:41:04+00:00",
       "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
+      "published_at_utc": "2026-11-30T03:59:21+00:00",
+      "matched_players": [
+        "Gui Santos",
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Utah Jazz make surprise guard signing",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-surprise-guard-signing-032304934.html",
+      "published_at_utc": "2026-11-30T03:23:04+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry says he is targeting return on Dec. 7 or Dec. 10",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-says-targeting-return-032055406.html",
+      "published_at_utc": "2026-11-30T03:20:55+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Diving deeper into Cavs 124-119 loss to Heat: ‘The season’s not over’",
+      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-124-119-030000841.html",
+      "published_at_utc": "2026-11-30T03:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jazz to sign Cam Thomas, looking for added scoring punch off bench",
+      "url": "https://sports.yahoo.com/nba/articles/jazz-sign-cam-thomas-looking-025349714.html",
+      "published_at_utc": "2026-11-30T02:53:49+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wembanyama scores 40 as Spurs blow out Celtics at home",
+      "url": "https://sports.yahoo.com/nba/articles/wembanyama-scores-40-spurs-blow-024027295.html",
+      "published_at_utc": "2026-11-30T02:40:27+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steph Curry targeting potential return in early December",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-targeting-potential-return-023720549.html",
+      "published_at_utc": "2026-11-30T02:37:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jazz reportedly sign free-agent guard Cam Thomas to 2-year contract",
+      "url": "https://sports.yahoo.com/nba/article/jazz-reportedly-sign-free-agent-guard-cam-thomas-to-2-year-contract-021622516.html",
+      "published_at_utc": "2026-11-30T02:16:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Cavs vs Heat – Another loss in the clutch",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-heat-021046374.html",
+      "published_at_utc": "2026-11-30T02:10:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs Magic final score: Shorthanded Detroit falls 108-101 in Orlando rematch",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-magic-final-score-015506695.html",
+      "published_at_utc": "2026-11-30T01:55:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Hawks dominate Knicks 132–108 in playoff rematch",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-dominate-knicks-132-108-015313858.html",
+      "published_at_utc": "2026-11-30T01:53:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks show rare lack of fight in blowout loss to Hawks",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-show-rare-lack-fight-014807416.html",
+      "published_at_utc": "2026-11-30T01:48:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Hawks 132, Knicks 108: Scenes from porous perimeter play and rotten rebounding",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-132-knicks-108-scenes-014547366.html",
+      "published_at_utc": "2026-11-30T01:45:47+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scottie Barnes is Batman, puts Joker away as Raptors crush Nuggets at home",
+      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-batman-puts-joker-013615338.html",
+      "published_at_utc": "2026-11-30T01:36:15+00:00",
+      "matched_players": [
+        "Scottie Barnes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "3 thoughts before the Dallas Mavericks play the Boston Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-dallas-mavericks-play-012637907.html",
+      "published_at_utc": "2026-11-30T01:26:37+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ja Morant returns to Trail Blazers' lineup; Deni Avdija leaves comeback win over Pelicans with quad injury",
+      "url": "https://sports.yahoo.com/nba/article/ja-morant-returns-to-trail-blazers-lineup-deni-avdija-leaves-comeback-win-over-pelicans-with-quad-injury-020921533.html",
+      "published_at_utc": "2026-11-30T01:22:42+00:00",
+      "matched_players": [
+        "Deni Avdija",
+        "Ja Morant"
+      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
