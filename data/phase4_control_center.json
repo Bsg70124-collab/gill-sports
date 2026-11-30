@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T02:43:02.663623+00:00",
+  "generated_at_utc": "2026-11-30T02:58:28.703198+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-11-29T22:41:20.810938+00:00",
-      "age_minutes": 241.7,
+      "age_minutes": 257.1,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-11-29T22:48:20.121281+00:00",
-      "age_minutes": 234.7,
+      "age_minutes": 250.1,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-11-27T03:14:00.324326+00:00",
-      "age_minutes": 4289.0,
+      "age_minutes": 4304.5,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-11-29T22:48:28.899070+00:00",
-      "age_minutes": 234.6,
+      "observed_at_utc": "2026-11-30T02:58:15.754063+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-11-30T02:29:40.580266+00:00",
-      "age_minutes": 13.4,
+      "age_minutes": 28.8,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-11-30T00:44:56.384491+00:00",
-      "age_minutes": 118.1,
+      "observed_at_utc": "2026-11-30T02:43:06.596675+00:00",
+      "age_minutes": 15.4,
       "max_age_minutes": 240
     }
   },
@@ -360,15 +360,11 @@
         "game_date": "2026-11-30",
         "player_id": "1626167",
         "player_name": "Myles Turner",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 8.12,
-          "rebounds_if_minutes_25pct_lower": 5.24,
-          "assists_if_minutes_25pct_lower": 1.25
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -616,11 +612,15 @@
         "game_date": "2026-11-30",
         "player_id": "1629655",
         "player_name": "Daniel Gafford",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 7.35,
+          "rebounds_if_minutes_25pct_lower": 4.49,
+          "assists_if_minutes_25pct_lower": 1.27
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -772,15 +772,11 @@
         "game_date": "2026-11-30",
         "player_id": "1629639",
         "player_name": "Tyler Herro",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 15.94,
-          "rebounds_if_minutes_25pct_lower": 3.87,
-          "assists_if_minutes_25pct_lower": 3.42
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -1328,15 +1324,11 @@
         "game_date": "2026-11-30",
         "player_id": "1631170",
         "player_name": "Jaime Jaquez Jr.",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 9.82,
-          "rebounds_if_minutes_25pct_lower": 3.61,
-          "assists_if_minutes_25pct_lower": 2.32
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -1416,8 +1408,8 @@
         "game_date": "2026-11-30",
         "player_id": "1642461",
         "player_name": "Spencer Jones",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
         "illustrative_minutes_sensitivity": {},
@@ -1692,15 +1684,11 @@
         "game_date": "2026-11-30",
         "player_id": "1628398",
         "player_name": "Kyle Kuzma",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 10.61,
-          "rebounds_if_minutes_25pct_lower": 3.95,
-          "assists_if_minutes_25pct_lower": 2.12
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -2492,15 +2480,11 @@
         "game_date": "2026-11-30",
         "player_id": "202681",
         "player_name": "Kyrie Irving",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 17.93,
-          "rebounds_if_minutes_25pct_lower": 3.09,
-          "assists_if_minutes_25pct_lower": 3.88
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -2616,15 +2600,11 @@
         "game_date": "2026-11-30",
         "player_id": "1642857",
         "player_name": "Kasparas Jakučionis",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 4.0,
-          "rebounds_if_minutes_25pct_lower": 1.28,
-          "assists_if_minutes_25pct_lower": 1.48
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3113,9 +3093,9 @@
       }
     ],
     "counts": {
-      "UNVERIFIED": 209,
-      "BLOCK_RESEARCH": 34,
-      "CAUTION_RESEARCH": 8
+      "UNVERIFIED": 212,
+      "BLOCK_RESEARCH": 36,
+      "CAUTION_RESEARCH": 3
     },
     "source_fresh": true,
     "availability_verified": false,
