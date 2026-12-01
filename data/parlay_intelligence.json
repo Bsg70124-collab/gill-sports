@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T21:39:06.202133+00:00",
+  "generated_at_utc": "2026-12-01T07:10:58.907479+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
-    "independent_settled_dates": 7,
-    "graded_player_games": 1170,
+    "independent_settled_dates": 8,
+    "graded_player_games": 1231,
     "training_dates": 0,
     "holdout_dates": 0,
     "training_samples": 0,
@@ -18,31 +18,31 @@
     "verified_player_availability": false,
     "fresh_odds_snapshot": false
   },
-  "odds_quote_age_minutes": 5425.1,
+  "odds_quote_age_minutes": 5997.0,
   "residual_correlations": {
     "points_vs_rebounds": {
-      "paired_player_games": 1170,
-      "pearson": 0.2752
+      "paired_player_games": 1231,
+      "pearson": 0.2654
     },
     "points_vs_assists": {
-      "paired_player_games": 1170,
-      "pearson": 0.1822
+      "paired_player_games": 1231,
+      "pearson": 0.1713
     },
     "rebounds_vs_assists": {
-      "paired_player_games": 1170,
-      "pearson": 0.2564
+      "paired_player_games": 1231,
+      "pearson": 0.2463
     },
     "points_vs_pra": {
-      "paired_player_games": 1170,
-      "pearson": 0.8969
+      "paired_player_games": 1231,
+      "pearson": 0.8945
     },
     "rebounds_vs_pra": {
-      "paired_player_games": 1170,
-      "pearson": 0.6023
+      "paired_player_games": 1231,
+      "pearson": 0.596
     },
     "assists_vs_pra": {
-      "paired_player_games": 1170,
-      "pearson": 0.4755
+      "paired_player_games": 1231,
+      "pearson": 0.4696
     }
   },
   "simulation_count_per_preview": 10000,
