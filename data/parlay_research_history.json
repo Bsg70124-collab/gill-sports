@@ -1,16 +1,14 @@
 {
   "schema_version": 1,
   "rows": [],
-  "generated_at_utc": "2026-12-01T16:16:14.209909+00:00",
+  "generated_at_utc": "2026-12-01T19:47:51.262749+00:00",
   "summary": {
     "total_forward_eligible": 0,
     "wins": 0,
     "losses": 0,
     "voids": 0,
     "pending": 0,
-    "excluded_current_previews": {
-      "capture_expired_at_generation": 3
-    },
+    "excluded_current_previews": {},
     "grading_blockers": {}
   },
   "policy": "Append only forward-valid live research snapshots. Stale quotes are excluded. Unverified DNP never graded void. No paid slips/ROI claims. Research outcomes are separate from betting picks."
