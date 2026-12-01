@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T08:43:23.131848+00:00",
+  "generated_at_utc": "2026-12-01T09:56:09.202459+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
     "independent_settled_dates": 8,
@@ -18,7 +18,7 @@
     "verified_player_availability": false,
     "fresh_odds_snapshot": false
   },
-  "odds_quote_age_minutes": 6089.4,
+  "odds_quote_age_minutes": 6162.1,
   "residual_correlations": {
     "points_vs_rebounds": {
       "paired_player_games": 1231,
@@ -48,7 +48,7 @@
   "simulation_count_per_preview": 10000,
   "preview_simulations": [
     {
-      "preview_id": "2026-11-30-2-research",
+      "preview_id": "2026-12-01-2-research",
       "size": 2,
       "classification": "RESEARCH_ONLY_NOT_BETTABLE",
       "forward_tracking_eligible": false,
@@ -65,7 +65,7 @@
       "validation": "NOT_CALIBRATED"
     },
     {
-      "preview_id": "2026-11-30-3-research",
+      "preview_id": "2026-12-01-3-research",
       "size": 3,
       "classification": "RESEARCH_ONLY_NOT_BETTABLE",
       "forward_tracking_eligible": false,
@@ -82,7 +82,7 @@
       "validation": "NOT_CALIBRATED"
     },
     {
-      "preview_id": "2026-11-30-4-research",
+      "preview_id": "2026-12-01-4-research",
       "size": 4,
       "classification": "RESEARCH_ONLY_NOT_BETTABLE",
       "forward_tracking_eligible": false,
