@@ -708,6 +708,8 @@ function renderParlays() {
   $('parlay-summary').textContent =
     `${parlays.length} saved paper parlays · ` +
     `${parlays.filter(x=>status(x.result)==='win').length} recorded wins · ` +
+    `${parlays.filter(x=>status(x.result)==='loss').length} recorded losses · ` +
+    `${parlays.filter(x=>status(x.result)==='void').length} void · ` +
     `${parlays.filter(x=>status(x.result)==='pending').length} pending`;
 
   const latest=parlayCalibration;
