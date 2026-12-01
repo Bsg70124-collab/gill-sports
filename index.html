@@ -678,14 +678,19 @@ function parlayRows() {
 function renderParlayResearch() {
   const list=Array.isArray(parlayResearch?.previews)?parlayResearch.previews:[];
   const size=$('parlay-research-size').value;
-  const shown=list.filter(p=>size==='all'||String(p.size)===size);
-  const age=Date.parse(parlayResearch?.source_capture_utc||'');
+  const now=Date.now();
+  const current=list.filter(p=>Array.isArray(p.legs) && p.legs.length>=2 && p.legs.every(l=>{
+    const captured=Date.parse(l.odds_captured_at_utc);
+    const updated=Date.parse(l.quote_updated_at_utc);
+    const start=Date.parse(l.tipoff_utc);
+    return updated<=captured && captured<=now && now-updated<=30*60000 && start-now>=20*60000;
+  }));
+  const shown=current.filter(p=>size==='all'||String(p.size)===size);
   $('parlay-research-status').textContent=parlayResearch
     ? `${parlayResearch.candidate_player_games??0} distinct player-games · ${parlayResearch.independent_games_covered??0} different NBA games · ${parlayResearch.fresh_player_games??0} recently quoted players · Source captured: ${date(parlayResearch.source_capture_utc)}. Research only; no bets verified.`
     : 'No research previews have been generated yet. Use the GitHub workflow link above; refreshing this tab only reloads saved data.';
   $('parlay-research-list').innerHTML=shown.map(slip=>{
-    const obsolete=(slip.legs||[]).some(l=>Date.now()>=Date.parse(l.tipoff_utc||'')-20*60000||Date.now()-Date.parse(l.quote_updated_at_utc||'')>30*60000);
-    const condition=obsolete?'HISTORICAL / EXPIRED — NOT BETTABLE':'RECENT SNAPSHOT — STILL UNVERIFIED';
+    const condition='RECENT SNAPSHOT — RESEARCH ONLY';
     return `<article class="parlay">
       <div class="rowhead"><h3>${esc(slip.size)}-leg model-versus-market research preview</h3><span class="badge">${esc(condition)}</span></div>
       <p class="small">No calibrated win probability, verified player availability, or validated EV · Independent games selected to limit overlapping matchups, not to prove independence</p>
@@ -694,7 +699,7 @@ function renderParlayResearch() {
         <div class="small">Model ${fmt(l.model_projection,2)} ${esc(l.stat)} · Observed sportsbook line ${fmt(l.line,1)} · Direction ${esc(l.side)} · Difference ${fmt(l.projection_minus_line,2)} · ${esc(l.bookmaker)}</div>
         <div class="small">Quote: ${esc(date(l.quote_updated_at_utc))} · Game: ${esc(date(l.tipoff_utc))} · Availability unverified</div></div>`).join('')}
     </article>`;
-  }).join('')||'<p class="muted">No research preview of this size is available. There may not be enough distinct games with usable saved quotes.</p>';
+  }).join('')||'<p class="muted">No current preview of this size. Waiting for fresh pregame quotes from enough separate games.</p>';
 }
 function renderParlays() {
   renderParlayResearch();

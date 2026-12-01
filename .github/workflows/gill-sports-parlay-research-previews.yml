@@ -81,7 +81,7 @@ jobs:
                   'relative_gap':round(gap,5),'american_price':price,
                   'bookmaker':r.get('bookmaker_title') or r.get('bookmaker_key'),
                   'odds_captured_at_utc':cap.isoformat(),'quote_updated_at_utc':upd.isoformat(),
-                  'quote_is_fresh_now':bool(NOW>=upd and NOW-upd<=timedelta(minutes=30)
+                  'quote_is_fresh_now':bool(cap>=upd and NOW-upd<=timedelta(minutes=30)
                     and NOW>=cap and NOW-cap<=timedelta(minutes=30)
                     and tip-NOW>=timedelta(minutes=20)),
                   'availability_verified':r.get('availability_verified') is True,
@@ -98,6 +98,7 @@ jobs:
           # Keep multiple alternatives per game so selected legs can diversify stats.
           bygame=defaultdict(list)
           for row in selected:
+              if not row['quote_is_fresh_now']:continue
               bygame[row['game_id']].append(row)
           ordered_games=sorted(bygame,key=lambda gid:(
               not any(x['quote_is_fresh_now'] for x in bygame[gid]),
@@ -140,6 +141,7 @@ jobs:
                   'validated_win_probability':None,'validated_ev':None,
                   'legs':legs})
           report={'schema_version':1,'generated_at_utc':NOW.isoformat(),
+              'state':'fresh_previews' if previews else 'insufficient_fresh_games',
               'source_capture_utc':source.get('odds_captured_at_utc'),
               'independent_games_covered':len(bygame),'candidate_player_games':len(selected),
               'fresh_player_games':sum(x['quote_is_fresh_now'] for x in selected),
