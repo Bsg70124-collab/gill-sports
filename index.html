@@ -244,6 +244,12 @@ a{color:#95bcff}
 </section>
 
 <section class="page" id="tab-parlays">
+<section class="panel">
+  <h2>Team winner paper parlays</h2>
+  <p class="small">Two games per slip. Each leg shows the model’s estimated win probability. Odds and payout are unavailable for these model-only slips.</p>
+  <p id="team-parlay-record" aria-live="polite"></p>
+  <div id="team-parlay-list"></div>
+</section>
 <div class="notice">Historical paper parlays are experimental. New 2-, 3-, and 4-leg slips require verified current lines, player availability, calibrated probabilities and validated edges. No qualifying selections is a valid outcome.</div>
 <div class="panel">
   <div class="rowhead"><h2>Research-only NBA parlay previews</h2><span class="badge">Not validated betting picks</span></div>
@@ -364,7 +370,7 @@ const REFRESH_CONFIG = {
   games: {feeds:['live','history'], label:'Refresh games and results', run:'https://github.com/Bsg70124-collab/gill-sports/actions/workflows/daily.yml', runLabel:'Run new game projections in GitHub'},
   players: {feeds:['livePlayers','injury','players'], label:'Refresh player feed', run:'https://github.com/Bsg70124-collab/gill-sports-engine/actions/workflows/gill-sports-daily-player-projections-v1.yml', runLabel:'Run new player projections in GitHub'},
   props: {feeds:['markets','players','livePlayers'], label:'Refresh market feed', run:'https://github.com/Bsg70124-collab/gill-sports-engine/actions/workflows/gill-sports-odds-collector-v1.yml', runLabel:'Run odds collector in GitHub'},
-  parlays: {feeds:['parlays','parlayStatus','parlayResearch','parlayBacktest','parlayCalibration','edgeGate','markets'], label:'Refresh parlay results', run:'https://github.com/Bsg70124-collab/gill-sports/actions/workflows/gill-sports-daily-parlay-generator-v2.yml', runLabel:'Generate new paper parlays in GitHub'},
+  parlays: {feeds:['live','parlays','parlayStatus','parlayResearch','parlayBacktest','parlayCalibration','edgeGate','markets'], label:'Refresh parlay results', run:'https://github.com/Bsg70124-collab/gill-sports/actions/workflows/gill-sports-daily-parlay-generator-v2.yml', runLabel:'Generate new paper parlays in GitHub'},
   system: {feeds:['live','history','players','parlays','livePlayers','markets','injury','parlayStatus','parlayResearch','parlayBacktest','parlayCalibration','edgeGate'], label:'Refresh all feed statuses', run:'https://github.com/Bsg70124-collab/gill-sports/actions', runLabel:'View workflow runs in GitHub'}
 };
 function setupTabRefresh() {
@@ -491,7 +497,8 @@ function renderGames() {
     <td>${esc(date(x.start))}</td>
     <td>${esc(x.away)} @ ${esc(x.home)}</td>
     <td>${esc(x.pick)}</td>
-    <td>${pct(x.confidence)}</td>
+    <td>${pct(x.confidence)}${Number.isFinite(x.home_probability)&&Number.isFinite(x.away_probability)
+      ? `<div class="small">${esc(x.away)} ${pct(x.away_probability)} · ${esc(x.home)} ${pct(x.home_probability)}</div>` : ''}</td>
     <td>${badge(x.result)}</td>
     <td>${esc(x.final_score||'—')}</td>
   </tr>`).join('') || blank(7,'No matching games.');
@@ -703,6 +710,16 @@ function renderParlayResearch() {
 }
 function renderParlays() {
   renderParlayResearch();
+  const teamSlips=Object.values(live?.team_parlays||{}).sort((a,b)=>b.date.localeCompare(a.date));
+  const teamCount=result=>teamSlips.filter(s=>s.result===result).length;
+  $('team-parlay-record').textContent=teamSlips.length
+    ? `${teamCount('win')} wins · ${teamCount('loss')} losses · ${teamCount('void')} void · ${teamCount('pending')} pending`
+    : 'Waiting for two upcoming games in the same sport.';
+  $('team-parlay-list').innerHTML=teamSlips.map(s=>`<article class="parlay">
+    <h3>${esc(s.date)} · ${esc(s.sport.toUpperCase())} · 2 team winners · ${badge(s.result)}</h3>
+    ${s.legs.map(l=>`<div class="leg"><strong>${esc(l.team)}</strong> over ${esc(l.opponent)} · ${pct(l.win_probability)} model win probability
+      · ${badge(l.result)} <span class="small">${esc(l.final_score||date(l.start))}</span></div>`).join('')}
+  </article>`).join('');
   const a = parlayRows();
 
   $('parlay-summary').textContent =

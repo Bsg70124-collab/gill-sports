@@ -2,6 +2,9 @@ name: Gill Sports Daily Automation
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [team_parlays.py, workflow.py]
   schedule:
     # UTC: every four hours; GitHub's scheduler can delay executions.
     # The game model locks new predictions only before the scheduled tipoff.

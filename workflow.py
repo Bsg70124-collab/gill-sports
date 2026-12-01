@@ -3,6 +3,7 @@ import argparse, json, os, tempfile
 from datetime import datetime, date, timezone
 from pathlib import Path
 from feeds import collect
+from team_parlays import update_team_parlays
 from model import SPORTS, choose_k, project
 
 ROOT = Path(__file__).resolve().parent
@@ -61,6 +62,7 @@ def main():
             p['result'] = 'win' if winner == p['pick'] else 'loss'
             p['settled_at'] = now.isoformat()
             p['final_score'] = f'{g["away"]} {g["away_score"]:g} – {g["home"]} {g["home_score"]:g}'
+    update_team_parlays(stored, datetime.now(timezone.utc))
     stored['last_refresh'] = now.isoformat()
     stored['errors'] = errors[:100]
     save('live.json', stored)
