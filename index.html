@@ -423,6 +423,11 @@ const allLive = () => Object.values(live.forecasts || {});
 const search = (list,q,fn) => list.filter(x =>
   fn(x).toLowerCase().includes(q.trim().toLowerCase()));
 
+function compareUpcomingConfidence(a,b) {
+  const confidence = row => Number.isFinite(row.confidence) ? row.confidence : -1;
+  return confidence(b)-confidence(a) || Date.parse(a.start)-Date.parse(b.start);
+}
+
 function renderOverview() {
   const a = allLive();
   const settled = a.filter(x => ['win','loss'].includes(status(x.result)));
@@ -441,7 +446,7 @@ function renderOverview() {
   $('n-brier').textContent = brier===null ? '—' : brier.toFixed(3);
 
   const upcoming = a.filter(x => status(x.result)==='pending')
-    .sort((x,y) => String(x.start).localeCompare(String(y.start)))
+    .sort(compareUpcomingConfidence)
     .slice(0,50);
 
   $('upcoming').innerHTML = upcoming.map(x => {
@@ -474,13 +479,17 @@ function renderOverview() {
 }
 
 function gameRows() {
+  const pending = row => status(row.result)==='pending';
   return search(allLive(),$('game-search').value,
     x => [x.away,x.home,x.pick].join(' '))
     .filter(x => $('game-sport').value==='all' ||
       String(x.sport||'').toLowerCase()===$('game-sport').value)
     .filter(x => $('game-status').value==='all' ||
       status(x.result)===$('game-status').value)
-    .sort((x,y) => String(y.start).localeCompare(String(x.start)));
+    .sort((a,b) => {
+      if (pending(a)!==pending(b)) return pending(a) ? -1 : 1;
+      return pending(a) ? compareUpcomingConfidence(a,b) : Date.parse(b.start)-Date.parse(a.start);
+    });
 }
 
 function historyRows() {
