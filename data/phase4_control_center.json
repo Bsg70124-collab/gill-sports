@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T21:43:02.811356+00:00",
+  "generated_at_utc": "2026-12-02T21:58:38.647800+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "FRESH",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-02T21:37:01.065117+00:00",
-      "age_minutes": 6.0,
+      "age_minutes": 21.6,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-02T14:02:25.130894+00:00",
-      "age_minutes": 460.6,
+      "age_minutes": 476.2,
       "max_age_minutes": 180
     },
     "odds": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/nba_market_comparison.json",
-      "observed_at_utc": "2026-11-27T03:14:00.324326+00:00",
-      "age_minutes": 8309.0,
+      "observed_at_utc": "2026-12-02T21:57:33.073828+00:00",
+      "age_minutes": 1.1,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-02T14:02:36.530031+00:00",
-      "age_minutes": 460.4,
+      "age_minutes": 476.0,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-02T16:52:47.376810+00:00",
-      "age_minutes": 290.3,
+      "age_minutes": 305.9,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-02T16:59:57.012842+00:00",
-      "age_minutes": 283.1,
+      "observed_at_utc": "2026-12-02T21:43:07.736347+00:00",
+      "age_minutes": 15.5,
       "max_age_minutes": 240
     }
   },
@@ -55,15 +55,7 @@
     ],
     "warning": [
       {
-        "key": "odds",
-        "reason": "STALE"
-      },
-      {
         "key": "injuries",
-        "reason": "STALE"
-      },
-      {
-        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
@@ -6141,7 +6133,7 @@
   },
   "betting_gate": {
     "validated_positive_edges": 0,
-    "fresh_odds": false,
+    "fresh_odds": true,
     "verified_availability": false,
     "parlay_generator_state": "no_qualifying_parlays",
     "readiness": "NOT_APPROVED"
