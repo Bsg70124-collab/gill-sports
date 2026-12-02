@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T05:42:21.716390+00:00",
+  "generated_at_utc": "2026-12-02T06:05:19.311108+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-01T22:41:40.447910+00:00",
-      "age_minutes": 420.7,
+      "age_minutes": 443.6,
       "max_age_minutes": 120
     },
     "player_projections": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/player_live.json",
-      "observed_at_utc": "2026-12-01T07:10:48.248290+00:00",
-      "age_minutes": 1351.6,
+      "observed_at_utc": "2026-12-02T06:05:07.896545+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-11-27T03:14:00.324326+00:00",
-      "age_minutes": 7348.4,
+      "age_minutes": 7371.3,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-02T03:38:49.487951+00:00",
-      "age_minutes": 123.5,
+      "age_minutes": 146.5,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "STALE",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-01T03:05:14.841014+00:00",
-      "age_minutes": 1597.1,
+      "age_minutes": 1620.1,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-02T04:59:40.288165+00:00",
-      "age_minutes": 42.7,
+      "age_minutes": 65.7,
       "max_age_minutes": 240
     }
   },
@@ -50,10 +50,6 @@
     "critical": [
       {
         "key": "games",
-        "reason": "STALE"
-      },
-      {
-        "key": "player_projections",
         "reason": "STALE"
       }
     ],
@@ -4814,7 +4810,7 @@
     "policy": "Never change original pregame model values. Block risky research; do not assume not-listed players are healthy. Minutes sensitivity is a hypothetical proportional illustration, not a model prediction."
   },
   "historical_backtest": {
-    "date_coverage": 8,
+    "date_coverage": 9,
     "by_date": [
       {
         "date": "2026-11-22",
@@ -4846,14 +4842,18 @@
       },
       {
         "date": "2026-11-30",
-        "settled_player_rows": 61
+        "settled_player_rows": 146
+      },
+      {
+        "date": "2026-12-01",
+        "settled_player_rows": 137
       }
     ],
     "markets": {
       "points": {
-        "paired_game_rows": 1082,
-        "model_mae": 4.276,
-        "strictly_prior_global_mean_mae": 6.724,
+        "paired_game_rows": 1304,
+        "model_mae": 4.345,
+        "strictly_prior_global_mean_mae": 6.753,
         "model_better_than_global_baseline": true,
         "player_mean_paired_rows": 0,
         "model_mae_on_player_baseline_subset": null,
@@ -4861,9 +4861,9 @@
         "validated_for_betting": false
       },
       "rebounds": {
-        "paired_game_rows": 1082,
-        "model_mae": 1.85,
-        "strictly_prior_global_mean_mae": 2.522,
+        "paired_game_rows": 1304,
+        "model_mae": 1.857,
+        "strictly_prior_global_mean_mae": 2.491,
         "model_better_than_global_baseline": true,
         "player_mean_paired_rows": 0,
         "model_mae_on_player_baseline_subset": null,
@@ -4871,9 +4871,9 @@
         "validated_for_betting": false
       },
       "assists": {
-        "paired_game_rows": 1082,
-        "model_mae": 1.35,
-        "strictly_prior_global_mean_mae": 1.991,
+        "paired_game_rows": 1304,
+        "model_mae": 1.36,
+        "strictly_prior_global_mean_mae": 2.014,
         "model_better_than_global_baseline": true,
         "player_mean_paired_rows": 0,
         "model_mae_on_player_baseline_subset": null,
@@ -4881,9 +4881,9 @@
         "validated_for_betting": false
       },
       "pra": {
-        "paired_game_rows": 1082,
-        "model_mae": 5.705,
-        "strictly_prior_global_mean_mae": 9.39,
+        "paired_game_rows": 1304,
+        "model_mae": 5.731,
+        "strictly_prior_global_mean_mae": 9.333,
         "model_better_than_global_baseline": true,
         "player_mean_paired_rows": 0,
         "model_mae_on_player_baseline_subset": null,
