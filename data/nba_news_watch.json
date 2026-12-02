@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-01T16:44:14.739884+00:00",
+  "updated_at_utc": "2026-12-02T15:21:00.213577+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 7,
-  "forecast_rows": 2862,
+  "matched_headline_count": 17,
+  "forecast_rows": 2970,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -16,7 +16,8 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -26,249 +27,353 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "What’s behind Klay Thompson’s resurgence in Miami after two down years with the Mavericks?",
-      "url": "https://sports.yahoo.com/nba/articles/behind-klay-thompson-resurgence-miami-121300092.html",
-      "published_at_utc": "2026-12-01T12:13:00+00:00",
+      "title": "NBA MVP rankings: Victor Wembanyama, Luka Dončić and the top-10 candidates at the one-quarter mark",
+      "url": "https://sports.yahoo.com/nba/article/nba-mvp-rankings-victor-wembanyama-luka-doncic-and-the-top-10-candidates-at-the-one-quarter-mark-150807068.html",
+      "published_at_utc": "2026-12-02T15:08:07+00:00",
       "matched_players": [
-        "Klay Thompson"
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Was Morez Johnson Jr. the right pick?",
-      "url": "https://sports.yahoo.com/nba/articles/morez-johnson-jr-pick-113000060.html",
-      "published_at_utc": "2026-12-01T11:30:00+00:00",
+      "title": "Victor Wembanyama is so good that the Spurs feel inevitable",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-good-spurs-feel-145837113.html",
+      "published_at_utc": "2026-12-02T14:58:37+00:00",
       "matched_players": [
-        "Morez Johnson Jr."
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jayson Tatum sat, and Celtics overcame third quarter by ‘changing things up’",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-sat-celtics-overcame-110000001.html",
-      "published_at_utc": "2026-12-01T11:00:00+00:00",
+      "title": "Kings' Darius Acuff Jr. is scoring like Michael Jordan as a rookie",
+      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
+      "published_at_utc": "2026-12-02T13:18:36+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Darius Acuff Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Schwing!: Baylor Scheierman separates himself from fellow wings in showdown with Cooper Flagg",
-      "url": "https://sports.yahoo.com/nba/articles/schwing-baylor-scheierman-separates-himself-100000492.html",
-      "published_at_utc": "2026-12-01T10:00:00+00:00",
+      "title": "Warriors rookie Yaxel Lendeborg learning about NBA life without Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
+      "published_at_utc": "2026-12-02T13:18:14+00:00",
       "matched_players": [
-        "Baylor Scheierman",
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: “The Underdog” highlights Spurs Julian Champagnie",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-underdog-highlights-spurs-120000406.html",
+      "published_at_utc": "2026-12-02T12:00:00+00:00",
+      "matched_players": [
+        "Julian Champagnie"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "MM 12.2: Former Terp Jalen Smith shines in November for Chicago Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/mm-12-2-former-terp-113000378.html",
+      "published_at_utc": "2026-12-02T11:30:00+00:00",
+      "matched_players": [
+        "Jalen Smith"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "YouTube Gold: Cooper Flagg Raves",
+      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-cooper-flagg-raves-111600396.html",
+      "published_at_utc": "2026-12-02T11:16:00+00:00",
+      "matched_players": [
         "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry Is Still Expanding His Range",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-still-expanding-range-091847265.html",
-      "published_at_utc": "2026-12-01T09:18:47+00:00",
+      "title": "Mohamed Diawara delivers one of few positives in Knicks’ ugly loss to Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/mohamed-diawara-delivers-one-few-073008766.html",
+      "published_at_utc": "2026-12-02T07:30:08+00:00",
+      "matched_players": [
+        "Mohamed Diawara"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg, Warriors collapse in 114-110 loss to Jazz",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-collapse-114-062204906.html",
+      "published_at_utc": "2026-12-02T06:22:04+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors blow 21-point lead in loss to Jazz in possibly last game without Stephen Curry",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-blow-21-point-lead-061405494.html",
+      "published_at_utc": "2026-12-02T06:14:05+00:00",
       "matched_players": [
         "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nets have no answer for Shai Gilgeous-Alexander during Thunder’s comeback",
-      "url": "https://sports.yahoo.com/nba/articles/nets-no-answer-shai-gilgeous-051236236.html",
-      "published_at_utc": "2026-12-01T05:12:36+00:00",
+      "title": "Player Grades: Cavs vs Pacers – Donovan Mitchell empties the clip",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-pacers-025012150.html",
+      "published_at_utc": "2026-12-02T02:50:12+00:00",
       "matched_players": [
-        "Shai Gilgeous-Alexander"
+        "Donovan Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Karl-Anthony Towns takes no joy in personal streak after Knicks’ rebounding disaster",
-      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-takes-no-050626819.html",
-      "published_at_utc": "2026-12-01T05:06:26+00:00",
+      "title": "Tyrese Haliburton plays well in limited return from 16-game absence as Pacers hand reeling Cavs another loss",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-plays-well-in-limited-return-from-16-game-absence-as-pacers-hand-reeling-cavs-another-loss-025225333.html",
+      "published_at_utc": "2026-12-02T02:25:23+00:00",
       "matched_players": [
-        "Karl-Anthony Towns"
+        "Tyrese Haliburton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Victor Wembanyama named Western Conference Player of the Month for November",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-named-western-conference-004259641.html",
+      "published_at_utc": "2026-12-02T00:42:59+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James on 2011 NBA Finals with Heat: \"I know I personally wasn’t ready\"",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-2011-nba-finals-003055557.html",
+      "published_at_utc": "2026-12-02T00:30:55+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kenny Atkinson calls out Donovan Mitchell and James Harden’s defense: ‘They got to be better’",
+      "url": "https://sports.yahoo.com/nba/articles/kenny-atkinson-calls-donovan-mitchell-234243541.html",
+      "published_at_utc": "2026-12-01T23:42:43+00:00",
+      "matched_players": [
+        "Donovan Mitchell",
+        "James Harden"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors 2026-27: Does coaching change in Washington mean Anthony Davis is available?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-232039086.html",
+      "published_at_utc": "2026-12-01T23:20:39+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Should MPJ and Julius Randle be working better … while they’re here?",
+      "url": "https://sports.yahoo.com/nba/articles/mpj-julius-randle-working-better-231744742.html",
+      "published_at_utc": "2026-12-01T23:17:44+00:00",
+      "matched_players": [
+        "Julius Randle"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "How to watch Minnesota Timberwolves vs Portland Trail Blazers: TV/live stream info for tonight's game",
-      "url": "https://sports.yahoo.com/nba/articles/watch-minnesota-timberwolves-vs-portland-162120172.html",
-      "published_at_utc": "2026-12-01T16:21:20+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs vs. Pacers: Preview, how to watch, odds, and injury report",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-pacers-preview-watch-160000273.html",
-      "published_at_utc": "2026-12-01T16:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Power Rankings: Spurs on a tier of their own; top East contenders slip",
-      "url": "https://sports.yahoo.com/nba/article/nba-power-rankings-spurs-on-a-tier-of-their-own-top-east-contenders-slip-154305564.html",
-      "published_at_utc": "2026-12-01T15:43:05+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Timberwolves vs. Trail Blazers predictions: Odds, recent stats, trends and best bets for December 1",
-      "url": "https://sports.yahoo.com/betting/articles/timberwolves-vs-trail-blazers-predictions-154203985.html",
-      "published_at_utc": "2026-12-01T15:42:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How to watch New York Knicks vs Chicago Bulls: TV/live stream info for tonight's game",
-      "url": "https://sports.yahoo.com/nba/articles/watch-york-knicks-vs-chicago-153309126.html",
-      "published_at_utc": "2026-12-01T15:33:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks vs. Bulls predictions: Odds, recent stats, trends and best bets for December 1",
-      "url": "https://sports.yahoo.com/betting/articles/knicks-vs-bulls-predictions-odds-150033739.html",
-      "published_at_utc": "2026-12-01T15:00:33+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What we learned from the Spurs’ loss to the Bucks",
-      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-loss-bucks-134000738.html",
-      "published_at_utc": "2026-12-01T13:40:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers to reach out to NBA about how Luka Dončić is being officiated: 'Been like football rules'",
-      "url": "https://sports.yahoo.com/nba/article/lakers-to-reach-out-to-nba-about-how-luka-doncic-is-being-officiated-been-like-football-rules-133841780.html",
-      "published_at_utc": "2026-12-01T13:38:41+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz Battle The Warriors in San Francisco: Preview, Start Time, How To Watch",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-battle-warriors-san-132200464.html",
-      "published_at_utc": "2026-12-01T13:22:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Quickley using criticism to quiet doubters ahead of matchup vs. Houston",
-      "url": "https://sports.yahoo.com/nba/articles/quickley-using-criticism-quiet-doubters-131900357.html",
-      "published_at_utc": "2026-12-01T13:19:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks vs. Spurs Player Grades: Balanced attack sparks offensive explosion to secure second straight victory",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-vs-spurs-player-grades-130000653.html",
-      "published_at_utc": "2026-12-01T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Houston Rockets vs. Toronto Raptors game preview",
-      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-toronto-raptors-130000224.html",
-      "published_at_utc": "2026-12-01T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What’s behind Klay Thompson’s resurgence in Miami after two down years with the Mavericks?",
-      "url": "https://sports.yahoo.com/nba/articles/behind-klay-thompson-resurgence-miami-121300092.html",
-      "published_at_utc": "2026-12-01T12:13:00+00:00",
+      "title": "NBA MVP rankings: Victor Wembanyama, Luka Dončić and the top-10 candidates at the one-quarter mark",
+      "url": "https://sports.yahoo.com/nba/article/nba-mvp-rankings-victor-wembanyama-luka-doncic-and-the-top-10-candidates-at-the-one-quarter-mark-150807068.html",
+      "published_at_utc": "2026-12-02T15:08:07+00:00",
       "matched_players": [
-        "Klay Thompson"
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
-      "published_at_utc": "2026-12-01T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How the defense is driving success",
-      "url": "https://sports.yahoo.com/nba/articles/defense-driving-success-120000039.html",
-      "published_at_utc": "2026-12-01T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "December won’t make life easy for the Suns",
-      "url": "https://sports.yahoo.com/nba/articles/december-won-t-life-easy-120000957.html",
-      "published_at_utc": "2026-12-01T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Was Morez Johnson Jr. the right pick?",
-      "url": "https://sports.yahoo.com/nba/articles/morez-johnson-jr-pick-113000060.html",
-      "published_at_utc": "2026-12-01T11:30:00+00:00",
+      "title": "Victor Wembanyama is so good that the Spurs feel inevitable",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-good-spurs-feel-145837113.html",
+      "published_at_utc": "2026-12-02T14:58:37+00:00",
       "matched_players": [
-        "Morez Johnson Jr."
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "New coach, same problems: Wizards stung by Hornets",
-      "url": "https://sports.yahoo.com/nba/articles/coach-same-problems-wizards-stung-110000714.html",
-      "published_at_utc": "2026-12-01T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum sat, and Celtics overcame third quarter by ‘changing things up’",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-sat-celtics-overcame-110000001.html",
-      "published_at_utc": "2026-12-01T11:00:00+00:00",
+      "title": "Kings' Darius Acuff Jr. is scoring like Michael Jordan as a rookie",
+      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
+      "published_at_utc": "2026-12-02T13:18:36+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Darius Acuff Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Observations after undermanned Sixers fall to blowout loss to Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/observations-undermanned-sixers-fall-blowout-190000409.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "Warriors rookie Yaxel Lendeborg learning about NBA life without Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
+      "published_at_utc": "2026-12-02T13:18:14+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-york-knicks-130000996.html",
+      "published_at_utc": "2026-12-02T13:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Rockets' top-ranked offense puts Sixers' dominant road start at risk",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-top-ranked-offense-puts-150644528.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "Bulls 123, Knicks 117: “They’re either bored or washed”",
+      "url": "https://sports.yahoo.com/nba/articles/bulls-123-knicks-117-either-125955068.html",
+      "published_at_utc": "2026-12-02T12:59:55+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Embiid and James both in vs. Grizzlies as Sixers hone back-to-backs plan",
-      "url": "https://sports.yahoo.com/nba/articles/embiid-james-both-vs-grizzlies-172156657.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "NBA Week 6 power rankings: Celtics continue slide",
+      "url": "https://sports.yahoo.com/nba/articles/nba-week-6-power-rankings-124732774.html",
+      "published_at_utc": "2026-12-02T12:47:32+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sixers sorely shorthanded to finish back-to-back against Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-sorely-shorthanded-finish-back-142602745.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "Hawks fall short to Miami battle of Eastern Conference’s elite",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-fall-short-miami-battle-124537951.html",
+      "published_at_utc": "2026-12-02T12:45:37+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Observations after Sixers smoke Pacers, advance to NBA Cup quarterfinals",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-smoke-pacers-advance-180731481.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "Open Thread: “The Underdog” highlights Spurs Julian Champagnie",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-underdog-highlights-spurs-120000406.html",
+      "published_at_utc": "2026-12-02T12:00:00+00:00",
+      "matched_players": [
+        "Julian Champagnie"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "MM 12.2: Former Terp Jalen Smith shines in November for Chicago Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/mm-12-2-former-terp-113000378.html",
+      "published_at_utc": "2026-12-02T11:30:00+00:00",
+      "matched_players": [
+        "Jalen Smith"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "YouTube Gold: Cooper Flagg Raves",
+      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-cooper-flagg-raves-111600396.html",
+      "published_at_utc": "2026-12-02T11:16:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "As if Celtics fans haven’t endure enough pain, it’s ‘Specter’ jersey time",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-fans-haven-t-endure-105700730.html",
+      "published_at_utc": "2026-12-02T10:57:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
-      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
-      "published_at_utc": "2026-12-01T10:50:00+00:00",
+      "title": "Rockets hold on to beat Raptors 119-114",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-hold-beat-raptors-119-105041525.html",
+      "published_at_utc": "2026-12-02T10:50:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: San Antonio Spurs vs. Toronto Raptors",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000968.html",
+      "published_at_utc": "2026-12-02T08:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steph Curry to scrimmage Friday and Saturday",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-scrimmage-friday-saturday-074356859.html",
+      "published_at_utc": "2026-12-02T07:43:56+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Final Score: Wolves 113, Blazers 104",
+      "url": "https://sports.yahoo.com/nba/articles/nba-final-score-wolves-113-073747399.html",
+      "published_at_utc": "2026-12-02T07:37:47+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mohamed Diawara delivers one of few positives in Knicks’ ugly loss to Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/mohamed-diawara-delivers-one-few-073008766.html",
+      "published_at_utc": "2026-12-02T07:30:08+00:00",
+      "matched_players": [
+        "Mohamed Diawara"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Utah Jazz vs Golden State Warriors recap: A season-changing comeback win",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-golden-state-071832933.html",
+      "published_at_utc": "2026-12-02T07:18:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "3 things to watch as the Mavericks meet the Orlando Magic",
+      "url": "https://sports.yahoo.com/nba/articles/3-things-watch-mavericks-meet-070758573.html",
+      "published_at_utc": "2026-12-02T07:07:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg, Warriors collapse in 114-110 loss to Jazz",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-collapse-114-062204906.html",
+      "published_at_utc": "2026-12-02T06:22:04+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Raptors coach Darko Rajaković rips officials after loss to Rockets: 'This is complete B.S.'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/raptors-coach-darko-rajakovic-rips-officials-after-loss-to-rockets-this-is-complete-bs-062143079.html",
+      "published_at_utc": "2026-12-02T06:18:54+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors blow 21-point lead in loss to Jazz in possibly last game without Stephen Curry",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-blow-21-point-lead-061405494.html",
+      "published_at_utc": "2026-12-02T06:14:05+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Diving deeper into Cavs 124-107 loss to Pacers: Cleveland’s defense is broken",
+      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-124-107-060926463.html",
+      "published_at_utc": "2026-12-02T06:09:26+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks fail to get to free-throw line for entire second half in loss to Bulls: ‘A little puzzling’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-fail-free-throw-line-055425596.html",
+      "published_at_utc": "2026-12-02T05:54:25+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Recap: Poor shooting and costly turnovers doom Suns against Clippers, 104-94",
+      "url": "https://sports.yahoo.com/nba/articles/game-recap-poor-shooting-costly-054223830.html",
+      "published_at_utc": "2026-12-02T05:42:23+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
