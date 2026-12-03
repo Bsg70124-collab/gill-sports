@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T19:57:52.992056+00:00",
+  "generated_at_utc": "2026-12-03T20:43:13.894412+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
     "independent_settled_dates": 10,
@@ -16,9 +16,9 @@
     "minimum_holdout_samples": 100,
     "verified_joint_calibration": false,
     "verified_player_availability": false,
-    "fresh_odds_snapshot": false
+    "fresh_odds_snapshot": true
   },
-  "odds_quote_age_minutes": 1320.3,
+  "odds_quote_age_minutes": 1.3,
   "residual_correlations": {
     "points_vs_rebounds": {
       "paired_player_games": 1700,
@@ -46,15 +46,35 @@
     }
   },
   "simulation_count_per_preview": 10000,
-  "preview_simulations": [],
+  "preview_simulations": [
+    {
+      "preview_id": "2026-12-03-2-research",
+      "size": 2,
+      "classification": "RESEARCH_ONLY_NOT_BETTABLE",
+      "forward_tracking_eligible": true,
+      "tracking_blocker": null,
+      "monte_carlo": {
+        "runs": 10000,
+        "published_joint_win_probability": null,
+        "published_ev": null,
+        "method": "empirical historical residual bootstrap",
+        "model_limitations": "Exploratory residual bootstrap. Different-game errors sampled independently, not proven independent. No injury or live-line calibration.",
+        "internal_study_completed": true
+      },
+      "correlation_note": "Pooled same-player residual stat correlations estimated; distinct games use independent bootstrap draws. Same-game joints are not modeled.",
+      "validation": "NOT_CALIBRATED"
+    }
+  ],
   "research_tracking_summary": {
-    "total_forward_eligible": 0,
+    "total_forward_eligible": 1,
     "wins": 0,
     "losses": 0,
     "voids": 0,
-    "pending": 0,
+    "pending": 1,
     "excluded_current_previews": {},
-    "grading_blockers": {}
+    "grading_blockers": {
+      "not_yet_settled": 2
+    }
   },
   "notice": "Monte Carlo uses historical residuals, not a validated joint-probability or betting edge model. Joint probabilities, EV and confidence intervals are intentionally suppressed pending forward holdout calibration, confirmed availability and fresh odds."
 }

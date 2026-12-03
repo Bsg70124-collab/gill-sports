@@ -1,15 +1,58 @@
 {
   "schema_version": 1,
-  "rows": [],
-  "generated_at_utc": "2026-12-03T19:57:52.992056+00:00",
+  "rows": [
+    {
+      "audit_id": "6aed366cfe440778",
+      "preview_id": "2026-12-03-2-research",
+      "generated_at_utc": "2026-12-03T20:42:59.617088+00:00",
+      "archived_at_utc": "2026-12-03T20:43:13.894412+00:00",
+      "classification": "RESEARCH_ONLY_NOT_BETTABLE",
+      "joint_probability": null,
+      "estimated_ev": null,
+      "status": "PENDING",
+      "legs": [
+        {
+          "game_id": "401910086",
+          "player_id": "202691",
+          "player_name": "Klay Thompson",
+          "game_date": "2026-12-03",
+          "stat": "rebounds",
+          "side": "Over",
+          "line": 1.5,
+          "model_projection": 3.18,
+          "quote_updated_at_utc": "2026-12-03T20:41:55+00:00",
+          "tipoff_utc": "2026-12-04T00:40:00+00:00",
+          "status": "PENDING",
+          "actual": null
+        },
+        {
+          "game_id": "401910087",
+          "player_id": "201935",
+          "player_name": "James Harden",
+          "game_date": "2026-12-03",
+          "stat": "assists",
+          "side": "Over",
+          "line": 5.5,
+          "model_projection": 8.3,
+          "quote_updated_at_utc": "2026-12-03T20:40:48+00:00",
+          "tipoff_utc": "2026-12-04T01:10:00+00:00",
+          "status": "PENDING",
+          "actual": null
+        }
+      ]
+    }
+  ],
+  "generated_at_utc": "2026-12-03T20:43:13.894412+00:00",
   "summary": {
-    "total_forward_eligible": 0,
+    "total_forward_eligible": 1,
     "wins": 0,
     "losses": 0,
     "voids": 0,
-    "pending": 0,
+    "pending": 1,
     "excluded_current_previews": {},
-    "grading_blockers": {}
+    "grading_blockers": {
+      "not_yet_settled": 2
+    }
   },
   "policy": "Append only forward-valid live research snapshots. Stale quotes are excluded. Unverified DNP never graded void. No paid slips/ROI claims. Research outcomes are separate from betting picks."
 }
