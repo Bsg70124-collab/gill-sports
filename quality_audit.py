@@ -76,6 +76,28 @@ def main():
     if age is None or age>30:reasons.append("SPORTSBOOK_SNAPSHOT_NOT_LIVE")
     if not any(r.get("availability_verified") is True for r in market.get("rows",[]) if isinstance(r,dict)):
         reasons.append("NO_INDEPENDENT_PLAYER_AVAILABILITY")
+    # Phase 7: experimental bias challenger, fitted only on earlier dates.
+    # No production model or forecast is changed by this audit.
+    split=max(0,len(dates)-max(3,len(dates)//3))
+    train_dates=set(dates[:split])
+    holdout_dates=set(dates[split:])
+    train=[r for r in settled if r.get("game_date") in train_dates]
+    holdout=[r for r in settled if r.get("game_date") in holdout_dates]
+    challenger={}
+    for key,(pred,actual) in STATS.items():
+        tr=[r for r in train if number(r.get(pred)) and number(r.get(actual))]
+        te=[r for r in holdout if number(r.get(pred)) and number(r.get(actual))]
+        if len(tr)<100 or len(te)<100 or len(train_dates)<5 or len(holdout_dates)<3:
+            challenger[key]={"status":"insufficient_data"}
+            continue
+        correction=sum(r[actual]-r[pred] for r in tr)/len(tr)
+        baseline=summary(te,pred,actual)
+        adjusted=[dict(r,**{pred:max(0,r[pred]+correction)}) for r in te]
+        candidate=summary(adjusted,pred,actual)
+        challenger[key]={"status":"research_only","training_count":len(tr),
+                         "holdout_count":len(te),"correction":round(correction,4),
+                         "baseline":baseline,"candidate":candidate,
+                         "improved":candidate["mae"]<baseline["mae"] and candidate["rmse"]<=baseline["rmse"]}
     report={
         "schema_version":1,"generated_at_utc":datetime.now(timezone.utc).isoformat(),
         "player_source_updated_at_utc":data.get("updated_at_utc"),
@@ -84,6 +106,7 @@ def main():
         "counts":{"forecast_rows":len(rows),"settled":n,"pending":counts["PENDING"],
                   "dnp_or_unmatched":counts["DNP_OR_UNMATCHED"],
                   "data_error":counts["DATA_ERROR"],"independent_settled_dates":len(dates)},
+        "bias_challenger":{"training_dates":sorted(train_dates),"holdout_dates":sorted(holdout_dates),"markets":challenger,"production_changed":False},
         "metrics":metrics,"player_sample_size_minimum":3,"players":player_stats,
         "integrity_warnings":warnings,"quality_flags":reasons,
         "notice":"Descriptive forecast MAE, bias and RMSE, not wagering win probability, expected value or validated betting edge."
