@@ -78,6 +78,12 @@ a{color:#95bcff}
 }
 @media (max-width:700px){main{padding:12px 10px 30px}.wrap{padding:12px}.metric,.panel{padding:13px;border-radius:12px}.grid{display:block}.nav{position:relative;scrollbar-width:thin}.nav button{min-height:44px;flex:0 0 auto}.toolbar button,.toolbar a,.toolbar select{min-height:42px}.head{align-items:flex-start}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}th,td{padding:9px 7px}.logo{font-size:21px}.rowhead{align-items:flex-start}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important}}
+
+/* Phase 7: outcome colors are independent of confidence. */
+.parlay.outcome-win,.leg.outcome-win{border-left:4px solid #58dfab;background:rgba(35,140,94,.15)}
+.parlay.outcome-loss,.leg.outcome-loss{border-left:4px solid #ff8b99;background:rgba(170,50,65,.15)}
+.parlay.outcome-pending,.leg.outcome-pending{border-left:4px solid #ffd17c;background:rgba(170,125,35,.12)}
+.parlay.outcome-void,.leg.outcome-void{border-left:4px solid #a2b5d3;background:rgba(120,140,170,.12)}
 </style>
 </head>
 <body>
@@ -147,7 +153,7 @@ a{color:#95bcff}
    <option value="all">Both sports</option><option value="nba">NBA</option><option value="nfl">NFL</option>
   </select>
   <select id="game-status">
-   <option value="all">All results</option><option value="pending">Pending</option><option value="win">Wins</option><option value="loss">Losses</option><option value="void">Voids</option>
+   <option value="all">All results</option><option value="pending">Pending</option><option value="win">Wins</option><option value="loss">Losses</option><option value="void">Voids</option><option value="void">Voids</option>
   </select>
   <button class="secondary" id="game-export">Export CSV</button>
  </div>
@@ -684,6 +690,10 @@ function renderProps() {
   }).join('') || blank(7,'No archived prop picks.');
 }
 
+function outcomeClass(value) {
+  const normalized=status(value);
+  return ["win","loss","pending","void"].includes(normalized)?normalized:"pending";
+}
 function parlayRows() {
   const v = $('parlay-view').value;
   return parlays.filter(x => (v==='all' || status(x.result)===v) &&
@@ -724,9 +734,9 @@ function renderParlays() {
   $('team-parlay-record').textContent=teamSlips.length
     ? `${teamCount('win')} wins · ${teamCount('loss')} losses · ${teamCount('void')} void · ${teamCount('pending')} pending`
     : 'Waiting for two upcoming games in the same sport.';
-  $('team-parlay-list').innerHTML=teamSlips.map(s=>`<article class="parlay">
+  $('team-parlay-list').innerHTML=teamSlips.map(s=>`<article class="parlay outcome-${outcomeClass(s.result)}">
     <h3>${esc(s.date)} · ${esc(s.sport.toUpperCase())} · 2 team winners · ${badge(s.result)}</h3>
-    ${s.legs.map(l=>`<div class="leg"><strong>${esc(l.team)}</strong> over ${esc(l.opponent)} · ${pct(l.win_probability)} model win probability
+    ${s.legs.map(l=>`<div class="leg outcome-${outcomeClass(l.result)}"><strong>${esc(l.team)}</strong> over ${esc(l.opponent)} · ${pct(l.win_probability)} model win probability
       · ${badge(l.result)} <span class="small">${esc(l.final_score||date(l.start))}</span></div>`).join('')}
   </article>`).join('');
   const a = parlayRows();
@@ -757,14 +767,14 @@ function renderParlays() {
     : 'Latest generator status is unavailable; saved historical parlays may still display.';
 
   $('parlay-list').innerHTML = a.map(x => `
-    <article class="parlay">
+    <article class="parlay outcome-${outcomeClass(x.result)}">
       <div class="rowhead">
         <h3>${esc(x.day)} · ${esc(x.size||x.legs?.length||0)}-leg paper parlay</h3>
         <div>${badge(x.result)} <span class="badge">${esc(x.confidence||'Experimental')}</span></div>
       </div>
       <div class="small">${esc(x.strategy||'')} · Joint estimate: ${pct(x.independenceEstimate)} (unvalidated)</div>
       ${(x.legs||[]).map(l => `
-        <div class="leg">
+        <div class="leg outcome-${outcomeClass(l.result)}">
           <strong>${esc(l.name||'')}</strong>
           <div class="small">
             ${esc(l.selection||'')} · ${esc(l.source||'')} ·
