@@ -1,58 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T22:45:08.593084+00:00",
-  "overall_state": "ACTION_REQUIRED",
+  "generated_at_utc": "2026-12-04T23:16:48.658553+00:00",
+  "overall_state": "DEGRADED",
   "feed_checks": {
     "games": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/live.json",
-      "observed_at_utc": "2026-12-04T13:53:44.649860+00:00",
-      "age_minutes": 531.4,
+      "observed_at_utc": "2026-12-04T23:16:16.448343+00:00",
+      "age_minutes": 0.5,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-04T21:06:55.663775+00:00",
-      "age_minutes": 98.2,
+      "age_minutes": 129.9,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-04T01:24:52.678017+00:00",
-      "age_minutes": 1280.3,
+      "age_minutes": 1311.9,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-04T22:44:52.914122+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 31.9,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-04T21:09:12.978740+00:00",
-      "age_minutes": 95.9,
+      "age_minutes": 127.6,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "STALE",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-04T17:20:56.747079+00:00",
-      "age_minutes": 324.2,
+      "age_minutes": 355.9,
       "max_age_minutes": 240
     }
   },
   "alerts": {
-    "critical": [
-      {
-        "key": "games",
-        "reason": "STALE"
-      }
-    ],
+    "critical": [],
     "warning": [
       {
         "key": "odds",
