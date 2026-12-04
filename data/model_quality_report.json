@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T21:09:12.978740+00:00",
-  "player_source_updated_at_utc": "2026-12-04T21:06:55.663775+00:00",
+  "generated_at_utc": "2026-12-04T23:27:13.448200+00:00",
+  "player_source_updated_at_utc": "2026-12-04T23:27:04.966781+00:00",
   "market_quote_captured_at_utc": "2026-12-04T01:24:52.678017+00:00",
-  "market_quote_age_minutes": 1184.3,
+  "market_quote_age_minutes": 1322.3,
   "counts": {
-    "forecast_rows": 3040,
+    "forecast_rows": 3110,
     "settled": 1763,
-    "pending": 70,
+    "pending": 140,
     "dnp_or_unmatched": 1207,
     "data_error": 0,
     "independent_settled_dates": 11
