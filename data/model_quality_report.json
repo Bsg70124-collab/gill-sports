@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T02:14:05.554526+00:00",
+  "generated_at_utc": "2026-12-04T03:07:04.578268+00:00",
   "player_source_updated_at_utc": "2026-12-03T18:24:11.937779+00:00",
   "market_quote_captured_at_utc": "2026-12-04T01:24:52.678017+00:00",
-  "market_quote_age_minutes": 49.2,
+  "market_quote_age_minutes": 102.2,
   "counts": {
     "forecast_rows": 3040,
     "settled": 1700,
@@ -11,6 +11,120 @@
     "dnp_or_unmatched": 1162,
     "data_error": 0,
     "independent_settled_dates": 10
+  },
+  "bias_challenger": {
+    "training_dates": [
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "holdout_dates": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "markets": {
+      "points": {
+        "status": "research_only",
+        "training_count": 1170,
+        "holdout_count": 530,
+        "correction": 0.6196,
+        "baseline": {
+          "count": 530,
+          "mae": 4.683,
+          "bias": -0.754,
+          "rmse": 6.129
+        },
+        "candidate": {
+          "count": 530,
+          "mae": 4.72,
+          "bias": -0.134,
+          "rmse": 6.084
+        },
+        "improved": false
+      },
+      "rebounds": {
+        "status": "research_only",
+        "training_count": 1170,
+        "holdout_count": 530,
+        "correction": 0.3457,
+        "baseline": {
+          "count": 530,
+          "mae": 1.943,
+          "bias": -0.315,
+          "rmse": 2.565
+        },
+        "candidate": {
+          "count": 530,
+          "mae": 1.968,
+          "bias": 0.031,
+          "rmse": 2.546
+        },
+        "improved": false
+      },
+      "assists": {
+        "status": "research_only",
+        "training_count": 1170,
+        "holdout_count": 530,
+        "correction": 0.2265,
+        "baseline": {
+          "count": 530,
+          "mae": 1.329,
+          "bias": -0.236,
+          "rmse": 1.834
+        },
+        "candidate": {
+          "count": 530,
+          "mae": 1.345,
+          "bias": -0.01,
+          "rmse": 1.818
+        },
+        "improved": false
+      },
+      "pra": {
+        "status": "research_only",
+        "training_count": 1170,
+        "holdout_count": 530,
+        "correction": 1.1921,
+        "baseline": {
+          "count": 530,
+          "mae": 5.99,
+          "bias": -1.305,
+          "rmse": 7.867
+        },
+        "candidate": {
+          "count": 530,
+          "mae": 6.037,
+          "bias": -0.113,
+          "rmse": 7.759
+        },
+        "improved": false
+      },
+      "minutes": {
+        "status": "research_only",
+        "training_count": 1170,
+        "holdout_count": 530,
+        "correction": 0.2449,
+        "baseline": {
+          "count": 530,
+          "mae": 4.457,
+          "bias": -0.638,
+          "rmse": 5.955
+        },
+        "candidate": {
+          "count": 530,
+          "mae": 4.433,
+          "bias": -0.394,
+          "rmse": 5.934
+        },
+        "improved": true
+      }
+    },
+    "production_changed": false
   },
   "metrics": {
     "all": {
