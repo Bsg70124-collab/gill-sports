@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-04T09:50:13.145868+00:00",
+  "updated_at_utc": "2026-12-04T18:28:23.631697+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 13,
+  "matched_headline_count": 14,
   "forecast_rows": 3040,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -28,6 +28,53 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Yahoo Perfect 5: Victor Wembanyama and Jalen Johnson lead my NBA Cup quarterfinal lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jalen-johnson-lead-my-nba-cup-quarterfinal-lineup-173528256.html",
+      "published_at_utc": "2026-12-04T17:35:28+00:00",
+      "matched_players": [
+        "Jalen Johnson",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Watch Klay Thompson pass Ray Allen to move into third all-time on 3-pointers made list",
+      "url": "https://sports.yahoo.com/nba/articles/watch-klay-thompson-pass-ray-162310480.html",
+      "published_at_utc": "2026-12-04T16:23:10+00:00",
+      "matched_players": [
+        "Klay Thompson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Deandre Ayton’s struggles are becoming impossible for the Wizards to ignore",
+      "url": "https://sports.yahoo.com/nba/articles/deandre-ayton-struggles-becoming-impossible-161500029.html",
+      "published_at_utc": "2026-12-04T16:15:00+00:00",
+      "matched_players": [
+        "Deandre Ayton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mike Conley minutes are good for the soul",
+      "url": "https://sports.yahoo.com/nba/articles/mike-conley-minutes-good-soul-120000253.html",
+      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "matched_players": [
+        "Mike Conley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Waiver Wire Week 8: Scoot Henderson, Khaman Maluach among top streaming targets",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-080900455.html",
+      "published_at_utc": "2026-12-04T08:09:00+00:00",
+      "matched_players": [
+        "Khaman Maluach",
+        "Scoot Henderson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Why Jordi Fernández is keeping Nets lottery picks Mikel Brown Jr., Egor Dëmin apart",
       "url": "https://sports.yahoo.com/nba/articles/why-jordi-fern-ndez-keeping-040303818.html",
       "published_at_utc": "2026-12-04T04:03:03+00:00",
@@ -46,8 +93,8 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in game vs. Wizards",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-game-vs-wizards-021123832.html",
+      "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in win over Wizards",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html",
       "published_at_utc": "2026-12-04T02:11:23+00:00",
       "matched_players": [
         "Klay Thompson"
@@ -70,15 +117,6 @@
       "matched_players": [
         "Dean Wade",
         "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Klay Thompson passes Ray Allen for 3rd on NBA's career 3-pointers list",
-      "url": "https://sports.yahoo.com/nba/articles/klay-thompson-passes-ray-allen-220744596.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [
-        "Klay Thompson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -117,38 +155,154 @@
         "Jalen Green"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Noah Clowney finally getting consistent?",
-      "url": "https://sports.yahoo.com/nba/articles/noah-clowney-finally-getting-consistent-183012374.html",
-      "published_at_utc": "2026-12-03T18:30:12+00:00",
-      "matched_players": [
-        "Noah Clowney"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Will Suns' swap of Jalen Green for Dejounte Murray change anything in the West?",
-      "url": "https://sports.yahoo.com/nba/article/will-suns-swap-of-jalen-green-for-dejounte-murray-change-anything-in-the-west-181615456.html",
-      "published_at_utc": "2026-12-03T18:16:15+00:00",
-      "matched_players": [
-        "Dejounte Murray",
-        "Jalen Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "2026-27 NBA Minutes Report: How Myles Turner's injury, Ja Morant's return, more impact rotations",
-      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-minutes-report-180957813.html",
-      "published_at_utc": "2026-12-03T18:09:57+00:00",
-      "matched_players": [
-        "Ja Morant",
-        "Myles Turner"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "Defense is ‘the only thing that matters’ after Cavs player-only meeting",
+      "url": "https://sports.yahoo.com/nba/articles/defense-only-thing-matters-cavs-175327246.html",
+      "published_at_utc": "2026-12-04T17:53:27+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yahoo Perfect 5: Victor Wembanyama and Jalen Johnson lead my NBA Cup quarterfinal lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jalen-johnson-lead-my-nba-cup-quarterfinal-lineup-173528256.html",
+      "published_at_utc": "2026-12-04T17:35:28+00:00",
+      "matched_players": [
+        "Jalen Johnson",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Watch Klay Thompson pass Ray Allen to move into third all-time on 3-pointers made list",
+      "url": "https://sports.yahoo.com/nba/articles/watch-klay-thompson-pass-ray-162310480.html",
+      "published_at_utc": "2026-12-04T16:23:10+00:00",
+      "matched_players": [
+        "Klay Thompson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Deandre Ayton’s struggles are becoming impossible for the Wizards to ignore",
+      "url": "https://sports.yahoo.com/nba/articles/deandre-ayton-struggles-becoming-impossible-161500029.html",
+      "published_at_utc": "2026-12-04T16:15:00+00:00",
+      "matched_players": [
+        "Deandre Ayton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Tracy Morgan gave expensive gift to entire Knicks championship roster — except one player",
+      "url": "https://sports.yahoo.com/nba/articles/tracy-morgan-gave-expensive-gift-160736879.html",
+      "published_at_utc": "2026-12-04T16:07:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic’s separation from daughters takes emotional toll, Lakers star misses another milestone",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-separation-daughters-takes-160734918.html",
+      "published_at_utc": "2026-12-04T16:07:34+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘I’ll tell you what’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ll-tell-153500526.html",
+      "published_at_utc": "2026-12-04T15:35:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fawning or Warning? Speeding tickets, standing tall, & too-early trade talk",
+      "url": "https://sports.yahoo.com/nba/articles/fawning-warning-speeding-tickets-standing-130000855.html",
+      "published_at_utc": "2026-12-04T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "6 pictures of the Raptors that sum up the 2000s decade",
+      "url": "https://sports.yahoo.com/nba/articles/6-pictures-raptors-sum-2000s-130000067.html",
+      "published_at_utc": "2026-12-04T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How Sacramento Kings fell apart: From ‘Beam Team’ to NBA’s worst team",
+      "url": "https://sports.yahoo.com/nba/articles/sacramento-kings-fell-apart-beam-130000287.html",
+      "published_at_utc": "2026-12-04T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Minnesota Timberwolves 1st Quarter Report Cards: Starter Edition",
+      "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-1st-quarter-report-130000430.html",
+      "published_at_utc": "2026-12-04T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mike Conley minutes are good for the soul",
+      "url": "https://sports.yahoo.com/nba/articles/mike-conley-minutes-good-soul-120000253.html",
+      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "matched_players": [
+        "Mike Conley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers face Hawks in NBA Cup Quarterfinals",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-face-hawks-nba-cup-120000162.html",
+      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Join Spurs watch party as they compete in the NBA Emirates Cup",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-join-spurs-watch-120000081.html",
+      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Defense sets championship floor for Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/defense-sets-championship-floor-celtics-110000069.html",
+      "published_at_utc": "2026-12-04T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards play better but still lose to the Miami Heat",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-play-better-still-lose-110000853.html",
+      "published_at_utc": "2026-12-04T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: San Antonio Spurs vs. Dallas Mavericks",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-101500326.html",
+      "published_at_utc": "2026-12-04T10:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
+      "url": "https://sports.yahoo.com/nba/articles/why-many-people-celebrating-struggles-100043917.html",
+      "published_at_utc": "2026-12-04T10:00:43+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Waiver Wire Week 8: Scoot Henderson, Khaman Maluach among top streaming targets",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-080900455.html",
+      "published_at_utc": "2026-12-04T08:09:00+00:00",
+      "matched_players": [
+        "Khaman Maluach",
+        "Scoot Henderson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Utah Jazz vs Portland Trail Blazers: Recap and final score",
       "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-portland-trail-065503868.html",
@@ -192,146 +346,6 @@
       "title": "Recap: Wizards lose to Heat, 125-121",
       "url": "https://sports.yahoo.com/nba/articles/recap-wizards-lose-heat-125-031953199.html",
       "published_at_utc": "2026-12-04T03:19:53+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in game vs. Wizards",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-game-vs-wizards-021123832.html",
-      "published_at_utc": "2026-12-04T02:11:23+00:00",
-      "matched_players": [
-        "Klay Thompson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The 2014-15 Nets are somehow still beefing",
-      "url": "https://sports.yahoo.com/nba/articles/2014-15-nets-somehow-still-013600869.html",
-      "published_at_utc": "2026-12-04T01:36:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks’ 3-point defense has gone missing during ugly losing streak",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-3-point-defense-gone-011932512.html",
-      "published_at_utc": "2026-12-04T01:19:32+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks trying to break out of inexplicable ‘funk’ — now’s their chance to recovery",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-trying-break-inexplicable-funk-011038558.html",
-      "published_at_utc": "2026-12-04T01:10:38+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs at Bulls game thread",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-bulls-game-thread-010000263.html",
-      "published_at_utc": "2026-12-04T01:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kings GM Scott Perry seeks 'accountability and structure,' addresses report of Malik Monk refusing to enter game",
-      "url": "https://sports.yahoo.com/nba/article/kings-gm-scott-perry-seeks-accountability-and-structure-addresses-report-of-malik-monk-refusing-to-enter-game-000629071.html",
-      "published_at_utc": "2026-12-04T00:06:29+00:00",
-      "matched_players": [
-        "Malik Monk"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "SEC, LSU strike deal to avert expulsion threat after player eligibility dispute",
-      "url": "https://sports.yahoo.com/college-sports/articles/sec-lsu-strike-deal-avert-221255570.html",
-      "published_at_utc": "2026-12-03T23:32:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards at Heat Discussion",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-heat-discussion-230000820.html",
-      "published_at_utc": "2026-12-03T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kings owner fires 9th head coach in 13 years. Will he look to Warriors again for successor?",
-      "url": "https://sports.yahoo.com/nba/articles/kings-owner-fires-9th-head-223526753.html",
-      "published_at_utc": "2026-12-03T22:35:26+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Kings fired Doug Christie, but the NBA's worst team has bigger problems",
-      "url": "https://sports.yahoo.com/nba/article/the-kings-fired-doug-christie-but-the-nbas-worst-team-has-bigger-problems-223242052.html",
-      "published_at_utc": "2026-12-03T22:32:42+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown, Dean Wade remain out for Sixers Cup quarterfinal vs. Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-remain-222634927.html",
-      "published_at_utc": "2026-12-03T22:26:34+00:00",
-      "matched_players": [
-        "Dean Wade",
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers stay perfect in clutch games, pull out win over Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-stay-perfect-clutch-172935151.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers' 13-0 clutch start is an outlier, but it's not a fluke",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-13-0-clutch-start-111942169.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "A thin Sixers frontcourt draws Nikola Jokić and the Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/thin-sixers-frontcourt-draws-nikola-160323688.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How ‘Barlow stuff' gives star-laden Sixers an edge",
-      "url": "https://sports.yahoo.com/nba/articles/barlow-stuff-gives-star-laden-125000087.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after depleted Sixers steamroll Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/observations-depleted-sixers-steamroll-nuggets-173048653.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nurse wins season's 1st Eastern Conference Coach of the Month award",
-      "url": "https://sports.yahoo.com/nba/articles/nurse-wins-seasons-1st-eastern-121123525.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
-      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
-      "published_at_utc": "2026-12-03T22:07:44+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
