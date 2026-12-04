@@ -1,83 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T20:59:15.510525+00:00",
-  "state": "fresh_previews",
+  "generated_at_utc": "2026-12-04T01:12:32.395733+00:00",
+  "state": "insufficient_fresh_games",
   "source_capture_utc": "2026-12-03T20:41:58.182710+00:00",
-  "independent_games_covered": 2,
+  "independent_games_covered": 0,
   "candidate_player_games": 83,
-  "fresh_player_games": 29,
+  "fresh_player_games": 0,
   "excluded": {},
-  "previews": [
-    {
-      "id": "2026-12-03-2-research",
-      "size": 2,
-      "day": "2026-12-03",
-      "strategy": "Exploratory model-vs-line discrepancy ranking; distinct games; no joint probability",
-      "classification": "RESEARCH_ONLY_NOT_BETTABLE",
-      "created_at_utc": "2026-12-03T20:59:15.510525+00:00",
-      "any_expired_quote": false,
-      "all_availability_verified": false,
-      "diversification": {
-        "different_games": 2,
-        "different_players": 2,
-        "different_stat_families": 2
-      },
-      "risk_flags": [
-        "PLAYER_AVAILABILITY_UNVERIFIED",
-        "JOINT_WIN_PROBABILITY_NOT_CALIBRATED"
-      ],
-      "validated_win_probability": null,
-      "validated_ev": null,
-      "legs": [
-        {
-          "game_id": "401910086",
-          "player_id": "202691",
-          "player_name": "Klay Thompson",
-          "matchup": "WAS@MIA",
-          "game_date": "2026-12-03",
-          "tipoff_utc": "2026-12-04T00:40:00+00:00",
-          "stat": "rebounds",
-          "side": "Over",
-          "line": 1.5,
-          "model_projection": 3.18,
-          "projection_minus_line": 1.68,
-          "relative_gap": 1.12,
-          "american_price": -190.0,
-          "bookmaker": "BetMGM",
-          "odds_captured_at_utc": "2026-12-03T20:41:58.078334+00:00",
-          "quote_updated_at_utc": "2026-12-03T20:41:55+00:00",
-          "quote_is_fresh_now": true,
-          "availability_verified": false,
-          "validated_edge": false,
-          "model_probability": null,
-          "estimated_ev": null
-        },
-        {
-          "game_id": "401910087",
-          "player_id": "201935",
-          "player_name": "James Harden",
-          "matchup": "CLE@CHI",
-          "game_date": "2026-12-03",
-          "tipoff_utc": "2026-12-04T01:10:00+00:00",
-          "stat": "assists",
-          "side": "Over",
-          "line": 5.5,
-          "model_projection": 8.3,
-          "projection_minus_line": 2.8,
-          "relative_gap": 0.50909,
-          "american_price": -280.0,
-          "bookmaker": "Bovada",
-          "odds_captured_at_utc": "2026-12-03T20:41:58.182710+00:00",
-          "quote_updated_at_utc": "2026-12-03T20:40:48+00:00",
-          "quote_is_fresh_now": true,
-          "availability_verified": false,
-          "validated_edge": false,
-          "model_probability": null,
-          "estimated_ev": null
-        }
-      ]
-    }
-  ],
+  "previews": [],
   "research_only": true,
   "warning": "These are historical or unverified model-versus-sportsbook comparisons, NOT verified betting recommendations, live executable lines, calibrated win probabilities, positive EV, or tracked picks. Confirm latest prices, official player status and calibration first."
 }
