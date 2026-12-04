@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T16:25:21.490756+00:00",
+  "generated_at_utc": "2026-12-04T17:20:56.747079+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
-    "independent_settled_dates": 10,
-    "graded_player_games": 1700,
+    "independent_settled_dates": 11,
+    "graded_player_games": 1763,
     "training_dates": 0,
     "holdout_dates": 0,
     "training_samples": 0,
@@ -18,45 +18,43 @@
     "verified_player_availability": false,
     "fresh_odds_snapshot": false
   },
-  "odds_quote_age_minutes": 900.5,
+  "odds_quote_age_minutes": 956.1,
   "residual_correlations": {
     "points_vs_rebounds": {
-      "paired_player_games": 1700,
-      "pearson": 0.2663
+      "paired_player_games": 1763,
+      "pearson": 0.2681
     },
     "points_vs_assists": {
-      "paired_player_games": 1700,
-      "pearson": 0.1763
+      "paired_player_games": 1763,
+      "pearson": 0.1775
     },
     "rebounds_vs_assists": {
-      "paired_player_games": 1700,
-      "pearson": 0.2464
+      "paired_player_games": 1763,
+      "pearson": 0.2447
     },
     "points_vs_pra": {
-      "paired_player_games": 1700,
-      "pearson": 0.8991
+      "paired_player_games": 1763,
+      "pearson": 0.8999
     },
     "rebounds_vs_pra": {
-      "paired_player_games": 1700,
-      "pearson": 0.5936
+      "paired_player_games": 1763,
+      "pearson": 0.5935
     },
     "assists_vs_pra": {
-      "paired_player_games": 1700,
-      "pearson": 0.4633
+      "paired_player_games": 1763,
+      "pearson": 0.4632
     }
   },
   "simulation_count_per_preview": 10000,
   "preview_simulations": [],
   "research_tracking_summary": {
     "total_forward_eligible": 1,
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "voids": 0,
-    "pending": 1,
+    "pending": 0,
     "excluded_current_previews": {},
-    "grading_blockers": {
-      "not_yet_settled": 2
-    }
+    "grading_blockers": {}
   },
   "notice": "Monte Carlo uses historical residuals, not a validated joint-probability or betting edge model. Joint probabilities, EV and confidence intervals are intentionally suppressed pending forward holdout calibration, confirmed availability and fresh odds."
 }

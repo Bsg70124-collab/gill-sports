@@ -9,7 +9,7 @@
       "classification": "RESEARCH_ONLY_NOT_BETTABLE",
       "joint_probability": null,
       "estimated_ev": null,
-      "status": "PENDING",
+      "status": "WIN",
       "legs": [
         {
           "game_id": "401910086",
@@ -22,8 +22,10 @@
           "model_projection": 3.18,
           "quote_updated_at_utc": "2026-12-03T20:41:55+00:00",
           "tipoff_utc": "2026-12-04T00:40:00+00:00",
-          "status": "PENDING",
-          "actual": null
+          "status": "WIN",
+          "actual": 4.0,
+          "settled_at_utc": "2026-12-04T17:20:56.747079+00:00",
+          "source": "published_player_results_final_stats"
         },
         {
           "game_id": "401910087",
@@ -36,23 +38,24 @@
           "model_projection": 8.3,
           "quote_updated_at_utc": "2026-12-03T20:40:48+00:00",
           "tipoff_utc": "2026-12-04T01:10:00+00:00",
-          "status": "PENDING",
-          "actual": null
+          "status": "WIN",
+          "actual": 9.0,
+          "settled_at_utc": "2026-12-04T17:20:56.747079+00:00",
+          "source": "published_player_results_final_stats"
         }
-      ]
+      ],
+      "settled_at_utc": "2026-12-04T17:20:56.747079+00:00"
     }
   ],
-  "generated_at_utc": "2026-12-04T16:25:21.490756+00:00",
+  "generated_at_utc": "2026-12-04T17:20:56.747079+00:00",
   "summary": {
     "total_forward_eligible": 1,
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "voids": 0,
-    "pending": 1,
+    "pending": 0,
     "excluded_current_previews": {},
-    "grading_blockers": {
-      "not_yet_settled": 2
-    }
+    "grading_blockers": {}
   },
   "policy": "Append only forward-valid live research snapshots. Stale quotes are excluded. Unverified DNP never graded void. No paid slips/ROI claims. Research outcomes are separate from betting picks."
 }
