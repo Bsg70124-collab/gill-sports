@@ -269,6 +269,7 @@ a{color:#95bcff}
 <div class="panel">
  <h2>Parlay tracking and individual legs</h2>
  <p id="parlay-summary"></p>
+ <div id="phase7-team-calibration" aria-live="polite"></div>
  <p id="parlay-run-status" class="muted" aria-live="polite">Checking latest generation run...</p>
  <p id="parlay-calibration-status" class="muted" aria-live="polite">Checking historical calibration coverage...</p>
  <p id="validated-edge-status" class="muted" aria-live="polite">Checking independently validated player edges...</p>
@@ -739,6 +740,14 @@ function renderParlays() {
     ${s.legs.map(l=>`<div class="leg outcome-${outcomeClass(l.result)}"><strong>${esc(l.team)}</strong> over ${esc(l.opponent)} · ${pct(l.win_probability)} model win probability
       · ${badge(l.result)} <span class="small">${esc(l.final_score||date(l.start))}</span></div>`).join('')}
   </article>`).join('');
+  const calibrationBins=Array.from({length:5},(_,i)=>({lo:50+i*10,n:0,w:0,p:0}));
+  for(const row of Object.values(live?.forecasts||{})){
+    const p=row.confidence, result=status(row.result);
+    if(!['win','loss'].includes(result)||typeof p!=='number'||!Number.isFinite(p)||p<0.5||p>1)continue;
+    const b=calibrationBins[Math.min(4,Math.floor((p-0.5)*10+1e-9))];
+    b.n++;b.w+=result==='win'?1:0;b.p+=p;
+  }
+  $('phase7-team-calibration').innerHTML='<h3>Team forecast confidence audit</h3><p class="small">Settled forecasts only; descriptive historical accuracy, not a calibrated betting probability. Small samples are unreliable.</p><div class="scroll"><table><thead><tr><th>Confidence range</th><th>Settled</th><th>Mean forecast</th><th>Actual win rate</th></tr></thead><tbody>'+calibrationBins.map(b=>'<tr><td>'+b.lo+'–'+(b.lo+10)+'%</td><td>'+b.n+'</td><td>'+(b.n?pct(b.p/b.n):'—')+'</td><td>'+(b.n?pct(b.w/b.n):'—')+'</td></tr>').join('')+'</tbody></table></div>';
   const a = parlayRows();
 
   $('parlay-summary').textContent =
