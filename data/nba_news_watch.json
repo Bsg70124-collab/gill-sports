@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-04T18:28:23.631697+00:00",
+  "updated_at_utc": "2026-12-05T01:26:45.902698+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 14,
-  "forecast_rows": 3040,
+  "matched_headline_count": 17,
+  "forecast_rows": 3110,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -18,7 +18,8 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -28,141 +29,114 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Yahoo Perfect 5: Victor Wembanyama and Jalen Johnson lead my NBA Cup quarterfinal lineup",
-      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jalen-johnson-lead-my-nba-cup-quarterfinal-lineup-173528256.html",
-      "published_at_utc": "2026-12-04T17:35:28+00:00",
-      "matched_players": [
-        "Jalen Johnson",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Watch Klay Thompson pass Ray Allen to move into third all-time on 3-pointers made list",
-      "url": "https://sports.yahoo.com/nba/articles/watch-klay-thompson-pass-ray-162310480.html",
-      "published_at_utc": "2026-12-04T16:23:10+00:00",
-      "matched_players": [
-        "Klay Thompson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Deandre Ayton’s struggles are becoming impossible for the Wizards to ignore",
-      "url": "https://sports.yahoo.com/nba/articles/deandre-ayton-struggles-becoming-impossible-161500029.html",
-      "published_at_utc": "2026-12-04T16:15:00+00:00",
-      "matched_players": [
-        "Deandre Ayton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mike Conley minutes are good for the soul",
-      "url": "https://sports.yahoo.com/nba/articles/mike-conley-minutes-good-soul-120000253.html",
-      "published_at_utc": "2026-12-04T12:00:00+00:00",
-      "matched_players": [
-        "Mike Conley"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Waiver Wire Week 8: Scoot Henderson, Khaman Maluach among top streaming targets",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-080900455.html",
-      "published_at_utc": "2026-12-04T08:09:00+00:00",
-      "matched_players": [
-        "Khaman Maluach",
-        "Scoot Henderson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Jordi Fernández is keeping Nets lottery picks Mikel Brown Jr., Egor Dëmin apart",
-      "url": "https://sports.yahoo.com/nba/articles/why-jordi-fern-ndez-keeping-040303818.html",
-      "published_at_utc": "2026-12-04T04:03:03+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jarrett Allen posts double-double in Cavs 116-104 win over Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/jarrett-allen-posts-double-double-033203363.html",
-      "published_at_utc": "2026-12-04T03:32:03+00:00",
-      "matched_players": [
-        "Jarrett Allen"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Klay Thompson passes Ray Allen, sits in third on NBA's all-time 3-pointers list in win over Wizards",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html",
-      "published_at_utc": "2026-12-04T02:11:23+00:00",
-      "matched_players": [
-        "Klay Thompson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kings GM Scott Perry seeks 'accountability and structure,' addresses report of Malik Monk refusing to enter game",
-      "url": "https://sports.yahoo.com/nba/article/kings-gm-scott-perry-seeks-accountability-and-structure-addresses-report-of-malik-monk-refusing-to-enter-game-000629071.html",
-      "published_at_utc": "2026-12-04T00:06:29+00:00",
-      "matched_players": [
-        "Malik Monk"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown, Dean Wade remain out for Sixers Cup quarterfinal vs. Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-remain-222634927.html",
-      "published_at_utc": "2026-12-03T22:26:34+00:00",
-      "matched_players": [
-        "Dean Wade",
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Pelicans, Dejounte Murray and a miserable ending to one of the worst experiences in recent NBA memory",
-      "url": "https://sports.yahoo.com/nba/article/the-pelicans-dejounte-murray-and-a-miserable-ending-to-one-of-the-worst-experiences-in-recent-nba-memory-220414162.html",
-      "published_at_utc": "2026-12-03T22:04:14+00:00",
-      "matched_players": [
-        "Dejounte Murray"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Justin Edwards provides his first signature moment of the 2026-27 season",
-      "url": "https://sports.yahoo.com/nba/articles/justin-edwards-provides-first-signature-204555014.html",
-      "published_at_utc": "2026-12-03T20:45:55+00:00",
-      "matched_players": [
-        "Justin Edwards"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Lakers had lots of praise for Ziaire Williams after pivotal role in win vs. Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-had-lots-praise-ziaire-185353039.html",
-      "published_at_utc": "2026-12-03T18:53:53+00:00",
+      "title": "Ziaire Williams turns surprising moment into win-win situation with Lakers",
+      "url": "https://sports.yahoo.com/nba/articles/ziaire-williams-turns-surprising-moment-011023669.html",
+      "published_at_utc": "2026-12-05T01:10:23+00:00",
       "matched_players": [
         "Ziaire Williams"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jalen Green trade has many implications for Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-green-trade-many-implications-184831509.html",
-      "published_at_utc": "2026-12-03T18:48:31+00:00",
+      "title": "Stephen Curry practices for first time since tearing oblique muscle in early November, nearing return",
+      "url": "https://sports.yahoo.com/nba/article/stephen-curry-practices-for-first-time-since-tearing-oblique-muscle-in-early-november-nearing-return-005751092.html",
+      "published_at_utc": "2026-12-05T00:57:51+00:00",
       "matched_players": [
-        "Jalen Green"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
     {
-      "title": "Defense is ‘the only thing that matters’ after Cavs player-only meeting",
-      "url": "https://sports.yahoo.com/nba/articles/defense-only-thing-matters-cavs-175327246.html",
-      "published_at_utc": "2026-12-04T17:53:27+00:00",
-      "matched_players": [],
+      "title": "Stephen Curry’s return draws ‘Superman’ comp from son of NBA legend",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-return-draws-superman-002603121.html",
+      "published_at_utc": "2026-12-05T00:26:03+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Adou Thiero makes strides to join Lakers’ rotation after ‘very frustrating’ injury",
+      "url": "https://sports.yahoo.com/nba/articles/adou-thiero-makes-strides-join-000400361.html",
+      "published_at_utc": "2026-12-05T00:04:00+00:00",
+      "matched_players": [
+        "Adou Thiero"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers trade pitch would fill gaping hole, send Bronny James packing in 4-team blockbuster",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-trade-pitch-fill-gaping-235845602.html",
+      "published_at_utc": "2026-12-04T23:58:45+00:00",
+      "matched_players": [
+        "Bronny James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Dillon Brooks admits Dejounte Murray trade was necessary: ‘We need a dawg’",
+      "url": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
+      "published_at_utc": "2026-12-04T23:24:17+00:00",
+      "matched_players": [
+        "Dejounte Murray",
+        "Dillon Brooks"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Collin Sexton on his predawn shooting session: ‘Tried to get my feel back’",
+      "url": "https://sports.yahoo.com/nba/articles/collin-sexton-predawn-shooting-session-230343805.html",
+      "published_at_utc": "2026-12-04T23:03:43+00:00",
+      "matched_players": [
+        "Collin Sexton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid: 'I just didn't want to be around basketball' due to health issues in past years",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-just-didnt-want-204836304.html",
+      "published_at_utc": "2026-12-04T20:48:36+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Weekend Streamers: Isaiah Joe, Dominick Barlow worth streaming during NBA Cup",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-isaiah-201428755.html",
+      "published_at_utc": "2026-12-04T20:14:28+00:00",
+      "matched_players": [
+        "Dominick Barlow",
+        "Isaiah Joe"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg put up an insane stat line for the second time this season",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-put-insane-stat-194751815.html",
+      "published_at_utc": "2026-12-04T19:47:51+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Drake Powell, Joshua Jefferson contribute as Long Island get Revenge vs Capital City",
+      "url": "https://sports.yahoo.com/nba/articles/drake-powell-joshua-jefferson-contribute-194041648.html",
+      "published_at_utc": "2026-12-04T19:40:41+00:00",
+      "matched_players": [
+        "Drake Powell",
+        "Joshua Jefferson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson on Knicks 12-10 start: 'We haven't been the team we know we could be'",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-12-10-184210055.html",
+      "published_at_utc": "2026-12-04T18:42:10+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -172,6 +146,24 @@
       "matched_players": [
         "Jalen Johnson",
         "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
+      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
+      "published_at_utc": "2026-12-04T17:07:52+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scott Perry addresses Kings guard Malik Monk's refusal to check into game Monday",
+      "url": "https://sports.yahoo.com/nba/articles/scott-perry-addresses-kings-guard-165220447.html",
+      "published_at_utc": "2026-12-04T16:52:20+00:00",
+      "matched_players": [
+        "Malik Monk"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -192,160 +184,206 @@
         "Deandre Ayton"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "Tracy Morgan gave expensive gift to entire Knicks championship roster — except one player",
-      "url": "https://sports.yahoo.com/nba/articles/tracy-morgan-gave-expensive-gift-160736879.html",
-      "published_at_utc": "2026-12-04T16:07:36+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic’s separation from daughters takes emotional toll, Lakers star misses another milestone",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-separation-daughters-takes-160734918.html",
-      "published_at_utc": "2026-12-04T16:07:34+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Bulletin: ‘I’ll tell you what’",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ll-tell-153500526.html",
-      "published_at_utc": "2026-12-04T15:35:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fawning or Warning? Speeding tickets, standing tall, & too-early trade talk",
-      "url": "https://sports.yahoo.com/nba/articles/fawning-warning-speeding-tickets-standing-130000855.html",
-      "published_at_utc": "2026-12-04T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "6 pictures of the Raptors that sum up the 2000s decade",
-      "url": "https://sports.yahoo.com/nba/articles/6-pictures-raptors-sum-2000s-130000067.html",
-      "published_at_utc": "2026-12-04T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Sacramento Kings fell apart: From ‘Beam Team’ to NBA’s worst team",
-      "url": "https://sports.yahoo.com/nba/articles/sacramento-kings-fell-apart-beam-130000287.html",
-      "published_at_utc": "2026-12-04T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Minnesota Timberwolves 1st Quarter Report Cards: Starter Edition",
-      "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-1st-quarter-report-130000430.html",
-      "published_at_utc": "2026-12-04T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mike Conley minutes are good for the soul",
-      "url": "https://sports.yahoo.com/nba/articles/mike-conley-minutes-good-soul-120000253.html",
-      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "title": "Ziaire Williams turns surprising moment into win-win situation with Lakers",
+      "url": "https://sports.yahoo.com/nba/articles/ziaire-williams-turns-surprising-moment-011023669.html",
+      "published_at_utc": "2026-12-05T01:10:23+00:00",
       "matched_players": [
-        "Mike Conley"
+        "Ziaire Williams"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sixers face Hawks in NBA Cup Quarterfinals",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-face-hawks-nba-cup-120000162.html",
-      "published_at_utc": "2026-12-04T12:00:00+00:00",
+      "title": "Hawks guard Lu Dort injured during NBA Cup quarterfinal vs. 76ers",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-guard-lu-dort-injured-010440546.html",
+      "published_at_utc": "2026-12-05T01:04:40+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Open Thread: Join Spurs watch party as they compete in the NBA Emirates Cup",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-join-spurs-watch-120000081.html",
-      "published_at_utc": "2026-12-04T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Defense sets championship floor for Celtics",
-      "url": "https://sports.yahoo.com/nba/articles/defense-sets-championship-floor-celtics-110000069.html",
-      "published_at_utc": "2026-12-04T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards play better but still lose to the Miami Heat",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-play-better-still-lose-110000853.html",
-      "published_at_utc": "2026-12-04T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: San Antonio Spurs vs. Dallas Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-101500326.html",
-      "published_at_utc": "2026-12-04T10:15:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
-      "url": "https://sports.yahoo.com/nba/articles/why-many-people-celebrating-struggles-100043917.html",
-      "published_at_utc": "2026-12-04T10:00:43+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Waiver Wire Week 8: Scoot Henderson, Khaman Maluach among top streaming targets",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-080900455.html",
-      "published_at_utc": "2026-12-04T08:09:00+00:00",
+      "title": "Stephen Curry practices for first time since tearing oblique muscle in early November, nearing return",
+      "url": "https://sports.yahoo.com/nba/article/stephen-curry-practices-for-first-time-since-tearing-oblique-muscle-in-early-november-nearing-return-005751092.html",
+      "published_at_utc": "2026-12-05T00:57:51+00:00",
       "matched_players": [
-        "Khaman Maluach",
-        "Scoot Henderson"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Utah Jazz vs Portland Trail Blazers: Recap and final score",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-portland-trail-065503868.html",
-      "published_at_utc": "2026-12-04T06:55:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Player Grades: Cavs vs. Bulls – Cleveland picks up much-needed win",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-bulls-040355460.html",
-      "published_at_utc": "2026-12-04T04:03:55+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Jordi Fernández is keeping Nets lottery picks Mikel Brown Jr., Egor Dëmin apart",
-      "url": "https://sports.yahoo.com/nba/articles/why-jordi-fern-ndez-keeping-040303818.html",
-      "published_at_utc": "2026-12-04T04:03:03+00:00",
+      "title": "Stephen Curry’s return draws ‘Superman’ comp from son of NBA legend",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-return-draws-superman-002603121.html",
+      "published_at_utc": "2026-12-05T00:26:03+00:00",
       "matched_players": [
-        "Mikel Brown Jr."
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "3 thoughts as the Mavericks square off with the San Antonio Spurs in the NBA Cup quarterfinals",
-      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-square-off-033837224.html",
-      "published_at_utc": "2026-12-04T03:38:37+00:00",
+      "title": "Kings veteran puts teammates on blast amid 3 controversies he’s embroiled in at once",
+      "url": "https://sports.yahoo.com/nba/articles/kings-veteran-puts-teammates-blast-001052587.html",
+      "published_at_utc": "2026-12-05T00:10:52+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jarrett Allen posts double-double in Cavs 116-104 win over Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/jarrett-allen-posts-double-double-033203363.html",
-      "published_at_utc": "2026-12-04T03:32:03+00:00",
+      "title": "Adou Thiero makes strides to join Lakers’ rotation after ‘very frustrating’ injury",
+      "url": "https://sports.yahoo.com/nba/articles/adou-thiero-makes-strides-join-000400361.html",
+      "published_at_utc": "2026-12-05T00:04:00+00:00",
       "matched_players": [
-        "Jarrett Allen"
+        "Adou Thiero"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Recap: Wizards lose to Heat, 125-121",
-      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-lose-heat-125-031953199.html",
-      "published_at_utc": "2026-12-04T03:19:53+00:00",
+      "title": "Lakers trade pitch would fill gaping hole, send Bronny James packing in 4-team blockbuster",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-trade-pitch-fill-gaping-235845602.html",
+      "published_at_utc": "2026-12-04T23:58:45+00:00",
+      "matched_players": [
+        "Bronny James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How the Lakers balance rest and workouts with days off between games",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-balance-rest-workouts-days-235251027.html",
+      "published_at_utc": "2026-12-04T23:52:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steph Curry responds well in return, but ‘more taxing’ test ahead for Warriors star",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-responds-well-return-234520822.html",
+      "published_at_utc": "2026-12-04T23:45:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Dillon Brooks admits Dejounte Murray trade was necessary: ‘We need a dawg’",
+      "url": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
+      "published_at_utc": "2026-12-04T23:24:17+00:00",
+      "matched_players": [
+        "Dejounte Murray",
+        "Dillon Brooks"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Collin Sexton on his predawn shooting session: ‘Tried to get my feel back’",
+      "url": "https://sports.yahoo.com/nba/articles/collin-sexton-predawn-shooting-session-230343805.html",
+      "published_at_utc": "2026-12-04T23:03:43+00:00",
+      "matched_players": [
+        "Collin Sexton"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "76ers at Hawks, NBA Cup: start time, TV, streaming, radio, game thread",
+      "url": "https://sports.yahoo.com/nba/articles/76ers-hawks-nba-cup-start-230000546.html",
+      "published_at_utc": "2026-12-04T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers starter’s injury status for Thunder game gets clarity from JJ Redick",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-starter-injury-status-thunder-220552902.html",
+      "published_at_utc": "2026-12-04T22:05:52+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "One of the new Lakers owners spotted at practice with JJ Redick, Rob Pelinka",
+      "url": "https://sports.yahoo.com/nba/articles/one-lakers-owners-spotted-practice-213428867.html",
+      "published_at_utc": "2026-12-04T21:34:28+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "MMBets Game of the Week: Loser leaves town in the NBA Cup",
+      "url": "https://sports.yahoo.com/betting/articles/mmbets-game-week-loser-leaves-213000879.html",
+      "published_at_utc": "2026-12-04T21:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sophie Cunningham turns heads with ‘simple’ take on Luka Doncic’s game",
+      "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-turns-heads-simple-212010327.html",
+      "published_at_utc": "2026-12-04T21:20:10+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Credits: Planes, Trains and Automobiles",
+      "url": "https://sports.yahoo.com/nba/articles/credits-planes-trains-automobiles-211908895.html",
+      "published_at_utc": "2026-12-04T21:19:08+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Phoenix’s biggest problem isn’t sitting on the bench",
+      "url": "https://sports.yahoo.com/nba/articles/phoenix-biggest-problem-isn-t-210000705.html",
+      "published_at_utc": "2026-12-04T21:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid: 'I just didn't want to be around basketball' due to health issues in past years",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-just-didnt-want-204836304.html",
+      "published_at_utc": "2026-12-04T20:48:36+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Weekend Streamers: Isaiah Joe, Dominick Barlow worth streaming during NBA Cup",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-isaiah-201428755.html",
+      "published_at_utc": "2026-12-04T20:14:28+00:00",
+      "matched_players": [
+        "Dominick Barlow",
+        "Isaiah Joe"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wade suspension part of SEC deal to avert LSU’s expulsion after player eligibility dispute",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/wade-suspension-part-sec-deal-200817643.html",
+      "published_at_utc": "2026-12-04T20:08:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Examining a weird Mavericks season, Early MVP Check-in + Dallas Wings Offseason Outlook",
+      "url": "https://sports.yahoo.com/nba/article/examining-a-weird-mavericks-season-early-mvp-check-in--dallas-wings-offseason-outlook-200158622.html",
+      "published_at_utc": "2026-12-04T20:01:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg put up an insane stat line for the second time this season",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-put-insane-stat-194751815.html",
+      "published_at_utc": "2026-12-04T19:47:51+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Drake Powell, Joshua Jefferson contribute as Long Island get Revenge vs Capital City",
+      "url": "https://sports.yahoo.com/nba/articles/drake-powell-joshua-jefferson-contribute-194041648.html",
+      "published_at_utc": "2026-12-04T19:40:41+00:00",
+      "matched_players": [
+        "Drake Powell",
+        "Joshua Jefferson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "3-man Fastbreak: Surviving and thriving",
+      "url": "https://sports.yahoo.com/nba/articles/3-man-fastbreak-surviving-thriving-193000136.html",
+      "published_at_utc": "2026-12-04T19:30:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
