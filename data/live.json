@@ -6896,9 +6896,9 @@
       "away_id": "2",
       "home": "Detroit Pistons",
       "away": "Boston Celtics",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 103.0,
+      "away_score": 117.0,
+      "completed": true
     },
     "nba-401909453": {
       "id": "nba-401909453",
@@ -6908,9 +6908,9 @@
       "away_id": "29",
       "home": "Portland Trail Blazers",
       "away": "Memphis Grizzlies",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 88.0,
+      "away_score": 102.0,
+      "completed": true
     },
     "nba-401937096": {
       "id": "nba-401937096",
@@ -9860,7 +9860,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-04T01:07:41.400588+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-06T13:33:17.540275+00:00",
+      "final_score": "Boston Celtics 117 – Detroit Pistons 103"
     },
     "nba-401909453": {
       "id": "nba-401909453",
@@ -9880,7 +9882,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-04T01:07:41.400588+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-06T13:33:17.540275+00:00",
+      "final_score": "Memphis Grizzlies 102 – Portland Trail Blazers 88"
     },
     "nba-401937096": {
       "id": "nba-401937096",
@@ -10364,7 +10368,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-06T01:42:19.704718+00:00",
+  "last_refresh": "2026-12-06T13:33:17.540275+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -10457,14 +10461,63 @@
           "team": "Portland Trail Blazers",
           "opponent": "Memphis Grizzlies",
           "win_probability": 0.6039,
-          "start": "2026-12-06T03:00:00+00:00"
+          "start": "2026-12-06T03:00:00+00:00",
+          "result": "loss",
+          "final_score": "Memphis Grizzlies 102 – Portland Trail Blazers 88"
         },
         {
           "game_id": "nba-401909452",
           "team": "Detroit Pistons",
           "opponent": "Boston Celtics",
           "win_probability": 0.5964,
-          "start": "2026-12-06T00:30:00+00:00"
+          "start": "2026-12-06T00:30:00+00:00",
+          "result": "loss",
+          "final_score": "Boston Celtics 117 – Detroit Pistons 103"
+        }
+      ],
+      "result": "loss",
+      "settled_at": "2026-12-06T13:33:40.693539+00:00"
+    },
+    "2026-12-06-nba-team-winners": {
+      "date": "2026-12-06",
+      "sport": "nba",
+      "locked_at": "2026-12-06T13:33:40.693539+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401937102",
+          "team": "Denver Nuggets",
+          "opponent": "Sacramento Kings",
+          "win_probability": 0.8166,
+          "start": "2026-12-07T02:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401937100",
+          "team": "Minnesota Timberwolves",
+          "opponent": "LA Clippers",
+          "win_probability": 0.8001,
+          "start": "2026-12-07T00:00:00+00:00"
+        }
+      ],
+      "result": "pending"
+    },
+    "2026-12-06-nfl-team-winners": {
+      "date": "2026-12-06",
+      "sport": "nfl",
+      "locked_at": "2026-12-06T13:33:40.693539+00:00",
+      "legs": [
+        {
+          "game_id": "nfl-401873103",
+          "team": "Denver Broncos",
+          "opponent": "Miami Dolphins",
+          "win_probability": 0.7781,
+          "start": "2026-12-06T21:05:00+00:00"
+        },
+        {
+          "game_id": "nfl-401873101",
+          "team": "Tampa Bay Buccaneers",
+          "opponent": "Los Angeles Chargers",
+          "win_probability": 0.6494,
+          "start": "2026-12-06T18:00:00+00:00"
         }
       ],
       "result": "pending"
