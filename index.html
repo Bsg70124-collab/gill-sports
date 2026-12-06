@@ -103,6 +103,7 @@ a{color:#95bcff}
   <button data-tab="players">Player projections</button>
   <button data-tab="props">Market props</button>
   <button data-tab="parlays">Parlays</button>
+  <button data-tab="kalshi">Kalshi</button>
   <button data-tab="system">Model &amp; feeds</button>
 </nav>
 </div>
@@ -285,6 +286,15 @@ a{color:#95bcff}
 </div>
 </section>
 
+<section class="page" id="tab-kalshi">
+<h2>Kalshi research &amp; paper tracking</h2>
+<p>Market prices are not independently validated predictions. No real orders are placed.</p>
+<p>Paper budget: $15 total. No automatic allocation or recommended trades.</p>
+<button class="secondary" id="kalshi-refresh">Refresh market research</button>
+<p id="kalshi-status" aria-live="polite">Waiting for published market data.</p>
+<div class="scroll"><table><thead><tr><th>Market</th><th>Yes ask</th><th>No ask</th><th>Model probability</th><th>Result</th></tr></thead><tbody id="kalshi-rows"></tbody></table></div>
+<p><a href="https://kalshi.com/" target="_blank" rel="noopener noreferrer">Official Kalshi market information</a></p>
+</section>
 <section class="page" id="tab-system">
 <div class="panel">
  <h2>Model and feed status</h2>
@@ -1063,5 +1073,19 @@ setInterval(async()=>{
  }catch(e){panel.append(el('p','Automatic report unavailable; showing last verified historical snapshot.'));}
 })();
 </script>
-</body>
+<script>
+(async function(){
+ const status=document.getElementById('kalshi-status'),body=document.getElementById('kalshi-rows');
+ async function refresh(){
+ try{
+ const r=await fetch('data/kalshi_research.json',{cache:'no-store'});if(!r.ok)throw Error('unavailable');
+ const d=await r.json();if(!Array.isArray(d.markets))throw Error('invalid');
+ body.replaceChildren();
+ for(const m of d.markets){const tr=document.createElement('tr');for(const v of [m.title,m.yes_ask_dollars,m.no_ask_dollars,'Not validated',m.result||'Pending']){const td=document.createElement('td');td.textContent=v??'—';tr.append(td);}body.append(tr);}
+ status.textContent='Market snapshot: '+d.captured_at_utc+' · '+d.markets.length+' markets. No independent probability or edge claimed.';
+ }catch(e){status.textContent='Market feed unavailable. No predictions or paper positions generated.';}
+ }
+ document.getElementById('kalshi-refresh').addEventListener('click',refresh);await refresh();
+})();
+</script></body>
 </html>
