@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T22:46:03.793795+00:00",
+  "updated_at_utc": "2026-12-06T17:25:34.658471+00:00",
   "source": "Gill Sports private NBA engine (sanitized display feed)",
   "notice": "Unverified model candidates. No injury or sportsbook odds verification. Not betting advice.",
   "counts": {
-    "SETTLED": 1801,
-    "PENDING": 324,
-    "DNP_OR_UNMATCHED": 1239,
+    "SETTLED": 1850,
+    "PENDING": 254,
+    "DNP_OR_UNMATCHED": 1260,
     "DATA_ERROR": 0
   },
   "rows": [
@@ -69715,7 +69715,17 @@
       "pred_minutes": 31.38,
       "pred_pra": 32.78,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 16.0,
+      "actual_rebounds": 10.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 34.0,
+      "actual_pra": 29.0,
+      "error_points": 6.39,
+      "error_rebounds": -3.94,
+      "error_assists": 1.32,
+      "error_minutes": -2.62,
+      "error_pra": 3.78
     },
     {
       "game_id": "401909452",
@@ -69732,7 +69742,17 @@
       "pred_minutes": 17.51,
       "pred_pra": 13.7,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 4.0,
+      "actual_rebounds": 5.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 22.0,
+      "actual_pra": 9.0,
+      "error_points": 2.11,
+      "error_rebounds": 1.86,
+      "error_assists": 0.74,
+      "error_minutes": -4.49,
+      "error_pra": 4.7
     },
     {
       "game_id": "401909452",
@@ -69749,7 +69769,17 @@
       "pred_minutes": 23.73,
       "pred_pra": 18.86,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 10.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 19.0,
+      "actual_pra": 18.0,
+      "error_points": 0.57,
+      "error_rebounds": 0.68,
+      "error_assists": -0.4,
+      "error_minutes": 4.73,
+      "error_pra": 0.86
     },
     {
       "game_id": "401909452",
@@ -69766,7 +69796,7 @@
       "pred_minutes": 12.07,
       "pred_pra": 6.5,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -69783,7 +69813,17 @@
       "pred_minutes": 27.58,
       "pred_pra": 17.68,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 15.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 34.0,
+      "actual_pra": 21.0,
+      "error_points": -3.28,
+      "error_rebounds": 0.21,
+      "error_assists": -0.26,
+      "error_minutes": -6.42,
+      "error_pra": -3.32
     },
     {
       "game_id": "401909452",
@@ -69800,7 +69840,7 @@
       "pred_minutes": 17.86,
       "pred_pra": 13.68,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -69817,7 +69857,7 @@
       "pred_minutes": 6.83,
       "pred_pra": 1.6,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -69834,7 +69874,17 @@
       "pred_minutes": 7.18,
       "pred_pra": 1.77,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 2.0,
+      "actual_pra": 0.0,
+      "error_points": 1.0,
+      "error_rebounds": 0.5,
+      "error_assists": 0.27,
+      "error_minutes": 5.18,
+      "error_pra": 1.77
     },
     {
       "game_id": "401909453",
@@ -69851,7 +69901,7 @@
       "pred_minutes": 31.04,
       "pred_pra": 25.5,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -69868,7 +69918,17 @@
       "pred_minutes": 29.2,
       "pred_pra": 21.79,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 12.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 8.0,
+      "actual_minutes": 34.0,
+      "actual_pra": 26.0,
+      "error_points": 1.47,
+      "error_rebounds": -2.15,
+      "error_assists": -3.53,
+      "error_minutes": -4.8,
+      "error_pra": -4.21
     },
     {
       "game_id": "401909453",
@@ -69885,7 +69945,17 @@
       "pred_minutes": 26.42,
       "pred_pra": 20.2,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 24.0,
+      "actual_rebounds": 5.0,
+      "actual_assists": 7.0,
+      "actual_minutes": 32.0,
+      "actual_pra": 36.0,
+      "error_points": -11.71,
+      "error_rebounds": -1.88,
+      "error_assists": -2.2,
+      "error_minutes": -5.58,
+      "error_pra": -15.8
     },
     {
       "game_id": "401909452",
@@ -69902,7 +69972,7 @@
       "pred_minutes": 6.42,
       "pred_pra": 0.97,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -69919,7 +69989,17 @@
       "pred_minutes": 14.15,
       "pred_pra": 5.92,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 4.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 23.0,
+      "actual_pra": 4.0,
+      "error_points": 3.31,
+      "error_rebounds": -2.42,
+      "error_assists": 1.03,
+      "error_minutes": -8.85,
+      "error_pra": 1.92
     },
     {
       "game_id": "401909453",
@@ -69936,7 +70016,17 @@
       "pred_minutes": 18.13,
       "pred_pra": 12.48,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 10.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 17.0,
+      "actual_pra": 11.0,
+      "error_points": 5.95,
+      "error_rebounds": -4.31,
+      "error_assists": -0.15,
+      "error_minutes": 1.13,
+      "error_pra": 1.48
     },
     {
       "game_id": "401909453",
@@ -69953,7 +70043,17 @@
       "pred_minutes": 32.92,
       "pred_pra": 30.6,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 23.0,
+      "actual_rebounds": 9.0,
+      "actual_assists": 5.0,
+      "actual_minutes": 39.0,
+      "actual_pra": 37.0,
+      "error_points": -4.74,
+      "error_rebounds": -2.03,
+      "error_assists": 0.37,
+      "error_minutes": -6.08,
+      "error_pra": -6.4
     },
     {
       "game_id": "401909452",
@@ -69970,7 +70070,17 @@
       "pred_minutes": 28.36,
       "pred_pra": 17.61,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 21.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 32.0,
+      "actual_pra": 22.0,
+      "error_points": -8.13,
+      "error_rebounds": 1.41,
+      "error_assists": 2.33,
+      "error_minutes": -3.64,
+      "error_pra": -4.39
     },
     {
       "game_id": "401909452",
@@ -69987,7 +70097,17 @@
       "pred_minutes": 12.24,
       "pred_pra": 6.43,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 2.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 4.0,
+      "actual_pra": 2.0,
+      "error_points": 2.1,
+      "error_rebounds": 1.75,
+      "error_assists": 0.57,
+      "error_minutes": 8.24,
+      "error_pra": 4.43
     },
     {
       "game_id": "401909453",
@@ -70004,7 +70124,7 @@
       "pred_minutes": 11.76,
       "pred_pra": 4.53,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70021,7 +70141,17 @@
       "pred_minutes": 17.85,
       "pred_pra": 10.27,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 4.0,
+      "actual_rebounds": 5.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 16.0,
+      "actual_pra": 12.0,
+      "error_points": 1.95,
+      "error_rebounds": -1.89,
+      "error_assists": -1.8,
+      "error_minutes": 1.85,
+      "error_pra": -1.73
     },
     {
       "game_id": "401909452",
@@ -70038,7 +70168,7 @@
       "pred_minutes": 15.43,
       "pred_pra": 3.83,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70055,7 +70185,17 @@
       "pred_minutes": 13.11,
       "pred_pra": 5.91,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 2.0,
+      "actual_pra": 1.0,
+      "error_points": 3.35,
+      "error_rebounds": 0.99,
+      "error_assists": 0.57,
+      "error_minutes": 11.11,
+      "error_pra": 4.91
     },
     {
       "game_id": "401909453",
@@ -70072,7 +70212,17 @@
       "pred_minutes": 9.53,
       "pred_pra": 3.24,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 2.0,
+      "actual_pra": 1.0,
+      "error_points": 1.59,
+      "error_rebounds": 0.4,
+      "error_assists": 0.26,
+      "error_minutes": 7.53,
+      "error_pra": 2.24
     },
     {
       "game_id": "401909453",
@@ -70089,7 +70239,7 @@
       "pred_minutes": 25.52,
       "pred_pra": 21.66,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70106,7 +70256,17 @@
       "pred_minutes": 13.6,
       "pred_pra": 6.66,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 2.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 6.0,
+      "actual_pra": 2.0,
+      "error_points": 3.72,
+      "error_rebounds": 0.22,
+      "error_assists": 0.73,
+      "error_minutes": 7.6,
+      "error_pra": 4.66
     },
     {
       "game_id": "401909452",
@@ -70123,7 +70283,17 @@
       "pred_minutes": 20.35,
       "pred_pra": 12.05,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 2.0,
+      "actual_rebounds": 2.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 15.0,
+      "actual_pra": 4.0,
+      "error_points": 5.74,
+      "error_rebounds": 1.13,
+      "error_assists": 1.19,
+      "error_minutes": 5.35,
+      "error_pra": 8.05
     },
     {
       "game_id": "401909452",
@@ -70140,7 +70310,17 @@
       "pred_minutes": 32.57,
       "pred_pra": 21.01,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 22.0,
+      "actual_rebounds": 2.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 37.0,
+      "actual_pra": 27.0,
+      "error_points": -8.88,
+      "error_rebounds": 1.42,
+      "error_assists": 1.46,
+      "error_minutes": -4.43,
+      "error_pra": -5.99
     },
     {
       "game_id": "401909453",
@@ -70157,7 +70337,7 @@
       "pred_minutes": 17.19,
       "pred_pra": 9.93,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70174,7 +70354,17 @@
       "pred_minutes": 19.11,
       "pred_pra": 14.73,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 13.0,
+      "actual_rebounds": 7.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 21.0,
+      "actual_pra": 22.0,
+      "error_points": -4.67,
+      "error_rebounds": -1.53,
+      "error_assists": -1.07,
+      "error_minutes": -1.89,
+      "error_pra": -7.27
     },
     {
       "game_id": "401909453",
@@ -70191,7 +70381,17 @@
       "pred_minutes": 12.43,
       "pred_pra": 4.63,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 7.0,
+      "actual_pra": 0.0,
+      "error_points": 2.86,
+      "error_rebounds": 1.35,
+      "error_assists": 0.43,
+      "error_minutes": 5.43,
+      "error_pra": 4.63
     },
     {
       "game_id": "401909452",
@@ -70208,7 +70408,17 @@
       "pred_minutes": 25.92,
       "pred_pra": 17.08,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 10.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 30.0,
+      "actual_pra": 14.0,
+      "error_points": 2.76,
+      "error_rebounds": 1.37,
+      "error_assists": -1.05,
+      "error_minutes": -4.08,
+      "error_pra": 3.08
     },
     {
       "game_id": "401909452",
@@ -70225,7 +70435,17 @@
       "pred_minutes": 24.61,
       "pred_pra": 18.17,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 2.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 12.0,
+      "actual_pra": 5.0,
+      "error_points": 8.55,
+      "error_rebounds": 4.86,
+      "error_assists": -0.24,
+      "error_minutes": 12.61,
+      "error_pra": 13.17
     },
     {
       "game_id": "401909452",
@@ -70242,7 +70462,17 @@
       "pred_minutes": 14.01,
       "pred_pra": 8.09,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 13.0,
+      "actual_pra": 3.0,
+      "error_points": 4.44,
+      "error_rebounds": 0.52,
+      "error_assists": 0.13,
+      "error_minutes": 1.01,
+      "error_pra": 5.09
     },
     {
       "game_id": "401909453",
@@ -70259,7 +70489,7 @@
       "pred_minutes": 6.12,
       "pred_pra": 1.15,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70276,7 +70506,7 @@
       "pred_minutes": 15.7,
       "pred_pra": 8.21,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70293,7 +70523,17 @@
       "pred_minutes": 18.59,
       "pred_pra": 13.86,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 9.0,
+      "actual_rebounds": 7.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 22.0,
+      "actual_pra": 17.0,
+      "error_points": -1.41,
+      "error_rebounds": -1.61,
+      "error_assists": -0.12,
+      "error_minutes": -3.41,
+      "error_pra": -3.14
     },
     {
       "game_id": "401909453",
@@ -70310,7 +70550,17 @@
       "pred_minutes": 30.03,
       "pred_pra": 23.04,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 12.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 28.0,
+      "actual_pra": 20.0,
+      "error_points": -0.68,
+      "error_rebounds": 3.48,
+      "error_assists": 0.24,
+      "error_minutes": 2.03,
+      "error_pra": 3.04
     },
     {
       "game_id": "401909452",
@@ -70327,7 +70577,7 @@
       "pred_minutes": 10.34,
       "pred_pra": 4.4,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70344,7 +70594,17 @@
       "pred_minutes": 28.12,
       "pred_pra": 17.97,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 9.0,
+      "actual_rebounds": 4.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 31.0,
+      "actual_pra": 16.0,
+      "error_points": 2.47,
+      "error_rebounds": -0.64,
+      "error_assists": 0.15,
+      "error_minutes": -2.88,
+      "error_pra": 1.97
     },
     {
       "game_id": "401909452",
@@ -70361,7 +70621,17 @@
       "pred_minutes": 26.8,
       "pred_pra": 16.86,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 23.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 5.0,
+      "actual_minutes": 33.0,
+      "actual_pra": 29.0,
+      "error_points": -12.81,
+      "error_rebounds": 2.08,
+      "error_assists": -1.41,
+      "error_minutes": -6.2,
+      "error_pra": -12.14
     },
     {
       "game_id": "401909453",
@@ -70378,7 +70648,7 @@
       "pred_minutes": 11.0,
       "pred_pra": 3.39,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70395,7 +70665,7 @@
       "pred_minutes": 13.66,
       "pred_pra": 5.07,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70412,7 +70682,17 @@
       "pred_minutes": 14.36,
       "pred_pra": 7.91,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 17.0,
+      "actual_rebounds": 5.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 19.0,
+      "actual_pra": 22.0,
+      "error_points": -12.16,
+      "error_rebounds": -2.59,
+      "error_assists": 0.66,
+      "error_minutes": -4.64,
+      "error_pra": -14.09
     },
     {
       "game_id": "401909452",
@@ -70429,7 +70709,17 @@
       "pred_minutes": 13.92,
       "pred_pra": 5.89,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 2.0,
+      "actual_pra": 0.0,
+      "error_points": 3.9,
+      "error_rebounds": 1.37,
+      "error_assists": 0.61,
+      "error_minutes": 11.92,
+      "error_pra": 5.89
     },
     {
       "game_id": "401909453",
@@ -70446,7 +70736,7 @@
       "pred_minutes": 31.9,
       "pred_pra": 30.75,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70463,7 +70753,17 @@
       "pred_minutes": 27.42,
       "pred_pra": 30.18,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 26.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 33.0,
+      "actual_pra": 30.0,
+      "error_points": -6.41,
+      "error_rebounds": 0.67,
+      "error_assists": 5.92,
+      "error_minutes": -5.58,
+      "error_pra": 0.18
     },
     {
       "game_id": "401909453",
@@ -70480,7 +70780,17 @@
       "pred_minutes": 21.68,
       "pred_pra": 11.79,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 8.0,
+      "actual_rebounds": 5.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 18.0,
+      "actual_pra": 13.0,
+      "error_points": -0.51,
+      "error_rebounds": -1.62,
+      "error_assists": 0.93,
+      "error_minutes": 3.68,
+      "error_pra": -1.21
     },
     {
       "game_id": "401909453",
@@ -70497,7 +70807,7 @@
       "pred_minutes": 8.68,
       "pred_pra": 2.77,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70514,7 +70824,17 @@
       "pred_minutes": 29.88,
       "pred_pra": 25.69,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 9.0,
+      "actual_rebounds": 8.0,
+      "actual_assists": 2.0,
+      "actual_minutes": 28.0,
+      "actual_pra": 19.0,
+      "error_points": 6.97,
+      "error_rebounds": -1.34,
+      "error_assists": 1.05,
+      "error_minutes": 1.88,
+      "error_pra": 6.69
     },
     {
       "game_id": "401909453",
@@ -70531,7 +70851,17 @@
       "pred_minutes": 12.32,
       "pred_pra": 4.57,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 2.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 10.0,
+      "actual_pra": 3.0,
+      "error_points": 2.3,
+      "error_rebounds": -0.11,
+      "error_assists": -0.62,
+      "error_minutes": 2.32,
+      "error_pra": 1.57
     },
     {
       "game_id": "401909453",
@@ -70548,7 +70878,17 @@
       "pred_minutes": 25.71,
       "pred_pra": 12.4,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 9.0,
+      "actual_rebounds": 7.0,
+      "actual_assists": 4.0,
+      "actual_minutes": 27.0,
+      "actual_pra": 20.0,
+      "error_points": -1.74,
+      "error_rebounds": -3.23,
+      "error_assists": -2.63,
+      "error_minutes": -1.29,
+      "error_pra": -7.6
     },
     {
       "game_id": "401909453",
@@ -70565,7 +70905,17 @@
       "pred_minutes": 13.42,
       "pred_pra": 4.94,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 5.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 8.0,
+      "actual_pra": 5.0,
+      "error_points": -1.83,
+      "error_rebounds": 1.2,
+      "error_assists": 0.58,
+      "error_minutes": 5.42,
+      "error_pra": -0.06
     },
     {
       "game_id": "401909453",
@@ -70582,7 +70932,17 @@
       "pred_minutes": 28.29,
       "pred_pra": 23.47,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 15.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 27.0,
+      "actual_pra": 21.0,
+      "error_points": 1.45,
+      "error_rebounds": -0.18,
+      "error_assists": 1.2,
+      "error_minutes": 1.29,
+      "error_pra": 2.47
     },
     {
       "game_id": "401909452",
@@ -70599,7 +70959,17 @@
       "pred_minutes": 17.43,
       "pred_pra": 7.79,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 3.0,
+      "actual_pra": 1.0,
+      "error_points": 4.91,
+      "error_rebounds": 1.4,
+      "error_assists": 0.48,
+      "error_minutes": 14.43,
+      "error_pra": 6.79
     },
     {
       "game_id": "401909452",
@@ -70616,7 +70986,17 @@
       "pred_minutes": 11.18,
       "pred_pra": 4.04,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 1.0,
+      "actual_pra": 0.0,
+      "error_points": 2.6,
+      "error_rebounds": 1.03,
+      "error_assists": 0.41,
+      "error_minutes": 10.18,
+      "error_pra": 4.04
     },
     {
       "game_id": "401909452",
@@ -70633,7 +71013,17 @@
       "pred_minutes": 14.71,
       "pred_pra": 7.59,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 0.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 7.0,
+      "actual_pra": 0.0,
+      "error_points": 4.19,
+      "error_rebounds": 2.56,
+      "error_assists": 0.83,
+      "error_minutes": 7.71,
+      "error_pra": 7.59
     },
     {
       "game_id": "401909452",
@@ -70650,7 +71040,7 @@
       "pred_minutes": 6.57,
       "pred_pra": 1.32,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70667,7 +71057,17 @@
       "pred_minutes": 18.02,
       "pred_pra": 10.87,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 6.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 8.0,
+      "actual_pra": 10.0,
+      "error_points": 0.28,
+      "error_rebounds": -0.78,
+      "error_assists": 1.37,
+      "error_minutes": 10.02,
+      "error_pra": 0.87
     },
     {
       "game_id": "401909452",
@@ -70684,7 +71084,7 @@
       "pred_minutes": 33.37,
       "pred_pra": 29.93,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909453",
@@ -70701,7 +71101,17 @@
       "pred_minutes": 32.19,
       "pred_pra": 18.9,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 5.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 37.0,
+      "actual_pra": 14.0,
+      "error_points": 7.72,
+      "error_rebounds": -1.25,
+      "error_assists": -1.57,
+      "error_minutes": -4.81,
+      "error_pra": 4.9
     },
     {
       "game_id": "401909453",
@@ -70718,7 +71128,17 @@
       "pred_minutes": 8.31,
       "pred_pra": 2.35,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 0.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 2.0,
+      "actual_pra": 1.0,
+      "error_points": 1.16,
+      "error_rebounds": -0.03,
+      "error_assists": 0.22,
+      "error_minutes": 6.31,
+      "error_pra": 1.35
     },
     {
       "game_id": "401909452",
@@ -70735,7 +71155,7 @@
       "pred_minutes": 7.75,
       "pred_pra": 1.77,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70752,7 +71172,17 @@
       "pred_minutes": 25.51,
       "pred_pra": 19.21,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 14.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 28.0,
+      "actual_pra": 17.0,
+      "error_points": -2.55,
+      "error_rebounds": 3.63,
+      "error_assists": 1.13,
+      "error_minutes": -2.49,
+      "error_pra": 2.21
     },
     {
       "game_id": "401909453",
@@ -70769,7 +71199,17 @@
       "pred_minutes": 26.38,
       "pred_pra": 13.3,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 2.0,
+      "actual_rebounds": 4.0,
+      "actual_assists": 3.0,
+      "actual_minutes": 21.0,
+      "actual_pra": 9.0,
+      "error_points": 6.47,
+      "error_rebounds": -0.66,
+      "error_assists": -1.5,
+      "error_minutes": 5.38,
+      "error_pra": 4.3
     },
     {
       "game_id": "401909452",
@@ -70786,7 +71226,17 @@
       "pred_minutes": 17.09,
       "pred_pra": 10.72,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 6.0,
+      "actual_rebounds": 3.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 14.0,
+      "actual_pra": 10.0,
+      "error_points": 0.2,
+      "error_rebounds": 0.22,
+      "error_assists": 0.3,
+      "error_minutes": 3.09,
+      "error_pra": 0.72
     },
     {
       "game_id": "401909453",
@@ -70803,7 +71253,17 @@
       "pred_minutes": 25.49,
       "pred_pra": 14.81,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 9.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 1.0,
+      "actual_minutes": 26.0,
+      "actual_pra": 16.0,
+      "error_points": 1.1,
+      "error_rebounds": -2.69,
+      "error_assists": 0.39,
+      "error_minutes": -0.51,
+      "error_pra": -1.19
     },
     {
       "game_id": "401909452",
@@ -70820,7 +71280,7 @@
       "pred_minutes": 10.83,
       "pred_pra": 4.16,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70837,7 +71297,17 @@
       "pred_minutes": 34.76,
       "pred_pra": 40.44,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 27.0,
+      "actual_rebounds": 6.0,
+      "actual_assists": 6.0,
+      "actual_minutes": 37.0,
+      "actual_pra": 39.0,
+      "error_points": 0.16,
+      "error_rebounds": 1.53,
+      "error_assists": -0.25,
+      "error_minutes": -2.24,
+      "error_pra": 1.44
     },
     {
       "game_id": "401909452",
@@ -70854,7 +71324,17 @@
       "pred_minutes": 30.3,
       "pred_pra": 21.2,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 18.0,
+      "actual_rebounds": 13.0,
+      "actual_assists": 10.0,
+      "actual_minutes": 35.0,
+      "actual_pra": 41.0,
+      "error_points": -7.37,
+      "error_rebounds": -6.84,
+      "error_assists": -5.59,
+      "error_minutes": -4.7,
+      "error_pra": -19.8
     },
     {
       "game_id": "401909452",
@@ -70871,7 +71351,7 @@
       "pred_minutes": 5.18,
       "pred_pra": 0.29,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "DNP_OR_UNMATCHED"
     },
     {
       "game_id": "401909452",
@@ -70888,7 +71368,17 @@
       "pred_minutes": 12.4,
       "pred_pra": 5.44,
       "model_verified_for_betting": false,
-      "status": "PENDING"
+      "status": "SETTLED",
+      "actual_points": 1.0,
+      "actual_rebounds": 1.0,
+      "actual_assists": 0.0,
+      "actual_minutes": 4.0,
+      "actual_pra": 2.0,
+      "error_points": 2.1,
+      "error_rebounds": 0.82,
+      "error_assists": 0.52,
+      "error_minutes": 8.4,
+      "error_pra": 3.44
     },
     {
       "game_id": "401937100",
