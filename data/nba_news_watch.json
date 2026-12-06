@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-05T20:57:49.209421+00:00",
+  "updated_at_utc": "2026-12-06T02:50:18.489578+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 19,
-  "forecast_rows": 3110,
+  "matched_headline_count": 13,
+  "forecast_rows": 3364,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -19,7 +19,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -28,6 +29,43 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Knicks get Karl-Anthony Towns back just as OG Anunoby is added to injury report",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-back-020633653.html",
+      "published_at_utc": "2026-12-06T02:06:33+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns",
+        "OG Anunoby"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry on whether he plays Monday in New Orleans? 'I hope so'",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-whether-plays-monday-011625816.html",
+      "published_at_utc": "2026-12-06T01:16:25+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry reportedly expected to return to Warriors lineup on Monday, will travel with team to New Orleans",
+      "url": "https://sports.yahoo.com/nba/article/stephen-curry-reportedly-expected-to-return-to-warriors-lineup-on-monday-will-travel-with-team-to-new-orleans-212911631.html",
+      "published_at_utc": "2026-12-05T21:29:11+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
+      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 71 points in Cup win over Mavericks",
       "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-dylan-harper-163820176.html",
@@ -89,15 +127,6 @@
       "published_at_utc": "2026-12-05T11:00:00+00:00",
       "matched_players": [
         "Zion Williamson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
-      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [
-        "Joel Embiid"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -118,91 +147,179 @@
         "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "See Hawks troll LeBron James, 76ers in NBA Cup quarterfinals win",
-      "url": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
-      "published_at_utc": "2026-12-05T04:14:35+00:00",
+      "title": "Knicks get Karl-Anthony Towns back just as OG Anunoby is added to injury report",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-back-020633653.html",
+      "published_at_utc": "2026-12-06T02:06:33+00:00",
       "matched_players": [
-        "LeBron James"
+        "Karl-Anthony Towns",
+        "OG Anunoby"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Struggling Knicks are starting to see signs of life from Josh Hart",
-      "url": "https://sports.yahoo.com/nba/articles/struggling-knicks-starting-see-signs-041020802.html",
-      "published_at_utc": "2026-12-05T04:10:20+00:00",
+      "title": "Stephen Curry on whether he plays Monday in New Orleans? 'I hope so'",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-whether-plays-monday-011625816.html",
+      "published_at_utc": "2026-12-06T01:16:25+00:00",
       "matched_players": [
-        "Josh Hart"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "For Mikel Brown Jr., it’s about wanting to be among ‘great ones’",
-      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-wanting-among-032811853.html",
-      "published_at_utc": "2026-12-05T03:28:11+00:00",
+      "title": "Lakers look to reverse slippery slope on offense during lighter part of schedule",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-look-reverse-slippery-slope-010107933.html",
+      "published_at_utc": "2026-12-06T01:01:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "These Knicks have been here before — and they know how to get out of the storm",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-know-storm-004554393.html",
+      "published_at_utc": "2026-12-06T00:45:54+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers, Cavs fall in Post’s NBA Power Rankings",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-cavs-fall-post-nba-002618801.html",
+      "published_at_utc": "2026-12-06T00:26:18+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: Wizards play Knicks on Sunday night",
+      "url": "https://sports.yahoo.com/nba/articles/preview-wizards-play-knicks-sunday-000000676.html",
+      "published_at_utc": "2026-12-06T00:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs. Celtics: Game Time, TV, Odds, and More",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-celtics-game-time-233100047.html",
+      "published_at_utc": "2026-12-05T23:31:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "You can’t fix the Suns by repeating the mistakes that broke them",
+      "url": "https://sports.yahoo.com/nba/articles/t-fix-suns-repeating-mistakes-230000044.html",
+      "published_at_utc": "2026-12-05T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-magic-preview-watch-230000298.html",
+      "published_at_utc": "2026-12-05T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steph Curry returning Monday against Pelicans",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-returning-monday-against-223800947.html",
+      "published_at_utc": "2026-12-05T22:38:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics (14-8) at Detroit Pistons (14-7) Game #23, Play-In Quarterfinals 12/5/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-14-8-detroit-213000102.html",
+      "published_at_utc": "2026-12-05T21:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry reportedly expected to return to Warriors lineup on Monday, will travel with team to New Orleans",
+      "url": "https://sports.yahoo.com/nba/article/stephen-curry-reportedly-expected-to-return-to-warriors-lineup-on-monday-will-travel-with-team-to-new-orleans-212911631.html",
+      "published_at_utc": "2026-12-05T21:29:11+00:00",
       "matched_players": [
-        "Mikel Brown Jr."
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Joel Embiid gets brutally candid about his past few seasons: ‘Didn’t want to be around basketball’",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-gets-brutally-candid-032258394.html",
-      "published_at_utc": "2026-12-05T03:22:58+00:00",
+      "title": "Voices in the crowd: Reflections from the Spurs’ NBA Cup Quarterfinal win in Dallas",
+      "url": "https://sports.yahoo.com/nba/articles/voices-crowd-reflections-spurs-nba-193000762.html",
+      "published_at_utc": "2026-12-05T19:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns’ three-point reliance",
+      "url": "https://sports.yahoo.com/nba/articles/inside-suns-green-murray-trade-190000975.html",
+      "published_at_utc": "2026-12-05T19:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers stay perfect in clutch games, pull out win over Grizzlies",
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-stay-perfect-clutch-172935151.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
+      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
       "matched_players": [
         "Joel Embiid"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers’ second year forward, battling knee injuries, makes one thing clear: Cameron Carr is the rookie now",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-second-forward-battling-knee-030939723.html",
-      "published_at_utc": "2026-12-05T03:09:39+00:00",
-      "matched_players": [
-        "Cameron Carr"
-      ],
+      "title": "How Hawks' pressure could decide Sixers' NBA Cup quarterfinal",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jalen Brunson says simple piece of advice from Kobe Bryant still impacts him today",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-says-simple-piece-021231138.html",
-      "published_at_utc": "2026-12-05T02:12:31+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
+      "title": "How ‘Barlow stuff' gives star-laden Sixers an edge",
+      "url": "https://sports.yahoo.com/nba/articles/barlow-stuff-gives-star-laden-125000087.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LeBron James’ subtle gesture offers Bronny James a reminder he’s not alone",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-subtle-gesture-offers-014635476.html",
-      "published_at_utc": "2026-12-05T01:46:35+00:00",
-      "matched_players": [
-        "Bronny James",
-        "LeBron James"
-      ],
+      "title": "Observations after depleted Sixers steamroll Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/observations-depleted-sixers-steamroll-nuggets-173048653.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Ziaire Williams turns surprising moment into win-win situation with Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/ziaire-williams-turns-surprising-moment-011023669.html",
-      "published_at_utc": "2026-12-05T01:10:23+00:00",
-      "matched_players": [
-        "Ziaire Williams"
-      ],
+      "title": "Observations after Sixers' NBA Cup run ends with loss to Hawks",
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry practices for first time since tearing oblique muscle in early November, nearing return",
-      "url": "https://sports.yahoo.com/nba/article/stephen-curry-practices-for-first-time-since-tearing-oblique-muscle-in-early-november-nearing-return-005751092.html",
-      "published_at_utc": "2026-12-05T00:57:51+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
+      "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
+    {
+      "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
+      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
+      "published_at_utc": "2026-12-05T17:56:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "What we learned from the Spurs’ win over the Mavericks",
       "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-mavericks-175310117.html",
@@ -214,184 +331,6 @@
       "title": "Is backup center the Lakers’ biggest need?",
       "url": "https://sports.yahoo.com/nba/articles/backup-center-lakers-biggest-174822951.html",
       "published_at_utc": "2026-12-05T17:48:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 71 points in Cup win over Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-dylan-harper-163820176.html",
-      "published_at_utc": "2026-12-05T16:38:20+00:00",
-      "matched_players": [
-        "Dylan Harper",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Inside the Lakers’ unorthodox approach to building a top 10 defense",
-      "url": "https://sports.yahoo.com/nba/articles/inside-lakers-unorthodox-approach-building-162400485.html",
-      "published_at_utc": "2026-12-05T16:24:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "AJ Dybantsa’s rim pressure, and more early thoughts on the Caporn era",
-      "url": "https://sports.yahoo.com/nba/articles/aj-dybantsa-rim-pressure-more-161420299.html",
-      "published_at_utc": "2026-12-05T16:14:20+00:00",
-      "matched_players": [
-        "AJ Dybantsa"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks rally behind Wiggins’ fourth quarter heroics, advance to NBA Cup semifinals",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-rally-behind-wiggins-fourth-150000312.html",
-      "published_at_utc": "2026-12-05T15:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Week Preview: December 6-12, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-december-6-144213571.html",
-      "published_at_utc": "2026-12-05T14:42:13+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Aaron Wiggins Heroics help Hawks advance to NBA Cup Semifinal",
-      "url": "https://sports.yahoo.com/nba/articles/aaron-wiggins-heroics-help-hawks-143205128.html",
-      "published_at_utc": "2026-12-05T14:32:05+00:00",
-      "matched_players": [
-        "Aaron Wiggins"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum Update: The Recovery Continues",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-recovery-continues-130000526.html",
-      "published_at_utc": "2026-12-05T13:00:00+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks Reacts Survey Results: Youth Movement",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-results-youth-130000521.html",
-      "published_at_utc": "2026-12-05T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "CSR Weekend Warriors",
-      "url": "https://sports.yahoo.com/general/articles/csr-weekend-warriors-121536772.html",
-      "published_at_utc": "2026-12-05T12:15:36+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Derrick White is finding his rhythm",
-      "url": "https://sports.yahoo.com/nba/articles/derrick-white-finding-rhythm-120000815.html",
-      "published_at_utc": "2026-12-05T12:00:00+00:00",
-      "matched_players": [
-        "Derrick White"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Watching the Spurs in replay mode was more difficult that it should be",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-watching-spurs-replay-120000189.html",
-      "published_at_utc": "2026-12-05T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Josh Bartelstein, your father has a few players the Suns need…",
-      "url": "https://sports.yahoo.com/nba/articles/josh-bartelstein-father-few-players-120000133.html",
-      "published_at_utc": "2026-12-05T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "YouTube Gold: Michael Cooper Goes There On Cooper Flagg",
-      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-michael-cooper-goes-111600186.html",
-      "published_at_utc": "2026-12-05T11:16:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Pros and Cons of Wishcasting Zion Williamson to the Celtics",
-      "url": "https://sports.yahoo.com/nba/articles/pros-cons-wishcasting-zion-williamson-110000132.html",
-      "published_at_utc": "2026-12-05T11:00:00+00:00",
-      "matched_players": [
-        "Zion Williamson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers stay perfect in clutch games, pull out win over Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-stay-perfect-clutch-172935151.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers' 13-0 clutch start is an outlier, but it's not a fluke",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-13-0-clutch-start-111942169.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
-      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Hawks' pressure could decide Sixers' NBA Cup quarterfinal",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How ‘Barlow stuff' gives star-laden Sixers an edge",
-      "url": "https://sports.yahoo.com/nba/articles/barlow-stuff-gives-star-laden-125000087.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after depleted Sixers steamroll Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/observations-depleted-sixers-steamroll-nuggets-173048653.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers' NBA Cup run ends with loss to Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
-      "published_at_utc": "2026-12-05T07:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
