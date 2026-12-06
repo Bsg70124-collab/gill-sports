@@ -7004,9 +7004,9 @@
       "away_id": "8",
       "home": "Atlanta Falcons",
       "away": "Detroit Lions",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 12.0,
+      "away_score": 20.0,
+      "completed": true
     },
     "nfl-401873100": {
       "id": "nfl-401873100",
@@ -7016,9 +7016,9 @@
       "away_id": "30",
       "home": "Chicago Bears",
       "away": "Jacksonville Jaguars",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 27.0,
+      "away_score": 9.0,
+      "completed": true
     },
     "nfl-401873097": {
       "id": "nfl-401873097",
@@ -7028,9 +7028,9 @@
       "away_id": "4",
       "home": "Cleveland Browns",
       "away": "Cincinnati Bengals",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 27.0,
+      "away_score": 10.0,
+      "completed": true
     },
     "nfl-401873102": {
       "id": "nfl-401873102",
@@ -7040,9 +7040,9 @@
       "away_id": "28",
       "home": "Tennessee Titans",
       "away": "Washington Commanders",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 27.0,
+      "away_score": 20.0,
+      "completed": true
     },
     "nfl-401873099": {
       "id": "nfl-401873099",
@@ -7052,9 +7052,9 @@
       "away_id": "9",
       "home": "New Orleans Saints",
       "away": "Green Bay Packers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 20.0,
+      "away_score": 33.0,
+      "completed": true
     },
     "nfl-401873095": {
       "id": "nfl-401873095",
@@ -7064,9 +7064,9 @@
       "away_id": "25",
       "home": "New York Giants",
       "away": "San Francisco 49ers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 23.0,
+      "away_score": 33.0,
+      "completed": true
     },
     "nfl-401873101": {
       "id": "nfl-401873101",
@@ -7076,9 +7076,9 @@
       "away_id": "24",
       "home": "Tampa Bay Buccaneers",
       "away": "Los Angeles Chargers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 20.0,
+      "away_score": 12.0,
+      "completed": true
     },
     "nfl-401873103": {
       "id": "nfl-401873103",
@@ -10044,7 +10044,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Detroit Lions 20 – Atlanta Falcons 12"
     },
     "nfl-401873100": {
       "id": "nfl-401873100",
@@ -10064,7 +10066,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Jacksonville Jaguars 9 – Chicago Bears 27"
     },
     "nfl-401873097": {
       "id": "nfl-401873097",
@@ -10084,7 +10088,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Cincinnati Bengals 10 – Cleveland Browns 27"
     },
     "nfl-401873102": {
       "id": "nfl-401873102",
@@ -10104,7 +10110,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Washington Commanders 20 – Tennessee Titans 27"
     },
     "nfl-401873099": {
       "id": "nfl-401873099",
@@ -10124,7 +10132,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Green Bay Packers 33 – New Orleans Saints 20"
     },
     "nfl-401873095": {
       "id": "nfl-401873095",
@@ -10144,7 +10154,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "San Francisco 49ers 33 – New York Giants 23"
     },
     "nfl-401873101": {
       "id": "nfl-401873101",
@@ -10164,7 +10176,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-05T07:51:04.433396+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-06T22:48:17.197137+00:00",
+      "final_score": "Los Angeles Chargers 12 – Tampa Bay Buccaneers 20"
     },
     "nfl-401873103": {
       "id": "nfl-401873103",
@@ -10368,7 +10382,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-06T13:33:17.540275+00:00",
+  "last_refresh": "2026-12-06T22:48:17.197137+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -10517,7 +10531,9 @@
           "team": "Tampa Bay Buccaneers",
           "opponent": "Los Angeles Chargers",
           "win_probability": 0.6494,
-          "start": "2026-12-06T18:00:00+00:00"
+          "start": "2026-12-06T18:00:00+00:00",
+          "result": "win",
+          "final_score": "Los Angeles Chargers 12 – Tampa Bay Buccaneers 20"
         }
       ],
       "result": "pending"
