@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-06T17:26:04.744553+00:00",
+  "generated_at_utc": "2026-12-06T18:17:25.817379+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-06T13:33:17.540275+00:00",
-      "age_minutes": 232.8,
+      "age_minutes": 284.1,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-06T17:25:34.658471+00:00",
-      "age_minutes": 0.5,
+      "age_minutes": 51.9,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 934.5,
+      "age_minutes": 985.8,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-12-06T17:25:50.256086+00:00",
-      "age_minutes": 0.2,
+      "observed_at_utc": "2026-12-06T18:17:10.267922+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-06T17:25:44.188218+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 51.7,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-06T16:36:46.712750+00:00",
-      "age_minutes": 49.3,
+      "age_minutes": 100.7,
       "max_age_minutes": 240
     }
   },
@@ -740,11 +740,15 @@
         "game_date": "2026-12-06",
         "player_id": "1643509",
         "player_name": "Meleek Thomas",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 8.14,
+          "rebounds_if_minutes_25pct_lower": 1.73,
+          "assists_if_minutes_25pct_lower": 1.42
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -1052,11 +1056,15 @@
         "game_date": "2026-12-06",
         "player_id": "1630183",
         "player_name": "Jaden McDaniels",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 11.14,
+          "rebounds_if_minutes_25pct_lower": 4.16,
+          "assists_if_minutes_25pct_lower": 2.53
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -1912,15 +1920,11 @@
         "game_date": "2026-12-06",
         "player_id": "1629028",
         "player_name": "Deandre Ayton",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 4.06,
-          "rebounds_if_minutes_25pct_lower": 3.54,
-          "assists_if_minutes_25pct_lower": 0.44
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3141,9 +3145,9 @@
       }
     ],
     "counts": {
-      "UNVERIFIED": 214,
-      "BLOCK_RESEARCH": 33,
-      "CAUTION_RESEARCH": 7
+      "UNVERIFIED": 212,
+      "BLOCK_RESEARCH": 34,
+      "CAUTION_RESEARCH": 8
     },
     "source_fresh": true,
     "availability_verified": false,
