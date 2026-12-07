@@ -1,13 +1,12 @@
 {
-  "updated_at_utc": "2026-12-06T20:58:33.607339+00:00",
+  "updated_at_utc": "2026-12-07T02:54:57.283102+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 12,
-  "forecast_rows": 3364,
+  "matched_headline_count": 16,
+  "forecast_rows": 3256,
   "covered_forecast_dates": [
-    "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
@@ -20,7 +19,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -30,11 +30,38 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Wizards, Anthony Davis hand Knicks fifth straight loss with upset in Madison Square Garden",
+      "url": "https://sports.yahoo.com/nba/article/wizards-anthony-davis-hand-knicks-fifth-straight-loss-with-upset-in-madison-square-garden-021638845.html",
+      "published_at_utc": "2026-12-07T02:16:38+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Cavs vs Magic – Donovan Mitchell scores 31 in tough loss",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-magic-015312087.html",
+      "published_at_utc": "2026-12-07T01:53:12+00:00",
+      "matched_players": [
+        "Donovan Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Paul George gets into heated exchange with courtside fan: ‘Watch your mouth’",
       "url": "https://sports.yahoo.com/nba/articles/paul-george-gets-heated-exchange-204048311.html",
       "published_at_utc": "2026-12-06T20:40:48+00:00",
       "matched_players": [
         "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Dejounte Murray’s debut looms as Suns face Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-dejounte-murray-debut-190000723.html",
+      "published_at_utc": "2026-12-06T19:00:00+00:00",
+      "matched_players": [
+        "Dejounte Murray"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -84,68 +111,195 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Celtics, Jayson Tatum take over in second half to eliminate Pistons from NBA Cup quarterfinals with 117-103 win",
-      "url": "https://sports.yahoo.com/nba/article/celtics-jayson-tatum-take-over-in-second-half-to-eliminate-pistons-from-nba-cup-quarterfinals-with-117-103-win-032704666.html",
-      "published_at_utc": "2026-12-06T03:14:23+00:00",
+      "title": "Kings reportedly have had recent Domantas Sabonis trade talks with Hornets",
+      "url": "https://sports.yahoo.com/articles/kings-reportedly-had-recent-domantas-090613653.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Domantas Sabonis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
-      "url": "https://sports.yahoo.com/nba/articles/paul-george-gets-altercation-fan-025849146.html",
-      "published_at_utc": "2026-12-06T02:58:49+00:00",
+      "title": "Warriors' Draymond Green admits beef with NBA analyst pushed him to play better",
+      "url": "https://sports.yahoo.com/articles/warriors-draymond-green-admits-beef-165039122.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Paul George"
+        "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
-      "published_at_utc": "2026-12-06T02:51:37+00:00",
+      "title": "Why LeBron James to Warriors is improbable, but shouldn't be dismissed",
+      "url": "https://sports.yahoo.com/articles/why-lebron-james-warriors-improbable-074935204.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Paul George"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks get Karl-Anthony Towns back just as OG Anunoby is added to injury report",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-back-020633653.html",
-      "published_at_utc": "2026-12-06T02:06:33+00:00",
+      "title": "Warriors reportedly interested in adding LeBron James to create veteran Big Four",
+      "url": "https://sports.yahoo.com/articles/warriors-reportedly-interested-adding-lebron-081709454.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Karl-Anthony Towns",
-        "OG Anunoby"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry on whether he plays Monday in New Orleans? 'I hope so'",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-whether-plays-monday-011625816.html",
-      "published_at_utc": "2026-12-06T01:16:25+00:00",
+      "title": "Plug and play? NBA draft prospect Yaxel Lendeborg already can see Warriors fit",
+      "url": "https://sports.yahoo.com/articles/plug-play-nba-draft-prospect-170840199.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Yaxel Lendeborg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry reportedly expected to return to Warriors lineup on Monday, will travel with team to New Orleans",
-      "url": "https://sports.yahoo.com/nba/article/stephen-curry-reportedly-expected-to-return-to-warriors-lineup-on-monday-will-travel-with-team-to-new-orleans-212911631.html",
-      "published_at_utc": "2026-12-05T21:29:11+00:00",
+      "title": "Draymond Green apologizes to Jalen Brunson's face for past Knicks remarks",
+      "url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Draymond Green",
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green picks polarizing former Warriors player as biggest NBA draft miss",
+      "url": "https://sports.yahoo.com/articles/draymond-green-picks-polarizing-former-133502845.html",
+      "published_at_utc": "2026-12-06T08:43:20+00:00",
+      "matched_players": [
+        "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
+      "title": "Wizards, Anthony Davis hand Knicks fifth straight loss with upset in Madison Square Garden",
+      "url": "https://sports.yahoo.com/nba/article/wizards-anthony-davis-hand-knicks-fifth-straight-loss-with-upset-in-madison-square-garden-021638845.html",
+      "published_at_utc": "2026-12-07T02:16:38+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks’ season finds new low as losing streak hits five with loss to Wizards",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-season-finds-low-losing-020317654.html",
+      "published_at_utc": "2026-12-07T02:03:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Cavs vs Magic – Donovan Mitchell scores 31 in tough loss",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-magic-015312087.html",
+      "published_at_utc": "2026-12-07T01:53:12+00:00",
+      "matched_players": [
+        "Donovan Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs are in free fall; lose 118-105 to Magic",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-free-fall-lose-118-014032095.html",
+      "published_at_utc": "2026-12-07T01:40:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rapid Recap: Jazz 136, Bucks 109",
+      "url": "https://sports.yahoo.com/nba/articles/rapid-recap-jazz-136-bucks-003858851.html",
+      "published_at_utc": "2026-12-07T00:38:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Traore update good time to take look at Nets player development?",
+      "url": "https://sports.yahoo.com/nba/articles/traore-good-time-look-nets-234029399.html",
+      "published_at_utc": "2026-12-06T23:40:29+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick has blunt response to Lakers’ chaotic OKC delay",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-blunt-response-lakers-232813270.html",
+      "published_at_utc": "2026-12-06T23:28:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kenny Atkinson wants Cavs to have more player-led film sessions: ‘It’s a great tool’",
+      "url": "https://sports.yahoo.com/nba/articles/kenny-atkinson-wants-cavs-more-230731780.html",
+      "published_at_utc": "2026-12-06T23:07:31+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Recap: Suns fall to Rockets 121-110 despite 63 points from Booker and Brooks",
+      "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-fall-rockets-230130510.html",
+      "published_at_utc": "2026-12-06T23:01:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs vs. Magic game thread",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-magic-game-thread-230000876.html",
+      "published_at_utc": "2026-12-06T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Discussion Thread: Knicks vs. Wizards, December 6, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000474.html",
+      "published_at_utc": "2026-12-06T22:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards at Knicks Gamethread",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-knicks-gamethread-213000535.html",
+      "published_at_utc": "2026-12-06T21:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Paul George gets into heated exchange with courtside fan: ‘Watch your mouth’",
       "url": "https://sports.yahoo.com/nba/articles/paul-george-gets-heated-exchange-204048311.html",
       "published_at_utc": "2026-12-06T20:40:48+00:00",
       "matched_players": [
         "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics Daily Links 12/6/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-200236042.html",
+      "published_at_utc": "2026-12-06T20:02:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Thread: Suns @ Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/game-thread-suns-rockets-193000220.html",
+      "published_at_utc": "2026-12-06T19:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets and Suns going at it again",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-suns-going-again-190000926.html",
+      "published_at_utc": "2026-12-06T19:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Dejounte Murray’s debut looms as Suns face Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-dejounte-murray-debut-190000723.html",
+      "published_at_utc": "2026-12-06T19:00:00+00:00",
+      "matched_players": [
+        "Dejounte Murray"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -207,124 +361,6 @@
       "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-wizards-143345284.html",
       "published_at_utc": "2026-12-06T14:33:45+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "ProfessorB: Quarter way through season, time to check your eyes",
-      "url": "https://sports.yahoo.com/nba/articles/professorb-quarter-way-season-time-140951656.html",
-      "published_at_utc": "2026-12-06T14:09:51+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Daniel Gafford’s career scoring night doesn’t have to be an anomaly",
-      "url": "https://sports.yahoo.com/nba/articles/daniel-gafford-career-scoring-night-140000318.html",
-      "published_at_utc": "2026-12-06T14:00:00+00:00",
-      "matched_players": [
-        "Daniel Gafford"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers stay perfect in clutch games, pull out win over Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-stay-perfect-clutch-172935151.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Joel Embiid is enjoying basketball again while chasing his old form",
-      "url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Hawks' pressure could decide Sixers' NBA Cup quarterfinal",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How ‘Barlow stuff' gives star-laden Sixers an edge",
-      "url": "https://sports.yahoo.com/nba/articles/barlow-stuff-gives-star-laden-125000087.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after depleted Sixers steamroll Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/observations-depleted-sixers-steamroll-nuggets-173048653.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers' NBA Cup run ends with loss to Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double",
-      "url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
-      "published_at_utc": "2026-12-06T13:53:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Minnesota Timberwolves 1st Quarter Report Cards: Bench Editon",
-      "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-1st-quarter-report-130000551.html",
-      "published_at_utc": "2026-12-06T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Milwaukee Bucks vs. Utah Jazz Preview & Game Thread: A quick trip out west",
-      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-utah-jazz-130000654.html",
-      "published_at_utc": "2026-12-06T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic mural turns heads in LA: ‘Becoming a Laker legend’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-mural-turns-heads-130000515.html",
-      "published_at_utc": "2026-12-06T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "10 Takeaways from the Celtics Big Time NBA Cup Win vs. Pistons",
-      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-big-time-120000634.html",
-      "published_at_utc": "2026-12-06T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Phoenix abandoned a winning formula without finding its replacement",
-      "url": "https://sports.yahoo.com/nba/articles/phoenix-abandoned-winning-formula-without-120000673.html",
-      "published_at_utc": "2026-12-06T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Payton Pritchard delivered when the Celtics needed him most",
-      "url": "https://sports.yahoo.com/nba/articles/payton-pritchard-delivered-celtics-needed-110000727.html",
-      "published_at_utc": "2026-12-06T11:00:00+00:00",
-      "matched_players": [
-        "Payton Pritchard"
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
