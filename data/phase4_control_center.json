@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T08:51:35.825602+00:00",
+  "generated_at_utc": "2026-12-07T08:51:54.863943+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "FRESH",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-07T08:18:10.742114+00:00",
-      "age_minutes": 33.4,
+      "age_minutes": 33.7,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-06T22:53:02.511919+00:00",
-      "age_minutes": 598.6,
+      "age_minutes": 598.9,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 1860.0,
+      "age_minutes": 1860.3,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-07T00:40:54.369546+00:00",
-      "age_minutes": 490.7,
+      "age_minutes": 491.0,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
-      "observed_at_utc": "2026-12-07T02:02:27.486451+00:00",
-      "age_minutes": 409.1,
+      "observed_at_utc": "2026-12-07T08:51:35.658687+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-07T08:31:55.324841+00:00",
-      "age_minutes": 19.7,
+      "age_minutes": 20.0,
       "max_age_minutes": 240
     }
   },
