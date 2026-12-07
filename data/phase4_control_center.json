@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T15:04:33.155555+00:00",
+  "generated_at_utc": "2026-12-07T22:06:02.751882+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-07T08:18:10.742114+00:00",
-      "age_minutes": 406.4,
+      "age_minutes": 827.9,
       "max_age_minutes": 120
     },
     "player_projections": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/player_live.json",
-      "observed_at_utc": "2026-12-06T22:53:02.511919+00:00",
-      "age_minutes": 971.5,
+      "observed_at_utc": "2026-12-07T22:05:52.202910+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 2232.9,
+      "age_minutes": 2654.4,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-07T09:01:34.343223+00:00",
-      "age_minutes": 363.0,
+      "age_minutes": 784.5,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-07T08:51:35.658687+00:00",
-      "age_minutes": 373.0,
+      "age_minutes": 794.5,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-07T08:51:52.243205+00:00",
-      "age_minutes": 372.7,
+      "observed_at_utc": "2026-12-07T21:01:16.738124+00:00",
+      "age_minutes": 64.8,
       "max_age_minutes": 240
     }
   },
@@ -50,10 +50,6 @@
     "critical": [
       {
         "key": "games",
-        "reason": "STALE"
-      },
-      {
-        "key": "player_projections",
         "reason": "STALE"
       }
     ],
@@ -64,10 +60,6 @@
       },
       {
         "key": "injuries",
-        "reason": "STALE"
-      },
-      {
-        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
@@ -1764,7 +1756,7 @@
     "policy": "Never change original pregame model values. Block risky research; do not assume not-listed players are healthy. Minutes sensitivity is a hypothetical proportional illustration, not a model prediction."
   },
   "historical_backtest": {
-    "date_coverage": 12,
+    "date_coverage": 13,
     "by_date": [
       {
         "date": "2026-11-23",
@@ -1813,47 +1805,51 @@
       {
         "date": "2026-12-05",
         "settled_player_rows": 49
+      },
+      {
+        "date": "2026-12-06",
+        "settled_player_rows": 153
       }
     ],
     "markets": {
       "points": {
-        "paired_game_rows": 1478,
-        "model_mae": 4.471,
-        "strictly_prior_global_mean_mae": 6.804,
+        "paired_game_rows": 1631,
+        "model_mae": 4.458,
+        "strictly_prior_global_mean_mae": 6.847,
         "model_better_than_global_baseline": true,
-        "player_mean_paired_rows": 103,
-        "model_mae_on_player_baseline_subset": 5.4,
-        "prior_player_mean_mae": 5.352,
+        "player_mean_paired_rows": 191,
+        "model_mae_on_player_baseline_subset": 5.105,
+        "prior_player_mean_mae": 5.181,
         "validated_for_betting": false
       },
       "rebounds": {
-        "paired_game_rows": 1478,
-        "model_mae": 1.898,
-        "strictly_prior_global_mean_mae": 2.521,
+        "paired_game_rows": 1631,
+        "model_mae": 1.874,
+        "strictly_prior_global_mean_mae": 2.547,
         "model_better_than_global_baseline": true,
-        "player_mean_paired_rows": 103,
-        "model_mae_on_player_baseline_subset": 2.291,
-        "prior_player_mean_mae": 2.304,
+        "player_mean_paired_rows": 191,
+        "model_mae_on_player_baseline_subset": 2.003,
+        "prior_player_mean_mae": 2.004,
         "validated_for_betting": false
       },
       "assists": {
-        "paired_game_rows": 1478,
-        "model_mae": 1.328,
-        "strictly_prior_global_mean_mae": 1.982,
+        "paired_game_rows": 1631,
+        "model_mae": 1.326,
+        "strictly_prior_global_mean_mae": 1.998,
         "model_better_than_global_baseline": true,
-        "player_mean_paired_rows": 103,
-        "model_mae_on_player_baseline_subset": 1.232,
-        "prior_player_mean_mae": 1.393,
+        "player_mean_paired_rows": 191,
+        "model_mae_on_player_baseline_subset": 1.318,
+        "prior_player_mean_mae": 1.425,
         "validated_for_betting": false
       },
       "pra": {
-        "paired_game_rows": 1478,
-        "model_mae": 5.876,
-        "strictly_prior_global_mean_mae": 9.455,
+        "paired_game_rows": 1631,
+        "model_mae": 5.841,
+        "strictly_prior_global_mean_mae": 9.543,
         "model_better_than_global_baseline": true,
-        "player_mean_paired_rows": 103,
-        "model_mae_on_player_baseline_subset": 7.011,
-        "prior_player_mean_mae": 7.039,
+        "player_mean_paired_rows": 191,
+        "model_mae_on_player_baseline_subset": 6.451,
+        "prior_player_mean_mae": 6.48,
         "validated_for_betting": false
       }
     },
