@@ -1,61 +1,60 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T02:04:23.823483+00:00",
-  "overall_state": "ACTION_REQUIRED",
+  "generated_at_utc": "2026-12-08T02:28:38.032888+00:00",
+  "overall_state": "DEGRADED",
   "feed_checks": {
     "games": {
       "state": "FRESH",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-08T02:03:41.611304+00:00",
-      "age_minutes": 0.7,
+      "age_minutes": 24.9,
       "max_age_minutes": 120
     },
     "player_projections": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/player_live.json",
-      "observed_at_utc": "2026-12-07T22:05:52.202910+00:00",
-      "age_minutes": 238.5,
+      "observed_at_utc": "2026-12-08T02:28:28.607084+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 2892.8,
+      "age_minutes": 2917.0,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-07T23:19:33.757678+00:00",
-      "age_minutes": 164.8,
+      "age_minutes": 189.1,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-07T22:06:02.823938+00:00",
-      "age_minutes": 238.3,
+      "age_minutes": 262.6,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-07T22:06:01.959426+00:00",
-      "age_minutes": 238.4,
+      "age_minutes": 262.6,
       "max_age_minutes": 240
     }
   },
   "alerts": {
-    "critical": [
-      {
-        "key": "player_projections",
-        "reason": "STALE"
-      }
-    ],
+    "critical": [],
     "warning": [
       {
         "key": "odds",
+        "reason": "STALE"
+      },
+      {
+        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
