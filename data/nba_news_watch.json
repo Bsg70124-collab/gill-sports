@@ -1,13 +1,12 @@
 {
-  "updated_at_utc": "2026-12-08T04:40:33.902879+00:00",
+  "updated_at_utc": "2026-12-08T19:08:55.809706+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 12,
-  "forecast_rows": 3256,
+  "matched_headline_count": 21,
+  "forecast_rows": 2972,
   "covered_forecast_dates": [
-    "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
@@ -20,7 +19,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -30,6 +30,146 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Grizzlies top scorer Ty Jerome (right hamstring strain) ruled out for NBA Cup semifinal vs. Spurs",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-top-scorer-ty-jerome-right-hamstring-strain-ruled-out-for-nba-cup-semifinal-vs-spurs-185305654.html",
+      "published_at_utc": "2026-12-08T18:53:05+00:00",
+      "matched_players": [
+        "Ty Jerome"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors 2026-27: Pelicans not talking Zion Williamson trade, will talk Trey Murphy, others",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-184538933.html",
+      "published_at_utc": "2026-12-08T18:45:38+00:00",
+      "matched_players": [
+        "Zion Williamson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson is short and unathletic. Which is fine.",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html",
+      "published_at_utc": "2026-12-08T17:02:00+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers legend exposes harsh reality of LeBron James era in Los Angeles",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-legend-exposes-harsh-reality-164902278.html",
+      "published_at_utc": "2026-12-08T16:49:02+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Shams: Wizards, Anthony Davis not expected to reach extension",
+      "url": "https://sports.yahoo.com/nba/articles/shams-wizards-anthony-davis-not-161359373.html",
+      "published_at_utc": "2026-12-08T16:13:59+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks Reacts Survey: Ryan Rollins or Tyler Herro?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-ryan-rollins-155656115.html",
+      "published_at_utc": "2026-12-08T15:56:56+00:00",
+      "matched_players": [
+        "Ryan Rollins",
+        "Tyler Herro"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yahoo Perfect 5: Victor Wembanyama and Jayson Tatum headline my NBA Cup semifinal lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jayson-tatum-headline-my-nba-cup-semifinal-lineup-152359903.html",
+      "published_at_utc": "2026-12-08T15:23:59+00:00",
+      "matched_players": [
+        "Jayson Tatum",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green shares hug with Jordan Poole, reflects on 2022 fight: 'I was the immature one'",
+      "url": "https://sports.yahoo.com/nba/article/draymond-green-shares-hug-with-jordan-poole-reflects-on-2022-fight-i-was-the-immature-one-144440770.html",
+      "published_at_utc": "2026-12-08T14:44:40+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Jordan Poole"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jayson Tatum's playmaking is the secret weapon to Mazzulla Ball that has kept the Celtics humming",
+      "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+      "published_at_utc": "2026-12-08T13:59:59+00:00",
+      "matched_players": [
+        "Jayson Tatum"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green on Jordan Poole four years after incident",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-jordan-poole-four-123540893.html",
+      "published_at_utc": "2026-12-08T12:35:40+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Jordan Poole"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Zion Williamson has become the big kid living a very messy, modern life",
+      "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+      "published_at_utc": "2026-12-08T10:30:56+00:00",
+      "matched_players": [
+        "Zion Williamson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The three NBA lives of Reed Sheppard",
+      "url": "https://sports.yahoo.com/nba/articles/three-nba-lives-reed-sheppard-101153901.html",
+      "published_at_utc": "2026-12-08T10:11:53+00:00",
+      "matched_players": [
+        "Reed Sheppard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors reportedly a ‘leading suitor' for Anthony Davis trade with Wizards",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-reportedly-leading-suitor-anthony-095804714.html",
+      "published_at_utc": "2026-12-08T09:58:04+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball: What the stats tell us about these trending 5 players, including Kel'el Ware and Bones Hyland",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-trending-players-hyland-092500692.html",
+      "published_at_utc": "2026-12-08T09:25:00+00:00",
+      "matched_players": [
+        "Bones Hyland",
+        "Kel'el Ware"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Watch Stephen Curry drop 47 in return, lead Warriors to win over Pelicans",
+      "url": "https://sports.yahoo.com/nba/articles/watch-stephen-curry-drop-47-055718525.html",
+      "published_at_utc": "2026-12-08T05:57:18+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
       "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-erupts-in-return-from-oblique-injury-drops-47-points-to-lead-warriors-past-pelicans-034734023.html",
       "published_at_utc": "2026-12-08T03:47:34+00:00",
@@ -39,9 +179,18 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Scottie Barnes ties Raptors record with 54 points while hitting just 1 3-point shot in win over Hornets",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-1-3-point-shot-in-win-over-hornets-035835537.html",
+      "title": "Scottie Barnes ties Raptors record with 54 points while hitting just one 3-point shot in win over Hornets",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-one-3-point-shot-in-win-over-hornets-051801791.html",
       "published_at_utc": "2026-12-08T03:45:31+00:00",
+      "matched_players": [
+        "Scottie Barnes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scottie Barnes is now the highest scoring Raptor of all time",
+      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-now-highest-scoring-031712977.html",
+      "published_at_utc": "2026-12-08T03:17:12+00:00",
       "matched_players": [
         "Scottie Barnes"
       ],
@@ -71,267 +220,207 @@
       "published_at_utc": "2026-12-08T01:11:46+00:00",
       "matched_players": [
         "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Walker Kessler says Lakers star would be ‘one-man army’ on any other team",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-star-000501130.html",
-      "published_at_utc": "2026-12-08T00:05:01+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry to make return for Warriors on Monday after 9-game absence with oblique injury",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-to-make-return-for-warriors-on-monday-after-9-game-absence-with-oblique-injury-235457157.html",
-      "published_at_utc": "2026-12-07T23:36:37+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Luka Doncic, Austin Reaves stunningly snubbed for young backcourt duo",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-austin-reaves-230747691.html",
-      "published_at_utc": "2026-12-07T23:07:47+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama is in his own lane when stacked up with all-time great big men",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-own-lane-stacked-204040758.html",
-      "published_at_utc": "2026-12-07T20:40:40+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Top 200 Rankings: Anthony Davis continues his resurgence",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-07T20:35:00+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Baylor Scheierman's momentum-shifting plays key for Celtics",
-      "url": "https://sports.yahoo.com/nba/articles/baylor-scheiermans-momentum-shifting-plays-175349940.html",
-      "published_at_utc": "2026-12-07T17:53:49+00:00",
-      "matched_players": [
-        "Baylor Scheierman"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Dejounte Murray has a message for Devin Booker and the Suns",
-      "url": "https://sports.yahoo.com/nba/articles/dejounte-murray-message-devin-booker-170000606.html",
-      "published_at_utc": "2026-12-07T17:00:00+00:00",
-      "matched_players": [
-        "Dejounte Murray",
-        "Devin Booker"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Buss family closing in on agreement to sell its Lakers stake to Joshua Kushner-led group",
-      "url": "https://sports.yahoo.com/sports-business/articles/buss-family-closing-agreement-sell-040756770.html",
-      "published_at_utc": "2026-12-08T04:07:56+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets blow out Bulls to avenge loss for season’s sweetest win",
-      "url": "https://sports.yahoo.com/nba/articles/nets-blow-bulls-avenge-loss-040203802.html",
-      "published_at_utc": "2026-12-08T04:02:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-erupts-in-return-from-oblique-injury-drops-47-points-to-lead-warriors-past-pelicans-034734023.html",
-      "published_at_utc": "2026-12-08T03:47:34+00:00",
+      "title": "Grizzlies top scorer Ty Jerome (right hamstring strain) ruled out for NBA Cup semifinal vs. Spurs",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-top-scorer-ty-jerome-right-hamstring-strain-ruled-out-for-nba-cup-semifinal-vs-spurs-185305654.html",
+      "published_at_utc": "2026-12-08T18:53:05+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Ty Jerome"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Scottie Barnes ties Raptors record with 54 points while hitting just 1 3-point shot in win over Hornets",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-1-3-point-shot-in-win-over-hornets-035835537.html",
-      "published_at_utc": "2026-12-08T03:45:31+00:00",
+      "title": "NBA trade rumors 2026-27: Pelicans not talking Zion Williamson trade, will talk Trey Murphy, others",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-184538933.html",
+      "published_at_utc": "2026-12-08T18:45:38+00:00",
       "matched_players": [
-        "Scottie Barnes"
+        "Zion Williamson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Buss family drama nears stunning conclusion with Jeanie Buss’ Lakers ownership twist",
-      "url": "https://sports.yahoo.com/sports-business/articles/buss-family-drama-nears-stunning-033209578.html",
-      "published_at_utc": "2026-12-08T03:32:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Buss siblings finalizing deal to sell Lakers shares to Josh Kushner after legal battle, Jeanie Buss to rebuy and become minority owner",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/buss-siblings-finalizing-deal-to-sell-lakers-shares-to-josh-kushner-after-legal-battle-jeanie-buss-to-rebuy-and-become-minority-owner-033417848.html",
-      "published_at_utc": "2026-12-08T03:26:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Scottie Barnes is on pace for the biggest game in Raptors history",
-      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-pace-biggest-game-015737491.html",
-      "published_at_utc": "2026-12-08T01:57:37+00:00",
+      "title": "Jalen Brunson is short and unathletic. Which is fine.",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html",
+      "published_at_utc": "2026-12-08T17:02:00+00:00",
       "matched_players": [
-        "Scottie Barnes"
+        "Jalen Brunson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NBA trade rumors 2026-27: In a market with teams looking for big men, will Anthony Davis be available?",
-      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-012942249.html",
-      "published_at_utc": "2026-12-08T01:29:42+00:00",
+      "title": "Lakers legend exposes harsh reality of LeBron James era in Los Angeles",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-legend-exposes-harsh-reality-164902278.html",
+      "published_at_utc": "2026-12-08T16:49:02+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Courtroom clash still looms as Buss family’s Lakers feud takes stunning turn",
+      "url": "https://sports.yahoo.com/nba/articles/courtroom-clash-still-looms-buss-163832661.html",
+      "published_at_utc": "2026-12-08T16:38:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James Dolan gifted a better Knicks ring to Donald Trump than his own coaches",
+      "url": "https://sports.yahoo.com/nba/articles/james-dolan-gifted-better-knicks-162822565.html",
+      "published_at_utc": "2026-12-08T16:28:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Shams: Wizards, Anthony Davis not expected to reach extension",
+      "url": "https://sports.yahoo.com/nba/articles/shams-wizards-anthony-davis-not-161359373.html",
+      "published_at_utc": "2026-12-08T16:13:59+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry makes scorching return to Warriors with 47 points vs. Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-injury-warriors-011146894.html",
-      "published_at_utc": "2026-12-08T01:11:46+00:00",
+      "title": "Son of Pelicans VP of basketball operations Joe Dumars reportedly disrupting 'disciplined' culture team is trying to build",
+      "url": "https://sports.yahoo.com/nba/article/son-of-pelicans-vp-of-basketball-operations-joe-dumars-reportedly-disrupting-disciplined-culture-team-is-trying-to-build-161346211.html",
+      "published_at_utc": "2026-12-08T16:13:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "An early peek at the Knicks’ December trade market",
+      "url": "https://sports.yahoo.com/nba/articles/early-peek-knicks-december-trade-160000318.html",
+      "published_at_utc": "2026-12-08T16:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks Reacts Survey: Ryan Rollins or Tyler Herro?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-ryan-rollins-155656115.html",
+      "published_at_utc": "2026-12-08T15:56:56+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Ryan Rollins",
+        "Tyler Herro"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LIVE DISCUSSION: Brooklyn Nets vs. Chicago Bulls, 8:00 p.m. ET",
-      "url": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-002800545.html",
-      "published_at_utc": "2026-12-08T00:28:00+00:00",
+      "title": "Report: Walmart heiress, husband favored to win bid for NBA's Las Vegas team",
+      "url": "https://sports.yahoo.com/nba/articles/report-walmart-heiress-husband-favored-154615917.html",
+      "published_at_utc": "2026-12-08T15:46:15+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Walker Kessler says Lakers star would be ‘one-man army’ on any other team",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-star-000501130.html",
-      "published_at_utc": "2026-12-08T00:05:01+00:00",
+      "title": "Celtics have good injury news ahead of game vs. Hawks",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-news-ahead-154433951.html",
+      "published_at_utc": "2026-12-08T15:44:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yahoo Perfect 5: Victor Wembanyama and Jayson Tatum headline my NBA Cup semifinal lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jayson-tatum-headline-my-nba-cup-semifinal-lineup-152359903.html",
+      "published_at_utc": "2026-12-08T15:23:59+00:00",
       "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks owner James Dolan delivers championship ring to Trump after players decline his invite",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-delivers-000005051.html",
-      "published_at_utc": "2026-12-08T00:00:05+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jontay Porter estimates he bet $500 million on sports before being banned by NBA",
-      "url": "https://sports.yahoo.com/betting/articles/jontay-porter-estimates-bet-500-233857813.html",
-      "published_at_utc": "2026-12-07T23:38:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry to make return for Warriors on Monday after 9-game absence with oblique injury",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-to-make-return-for-warriors-on-monday-after-9-game-absence-with-oblique-injury-235457157.html",
-      "published_at_utc": "2026-12-07T23:36:37+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Luka Doncic, Austin Reaves stunningly snubbed for young backcourt duo",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-austin-reaves-230747691.html",
-      "published_at_utc": "2026-12-07T23:07:47+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Around the West: A quiet week",
-      "url": "https://sports.yahoo.com/nba/articles/around-west-quiet-week-230200950.html",
-      "published_at_utc": "2026-12-07T23:02:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Where the Knicks’ clutch-time problems really lie",
-      "url": "https://sports.yahoo.com/nba/articles/where-knicks-clutch-time-problems-230108041.html",
-      "published_at_utc": "2026-12-07T23:01:08+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How to watch Warriors vs. Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-pelicans-210000794.html",
-      "published_at_utc": "2026-12-07T21:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 12/7/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-205809109.html",
-      "published_at_utc": "2026-12-07T20:58:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ clutch gene reaches league-leading heights after Thunder dismissal",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-clutch-gene-reach-league-204111196.html",
-      "published_at_utc": "2026-12-07T20:41:11+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama is in his own lane when stacked up with all-time great big men",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-own-lane-stacked-204040758.html",
-      "published_at_utc": "2026-12-07T20:40:40+00:00",
-      "matched_players": [
+        "Jayson Tatum",
         "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fantasy Basketball Top 200 Rankings: Anthony Davis continues his resurgence",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-07T20:35:00+00:00",
+      "title": "NBA Cup semifinals 2026: Who will advance from Celtics-Hawks, Spurs-Grizzlies?",
+      "url": "https://sports.yahoo.com/nba/article/nba-cup-semifinals-2026-who-will-advance-from-celtics-hawks-spurs-grizzlies-145115059.html",
+      "published_at_utc": "2026-12-08T14:51:15+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green shares hug with Jordan Poole, reflects on 2022 fight: 'I was the immature one'",
+      "url": "https://sports.yahoo.com/nba/article/draymond-green-shares-hug-with-jordan-poole-reflects-on-2022-fight-i-was-the-immature-one-144440770.html",
+      "published_at_utc": "2026-12-08T14:44:40+00:00",
       "matched_players": [
-        "Anthony Davis"
+        "Draymond Green",
+        "Jordan Poole"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks owner James Dolan headed to White House, will give President Trump championship ring, jersey",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-headed-202607045.html",
-      "published_at_utc": "2026-12-07T20:26:07+00:00",
+      "title": "Ranking the Sixers’ most likely All-Star candidates this year",
+      "url": "https://sports.yahoo.com/nba/articles/ranking-sixers-most-likely-star-144336129.html",
+      "published_at_utc": "2026-12-08T14:43:36+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Ex-NBA player Jontay Porter on manipulating stats to cover gambling debts: 'I had to find a way to get out'",
-      "url": "https://sports.yahoo.com/betting/articles/ex-nba-player-jontay-porter-202231658.html",
-      "published_at_utc": "2026-12-07T20:22:31+00:00",
+      "title": "Report: Buss family expected to sell Lakers stake to Josh Kushner, Bob Iger",
+      "url": "https://sports.yahoo.com/sports-business/articles/report-buss-family-expected-sell-140644840.html",
+      "published_at_utc": "2026-12-08T14:06:44+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "What we learned as Steph Curry erupts for 47 in return to spark Warriors' win",
-      "url": "https://sports.yahoo.com/nba/articles/learned-steph-curry-erupts-47-202030800.html",
-      "published_at_utc": "2026-12-07T20:20:30+00:00",
+      "title": "Knicks insiders predict New York shakeup ahead of NBA trade deadline",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-insiders-predict-york-shakeup-140507084.html",
+      "published_at_utc": "2026-12-08T14:05:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jayson Tatum's playmaking is the secret weapon to Mazzulla Ball that has kept the Celtics humming",
+      "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+      "published_at_utc": "2026-12-08T13:59:59+00:00",
+      "matched_players": [
+        "Jayson Tatum"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Grant Hill On Scheyer, Duke’s Team",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/grant-hill-scheyer-duke-team-130900720.html",
+      "published_at_utc": "2026-12-08T13:09:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "For Boston’s young wings, staying ready is becoming a full-time job",
+      "url": "https://sports.yahoo.com/nba/articles/boston-young-wings-staying-ready-130000247.html",
+      "published_at_utc": "2026-12-08T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Looking Back Knowing What the Future Holds: A Wolves Memory",
+      "url": "https://sports.yahoo.com/nba/articles/looking-back-knowing-future-holds-130000713.html",
+      "published_at_utc": "2026-12-08T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green on Jordan Poole four years after incident",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-jordan-poole-four-123540893.html",
+      "published_at_utc": "2026-12-08T12:35:40+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Jordan Poole"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Nick Van Exel shares some observations of Gregg Popovich during the Big 3 era",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-nick-van-exel-120000053.html",
+      "published_at_utc": "2026-12-08T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Week in Green: I don’t want to care about the NBA Cup",
+      "url": "https://sports.yahoo.com/nba/articles/week-green-don-t-want-120000989.html",
+      "published_at_utc": "2026-12-08T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
