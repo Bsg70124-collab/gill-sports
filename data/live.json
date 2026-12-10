@@ -7391,6 +7391,18 @@
       "home_score": null,
       "away_score": null,
       "completed": false
+    },
+    "nba-401909456": {
+      "id": "nba-401909456",
+      "sport": "nba",
+      "start": "2026-12-12T01:00Z",
+      "home_id": "2",
+      "away_id": "24",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
     }
   },
   "forecasts": {
@@ -10929,10 +10941,30 @@
       "k": 28,
       "locked_at": "2026-12-09T01:52:39.116623+00:00",
       "result": "pending"
+    },
+    "nba-401909456": {
+      "id": "nba-401909456",
+      "sport": "nba",
+      "start": "2026-12-12T01:00Z",
+      "home_id": "2",
+      "away_id": "24",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.5645,
+      "away_probability": 0.4355,
+      "pick": "Boston Celtics",
+      "confidence": 0.5645,
+      "model": "elo-v1",
+      "k": 28,
+      "locked_at": "2026-12-10T08:51:09.343137+00:00",
+      "result": "pending"
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-09T17:56:45.637001+00:00",
+  "last_refresh": "2026-12-10T08:51:09.343137+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -11149,6 +11181,28 @@
       ],
       "result": "loss",
       "settled_at": "2026-12-09T17:57:06.196686+00:00"
+    },
+    "2026-12-10-nba-team-winners": {
+      "date": "2026-12-10",
+      "sport": "nba",
+      "locked_at": "2026-12-10T08:51:35.256752+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401937115",
+          "team": "Los Angeles Lakers",
+          "opponent": "Utah Jazz",
+          "win_probability": 0.8141,
+          "start": "2026-12-11T03:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401937116",
+          "team": "Minnesota Timberwolves",
+          "opponent": "Sacramento Kings",
+          "win_probability": 0.8055,
+          "start": "2026-12-11T03:00:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
