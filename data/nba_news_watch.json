@@ -1,14 +1,12 @@
 {
-  "updated_at_utc": "2026-12-09T21:50:16.041620+00:00",
+  "updated_at_utc": "2026-12-10T10:00:33.940504+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 49,
-  "matched_headline_count": 18,
-  "forecast_rows": 2972,
+  "matched_headline_count": 15,
+  "forecast_rows": 3027,
   "covered_forecast_dates": [
-    "2026-11-24",
-    "2026-11-25",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -20,7 +18,9 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -30,12 +30,102 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Danny Wolf defies expectations as 3-point shooter, solid defender",
+      "url": "https://sports.yahoo.com/nba/articles/danny-wolf-defies-expectations-3-050008554.html",
+      "published_at_utc": "2026-12-10T05:00:08+00:00",
+      "matched_players": [
+        "Danny Wolf"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mikel Brown Jr. proving he’s ready for even more Nets minutes",
+      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-proving-ready-015145682.html",
+      "published_at_utc": "2026-12-10T01:51:45+00:00",
+      "matched_players": [
+        "Mikel Brown Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Al Horford avoids major injury, considered day-to-day",
+      "url": "https://sports.yahoo.com/nba/articles/al-horford-avoids-major-injury-011501703.html",
+      "published_at_utc": "2026-12-10T01:15:01+00:00",
+      "matched_players": [
+        "Al Horford"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Insider hints Kings’ interest in All-Star forward that would signal the end of Domantas Sabonis",
+      "url": "https://sports.yahoo.com/nba/articles/nba-insider-hints-kings-interest-010058411.html",
+      "published_at_utc": "2026-12-10T01:00:58+00:00",
+      "matched_players": [
+        "Domantas Sabonis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "After 47-point performance, Quentin Grimes started getting recognized around LA",
+      "url": "https://sports.yahoo.com/nba/articles/47-point-performance-quentin-grimes-234515830.html",
+      "published_at_utc": "2026-12-09T23:45:15+00:00",
+      "matched_players": [
+        "Quentin Grimes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Seven-time NBA champ says Lakers fans never fully embraced LeBron James over impaired relationship with Kobe",
+      "url": "https://sports.yahoo.com/nba/articles/seven-time-nba-champ-says-225841416.html",
+      "published_at_utc": "2026-12-09T22:58:41+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers' Matisse Thybulle is built for making difficult inbounds passes",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-matisee-thybulle-built-making-225709642.html",
+      "published_at_utc": "2026-12-09T22:57:09+00:00",
+      "matched_players": [
+        "Matisse Thybulle"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ big-picture approach keeps things in focus for Matisse Thybulle, others",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-big-picture-approach-keeps-222230933.html",
+      "published_at_utc": "2026-12-09T22:22:30+00:00",
+      "matched_players": [
+        "Matisse Thybulle"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jaylen Brown remains out vs. Pistons after being full participant in practice",
+      "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-remains-vs-pistons-221251436.html",
+      "published_at_utc": "2026-12-09T22:12:51+00:00",
+      "matched_players": [
+        "Jaylen Brown"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Jalen Brunson’s mom was ‘disgusted’ with Victor Wembanyama during NBA Finals",
       "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-mom-disgusted-victor-212736336.html",
       "published_at_utc": "2026-12-09T21:27:36+00:00",
       "matched_players": [
         "Jalen Brunson",
         "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn",
+      "url": "https://sports.yahoo.com/nba/articles/playing-well-g-league-ben-194129096.html",
+      "published_at_utc": "2026-12-09T19:41:29+00:00",
+      "matched_players": [
+        "Ben Saraf"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -73,321 +163,193 @@
       "published_at_utc": "2026-12-09T16:48:44+00:00",
       "matched_players": [
         "Dylan Harper"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jalen Brunson named TIME's 2026 Athlete of the Year after helping Knicks end 53-year NBA title drought",
-      "url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html",
-      "published_at_utc": "2026-12-09T15:19:32+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grizzlies veteran Isaiah Stewart ejected as he charges ref in tense scene",
-      "url": "https://sports.yahoo.com/nba/articles/grizzlies-veteran-isaiah-stewart-ejected-140708089.html",
-      "published_at_utc": "2026-12-09T14:07:08+00:00",
-      "matched_players": [
-        "Isaiah Stewart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Draymond Green is ‘forever grateful' for Jordan Poole postgame interaction",
-      "url": "https://sports.yahoo.com/nba/articles/why-draymond-green-forever-grateful-120305630.html",
-      "published_at_utc": "2026-12-09T12:03:05+00:00",
-      "matched_players": [
-        "Draymond Green",
-        "Jordan Poole"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics are seeing a different Mitchell Robinson",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-seeing-different-mitchell-robinson-120000725.html",
-      "published_at_utc": "2026-12-09T12:00:00+00:00",
-      "matched_players": [
-        "Mitchell Robinson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The uncomfortable reality of the Oso Ighodaro experiment",
-      "url": "https://sports.yahoo.com/nba/articles/uncomfortable-reality-oso-ighodaro-experiment-120000203.html",
-      "published_at_utc": "2026-12-09T12:00:00+00:00",
-      "matched_players": [
-        "Oso Ighodaro"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum respects the Cup",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-respects-cup-110000183.html",
-      "published_at_utc": "2026-12-09T11:00:00+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Cup 2026 Finals set: San Antonio vs. Boston, Victor Wembanyama vs. Jayson Tatum",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-finals-set-064829787.html",
-      "published_at_utc": "2026-12-09T06:48:29+00:00",
-      "matched_players": [
-        "Jayson Tatum",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grizzlies F Isaiah Stewart confronts ref Tony Brothers after ejection from NBA Cup semifinal",
-      "url": "https://sports.yahoo.com/nba/article/grizzlies-f-isaiah-stewart-confronts-ref-tony-brothers-after-ejection-from-nba-cup-semifinal-060918449.html",
-      "published_at_utc": "2026-12-09T06:09:18+00:00",
-      "matched_players": [
-        "Isaiah Stewart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama's huge game pushes Spurs past Grizzlies and into NBA Cup final",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyamas-huge-game-pushes-060153484.html",
-      "published_at_utc": "2026-12-09T06:01:53+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Isaiah Stewart ejected from NBA Cup semifinal after confrontation with referee",
-      "url": "https://sports.yahoo.com/nba/articles/isaiah-stewart-ejected-nba-cup-053706869.html",
-      "published_at_utc": "2026-12-09T05:37:06+00:00",
-      "matched_players": [
-        "Isaiah Stewart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama’s outrageous hustle sequence was rewarded with a monster dunk in the NBA Cup",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-outrageous-hustle-sequence-043855717.html",
-      "published_at_utc": "2026-12-09T04:38:55+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Cup: Dylan Harper suffers ankle injury during Spurs' semifinal win",
-      "url": "https://sports.yahoo.com/nba/article/nba-cup-dylan-harper-suffers-ankle-injury-during-spurs-semifinal-win-055705345.html",
-      "published_at_utc": "2026-12-09T03:40:15+00:00",
-      "matched_players": [
-        "Dylan Harper"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Cup winners, losers: Jayson Tatum's shooting, Celtics' pace doom Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-tatums-024622461.html",
-      "published_at_utc": "2026-12-09T02:46:22+00:00",
-      "matched_players": [
-        "Jayson Tatum"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Jalen Brunson’s mom was ‘disgusted’ with Victor Wembanyama during NBA Finals",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-mom-disgusted-victor-212736336.html",
-      "published_at_utc": "2026-12-09T21:27:36+00:00",
+      "title": "Game Preview: Knicks at Hornets, December 10, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-hornets-december-070000504.html",
+      "published_at_utc": "2026-12-10T07:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Big surprise on the Jazz and Lakers injury reports",
+      "url": "https://sports.yahoo.com/nba/articles/big-surprise-jazz-lakers-injury-062953839.html",
+      "published_at_utc": "2026-12-10T06:29:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Jazz Preview: Another rematch",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-jazz-preview-another-052423643.html",
+      "published_at_utc": "2026-12-10T05:24:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Greg Dickerson, Celtics sideline reporter and Boston sports radio host, dead at 55",
+      "url": "https://sports.yahoo.com/general/articles/greg-dickerson-celtics-sideline-reporter-050410544.html",
+      "published_at_utc": "2026-12-10T05:04:10+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Danny Wolf defies expectations as 3-point shooter, solid defender",
+      "url": "https://sports.yahoo.com/nba/articles/danny-wolf-defies-expectations-3-050008554.html",
+      "published_at_utc": "2026-12-10T05:00:08+00:00",
       "matched_players": [
-        "Jalen Brunson",
-        "Victor Wembanyama"
+        "Danny Wolf"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Ex-NBA guard Malik Beasley pleads guilty after involvement in gambling scheme, facing up to 30 months in prison",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/ex-nba-guard-malik-beasley-pleads-guilty-after-involvement-in-gambling-scheme-facing-up-to-30-months-in-prison-205711789.html",
-      "published_at_utc": "2026-12-09T20:57:11+00:00",
+      "title": "Houston Rockets vs. Los Angeles Clippers game preview",
+      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-los-angeles-050000803.html",
+      "published_at_utc": "2026-12-10T05:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic misses Lakers practice with injury as JJ Redick leaves status vs. Jazz open",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-leaves-lakers-204449960.html",
-      "published_at_utc": "2026-12-09T20:44:49+00:00",
+      "title": "Lakers revamped ownership driving force for Chris Paul to join front office",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-revamped-ownership-driving-force-044603461.html",
+      "published_at_utc": "2026-12-10T04:46:03+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Kings’ Darius Acuff Jr. confirms romance with Gamecocks star: ‘My whole world’",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/kings-darius-acuff-jr-confirms-192727102.html",
-      "published_at_utc": "2026-12-09T19:27:27+00:00",
+      "title": "3 thoughts ahead of the Mavericks’ post-Cup matchup against the Portland Trail Blazers",
+      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-ahead-mavericks-post-035828329.html",
+      "published_at_utc": "2026-12-10T03:58:28+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards vs. Pacers preview: D.C. eyes winning streak against Indiana",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-pacers-preview-d-031309099.html",
+      "published_at_utc": "2026-12-10T03:13:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Game Preview: Wolves at Kings Thread",
+      "url": "https://sports.yahoo.com/nba/articles/nba-game-preview-wolves-kings-030000497.html",
+      "published_at_utc": "2026-12-10T03:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "RUMOR ROUND-UP 1: Trade winds start to blow for Nets",
+      "url": "https://sports.yahoo.com/nba/articles/rumor-round-1-trade-winds-024436601.html",
+      "published_at_utc": "2026-12-10T02:44:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Multiple stars on injury report for Cavs vs Heat",
+      "url": "https://sports.yahoo.com/nba/articles/multiple-stars-injury-report-cavs-023513050.html",
+      "published_at_utc": "2026-12-10T02:35:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mikel Brown Jr. proving he’s ready for even more Nets minutes",
+      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-proving-ready-015145682.html",
+      "published_at_utc": "2026-12-10T01:51:45+00:00",
       "matched_players": [
-        "Darius Acuff Jr."
+        "Mikel Brown Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NBA Week 8 Injury Report: Dylan Harper exits early from NBA Cup against Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/nba-week-8-injury-report-190802076.html",
-      "published_at_utc": "2026-12-09T19:08:02+00:00",
+      "title": "Why Lakers’ JJ Redick doesn’t think about Coach of Year considerations",
+      "url": "https://sports.yahoo.com/nba/articles/why-lakers-jj-redick-doesn-014636909.html",
+      "published_at_utc": "2026-12-10T01:46:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić out vs. Jazz with calf contusion",
+      "url": "https://sports.yahoo.com/nba/articles/luka-don-vs-jazz-calf-014234213.html",
+      "published_at_utc": "2026-12-10T01:42:34+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Malik Beasley’s bizarre gesture before guilty plea in NBA gambling case",
+      "url": "https://sports.yahoo.com/betting/articles/malik-beasley-bizarre-gesture-guilty-013051853.html",
+      "published_at_utc": "2026-12-10T01:30:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steve Kerr comments on sports gambling: ‘It’s terrible’",
+      "url": "https://sports.yahoo.com/betting/articles/steve-kerr-comments-sports-gambling-012700333.html",
+      "published_at_utc": "2026-12-10T01:27:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steve Kerr to stick with same starting lineup vs. Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-stick-same-starting-012206371.html",
+      "published_at_utc": "2026-12-10T01:22:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers reveal Luka Doncic’s concerning status for home game vs. Jazz",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-luka-doncic-concerning-012056530.html",
+      "published_at_utc": "2026-12-10T01:20:56+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Al Horford avoids major injury, considered day-to-day",
+      "url": "https://sports.yahoo.com/nba/articles/al-horford-avoids-major-injury-011501703.html",
+      "published_at_utc": "2026-12-10T01:15:01+00:00",
       "matched_players": [
-        "Dylan Harper"
+        "Al Horford"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Deni Avdija, Stephon Castle among the NBA’s most improved three-point shooters",
-      "url": "https://sports.yahoo.com/nba/articles/deni-avdija-stephon-castle-among-184426441.html",
-      "published_at_utc": "2026-12-09T18:44:26+00:00",
+      "title": "NBA Insider hints Kings’ interest in All-Star forward that would signal the end of Domantas Sabonis",
+      "url": "https://sports.yahoo.com/nba/articles/nba-insider-hints-kings-interest-010058411.html",
+      "published_at_utc": "2026-12-10T01:00:58+00:00",
       "matched_players": [
-        "Deni Avdija",
-        "Stephon Castle"
+        "Domantas Sabonis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Bob Iger to have additional title with Lakers, will run day-to-day operations",
-      "url": "https://sports.yahoo.com/nba/articles/bob-iger-additional-title-lakers-175849762.html",
-      "published_at_utc": "2026-12-09T17:58:49+00:00",
+      "title": "Knicks striving to find the ‘hunger’ to overcome humbling reality check",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-striving-hunger-overcome-humbling-003238222.html",
+      "published_at_utc": "2026-12-10T00:32:38+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How to watch the 2026 NBA Cup finals: Where to stream, schedule and more",
-      "url": "https://sports.yahoo.com/nba/article/how-to-watch-the-2026-nba-cup-finals-where-to-stream-schedule-and-more-170645123.html",
-      "published_at_utc": "2026-12-09T17:06:45+00:00",
+      "title": "Egor Demin’s poise hasn’t waned — even as his Nets role has changed",
+      "url": "https://sports.yahoo.com/nba/articles/egor-demin-poise-hasn-t-002825489.html",
+      "published_at_utc": "2026-12-10T00:28:25+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "1 Fantasy Basketball Surprise (and Disappointment) For All 30 NBA Teams",
-      "url": "https://sports.yahoo.com/fantasy/article/1-fantasy-basketball-surprise-and-disappointment-for-all-30-nba-teams-170155002.html",
-      "published_at_utc": "2026-12-09T17:01:55+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Dylan Harper leaves Spurs NBA Cup semifinal win with nasty rolled ankle, X-rays negative",
-      "url": "https://sports.yahoo.com/nba/articles/dylan-harper-leaves-spurs-nba-164844699.html",
-      "published_at_utc": "2026-12-09T16:48:44+00:00",
+      "title": "After 47-point performance, Quentin Grimes started getting recognized around LA",
+      "url": "https://sports.yahoo.com/nba/articles/47-point-performance-quentin-grimes-234515830.html",
+      "published_at_utc": "2026-12-09T23:45:15+00:00",
       "matched_players": [
-        "Dylan Harper"
+        "Quentin Grimes"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Adam Silver says he's thinking about how GTA6's success could influence future NBA broadcasts",
-      "url": "https://sports.yahoo.com/nba/article/adam-silver-says-hes-thinking-about-how-gta6s-success-could-influence-future-nba-broadcasts-163125956.html",
-      "published_at_utc": "2026-12-09T16:31:25+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Highlights: Wembanyama drops 30+ again as Spurs beat Grizzlies in NBA Cup Semis",
-      "url": "https://sports.yahoo.com/nba/articles/highlights-wembanyama-drops-30-again-161435878.html",
-      "published_at_utc": "2026-12-09T16:14:35+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Is Kevin Love still a productive enough player to merit a roster spot?",
-      "url": "https://sports.yahoo.com/nba/articles/kevin-love-still-productive-enough-155454483.html",
-      "published_at_utc": "2026-12-09T15:54:54+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Bulletin: ‘I see them more than I see my kids, unfortunately’",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-see-them-more-153122841.html",
-      "published_at_utc": "2026-12-09T15:31:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jalen Brunson named TIME's 2026 Athlete of the Year after helping Knicks end 53-year NBA title drought",
-      "url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html",
-      "published_at_utc": "2026-12-09T15:19:32+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How much of an actual concern is the Sixers’ mediocre net rating?",
-      "url": "https://sports.yahoo.com/nba/articles/much-actual-concern-sixers-mediocre-145815866.html",
-      "published_at_utc": "2026-12-09T14:58:15+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics vs. Spurs NBA Cup 2026 final preview and prediction",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-vs-spurs-nba-cup-144333698.html",
-      "published_at_utc": "2026-12-09T14:43:33+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "SB Reacts: Injured Dallas Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/sb-reacts-injured-dallas-mavericks-142721639.html",
-      "published_at_utc": "2026-12-09T14:27:21+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Celtics, Spurs stack up entering NBA Cup Championship",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-spurs-stack-entering-nba-141019910.html",
-      "published_at_utc": "2026-12-09T14:10:19+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grizzlies veteran Isaiah Stewart ejected as he charges ref in tense scene",
-      "url": "https://sports.yahoo.com/nba/articles/grizzlies-veteran-isaiah-stewart-ejected-140708089.html",
-      "published_at_utc": "2026-12-09T14:07:08+00:00",
-      "matched_players": [
-        "Isaiah Stewart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Checking in on the Tar Heels in the NBA",
-      "url": "https://sports.yahoo.com/nba/articles/checking-tar-heels-nba-140000472.html",
-      "published_at_utc": "2026-12-09T14:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What could an optimistic (yet still realistic) two-year plan for the Bucks look like?",
-      "url": "https://sports.yahoo.com/nba/articles/could-optimistic-yet-still-realistic-130000195.html",
-      "published_at_utc": "2026-12-09T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA power rankings: Knicks, other established powers struggling early",
-      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-other-124956482.html",
-      "published_at_utc": "2026-12-09T12:49:56+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Draymond Green is ‘forever grateful' for Jordan Poole postgame interaction",
-      "url": "https://sports.yahoo.com/nba/articles/why-draymond-green-forever-grateful-120305630.html",
-      "published_at_utc": "2026-12-09T12:03:05+00:00",
-      "matched_players": [
-        "Draymond Green",
-        "Jordan Poole"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "10 Takeaways from the Celtics NBA Cup Semifinals Win vs Hawks",
-      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-nba-cup-120100566.html",
-      "published_at_utc": "2026-12-09T12:01:00+00:00",
+      "title": "Former NBA player Malik Beasley pleads guilty to altering play to benefit gamblers",
+      "url": "https://sports.yahoo.com/betting/articles/former-nba-player-malik-beasley-232027549.html",
+      "published_at_utc": "2026-12-09T23:20:27+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
