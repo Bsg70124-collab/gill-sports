@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T14:35:34.645558+00:00",
+  "generated_at_utc": "2026-12-10T14:50:03.945943+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-10T08:51:09.343137+00:00",
-      "age_minutes": 344.4,
+      "age_minutes": 358.9,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-10T06:22:37.303051+00:00",
-      "age_minutes": 493.0,
+      "age_minutes": 507.4,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 6524.0,
+      "age_minutes": 6538.4,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-10T06:22:49.413625+00:00",
-      "age_minutes": 492.8,
+      "age_minutes": 507.2,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
-      "observed_at_utc": "2026-12-10T08:59:51.809380+00:00",
-      "age_minutes": 335.7,
+      "observed_at_utc": "2026-12-10T14:49:37.597990+00:00",
+      "age_minutes": 0.4,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-10T09:32:36.699606+00:00",
-      "age_minutes": 303.0,
+      "observed_at_utc": "2026-12-10T14:49:56.495319+00:00",
+      "age_minutes": 0.1,
       "max_age_minutes": 240
     }
   },
@@ -64,10 +64,6 @@
       },
       {
         "key": "injuries",
-        "reason": "STALE"
-      },
-      {
-        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
