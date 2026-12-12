@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T06:02:37.937473+00:00",
+  "generated_at_utc": "2026-12-12T06:00:15.628368+00:00",
   "source": "data/calibration/nba_prop_outcome_history.json",
-  "source_graded_quotes": 7418,
-  "independent_groups": 1839,
+  "source_graded_quotes": 6616,
+  "independent_groups": 1625,
   "exclusions": {
     "prediction_tie": 6
   },
   "calibrated_for_betting": false,
   "markets": {
     "points": {
-      "independent_observations": 783,
-      "distinct_dates": 4,
+      "independent_observations": 721,
+      "distinct_dates": 3,
       "training_dates": 0,
       "holdout_dates": 0,
       "training_games": 0,
@@ -35,8 +35,8 @@
       "calibration_parameters": null
     },
     "rebounds": {
-      "independent_observations": 331,
-      "distinct_dates": 4,
+      "independent_observations": 281,
+      "distinct_dates": 3,
       "training_dates": 0,
       "holdout_dates": 0,
       "training_games": 0,
@@ -60,8 +60,8 @@
       "calibration_parameters": null
     },
     "assists": {
-      "independent_observations": 229,
-      "distinct_dates": 4,
+      "independent_observations": 184,
+      "distinct_dates": 3,
       "training_dates": 0,
       "holdout_dates": 0,
       "training_games": 0,
@@ -85,8 +85,8 @@
       "calibration_parameters": null
     },
     "pra": {
-      "independent_observations": 496,
-      "distinct_dates": 4,
+      "independent_observations": 439,
+      "distinct_dates": 3,
       "training_dates": 0,
       "holdout_dates": 0,
       "training_games": 0,
