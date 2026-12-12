@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T06:02:45.092660+00:00",
+  "generated_at_utc": "2026-12-12T06:03:05.059799+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-12T01:32:45.181800+00:00",
-      "age_minutes": 270.0,
+      "age_minutes": 270.3,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-12T06:02:35.025303+00:00",
-      "age_minutes": 0.2,
+      "age_minutes": 0.5,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 8891.1,
+      "age_minutes": 8891.5,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-11T11:11:12.287388+00:00",
-      "age_minutes": 1131.5,
+      "age_minutes": 1131.9,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
-      "observed_at_utc": "2026-12-12T01:51:04.352259+00:00",
-      "age_minutes": 251.7,
+      "observed_at_utc": "2026-12-12T06:02:44.244850+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-12T01:51:04.382848+00:00",
-      "age_minutes": 251.7,
+      "observed_at_utc": "2026-12-12T06:02:44.138773+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 240
     }
   },
@@ -60,10 +60,6 @@
       },
       {
         "key": "injuries",
-        "reason": "STALE"
-      },
-      {
-        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
