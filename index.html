@@ -84,6 +84,31 @@ a{color:#95bcff}
 .parlay.outcome-loss,.leg.outcome-loss{border-left:4px solid #ff8b99;background:rgba(170,50,65,.15)}
 .parlay.outcome-pending,.leg.outcome-pending{border-left:4px solid #ffd17c;background:rgba(170,125,35,.12)}
 .parlay.outcome-void,.leg.outcome-void{border-left:4px solid #a2b5d3;background:rgba(120,140,170,.12)}
+/* Mobile-first navigation refresh */
+:root{background:#0a1220}
+header{background:#101b2b}
+.nav{gap:6px}
+.nav button{font-weight:650;padding:11px 15px}
+.nav button.active{background:#2455a0;border-color:#669cff}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #a5caff;outline-offset:3px}
+.panel,.metric{background:#111e30;border-color:#30435c}
+.page>h2,.panel h2{letter-spacing:-.025em}
+.scroll{overscroll-behavior:contain}
+.quicklinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.quicklinks button{background:#172b45;border:1px solid #38577e;text-align:left;min-height:60px}
+.quicklinks small{display:block;font-weight:400;color:#b5c8e3;margin-top:4px}
+@media(max-width:700px){
+ header{position:relative}
+ .nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#101b2b;border-top:1px solid #40536e;padding:6px 8px calc(6px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;overflow:visible}
+ .nav button{font-size:12px;white-space:normal;min-height:42px;padding:6px 3px;line-height:1.2}
+ main{padding-bottom:125px}.footer{padding-bottom:125px}
+ .head>div:last-child{width:100%;justify-content:space-between}
+ .quicklinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .quicklinks button{font-size:14px}
+ .toolbar input,.toolbar select{font-size:16px}
+ .scroll table{min-width:480px}
+ .panel h2{font-size:18px}
+}
 </style>
 </head>
 <body>
@@ -99,12 +124,12 @@ a{color:#95bcff}
 </div>
 <nav class="nav">
   <button class="active" data-tab="overview">Overview</button>
-  <button data-tab="games">Game history</button>
-  <button data-tab="players">Player projections</button>
-  <button data-tab="props">Market props</button>
+  <button data-tab="games">Games</button>
+  <button data-tab="players">Players</button>
+  <button data-tab="props">Markets</button>
   <button data-tab="parlays">Parlays</button>
   <button data-tab="kalshi">Kalshi</button>
-  <button data-tab="system">Model &amp; feeds</button>
+  <button data-tab="system">Models</button>
 </nav>
 </div>
 </header>
@@ -112,6 +137,7 @@ a{color:#95bcff}
 <main>
 
 <section class="page active" id="tab-overview">
+<h2>Today at a glance</h2><div class="quicklinks"><button data-jump="players">Player forecasts<small>Daily projections and results</small></button><button data-jump="games">Game forecasts<small>Teams and history</small></button><button data-jump="parlays">Parlay records<small>Research and settled results</small></button><button data-jump="system">Model performance<small>Accuracy and feed health</small></button><button data-jump="props">Market comparisons<small>Quote freshness and validation</small></button><button data-jump="kalshi">Kalshi research<small>Market data</small></button></div>
 <div class="stats">
  <div class="metric"><small>Independent game forecasts</small><b id="n-live">—</b><em>New Elo model</em></div>
  <div class="metric"><small>Pending games</small><b id="n-pending">—</b><em>Awaiting results</em></div>
@@ -154,7 +180,7 @@ a{color:#95bcff}
    <option value="all">Both sports</option><option value="nba">NBA</option><option value="nfl">NFL</option>
   </select>
   <select id="game-status">
-   <option value="all">All results</option><option value="pending">Pending</option><option value="win">Wins</option><option value="loss">Losses</option><option value="void">Voids</option><option value="void">Voids</option>
+   <option value="all">All results</option><option value="pending">Pending</option><option value="win">Wins</option><option value="loss">Losses</option><option value="void">Voids</option>
   </select>
   <button class="secondary" id="game-export">Export CSV</button>
  </div>
@@ -295,7 +321,7 @@ a{color:#95bcff}
 <div class="scroll"><table><thead><tr><th>Market</th><th>Yes ask</th><th>No ask</th><th>Model probability</th><th>Result</th></tr></thead><tbody id="kalshi-rows"></tbody></table></div>
 <p><a href="https://kalshi.com/" target="_blank" rel="noopener noreferrer">Official Kalshi market information</a></p>
 </section>
-<section class="page" id="tab-system">
+<section class="page" id="tab-system"><div class="panel"><h2>Distribution model — independent test</h2><p id="distribution-summary">Loading latest research report...</p><div class="scroll"><table><thead><tr><th>Statistic</th><th>MAE</th><th>80% interval coverage</th></tr></thead><tbody id="distribution-metrics"></tbody></table></div></div>
 <div class="panel">
  <h2>Model and feed status</h2>
  <div class="info">
@@ -1087,5 +1113,8 @@ setInterval(async()=>{
  }
  document.getElementById('kalshi-refresh').addEventListener('click',refresh);await refresh();
 })();
+</script><script>
+document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>tab(b.dataset.jump)));
+(async()=>{const status=document.getElementById('distribution-summary'),body=document.getElementById('distribution-metrics');try{const r=await fetch('data/phase8_model_benchmark.json',{cache:'no-store'});if(!r.ok)throw Error('missing report');const d=(await r.json()).distribution_challenger;if(!d||d.synthetic!==false||d.research_only!==true)throw Error('unverified report');for(const [name,m] of Object.entries(d.targets)){const tr=document.createElement('tr');for(const v of [name,m.median_mae.toFixed(3),(100*m.calibrated_coverage).toFixed(1)+'%']){const td=document.createElement('td');td.textContent=v;tr.append(td)}body.append(tr)}status.textContent=d.test_rows.toLocaleString()+' historical test observations. Research only; not a production replacement.'}catch(e){status.textContent='Verified distribution report unavailable.'}})();
 </script></body>
 </html>
