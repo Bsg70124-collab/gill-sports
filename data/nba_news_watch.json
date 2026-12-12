@@ -1,13 +1,12 @@
 {
-  "updated_at_utc": "2026-12-11T23:58:00.000604+00:00",
+  "updated_at_utc": "2026-12-12T15:08:22.634936+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 21,
-  "forecast_rows": 2896,
+  "matched_headline_count": 17,
+  "forecast_rows": 2913,
   "covered_forecast_dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
@@ -20,7 +19,8 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -30,213 +30,112 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "NBA trade rumors 2026-27: Anthony Davis headlines a flood of trade rumors",
-      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-225310945.html",
-      "published_at_utc": "2026-12-11T22:53:10+00:00",
+      "title": "Inside the Suns: Luke Kennard, Ryan Dunn, and rebounding concerns",
+      "url": "https://sports.yahoo.com/nba/articles/inside-suns-luke-kennard-ryan-120000532.html",
+      "published_at_utc": "2026-12-12T12:00:00+00:00",
       "matched_players": [
-        "Anthony Davis"
+        "Luke Kennard",
+        "Ryan Dunn"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yes, Max Strus was in Taylor Swift's box! Clippers forward laughs at going viral",
-      "url": "https://sports.yahoo.com/nba/articles/yes-max-strus-taylor-swifts-224516081.html",
-      "published_at_utc": "2026-12-11T22:45:16+00:00",
+      "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
+      "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
+      "published_at_utc": "2026-12-12T07:27:25+00:00",
       "matched_players": [
-        "Max Strus"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Miles McBride dealing with a sports hernia again in Knicks injury worry",
-      "url": "https://sports.yahoo.com/nba/articles/miles-mcbride-dealing-sports-hernia-224246348.html",
-      "published_at_utc": "2026-12-11T22:42:46+00:00",
-      "matched_players": [
-        "Miles McBride"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pelicans-Nets trade grades: Breaking down the Michael Porter Jr.-Trey Murphy III swap",
-      "url": "https://sports.yahoo.com/nba/article/pelicans-nets-trade-grades-breaking-down-the-michael-porter-jr-trey-murphy-iii-swap-192607678.html",
-      "published_at_utc": "2026-12-11T19:26:07+00:00",
-      "matched_players": [
-        "Michael Porter Jr.",
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Top 200 Rankings: Anthony Davis continues his resurgence",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-11T19:25:00+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jazz big man uses LeBron James to troll Lakers after epic choke job",
-      "url": "https://sports.yahoo.com/nba/articles/jazz-big-man-uses-lebron-181502811.html",
-      "published_at_utc": "2026-12-11T18:15:02+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors ‘completely caught off guard’ by late Draymond Green scratch",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-completely-caught-off-guard-180517064.html",
-      "published_at_utc": "2026-12-11T18:05:17+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Michael Porter Jr. and Trey Murphy III headline Nets-Pelicans trade: What it means for fantasy basketball",
-      "url": "https://sports.yahoo.com/fantasy/article/michael-porter-jr-and-trey-murphy-iii-headline-nets-pelicans-trade-what-it-means-for-fantasy-basketball-180303070.html",
-      "published_at_utc": "2026-12-11T18:03:03+00:00",
-      "matched_players": [
-        "Michael Porter Jr.",
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Weekend Streamers: Danny Wolf to step up after Michael Porter Jr. trade",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-danny-174145135.html",
-      "published_at_utc": "2026-12-11T17:41:45+00:00",
-      "matched_players": [
-        "Danny Wolf",
-        "Michael Porter Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yahoo Perfect 5: Building a lineup around Victor Wembanyama and Jayson Tatum for the NBA Cup final",
-      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-building-a-lineup-around-victor-wembanyama-and-jayson-tatum-for-the-nba-cup-final-173442232.html",
-      "published_at_utc": "2026-12-11T17:34:42+00:00",
-      "matched_players": [
-        "Jayson Tatum",
         "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Winners, Losers from Michael Porter Jr. trade to New Orleans, Trey Murphy to Brooklyn",
-      "url": "https://sports.yahoo.com/nba/articles/winners-losers-michel-porter-jr-172655194.html",
-      "published_at_utc": "2026-12-11T17:26:55+00:00",
+      "title": "Tyrese Maxey battling worst shooting slump since his rookie year",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-battling-worst-shooting-070000271.html",
+      "published_at_utc": "2026-12-12T07:00:00+00:00",
       "matched_players": [
-        "Michael Porter Jr."
+        "Tyrese Maxey"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka-less Lakers stunned by Jazz after Keyonte George’s game-winner",
-      "url": "https://sports.yahoo.com/nba/articles/luka-less-lakers-stunned-jazz-162544816.html",
-      "published_at_utc": "2026-12-11T16:25:44+00:00",
+      "title": "Joshua Jefferson flashes offensive potential with 28 in Long Island loss",
+      "url": "https://sports.yahoo.com/nba/articles/joshua-jefferson-flashes-offensive-potential-061819161.html",
+      "published_at_utc": "2026-12-12T06:18:19+00:00",
+      "matched_players": [
+        "Joshua Jefferson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Should the Celtics hang an NBA Cup banner? Jayson Tatum says, 'Maybe we put it in the practice facility'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/should-the-celtics-hang-an-nba-cup-banner-jayson-tatum-says-maybe-we-put-it-in-the-practice-facility-061221939.html",
+      "published_at_utc": "2026-12-12T06:12:21+00:00",
+      "matched_players": [
+        "Jayson Tatum"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics take NBA Cup Championship, with Paul George outdueling Spurs, Wembanyama down stretch",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-nba-cup-championship-paul-052720798.html",
+      "published_at_utc": "2026-12-12T05:27:20+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics beat Spurs in NBA Cup Championship after Paul George explosion",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-nba-cup-034506914.html",
+      "published_at_utc": "2026-12-12T03:45:06+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Keyonte George game winner:All the angles and video",
+      "url": "https://sports.yahoo.com/nba/articles/keyonte-george-game-winner-angles-021417572.html",
+      "published_at_utc": "2026-12-12T02:14:17+00:00",
       "matched_players": [
         "Keyonte George"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Is Jalen Smith a realistic trade target for the Sixers?",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-smith-realistic-trade-target-162037613.html",
-      "published_at_utc": "2026-12-11T16:20:37+00:00",
+      "title": "Knicks face Miles McBride trade challenge amid tough center search",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-face-miles-mcbride-trade-015831830.html",
+      "published_at_utc": "2026-12-12T01:58:31+00:00",
       "matched_players": [
-        "Jalen Smith"
+        "Miles McBride"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry's absence might have given Warriors exactly what they needed",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-currys-absence-might-given-161953631.html",
-      "published_at_utc": "2026-12-11T16:19:53+00:00",
+      "title": "Celtics stifle listless Spurs to secure NBA Cup; Jayson Tatum named MVP",
+      "url": "https://sports.yahoo.com/nba/breaking-news/live/spurs-celtics-score-live-updates-2026-nba-cup-championship-victor-wembanyama-jayson-tatum-000745756.html",
+      "published_at_utc": "2026-12-12T00:07:45+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Jayson Tatum"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "James Harden is fed up with Cavs lack of effort",
-      "url": "https://sports.yahoo.com/nba/articles/james-harden-fed-cavs-lack-160000676.html",
-      "published_at_utc": "2026-12-11T16:00:00+00:00",
+      "title": "LeBron James never did it. Will a $1 million card fix the NBA dunk contest?",
+      "url": "https://sports.yahoo.com/collectibles/articles/lebron-james-never-did-1-235943808.html",
+      "published_at_utc": "2026-12-11T23:59:43+00:00",
       "matched_players": [
-        "James Harden"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Michael Porter Jr-Trey Murphy III trade grades for Nets-Pelicans midnight blockbuster",
-      "url": "https://sports.yahoo.com/nba/articles/michael-porter-jr-trey-murphy-155239940.html",
-      "published_at_utc": "2026-12-11T15:52:39+00:00",
+      "title": "Moses Moody has been cleared for contact and will be traveling and practicing with Warriors",
+      "url": "https://sports.yahoo.com/nba/articles/moses-moody-cleared-contact-traveling-230309132.html",
+      "published_at_utc": "2026-12-11T23:03:09+00:00",
       "matched_players": [
-        "Michael Porter Jr.",
-        "Trey Murphy III"
+        "Moses Moody"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Matisse Thybulle gets real on costly mistake as Lakers collapse against Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/matisse-thybulle-gets-real-costly-155106328.html",
-      "published_at_utc": "2026-12-11T15:51:06+00:00",
-      "matched_players": [
-        "Matisse Thybulle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jake LaRavia says Lakers have to stop being complacent with big leads",
-      "url": "https://sports.yahoo.com/nba/articles/jake-laravia-says-lakers-stop-153323044.html",
-      "published_at_utc": "2026-12-11T15:33:23+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephon Castle’s shooting opens possibilities for the Spurs offense",
-      "url": "https://sports.yahoo.com/nba/articles/stephon-castle-shooting-opens-possibilities-152815122.html",
-      "published_at_utc": "2026-12-11T15:28:15+00:00",
-      "matched_players": [
-        "Stephon Castle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "'It's devastating': Matisse Thybulle's second straight late inbounds turnover costs Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/devastating-matisse-thybulles-second-straight-150038533.html",
-      "published_at_utc": "2026-12-11T15:00:38+00:00",
-      "matched_players": [
-        "Matisse Thybulle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Heard ‘em Say: Myles Turner trade chatter, Bucks praise, & NBA Cup flashbacks",
-      "url": "https://sports.yahoo.com/nba/articles/heard-em-myles-turner-trade-150000790.html",
-      "published_at_utc": "2026-12-11T15:00:00+00:00",
-      "matched_players": [
-        "Myles Turner"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
-    {
-      "title": "Lakers’ embarrassing loss to Jazz needs to be wake-up call",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-embarrassing-loss-jazz-needs-232445395.html",
-      "published_at_utc": "2026-12-11T23:24:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "CSR Weekend Warriors",
-      "url": "https://sports.yahoo.com/general/articles/csr-weekend-warriors-230000909.html",
-      "published_at_utc": "2026-12-11T23:00:00+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -249,26 +148,12 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NBA admits refs missed pivotal call during Lakers' collapse vs. Jazz",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-admits-refs-missed-pivotal-call-during-lakers-collapse-vs-jazz-225240238.html",
-      "published_at_utc": "2026-12-11T22:52:40+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
       "title": "Yes, Max Strus was in Taylor Swift's box! Clippers forward laughs at going viral",
       "url": "https://sports.yahoo.com/nba/articles/yes-max-strus-taylor-swifts-224516081.html",
       "published_at_utc": "2026-12-11T22:45:16+00:00",
       "matched_players": [
         "Max Strus"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Cup final brings basketball history full circle at Hinkle Fieldhouse",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-final-brings-basketball-224346867.html",
-      "published_at_utc": "2026-12-11T22:43:46+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -281,137 +166,215 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors put NBA on notice with Steph’s return, Jimmy Butler news",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-put-nba-notice-steph-223802280.html",
-      "published_at_utc": "2026-12-11T22:38:02+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Flailing Cavs could see “major changes” coming",
-      "url": "https://sports.yahoo.com/nba/articles/flailing-cavs-could-see-major-221416564.html",
-      "published_at_utc": "2026-12-11T22:14:16+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Rockets are being robbed of their steals",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-being-robbed-steals-213822215.html",
-      "published_at_utc": "2026-12-11T21:38:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Magic Johnson’s vehement 5-word reaction to rumored interest in NBA expansion team",
-      "url": "https://sports.yahoo.com/nba/articles/magic-johnson-vehement-5-word-213625658.html",
-      "published_at_utc": "2026-12-11T21:36:25+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 Matched in FanCash + Celtics vs. Spurs NBA Cup Final Pick",
-      "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000-matched-in-fancash--celtics-vs-spurs-nba-cup-final-pick-210000808.html",
-      "published_at_utc": "2026-12-11T21:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Court orders Dwyane Wade’s son to surrender dogs amid attempted murder, animal cruelty charges",
-      "url": "https://www.yahoo.com/news/us/articles/court-orders-dwyane-wade-son-205445873.html",
-      "published_at_utc": "2026-12-11T20:54:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Celtics used NBA Cup and travel to rally and save season",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-used-nba-cup-travel-205005809.html",
-      "published_at_utc": "2026-12-11T20:50:05+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 12/11/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-202906069.html",
-      "published_at_utc": "2026-12-11T20:29:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers fan completely crashes out after Jazz steal win in final seconds",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-fan-completely-crashes-jazz-195422017.html",
-      "published_at_utc": "2026-12-11T19:54:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pelicans making MOVES, Is This Real? + Liberty hire James Wade, Portland Fire Offseason Outlook",
-      "url": "https://sports.yahoo.com/nba/article/pelicans-making-moves-is-this-real--liberty-hire-james-wade-portland-fire-offseason-outlook-194428798.html",
-      "published_at_utc": "2026-12-11T19:44:28+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pelicans-Nets trade grades: Breaking down the Michael Porter Jr.-Trey Murphy III swap",
-      "url": "https://sports.yahoo.com/nba/article/pelicans-nets-trade-grades-breaking-down-the-michael-porter-jr-trey-murphy-iii-swap-192607678.html",
-      "published_at_utc": "2026-12-11T19:26:07+00:00",
+      "title": "Trade Grades and other news out of Trey Murphy III’s arrival",
+      "url": "https://sports.yahoo.com/nba/articles/trade-grades-other-news-trey-223900550.html",
+      "published_at_utc": "2026-12-11T22:39:00+00:00",
       "matched_players": [
-        "Michael Porter Jr.",
         "Trey Murphy III"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fantasy Basketball Top 200 Rankings: Anthony Davis continues his resurgence",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-11T19:25:00+00:00",
+      "title": "Jaylen Brown, Dean Wade remain out as Sixers host Magic",
+      "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-remain-221617723.html",
+      "published_at_utc": "2026-12-11T22:16:17+00:00",
       "matched_players": [
-        "Anthony Davis"
+        "Dean Wade",
+        "Jaylen Brown"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    }
+  ],
+  "recent_headlines": [
+    {
+      "title": "As He Recovers, Cam Boozer Has Found Something Fun To Learn",
+      "url": "https://sports.yahoo.com/nba/articles/recovers-cam-boozer-found-something-133300756.html",
+      "published_at_utc": "2026-12-12T13:33:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "After NBA Cup title, it's time to count Boston Celtics among title contenders",
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-title-time-count-130751679.html",
+      "published_at_utc": "2026-12-12T13:07:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Milwaukee Bucks vs. Memphis Grizzlies Preview & Game Thread: A date at the Grindhouse",
+      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-memphis-grizzlies-130000135.html",
+      "published_at_utc": "2026-12-12T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Inside the Suns: Luke Kennard, Ryan Dunn, and rebounding concerns",
+      "url": "https://sports.yahoo.com/nba/articles/inside-suns-luke-kennard-ryan-120000532.html",
+      "published_at_utc": "2026-12-12T12:00:00+00:00",
+      "matched_players": [
+        "Luke Kennard",
+        "Ryan Dunn"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors guard not named Steph Curry enters franchise history books with latest feat",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-guard-not-named-steph-192417375.html",
-      "published_at_utc": "2026-12-11T19:24:17+00:00",
+      "title": "Sixers need to find way to bounce back against Magic",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-way-bounce-back-against-120000894.html",
+      "published_at_utc": "2026-12-12T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back + Celtics vs. Spurs NBA Cup Final Picks",
-      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back--celtics-vs-spurs-nba-cup-final-picks-190000548.html",
-      "published_at_utc": "2026-12-11T19:00:00+00:00",
+      "title": "Open Thread: Spurs come up short in the NBA Cup for second straight year",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-spurs-come-short-120000095.html",
+      "published_at_utc": "2026-12-12T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks Bulletin: ‘He was a little bit of an idiot’",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-little-bit-idiot-190000280.html",
-      "published_at_utc": "2026-12-11T19:00:00+00:00",
+      "title": "10 takeaways as the Celtics take down the league-best Spurs to win the NBA Cup",
+      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-down-league-104900294.html",
+      "published_at_utc": "2026-12-12T10:49:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "This glaring Lakers stat spelled doom against Jazz well before late-game collapse",
-      "url": "https://sports.yahoo.com/nba/articles/glaring-lakers-stat-spelled-doom-183223042.html",
-      "published_at_utc": "2026-12-11T18:32:23+00:00",
+      "title": "Win the margins, win the NBA Cup",
+      "url": "https://sports.yahoo.com/nba/articles/win-margins-win-nba-cup-100000534.html",
+      "published_at_utc": "2026-12-12T10:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jazz big man uses LeBron James to troll Lakers after epic choke job",
-      "url": "https://sports.yahoo.com/nba/articles/jazz-big-man-uses-lebron-181502811.html",
-      "published_at_utc": "2026-12-11T18:15:02+00:00",
+      "title": "NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs",
+      "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
+      "published_at_utc": "2026-12-12T07:27:25+00:00",
       "matched_players": [
-        "LeBron James"
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors ‘completely caught off guard’ by late Draymond Green scratch",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-completely-caught-off-guard-180517064.html",
-      "published_at_utc": "2026-12-11T18:05:17+00:00",
+      "title": "Tyrese Maxey battling worst shooting slump since his rookie year",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-battling-worst-shooting-070000271.html",
+      "published_at_utc": "2026-12-12T07:00:00+00:00",
       "matched_players": [
-        "Draymond Green"
+        "Tyrese Maxey"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joshua Jefferson flashes offensive potential with 28 in Long Island loss",
+      "url": "https://sports.yahoo.com/nba/articles/joshua-jefferson-flashes-offensive-potential-061819161.html",
+      "published_at_utc": "2026-12-12T06:18:19+00:00",
+      "matched_players": [
+        "Joshua Jefferson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Should the Celtics hang an NBA Cup banner? Jayson Tatum says, 'Maybe we put it in the practice facility'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/should-the-celtics-hang-an-nba-cup-banner-jayson-tatum-says-maybe-we-put-it-in-the-practice-facility-061221939.html",
+      "published_at_utc": "2026-12-12T06:12:21+00:00",
+      "matched_players": [
+        "Jayson Tatum"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics take NBA Cup Championship, with Paul George outdueling Spurs, Wembanyama down stretch",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-nba-cup-championship-paul-052720798.html",
+      "published_at_utc": "2026-12-12T05:27:20+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lackluster Spurs fail to match Celtics’ intensity in NBA Cup finals loss",
+      "url": "https://sports.yahoo.com/nba/articles/lackluster-spurs-fail-match-celtics-052035837.html",
+      "published_at_utc": "2026-12-12T05:20:35+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics-Spurs NBA Cup reaction, MPJ-Murphy trade & Silver’s realignment plans with Es Baraheni",
+      "url": "https://sports.yahoo.com/nba/article/celtics-spurs-nba-cup-reaction-mpj-murphy-trade--silvers-realignment-plans-with-es-baraheni-051117795.html",
+      "published_at_utc": "2026-12-12T05:11:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Knicks at Heat, December 12, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-heat-december-050000748.html",
+      "published_at_utc": "2026-12-12T05:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Lakers keep beating themselves. It's becoming a problem",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-keep-beating-themselves-becoming-041759896.html",
+      "published_at_utc": "2026-12-12T04:17:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic gives Lakers teammates Christmas gifts that generate buzz",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-gives-lakers-teammates-040841448.html",
+      "published_at_utc": "2026-12-12T04:08:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics win NBA Cup final as Spurs get denied for second straight year",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-win-nba-cup-final-040138237.html",
+      "published_at_utc": "2026-12-12T04:01:38+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio vs. Boston, Final Score: Spurs outhustled in low-scoring Cup Finals loss to Celtics, 84-94",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-boston-final-034602217.html",
+      "published_at_utc": "2026-12-12T03:46:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics beat Spurs in NBA Cup Championship after Paul George explosion",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-nba-cup-034506914.html",
+      "published_at_utc": "2026-12-12T03:45:06+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards look for 3rd straight win Saturday vs. Hornets",
+      "url": "https://sports.yahoo.com/nba/articles/preview-wizards-kick-off-caporn-033741937.html",
+      "published_at_utc": "2026-12-12T03:37:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jeanie Buss takes hilarious jab at late father for Shaq trade",
+      "url": "https://sports.yahoo.com/nba/articles/jeanie-buss-takes-hilarious-jab-030541268.html",
+      "published_at_utc": "2026-12-12T03:05:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Cup at Hinkle Fieldhouse was a slam dunk. Now, why not make it a tradition?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-hinkle-fieldhouse-slam-030047311.html",
+      "published_at_utc": "2026-12-12T03:00:47+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Keyonte George game winner:All the angles and video",
+      "url": "https://sports.yahoo.com/nba/articles/keyonte-george-game-winner-angles-021417572.html",
+      "published_at_utc": "2026-12-12T02:14:17+00:00",
+      "matched_players": [
+        "Keyonte George"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
