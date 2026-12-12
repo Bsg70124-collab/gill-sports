@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T15:02:55.729172+00:00",
+  "generated_at_utc": "2026-12-12T16:56:25.976898+00:00",
   "player_source_updated_at_utc": "2026-12-12T08:22:09.320739+00:00",
-  "market_quote_captured_at_utc": "2026-12-06T01:51:37.377497+00:00",
-  "market_quote_age_minutes": 9431.3,
+  "market_quote_captured_at_utc": "2026-12-12T16:55:37.639045+00:00",
+  "market_quote_age_minutes": 0.8,
   "counts": {
     "forecast_rows": 2913,
     "settled": 1470,
@@ -11918,7 +11918,6 @@
   ],
   "integrity_warnings": {},
   "quality_flags": [
-    "SPORTSBOOK_SNAPSHOT_NOT_LIVE",
     "NO_INDEPENDENT_PLAYER_AVAILABILITY"
   ],
   "notice": "Descriptive forecast MAE, bias and RMSE, not wagering win probability, expected value or validated betting edge."
