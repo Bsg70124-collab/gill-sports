@@ -1,57 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T18:00:46.369864+00:00",
+  "generated_at_utc": "2026-12-12T01:33:17.233491+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/live.json",
-      "observed_at_utc": "2026-12-11T05:53:59.697004+00:00",
-      "age_minutes": 726.8,
+      "observed_at_utc": "2026-12-12T01:32:45.181800+00:00",
+      "age_minutes": 0.5,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-11T08:10:26.408047+00:00",
-      "age_minutes": 590.3,
+      "age_minutes": 1042.8,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-06T01:51:37.377497+00:00",
-      "age_minutes": 8169.1,
+      "age_minutes": 8621.7,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-11T11:11:12.287388+00:00",
-      "age_minutes": 409.6,
+      "age_minutes": 862.1,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-11T15:41:26.547847+00:00",
-      "age_minutes": 139.3,
+      "age_minutes": 591.8,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-11T15:41:39.024107+00:00",
-      "age_minutes": 139.1,
+      "observed_at_utc": "2026-12-12T00:50:43.893571+00:00",
+      "age_minutes": 42.6,
       "max_age_minutes": 240
     }
   },
   "alerts": {
     "critical": [
-      {
-        "key": "games",
-        "reason": "STALE"
-      },
       {
         "key": "player_projections",
         "reason": "STALE"
@@ -71,390 +67,6 @@
   },
   "injury_research_overlay": {
     "player_rows": [
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1641759",
-        "player_name": "Dillon Mitchell",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1628368",
-        "player_name": "De'Aaron Fox",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "201144",
-        "player_name": "Mike Conley",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642844",
-        "player_name": "Dylan Harper",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1641775",
-        "player_name": "Jordan Walsh",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1629640",
-        "player_name": "Keldon Johnson",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1630202",
-        "player_name": "Payton Pritchard",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1643576",
-        "player_name": "Maliq Brown",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1630568",
-        "player_name": "Luka Garza",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1643542",
-        "player_name": "Tarris Reed Jr.",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642873",
-        "player_name": "Amari Williams",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1643551",
-        "player_name": "Ja'Kobi Gillespie",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642864",
-        "player_name": "Hugo González",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642357",
-        "player_name": "David Jones Garcia",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1631199",
-        "player_name": "Ron Harper Jr.",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1641705",
-        "player_name": "Victor Wembanyama",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1643416",
-        "player_name": "Chris Cenac Jr.",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "203084",
-        "player_name": "Harrison Barnes",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1629674",
-        "player_name": "Neemias Queta",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1629162",
-        "player_name": "Jordan McLaughlin",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1629011",
-        "player_name": "Mitchell Robinson",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642868",
-        "player_name": "Carter Bryant",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "202331",
-        "player_name": "Paul George",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1628436",
-        "player_name": "Luke Kornet",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1630573",
-        "player_name": "Sam Hauser",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1630577",
-        "player_name": "Julian Champagnie",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1628369",
-        "player_name": "Jayson Tatum",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642264",
-        "player_name": "Stephon Castle",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1628401",
-        "player_name": "Derrick White",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1630170",
-        "player_name": "Devin Vassell",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1642269",
-        "player_name": "Devin Carter",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401909456",
-        "game_date": "2026-12-11",
-        "player_id": "1631248",
-        "player_name": "Baylor Scheierman",
-        "injury_status": "NOT_VERIFIED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
       {
         "game_id": "401910091",
         "game_date": "2026-12-12",
@@ -3529,7 +3141,7 @@
       }
     ],
     "counts": {
-      "UNVERIFIED": 288
+      "UNVERIFIED": 256
     },
     "source_fresh": false,
     "availability_verified": false,
