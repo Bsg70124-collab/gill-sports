@@ -3,142 +3,181 @@
   "synthetic": false,
   "production_changed": false,
   "split": {
-    "train": 90030,
-    "validation": 29476,
+    "train": 89881,
+    "validation": 29625,
     "test": 30494,
-    "validation_start": "2024-12-08 00:00:00",
-    "test_start": "2025-12-05 00:00:00"
+    "validation_start": "2024-12-10 00:00:00",
+    "test_start": "2025-12-07 00:00:00"
   },
   "targets": {
     "points": {
       "metrics": {
         "lightgbm_challenger": {
-          "mae": 4.584345769043064,
-          "rmse": 5.990019406998297
+          "mae": 4.585770274127568,
+          "rmse": 5.990210999289545
         },
         "xgboost": {
-          "mae": 4.696804165188644,
-          "rmse": 6.154913301971598
+          "mae": 4.690535178588464,
+          "rmse": 6.135658994325544
         },
         "catboost": {
-          "mae": 4.588756647061748,
-          "rmse": 6.008461737854324
+          "mae": 4.5864333812275335,
+          "rmse": 5.994713668904088
         },
         "bayesian_ridge": {
-          "mae": 4.602218665273235,
-          "rmse": 5.996837411985712
+          "mae": 4.600639402844707,
+          "rmse": 5.993430617825702
         },
         "ensemble": {
-          "mae": 4.571952762085729,
-          "rmse": 5.970967532887324
+          "mae": 4.567706307703328,
+          "rmse": 5.960670195015038
         }
       },
       "validation_weights": {
-        "lightgbm_challenger": 0.2512150570781176,
-        "xgboost": 0.24730317401786772,
-        "catboost": 0.251545873406584,
-        "bayesian_ridge": 0.2499358954974307
+        "lightgbm_challenger": 0.2517325912690879,
+        "xgboost": 0.246154567277453,
+        "catboost": 0.2519432602332171,
+        "bayesian_ridge": 0.25016958122024197
       },
-      "interval_80_coverage": 0.870203974552371,
-      "interval_mean_width": 15.981942251940062
+      "interval_80_coverage": 0.862136813799436,
+      "interval_mean_width": 16.238294268023452
     },
     "rebounds": {
       "metrics": {
         "lightgbm_challenger": {
-          "mae": 1.8935540071317134,
-          "rmse": 2.4949539994967833
+          "mae": 1.8930401914275636,
+          "rmse": 2.495589268951449
         },
         "xgboost": {
-          "mae": 1.9490645008059106,
-          "rmse": 2.569304334435123
+          "mae": 1.9379588052248782,
+          "rmse": 2.559975801079895
         },
         "catboost": {
-          "mae": 1.8990781609776228,
-          "rmse": 2.5079062443522075
+          "mae": 1.8968581502231567,
+          "rmse": 2.5016555754223333
         },
         "bayesian_ridge": {
-          "mae": 1.901479985717511,
-          "rmse": 2.502679989639022
+          "mae": 1.9017186237769446,
+          "rmse": 2.5024320284941215
         },
         "ensemble": {
-          "mae": 1.8913832451542885,
-          "rmse": 2.48846002603892
+          "mae": 1.888778487914774,
+          "rmse": 2.486158957629523
         }
       },
       "validation_weights": {
-        "lightgbm_challenger": 0.2515941769197716,
-        "xgboost": 0.24740747008557945,
-        "catboost": 0.2514601672264469,
-        "bayesian_ridge": 0.2495381857682021
+        "lightgbm_challenger": 0.25146794989257654,
+        "xgboost": 0.2474894168424925,
+        "catboost": 0.2517427016590481,
+        "bayesian_ridge": 0.2492999316058829
       },
-      "interval_80_coverage": 0.866563914212632,
-      "interval_mean_width": 6.584843533012926
+      "interval_80_coverage": 0.8559060798845675,
+      "interval_mean_width": 6.560995634548987
     },
     "assists": {
       "metrics": {
         "lightgbm_challenger": {
-          "mae": 1.3442187271885746,
-          "rmse": 1.8254872570131
+          "mae": 1.3427265773975665,
+          "rmse": 1.8231502131834778
         },
         "xgboost": {
-          "mae": 1.3781264197956133,
-          "rmse": 1.8816845161015987
+          "mae": 1.3769643878274878,
+          "rmse": 1.88003655607008
         },
         "catboost": {
-          "mae": 1.34523128259665,
-          "rmse": 1.8318865984980042
+          "mae": 1.345439146881512,
+          "rmse": 1.8309902056761118
         },
         "bayesian_ridge": {
-          "mae": 1.3397010862631515,
-          "rmse": 1.8180677495675142
+          "mae": 1.3406723250396746,
+          "rmse": 1.8193128801067633
         },
         "ensemble": {
-          "mae": 1.3384688203944681,
-          "rmse": 1.8164273424269035
+          "mae": 1.3383247152608235,
+          "rmse": 1.815490265324927
         }
       },
       "validation_weights": {
-        "lightgbm_challenger": 0.2514930201365068,
-        "xgboost": 0.24505554248748632,
-        "catboost": 0.2513727232711028,
-        "bayesian_ridge": 0.252078714104904
+        "lightgbm_challenger": 0.25140277058611543,
+        "xgboost": 0.2459493505326862,
+        "catboost": 0.25118687881841545,
+        "bayesian_ridge": 0.25146100006278277
       },
-      "interval_80_coverage": 0.8698104545156424,
-      "interval_mean_width": 4.165300177094131
+      "interval_80_coverage": 0.8693185544697317,
+      "interval_mean_width": 4.273040030974153
     },
     "minutes": {
       "metrics": {
         "lightgbm_challenger": {
-          "mae": 5.0000182591695115,
-          "rmse": 6.566176744214756
+          "mae": 4.997291088381487,
+          "rmse": 6.56028268082231
         },
         "xgboost": {
-          "mae": 5.146141514383366,
-          "rmse": 6.743655693270285
+          "mae": 5.147264609852613,
+          "rmse": 6.7481517688435515
         },
         "catboost": {
-          "mae": 5.0130601311599685,
-          "rmse": 6.594866937857324
+          "mae": 5.002987788519449,
+          "rmse": 6.569481930915974
         },
         "bayesian_ridge": {
-          "mae": 5.172020363009594,
-          "rmse": 6.751031321709617
+          "mae": 5.16536329639672,
+          "rmse": 6.743552209340795
         },
         "ensemble": {
-          "mae": 5.008477408932057,
-          "rmse": 6.558427459785083
+          "mae": 5.004983525853247,
+          "rmse": 6.5498745054911955
         }
       },
       "validation_weights": {
-        "lightgbm_challenger": 0.2546312008484418,
-        "xgboost": 0.24811893044211414,
-        "catboost": 0.2539249131184008,
-        "bayesian_ridge": 0.24332495559104317
+        "lightgbm_challenger": 0.2543896450813895,
+        "xgboost": 0.2487262951952576,
+        "catboost": 0.2534770619819405,
+        "bayesian_ridge": 0.24340699774141247
       },
-      "interval_80_coverage": 0.7963205876565882,
-      "interval_mean_width": 15.616435781653738
+      "interval_80_coverage": 0.7942218141273694,
+      "interval_mean_width": 15.540880263729242
     }
   },
-  "published_at_utc": "2026-12-08T05:26:10.651770+00:00",
-  "source_run_id": "47993986120"
+  "distribution_challenger": {
+    "research_only": true,
+    "production_changed": false,
+    "train_rows": 89881,
+    "calibration_rows": 29625,
+    "test_rows": 30494,
+    "test_start": "2025-12-07 00:00:00",
+    "targets": {
+      "points": {
+        "median_mae": 4.525134398093832,
+        "raw_coverage": 0.862923853872893,
+        "calibrated_coverage": 0.862923853872893,
+        "mean_interval_width": 16.22156290508399,
+        "interval_adjustment": 0
+      },
+      "rebounds": {
+        "median_mae": 1.8652311212016235,
+        "raw_coverage": 0.8496097592969108,
+        "calibrated_coverage": 0.8496097592969108,
+        "mean_interval_width": 6.468566054852159,
+        "interval_adjustment": 0
+      },
+      "assists": {
+        "median_mae": 1.3071852765675491,
+        "raw_coverage": 0.8812553289171641,
+        "calibrated_coverage": 0.8812553289171641,
+        "mean_interval_width": 4.384478281090958,
+        "interval_adjustment": 0
+      },
+      "minutes": {
+        "median_mae": 4.9408105267600995,
+        "raw_coverage": 0.7945169541549157,
+        "calibrated_coverage": 0.8017642814979996,
+        "mean_interval_width": 15.71896405992637,
+        "interval_adjustment": 0.10836703190653552
+      }
+    },
+    "synthetic": false
+  },
+  "published_at_utc": "2026-12-12T16:38:40.775893+00:00",
+  "source_run_id": "48998559657"
 }
