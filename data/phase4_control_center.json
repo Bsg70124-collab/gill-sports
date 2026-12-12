@@ -1,56 +1,69 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T19:42:50.977359+00:00",
-  "overall_state": "DEGRADED",
+  "generated_at_utc": "2026-12-12T22:45:40.074103+00:00",
+  "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-12T19:42:04.252242+00:00",
-      "age_minutes": 0.8,
+      "age_minutes": 183.6,
       "max_age_minutes": 120
     },
     "player_projections": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-12T17:08:54.812662+00:00",
-      "age_minutes": 153.9,
+      "age_minutes": 336.8,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-12T16:55:37.639045+00:00",
-      "age_minutes": 167.2,
+      "age_minutes": 350.0,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-12-12T17:09:11.591721+00:00",
-      "age_minutes": 153.7,
+      "observed_at_utc": "2026-12-12T22:45:28.959089+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-12T17:09:05.129798+00:00",
-      "age_minutes": 153.8,
+      "age_minutes": 336.6,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-12T17:09:10.319030+00:00",
-      "age_minutes": 153.7,
+      "age_minutes": 336.5,
       "max_age_minutes": 240
     }
   },
   "alerts": {
-    "critical": [],
+    "critical": [
+      {
+        "key": "games",
+        "reason": "STALE"
+      },
+      {
+        "key": "player_projections",
+        "reason": "STALE"
+      }
+    ],
     "warning": [
       {
         "key": "odds",
+        "reason": "STALE"
+      },
+      {
+        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
@@ -87,15 +100,11 @@
         "game_date": "2026-12-12",
         "player_id": "203110",
         "player_name": "Draymond Green",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 4.26,
-          "rebounds_if_minutes_25pct_lower": 3.88,
-          "assists_if_minutes_25pct_lower": 5.09
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -415,11 +424,15 @@
         "game_date": "2026-12-12",
         "player_id": "1630545",
         "player_name": "Terrence Shannon Jr",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 9.65,
+          "rebounds_if_minutes_25pct_lower": 2.17,
+          "assists_if_minutes_25pct_lower": 2.01
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -791,7 +804,7 @@
         "game_date": "2026-12-12",
         "player_id": "1643590",
         "player_name": "Felix Okpara",
-        "injury_status": "Suspension",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
         "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
@@ -847,11 +860,15 @@
         "game_date": "2026-12-12",
         "player_id": "1629028",
         "player_name": "Deandre Ayton",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 3.83,
+          "rebounds_if_minutes_25pct_lower": 3.71,
+          "assists_if_minutes_25pct_lower": 0.42
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -2311,15 +2328,11 @@
         "game_date": "2026-12-12",
         "player_id": "1629018",
         "player_name": "Gary Trent Jr.",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 3.07,
-          "rebounds_if_minutes_25pct_lower": 1.0,
-          "assists_if_minutes_25pct_lower": 0.56
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3107,15 +3120,11 @@
         "game_date": "2026-12-12",
         "player_id": "1641796",
         "player_name": "Pelle Larsson",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 7.21,
-          "rebounds_if_minutes_25pct_lower": 2.17,
-          "assists_if_minutes_25pct_lower": 2.03
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3195,11 +3204,15 @@
         "game_date": "2026-12-13",
         "player_id": "202331",
         "player_name": "Paul George",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 16.34,
+          "rebounds_if_minutes_25pct_lower": 4.53,
+          "assists_if_minutes_25pct_lower": 2.93
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3243,11 +3256,15 @@
         "game_date": "2026-12-13",
         "player_id": "1629674",
         "player_name": "Neemias Queta",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 7.57,
+          "rebounds_if_minutes_25pct_lower": 5.05,
+          "assists_if_minutes_25pct_lower": 1.25
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3255,11 +3272,15 @@
         "game_date": "2026-12-13",
         "player_id": "1630169",
         "player_name": "Tyrese Haliburton",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 13.97,
+          "rebounds_if_minutes_25pct_lower": 2.96,
+          "assists_if_minutes_25pct_lower": 6.14
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3387,15 +3408,11 @@
         "game_date": "2026-12-13",
         "player_id": "1629750",
         "player_name": "Javonte Green",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 2.23,
-          "rebounds_if_minutes_25pct_lower": 1.22,
-          "assists_if_minutes_25pct_lower": 0.2
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3439,11 +3456,15 @@
         "game_date": "2026-12-13",
         "player_id": "1631159",
         "player_name": "Leonard Miller",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 2.62,
+          "rebounds_if_minutes_25pct_lower": 1.53,
+          "assists_if_minutes_25pct_lower": 0.49
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -3511,15 +3532,11 @@
         "game_date": "2026-12-13",
         "player_id": "1642882",
         "player_name": "Julian Reese",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
+        "review_state": "UNVERIFIED",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 0.83,
-          "rebounds_if_minutes_25pct_lower": 0.64,
-          "assists_if_minutes_25pct_lower": 0.18
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -4499,11 +4516,15 @@
         "game_date": "2026-12-13",
         "player_id": "1629673",
         "player_name": "Jordan Poole",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 8.87,
+          "rebounds_if_minutes_25pct_lower": 1.29,
+          "assists_if_minutes_25pct_lower": 1.91
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -4643,11 +4664,15 @@
         "game_date": "2026-12-13",
         "player_id": "1630530",
         "player_name": "Trey Murphy III",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 13.15,
+          "rebounds_if_minutes_25pct_lower": 2.98,
+          "assists_if_minutes_25pct_lower": 1.96
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -4787,8 +4812,8 @@
         "game_date": "2026-12-13",
         "player_id": "1626181",
         "player_name": "Norman Powell",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
         "illustrative_minutes_sensitivity": {},
@@ -5127,15 +5152,11 @@
         "game_date": "2026-12-13",
         "player_id": "1641761",
         "player_name": "Grant Nelson",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 2.71,
-          "rebounds_if_minutes_25pct_lower": 1.58,
-          "assists_if_minutes_25pct_lower": 0.82
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -5239,15 +5260,11 @@
         "game_date": "2026-12-13",
         "player_id": "1630194",
         "player_name": "Paul Reed",
-        "injury_status": "Day-To-Day",
-        "review_state": "CAUTION_RESEARCH",
+        "injury_status": "Out",
+        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {
-          "points_if_minutes_25pct_lower": 6.33,
-          "rebounds_if_minutes_25pct_lower": 4.07,
-          "assists_if_minutes_25pct_lower": 0.94
-        },
+        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -5495,11 +5512,15 @@
         "game_date": "2026-12-13",
         "player_id": "1642867",
         "player_name": "Collin Murray-Boyles",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 7.46,
+          "rebounds_if_minutes_25pct_lower": 3.65,
+          "assists_if_minutes_25pct_lower": 1.23
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -5528,9 +5549,9 @@
       }
     ],
     "counts": {
-      "UNVERIFIED": 397,
-      "CAUTION_RESEARCH": 17,
-      "BLOCK_RESEARCH": 36
+      "UNVERIFIED": 388,
+      "BLOCK_RESEARCH": 43,
+      "CAUTION_RESEARCH": 19
     },
     "source_fresh": true,
     "availability_verified": false,
