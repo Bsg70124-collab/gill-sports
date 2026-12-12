@@ -162,10 +162,10 @@ jobs:
           git add data/parlay_research_previews.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh research-only NBA parlay previews without claiming edges"
-          for i in 1 2 3; do
-            if git push origin HEAD:main; then exit 0; fi
+          for i in 1 2 3 4 5 6 7 8; do
             git fetch origin main
-            git rebase origin/main
-            sleep 2
+            git rebase origin/main || { git rebase --abort; exit 1; }
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((i * 4))
           done
           exit 1
