@@ -45470,7 +45470,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45489,7 +45492,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45508,7 +45514,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45527,7 +45536,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.5747126436781609
     },
     {
       "game_id": "401910090",
@@ -45546,7 +45558,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45565,7 +45580,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -45584,7 +45602,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -45603,7 +45624,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -45622,7 +45646,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -45641,7 +45668,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45660,7 +45690,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -45679,7 +45712,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -45698,7 +45734,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9803921568627451
     },
     {
       "game_id": "401910090",
@@ -45717,7 +45756,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45736,7 +45778,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7575757575757576
     },
     {
       "game_id": "401910090",
@@ -45755,7 +45800,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45774,7 +45822,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.78125
     },
     {
       "game_id": "401910090",
@@ -45793,7 +45844,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 10,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -45812,7 +45866,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45831,7 +45888,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 6,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -45850,7 +45910,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45869,7 +45932,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9615384615384616
     },
     {
       "game_id": "401910090",
@@ -45888,7 +45954,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -45907,7 +45976,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9433962264150944
     },
     {
       "game_id": "401910090",
@@ -45926,7 +45998,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -45945,7 +46020,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -45964,7 +46042,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -45983,7 +46064,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9615384615384616
     },
     {
       "game_id": "401910090",
@@ -46002,7 +46086,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46021,7 +46108,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46040,7 +46130,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9615384615384616
     },
     {
       "game_id": "401910090",
@@ -46059,7 +46152,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.3
     },
     {
       "game_id": "401910090",
@@ -46078,7 +46174,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46097,7 +46196,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.08
     },
     {
       "game_id": "401910090",
@@ -46116,7 +46218,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46135,7 +46240,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7246376811594203
     },
     {
       "game_id": "401910090",
@@ -46154,7 +46262,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46173,7 +46284,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46192,7 +46306,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46211,7 +46328,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46230,7 +46350,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46249,7 +46372,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46268,7 +46394,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.09
     },
     {
       "game_id": "401910090",
@@ -46287,7 +46416,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46306,7 +46438,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -46325,7 +46460,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46344,7 +46482,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.04
     },
     {
       "game_id": "401910090",
@@ -46363,7 +46504,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6289308176100629
     },
     {
       "game_id": "401910090",
@@ -46382,7 +46526,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46401,7 +46548,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46420,7 +46570,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8130081300813008
     },
     {
       "game_id": "401910090",
@@ -46439,7 +46592,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46458,7 +46614,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46477,7 +46636,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -46496,7 +46658,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46515,7 +46680,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7692307692307693
     },
     {
       "game_id": "401910090",
@@ -46534,7 +46702,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -46553,7 +46724,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 6,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.78125
     },
     {
       "game_id": "401910090",
@@ -46572,7 +46746,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 10,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -46591,7 +46768,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8403361344537815
     },
     {
       "game_id": "401910090",
@@ -46610,7 +46790,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.03
     },
     {
       "game_id": "401910090",
@@ -46629,7 +46812,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46648,7 +46834,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46667,7 +46856,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -46686,7 +46878,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9174311926605505
     },
     {
       "game_id": "401910090",
@@ -46705,7 +46900,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 29,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46724,7 +46922,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46743,7 +46944,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -46762,7 +46966,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46781,7 +46988,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46800,7 +47010,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.819672131147541
     },
     {
       "game_id": "401910090",
@@ -46819,7 +47032,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8130081300813008
     },
     {
       "game_id": "401910090",
@@ -46838,7 +47054,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8620689655172413
     },
     {
       "game_id": "401910090",
@@ -46857,7 +47076,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.819672131147541
     },
     {
       "game_id": "401910090",
@@ -46876,7 +47098,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 20,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.819672131147541
     },
     {
       "game_id": "401910090",
@@ -46895,7 +47120,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -46914,7 +47142,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.26
     },
     {
       "game_id": "401910090",
@@ -46933,7 +47164,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46952,7 +47186,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46971,7 +47208,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -46990,7 +47230,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47009,7 +47252,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7194244604316546
     },
     {
       "game_id": "401910090",
@@ -47028,7 +47274,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47047,7 +47296,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8695652173913043
     },
     {
       "game_id": "401910090",
@@ -47066,7 +47318,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47085,7 +47340,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.06
     },
     {
       "game_id": "401910090",
@@ -47104,7 +47362,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47123,7 +47384,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47142,7 +47406,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47161,7 +47428,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -47180,7 +47450,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47199,7 +47472,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.01
     },
     {
       "game_id": "401910090",
@@ -47218,7 +47494,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.970873786407767
     },
     {
       "game_id": "401910090",
@@ -47237,7 +47516,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47256,7 +47538,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6666666666666666
     },
     {
       "game_id": "401910090",
@@ -47275,7 +47560,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47294,7 +47582,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47313,7 +47604,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.11
     },
     {
       "game_id": "401910090",
@@ -47332,7 +47626,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -47351,7 +47648,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47370,7 +47670,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47389,7 +47692,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47408,7 +47714,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -47427,7 +47736,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8403361344537815
     },
     {
       "game_id": "401910090",
@@ -47446,7 +47758,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7692307692307693
     },
     {
       "game_id": "401910090",
@@ -47465,7 +47780,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47484,7 +47802,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 10,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8620689655172413
     },
     {
       "game_id": "401910090",
@@ -47503,7 +47824,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47522,7 +47846,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 6,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7751937984496124
     },
     {
       "game_id": "401910090",
@@ -47541,7 +47868,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7936507936507936
     },
     {
       "game_id": "401910090",
@@ -47560,7 +47890,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7874015748031497
     },
     {
       "game_id": "401910090",
@@ -47579,7 +47912,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7633587786259542
     },
     {
       "game_id": "401910090",
@@ -47598,7 +47934,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -47617,7 +47956,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47636,7 +47978,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47655,7 +48000,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8403361344537815
     },
     {
       "game_id": "401910090",
@@ -47674,7 +48022,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8403361344537815
     },
     {
       "game_id": "401910090",
@@ -47693,7 +48044,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47712,7 +48066,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.78125
     },
     {
       "game_id": "401910090",
@@ -47731,7 +48088,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 29,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47750,7 +48110,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8620689655172413
     },
     {
       "game_id": "401910090",
@@ -47769,7 +48132,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9615384615384616
     },
     {
       "game_id": "401910090",
@@ -47788,7 +48154,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8064516129032258
     },
     {
       "game_id": "401910090",
@@ -47807,7 +48176,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 20,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8130081300813008
     },
     {
       "game_id": "401910090",
@@ -47826,7 +48198,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7142857142857143
     },
     {
       "game_id": "401910090",
@@ -47845,7 +48220,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47864,7 +48242,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47883,7 +48264,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6410256410256411
     },
     {
       "game_id": "401910090",
@@ -47902,7 +48286,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47921,7 +48308,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9009009009009009
     },
     {
       "game_id": "401910090",
@@ -47940,7 +48330,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47959,7 +48352,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7633587786259542
     },
     {
       "game_id": "401910090",
@@ -47978,7 +48374,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -47997,7 +48396,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48016,7 +48418,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48035,7 +48440,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -48054,7 +48462,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48073,7 +48484,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.21
     },
     {
       "game_id": "401910090",
@@ -48092,7 +48506,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.5494505494505495
     },
     {
       "game_id": "401910090",
@@ -48111,7 +48528,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48130,7 +48550,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.02
     },
     {
       "game_id": "401910090",
@@ -48149,7 +48572,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.12
     },
     {
       "game_id": "401910090",
@@ -48168,7 +48594,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48187,7 +48616,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48206,7 +48638,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -48225,7 +48660,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48244,7 +48682,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48263,7 +48704,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 6,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48282,7 +48726,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -48301,7 +48748,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -48320,7 +48770,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48339,7 +48792,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48358,7 +48814,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.970873786407767
     },
     {
       "game_id": "401910090",
@@ -48377,7 +48836,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48396,7 +48858,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8547008547008547
     },
     {
       "game_id": "401910090",
@@ -48415,7 +48880,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -48434,7 +48902,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 10,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -48453,7 +48924,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8264462809917356
     },
     {
       "game_id": "401910090",
@@ -48472,7 +48946,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8771929824561403
     },
     {
       "game_id": "401910090",
@@ -48491,7 +48968,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48510,7 +48990,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -48529,7 +49012,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9259259259259259
     },
     {
       "game_id": "401910090",
@@ -48548,7 +49034,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48567,7 +49056,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48586,7 +49078,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -48605,7 +49100,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 20,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48624,7 +49122,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48643,7 +49144,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8064516129032258
     },
     {
       "game_id": "401910090",
@@ -48662,7 +49166,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8547008547008547
     },
     {
       "game_id": "401910090",
@@ -48681,7 +49188,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.5714285714285714
     },
     {
       "game_id": "401910090",
@@ -48700,7 +49210,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -48719,7 +49232,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7299270072992701
     },
     {
       "game_id": "401910090",
@@ -48738,7 +49254,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48757,7 +49276,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48776,7 +49298,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.04
     },
     {
       "game_id": "401910090",
@@ -48795,7 +49320,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48814,7 +49342,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48833,7 +49364,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6369426751592356
     },
     {
       "game_id": "401910090",
@@ -48852,7 +49386,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6172839506172839
     },
     {
       "game_id": "401910090",
@@ -48871,7 +49408,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48890,7 +49430,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48909,7 +49452,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48928,7 +49474,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6756756756756757
     },
     {
       "game_id": "401910090",
@@ -48947,7 +49496,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48966,7 +49518,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -48985,7 +49540,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49004,7 +49562,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.46511627906976744
     },
     {
       "game_id": "401910090",
@@ -49023,7 +49584,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.1
     },
     {
       "game_id": "401910090",
@@ -49042,7 +49606,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49061,7 +49628,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49080,7 +49650,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -49099,7 +49672,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49118,7 +49694,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.36363636363636365
     },
     {
       "game_id": "401910090",
@@ -49137,7 +49716,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.4
     },
     {
       "game_id": "401910090",
@@ -49156,7 +49738,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 10,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49175,7 +49760,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49194,7 +49782,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.05
     },
     {
       "game_id": "401910090",
@@ -49213,7 +49804,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.36363636363636365
     },
     {
       "game_id": "401910090",
@@ -49232,7 +49826,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.05
     },
     {
       "game_id": "401910090",
@@ -49251,7 +49848,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.55
     },
     {
       "game_id": "401910090",
@@ -49270,7 +49870,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49289,7 +49892,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.45
     },
     {
       "game_id": "401910090",
@@ -49308,7 +49914,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 6,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7692307692307693
     },
     {
       "game_id": "401910090",
@@ -49327,7 +49936,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.4
     },
     {
       "game_id": "401910090",
@@ -49346,7 +49958,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49365,7 +49980,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6060606060606061
     },
     {
       "game_id": "401910090",
@@ -49384,7 +50002,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49403,7 +50024,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49422,7 +50046,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 14,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8695652173913043
     },
     {
       "game_id": "401910090",
@@ -49441,7 +50068,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49460,7 +50090,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9523809523809523
     },
     {
       "game_id": "401910090",
@@ -49479,7 +50112,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.5
     },
     {
       "game_id": "401910090",
@@ -49498,7 +50134,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 20,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -49517,7 +50156,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49536,7 +50178,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.6
     },
     {
       "game_id": "401910090",
@@ -49555,7 +50200,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.45
     },
     {
       "game_id": "401910090",
@@ -49574,7 +50222,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 29,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49593,7 +50244,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.625
     },
     {
       "game_id": "401910090",
@@ -49612,7 +50266,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49631,7 +50288,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49650,7 +50310,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49669,7 +50332,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49688,7 +50354,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.2
     },
     {
       "game_id": "401910090",
@@ -49707,7 +50376,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49726,7 +50398,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -49745,7 +50420,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49764,7 +50442,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49783,7 +50464,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49802,7 +50486,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49821,7 +50508,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.7692307692307693
     },
     {
       "game_id": "401910090",
@@ -49840,7 +50530,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49859,7 +50552,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.05
     },
     {
       "game_id": "401910090",
@@ -49878,7 +50574,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.05
     },
     {
       "game_id": "401910090",
@@ -49897,7 +50596,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49916,7 +50618,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 7,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -49935,7 +50640,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -49954,7 +50662,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.625
     },
     {
       "game_id": "401910090",
@@ -49973,7 +50684,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 5,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8695652173913043
     },
     {
       "game_id": "401910090",
@@ -49992,7 +50706,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 17,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8695652173913043
     },
     {
       "game_id": "401910090",
@@ -50011,7 +50728,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 19,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50030,7 +50750,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.847457627118644
     },
     {
       "game_id": "401910090",
@@ -50049,7 +50772,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50068,7 +50794,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 13,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -50087,7 +50816,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50106,7 +50838,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50125,7 +50860,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.05
     },
     {
       "game_id": "401910090",
@@ -50144,7 +50882,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 25,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50163,7 +50904,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 15,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8333333333333334
     },
     {
       "game_id": "401910090",
@@ -50182,7 +50926,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.8
     },
     {
       "game_id": "401910090",
@@ -50201,7 +50948,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 43,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50220,7 +50970,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 22,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.9090909090909091
     },
     {
       "game_id": "401910090",
@@ -50239,7 +50992,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 36,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50258,7 +51014,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 9,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1
     },
     {
       "game_id": "401910090",
@@ -50277,7 +51036,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50296,7 +51058,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 1,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 0.6451612903225806
     },
     {
       "game_id": "401910090",
@@ -50315,7 +51080,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 3,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50334,7 +51102,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 0,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50353,7 +51124,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 8,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50372,7 +51146,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "WIN",
+      "actual_stat": 4,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": 1.15
     },
     {
       "game_id": "401910090",
@@ -50391,7 +51168,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 11,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     },
     {
       "game_id": "401910090",
@@ -50410,7 +51190,10 @@
       "tipoff_utc": "2026-12-12T22:10:00Z",
       "availability_verified": false,
       "locked_at_utc": "2026-12-12T16:56:28.381Z",
-      "result": "PENDING"
+      "result": "LOSS",
+      "actual_stat": 2,
+      "settled_at_utc": "2026-12-13T00:28:51.434Z",
+      "profit_units": -1
     }
   ]
 }
