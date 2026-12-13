@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-13T06:06:57.648119+00:00",
+  "updated_at_utc": "2026-12-13T22:21:31.825585+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 19,
-  "forecast_rows": 4499,
+  "matched_headline_count": 11,
+  "forecast_rows": 4853,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -26,7 +26,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -36,128 +37,55 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Knicks starting lineup underwhelms — again — despite OG Anunoby’s return",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-starting-lineup-underwhelms-again-054605513.html",
-      "published_at_utc": "2026-12-13T05:46:05+00:00",
+      "title": "Pistons vs Pacers preview: With Cade and Duren out, Ausar Thompson will lead Detroit again",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-pacers-preview-cade-170058990.html",
+      "published_at_utc": "2026-12-13T17:00:58+00:00",
       "matched_players": [
-        "OG Anunoby"
+        "Ausar Thompson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jalen Brunson chokes away Knicks comeback attempt in brutal loss to Heat",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-chokes-away-knicks-042636374.html",
-      "published_at_utc": "2026-12-13T04:26:36+00:00",
+      "title": "Oh, and by the way: Isaiah Joe was back this week, too",
+      "url": "https://sports.yahoo.com/nba/articles/oh-way-isaiah-joe-back-160000345.html",
+      "published_at_utc": "2026-12-13T16:00:00+00:00",
       "matched_players": [
-        "Jalen Brunson"
+        "Isaiah Joe"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yaxel Lendeborg, Steph Curry lead Warriors to comeback win over Cavaliers",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-steph-curry-lead-033635092.html",
-      "published_at_utc": "2026-12-13T03:36:35+00:00",
+      "title": "Nets vs. Celtics preview: Trey Murphy III, Jordan Poole set to make their Nets debuts",
+      "url": "https://sports.yahoo.com/nba/articles/nets-vs-celtics-preview-trey-152352189.html",
+      "published_at_utc": "2026-12-13T15:23:52+00:00",
       "matched_players": [
-        "Yaxel Lendeborg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers, still without Jaylen Brown, drop third straight game in blowout loss to Magic",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/sixers-still-without-jaylen-brown-drop-third-straight-game-in-blowout-loss-to-magic-033319627.html",
-      "published_at_utc": "2026-12-13T03:33:19+00:00",
-      "matched_players": [
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets stunned by blockbuster Trey Murphy III trade — just hours after facing him",
-      "url": "https://sports.yahoo.com/nba/articles/nets-stunned-blockbuster-trey-murphy-030210609.html",
-      "published_at_utc": "2026-12-13T03:02:10+00:00",
-      "matched_players": [
+        "Jordan Poole",
         "Trey Murphy III"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Draymond Green disses Giannis in two-man MVP race headlined by Luka Doncic",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-disses-giannis-two-004718521.html",
-      "published_at_utc": "2026-12-13T00:47:18+00:00",
+      "title": "Kon Knueppel Update – Almost Back?",
+      "url": "https://sports.yahoo.com/nba/articles/kon-knueppel-almost-back-134200998.html",
+      "published_at_utc": "2026-12-13T13:42:00+00:00",
       "matched_players": [
-        "Draymond Green"
+        "Kon Knueppel"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How Nets’ Trey Murphy III trade unfolded — right after they played Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/nets-trey-murphy-iii-trade-002510780.html",
-      "published_at_utc": "2026-12-13T00:25:10+00:00",
+      "title": "Kingston Flemings dishes 17 assists as Hawks rally past Blazers",
+      "url": "https://sports.yahoo.com/nba/articles/kingston-flemings-dishes-17-assists-061021815.html",
+      "published_at_utc": "2026-12-13T06:10:21+00:00",
       "matched_players": [
-        "Trey Murphy III"
+        "Kingston Flemings"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg named to All-Tournament Team for NBA Cup",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-named-tournament-team-002243812.html",
-      "published_at_utc": "2026-12-13T00:22:43+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Tobias Harris expected to make season debut Sunday vs. Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/report-tobias-harris-expected-season-235955003.html",
-      "published_at_utc": "2026-12-12T23:59:55+00:00",
-      "matched_players": [
-        "Tobias Harris"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
-      "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-      "published_at_utc": "2026-12-12T23:02:57+00:00",
-      "matched_players": [
-        "Tobias Harris"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sean Marks, Julius Randle, Mikel Brown Jr. all reflect on the Trey Murphy III deal",
-      "url": "https://sports.yahoo.com/nba/articles/sean-marks-julius-randle-mikel-211748505.html",
-      "published_at_utc": "2026-12-12T21:17:48+00:00",
-      "matched_players": [
-        "Julius Randle",
-        "Mikel Brown Jr.",
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mavericks guard Kyrie Irving has a broken thumb, plans to play through it",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-guard-kyrie-irving-broken-203914493.html",
-      "published_at_utc": "2026-12-12T20:39:14+00:00",
-      "matched_players": [
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum just earned another NBA Cup accolade",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-just-earned-another-201555502.html",
-      "published_at_utc": "2026-12-12T20:15:55+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What we learned as Brandin Podziemski, Yaxel Lendeborg stay hot in Warriors' win",
-      "url": "https://sports.yahoo.com/nba/articles/learned-brandin-podziemski-yaxel-lendeborg-195210692.html",
-      "published_at_utc": "2026-12-12T19:52:10+00:00",
+      "title": "Warriors vs. Cavaliers player grades: Yaxel Lendeborg, Brandin Podziemski, and Steph Curry lead the way",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-cavaliers-player-grades-055507973.html",
+      "published_at_utc": "2026-12-13T05:55:07+00:00",
       "matched_players": [
         "Brandin Podziemski",
         "Yaxel Lendeborg"
@@ -165,73 +93,12 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Kyrie Irving day-to-day with fractured thumb on non-shooting hand",
-      "url": "https://sports.yahoo.com/nba/articles/kyrie-irving-day-day-fractured-194829972.html",
-      "published_at_utc": "2026-12-12T19:48:29+00:00",
-      "matched_players": [
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kyrie Irving suffers fractured thumb, but Mavericks get good news",
-      "url": "https://sports.yahoo.com/nba/articles/kyrie-irving-suffers-fractured-thumb-194020356.html",
-      "published_at_utc": "2026-12-12T19:40:20+00:00",
-      "matched_players": [
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mavericks G Kyrie Irving dealing with fractured left thumb, considered day-to-day",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/mavericks-g-kyrie-irving-dealing-with-fractured-left-thumb-considered-day-to-day-183340171.html",
-      "published_at_utc": "2026-12-12T18:33:40+00:00",
-      "matched_players": [
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The NBA Cup gave the Celtics a golden glimpse of what Mitchell Robinson can be",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-gave-celtics-golden-182706641.html",
-      "published_at_utc": "2026-12-12T18:27:06+00:00",
-      "matched_players": [
-        "Mitchell Robinson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Alperen Sengun’s contract is the ultimate steal for Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/alperen-sengun-contract-ultimate-steal-172704042.html",
-      "published_at_utc": "2026-12-12T17:27:04+00:00",
-      "matched_players": [
-        "Alperen Sengun"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
-    {
       "title": "Knicks starting lineup underwhelms — again — despite OG Anunoby’s return",
       "url": "https://sports.yahoo.com/nba/articles/knicks-starting-lineup-underwhelms-again-054605513.html",
       "published_at_utc": "2026-12-13T05:46:05+00:00",
       "matched_players": [
         "OG Anunoby"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Player Grades: Cavs vs Warriors – Mobley looks strong in loss",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-warriors-045857715.html",
-      "published_at_utc": "2026-12-13T04:58:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks fall to Heat for sixth loss in 7 games as comeback attempt fizzles out",
-      "url": "https://sports.yahoo.com/nba/article/knicks-fall-to-heat-for-sixth-loss-in-7-games-as-comeback-attempt-fizzles-out-042757194.html",
-      "published_at_utc": "2026-12-13T04:27:57+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -262,20 +129,6 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs lose third straight despite starting lineup change vs Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-lose-third-straight-despite-033131683.html",
-      "published_at_utc": "2026-12-13T03:31:31+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers need to do some soul searching after another embarrassing loss",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-soul-searching-another-embarrassing-031109770.html",
-      "published_at_utc": "2026-12-13T03:11:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
       "title": "Nets stunned by blockbuster Trey Murphy III trade — just hours after facing him",
       "url": "https://sports.yahoo.com/nba/articles/nets-stunned-blockbuster-trey-murphy-030210609.html",
       "published_at_utc": "2026-12-13T03:02:10+00:00",
@@ -283,126 +136,190 @@
         "Trey Murphy III"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "Boston Celtics Daily Links 12/12/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-025710425.html",
-      "published_at_utc": "2026-12-13T02:57:10+00:00",
+      "title": "Lakers star brings up girlfriend after fan’s bizarre pregnancy request",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-star-brings-girlfriend-fan-220140646.html",
+      "published_at_utc": "2026-12-13T22:01:40+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Recap: Wizards blow double digit lead in 96-90 loss to Hornets",
-      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-blow-double-digit-024501870.html",
-      "published_at_utc": "2026-12-13T02:45:01+00:00",
+      "title": "Week 8 Fantasy Basketball Week Ahead: Boston wins the NBA Cup, and Curry returns",
+      "url": "https://sports.yahoo.com/fantasy/articles/week-8-fantasy-basketball-week-200000524.html",
+      "published_at_utc": "2026-12-13T20:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Hawks at Blazers: start time, TV, streaming, radio, game thread",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-blazers-start-time-tv-020000170.html",
-      "published_at_utc": "2026-12-13T02:00:00+00:00",
+      "title": "Celtics announce surprise starting lineup vs Brooklyn Nets",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-announce-surprise-starting-lineup-194542548.html",
+      "published_at_utc": "2026-12-13T19:45:42+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs vs. Warriors game thread",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-warriors-game-thread-010000780.html",
-      "published_at_utc": "2026-12-13T01:00:00+00:00",
+      "title": "LIVE DISCUSSION: Boston Celtics vs. Brooklyn Nets, 3:00 p.m. ET",
+      "url": "https://sports.yahoo.com/nba/articles/live-discussion-boston-celtics-vs-194300207.html",
+      "published_at_utc": "2026-12-13T19:43:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Discussion Thread: Knicks at Heat, December 12, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-heat-010000451.html",
-      "published_at_utc": "2026-12-13T01:00:00+00:00",
+      "title": "The Pindown: Early Thoughts on the Pistons w/Paige Otto",
+      "url": "https://sports.yahoo.com/nba/articles/pindown-early-thoughts-pistons-w-192438904.html",
+      "published_at_utc": "2026-12-13T19:24:38+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Dončić gifts Lakers teammates, staff espresso machines for Christmas",
-      "url": "https://sports.yahoo.com/nba/articles/luka-don-gifts-lakers-teammates-005950771.html",
-      "published_at_utc": "2026-12-13T00:59:50+00:00",
+      "title": "Boston Celtics Daily Links 12/13/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-190626904.html",
+      "published_at_utc": "2026-12-13T19:06:26+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Draymond Green disses Giannis in two-man MVP race headlined by Luka Doncic",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-disses-giannis-two-004718521.html",
-      "published_at_utc": "2026-12-13T00:47:18+00:00",
+      "title": "NBA to entice Dunk Contest participants with trading card estimated at $1 million",
+      "url": "https://sports.yahoo.com/nba/articles/nba-entice-dunk-contest-participants-182706261.html",
+      "published_at_utc": "2026-12-13T18:27:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "It’s time to see what these Sixers are made of",
+      "url": "https://sports.yahoo.com/nba/articles/time-see-sixers-made-173000170.html",
+      "published_at_utc": "2026-12-13T17:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs Pacers preview: With Cade and Duren out, Ausar Thompson will lead Detroit again",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-pacers-preview-cade-170058990.html",
+      "published_at_utc": "2026-12-13T17:00:58+00:00",
       "matched_players": [
-        "Draymond Green"
+        "Ausar Thompson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Grizzlies 136, Bucks 103: “One of those games, huh?”",
-      "url": "https://sports.yahoo.com/nba/articles/grizzlies-136-bucks-103-one-004534178.html",
-      "published_at_utc": "2026-12-13T00:45:34+00:00",
+      "title": "Boston Celtics (16-8) at Brooklyn Nets (8-15) Game #25 12/13/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-16-8-brooklyn-170000869.html",
+      "published_at_utc": "2026-12-13T17:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How Nets’ Trey Murphy III trade unfolded — right after they played Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/nets-trey-murphy-iii-trade-002510780.html",
-      "published_at_utc": "2026-12-13T00:25:10+00:00",
+      "title": "Oh, and by the way: Isaiah Joe was back this week, too",
+      "url": "https://sports.yahoo.com/nba/articles/oh-way-isaiah-joe-back-160000345.html",
+      "published_at_utc": "2026-12-13T16:00:00+00:00",
       "matched_players": [
+        "Isaiah Joe"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Caporn talks Middleton over Sarr, Wizards’ collapse after loss to Hornets",
+      "url": "https://sports.yahoo.com/nba/articles/caporn-talks-middleton-over-sarr-153921766.html",
+      "published_at_utc": "2026-12-13T15:39:21+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joe Mazzulla mastered his rotations in the NBA Cup Championship game",
+      "url": "https://sports.yahoo.com/nba/articles/joe-mazzulla-mastered-rotations-nba-153041606.html",
+      "published_at_utc": "2026-12-13T15:30:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 Matched in FanCash + Rams vs. 49ers Spread Pick",
+      "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000-matched-in-fancash--rams-vs-49ers-spread-pick-153000000.html",
+      "published_at_utc": "2026-12-13T15:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-utmost-faith-him-153000529.html",
+      "published_at_utc": "2026-12-13T15:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets vs. Celtics preview: Trey Murphy III, Jordan Poole set to make their Nets debuts",
+      "url": "https://sports.yahoo.com/nba/articles/nets-vs-celtics-preview-trey-152352189.html",
+      "published_at_utc": "2026-12-13T15:23:52+00:00",
+      "matched_players": [
+        "Jordan Poole",
         "Trey Murphy III"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg named to All-Tournament Team for NBA Cup",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-named-tournament-team-002243812.html",
-      "published_at_utc": "2026-12-13T00:22:43+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Tobias Harris expected to make season debut Sunday vs. Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/report-tobias-harris-expected-season-235955003.html",
-      "published_at_utc": "2026-12-12T23:59:55+00:00",
-      "matched_players": [
-        "Tobias Harris"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz vs Denver Nuggets: Preview, start time, how to watch, injury report",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-denver-nuggets-232543675.html",
-      "published_at_utc": "2026-12-12T23:25:43+00:00",
+      "title": "Bucks Reacts Survey Results: Tyler, we hardly knew ye",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-results-tyler-150000900.html",
+      "published_at_utc": "2026-12-13T15:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
-      "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-      "published_at_utc": "2026-12-12T23:02:57+00:00",
+      "title": "Celtics just got more bad injury report news vs. Nets",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-just-got-more-bad-145506147.html",
+      "published_at_utc": "2026-12-13T14:55:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Week Preview: December 13–19, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-december-13-142431731.html",
+      "published_at_utc": "2026-12-13T14:24:31+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers need to ‘peel the onion’ to shake out of season-worst slump",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-peel-onion-shake-season-135908207.html",
+      "published_at_utc": "2026-12-13T13:59:08+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kon Knueppel Update – Almost Back?",
+      "url": "https://sports.yahoo.com/nba/articles/kon-knueppel-almost-back-134200998.html",
+      "published_at_utc": "2026-12-13T13:42:00+00:00",
       "matched_players": [
-        "Tobias Harris"
+        "Kon Knueppel"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Dwyane Wade's son Zaire indicted on attempted murder charge: What to know",
-      "url": "https://sports.yahoo.com/nba/articles/dwyane-wades-son-zaire-indicted-223323956.html",
-      "published_at_utc": "2026-12-12T22:33:23+00:00",
+      "title": "Bucks vs. Grizzlies Player Grades: Jaquez maintains good form, backcourt struggles",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-vs-grizzlies-player-grades-130000972.html",
+      "published_at_utc": "2026-12-13T13:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers, Celtics climb in Post’s NBA Power Rankings",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-celtics-climb-post-nba-223214806.html",
-      "published_at_utc": "2026-12-12T22:32:14+00:00",
+      "title": "OKC has surprising new weakness that Raptors must exploit",
+      "url": "https://sports.yahoo.com/nba/articles/okc-surprising-weakness-raptors-must-120700141.html",
+      "published_at_utc": "2026-12-13T12:07:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Wizards vs. Hornets Discussion",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-hornets-discussion-223000228.html",
-      "published_at_utc": "2026-12-12T22:30:00+00:00",
+      "title": "Plaschke: Surprise! This columnist knows the Lakers are the real deal",
+      "url": "https://sports.yahoo.com/nba/articles/plaschke-surprise-columnist-knows-lakers-120000571.html",
+      "published_at_utc": "2026-12-13T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Opponents keep getting hot against the Suns. Coincidence?",
+      "url": "https://sports.yahoo.com/nba/articles/opponents-keep-getting-hot-against-120000081.html",
+      "published_at_utc": "2026-12-13T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
