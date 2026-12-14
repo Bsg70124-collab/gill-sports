@@ -150,7 +150,7 @@ async function refresh(){
   try{const ir=await fetch('data/injury_watch.json?v='+Date.now(),{cache:'no-store'});if(!ir.ok)throw Error('injury_watch.json HTTP '+ir.status);const obj=await ir.json();if(!Array.isArray(obj.rows))throw Error('Injury feed has no rows array');injury=obj;for(const row of obj.rows)injuries.set(key(row),row);}catch(err){console.warn('Injury feed unavailable:',err);}
   $('day').innerHTML='<option value="all">All dates</option>'+(feed.dates||[]).map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
   $('notice').textContent='Connected to published player forecasts. Injury warnings are informational, not official game-day availability confirmations.';
-  const held=feed.rows.filter(rosterHeld);
+  const held=[...(Array.isArray(feed.withheld_roster_mismatches)?feed.withheld_roster_mismatches:[]),...feed.rows.filter(rosterHeld)];
   if(held.length){
    const names=[...new Set(held.map(r=>r.player_name))].join(', ');
    $('notice').textContent+=' Withheld incorrect pre-trade matchups for '+names+'. Original snapshots are retained.';
