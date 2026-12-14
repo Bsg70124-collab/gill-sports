@@ -111,6 +111,13 @@
 </main><footer id="updated">—</footer>
 <script>
 'use strict';
+// Confirmed NBA trade: https://www.nba.com/nets/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole
+// Scope to the four exact wrong-matchup records. Preserve stored forecasts.
+const rosterTradeHold = new Set(['401910114:1630530','401910114:1629673','401910105:1629008','401910105:1629611','401910114:Trey Murphy III','401910114:Jordan Poole','401910105:Michael Porter Jr.','401910105:Terance Mann']);
+function rosterHeld(row){
+ return rosterTradeHold.has(String(row.game_id)+':'+String(row.player_id)) ||
+        rosterTradeHold.has(String(row.game_id)+':'+String(row.player_name));
+}
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const numeric=v=>v===null||v===undefined||v===''?null:Number.isFinite(Number(v))?Number(v):null;
@@ -120,7 +127,7 @@ let feed={rows:[],dates:[]},injury=null,injuries=new Map(),visible=[];
 function injuryFor(x){return injuries.get(key(x));}
 function rotationMatch(r){const mode=$('rotation').value;return mode==='all'||(numeric(r.pred_minutes)??-1)>=(mode==='stars'?30:20);}
 function paint(){
- const all=Array.isArray(feed.rows)?feed.rows:[],stat=$('stat').value,mode=$('view').value,day=$('day').value,filter=$('injury-filter').value,q=$('search').value.toLowerCase();
+ const all=Array.isArray(feed.rows)?feed.rows.filter(r=>!rosterHeld(r)):[],stat=$('stat').value,mode=$('view').value,day=$('day').value,filter=$('injury-filter').value,q=$('search').value.toLowerCase();
  const settled=all.filter(r=>r.status==='SETTLED');
  const graded=settled.filter(r=>numeric(r['actual_'+stat])!==null&&numeric(r['pred_'+stat])!==null);
  const mae=graded.length?graded.reduce((s,r)=>s+Math.abs(numeric(r['pred_'+stat])-numeric(r['actual_'+stat])),0)/graded.length:null;
@@ -143,8 +150,13 @@ async function refresh(){
   try{const ir=await fetch('data/injury_watch.json?v='+Date.now(),{cache:'no-store'});if(!ir.ok)throw Error('injury_watch.json HTTP '+ir.status);const obj=await ir.json();if(!Array.isArray(obj.rows))throw Error('Injury feed has no rows array');injury=obj;for(const row of obj.rows)injuries.set(key(row),row);}catch(err){console.warn('Injury feed unavailable:',err);}
   $('day').innerHTML='<option value="all">All dates</option>'+(feed.dates||[]).map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
   $('notice').textContent='Connected to published player forecasts. Injury warnings are informational, not official game-day availability confirmations.';
-  $('notice').style.borderLeftColor='#58dfab';
-  if(injury){const age=Date.now()-Date.parse(injury.updated_at_utc);$('injury-note').textContent=`ESPN injury-feed warnings: ${injury.flagged_rows??'?'} / ${injury.candidate_rows??'?'}. Last checked: ${injury.updated_at_utc||'unknown'}. ${!Number.isFinite(age)||age>12*3600000?'WARNING: Injury feed is stale or time is invalid. ':''}Name-only matches require official verification.`;}else{$('injury-note').textContent='Injury feed is unavailable. Every player availability status is unverified.';}
+  const held=feed.rows.filter(rosterHeld);
+  if(held.length){
+   const names=[...new Set(held.map(r=>r.player_name))].join(', ');
+   $('notice').textContent+=' Withheld incorrect pre-trade matchups for '+names+'. Original snapshots are retained.';
+  }
+  $('notice').style.borderLeftColor=held.length?'#f0b35d':'#58dfab';
+  if(injury){const age=Date.now()-Date.parse(injury.updated_at_utc);$('injury-note').textContent=`ESPN injury-feed warnings: ${injury.flagged_rows??'?'} / ${injury.candidate_rows??'?'}. Last checked: ${injury.updated_at_utc||'unknown'}. ${!Number.isFinite(age)||age>4*3600000?'WARNING: Injury feed is stale or time is invalid. ':''}Name-only matches require official verification.`;}else{$('injury-note').textContent='Injury feed is unavailable. Every player availability status is unverified.';}
   $('updated').textContent='Forecasts published: '+(feed.updated_at_utc||'unknown')+' · Gill Sports experimental tracker';paint();
  }catch(err){$('notice').textContent='Player feed could not load: '+err.message+'; open this page from GitHub Pages (not as a local file).';$('rows').innerHTML='<tr><td colspan="8">No live feed loaded</td></tr>';}
  finally{b.disabled=false;}
@@ -224,7 +236,7 @@ refresh();
     errors=[];
     const paths=['data/player_live.json','data/injury_watch.json','data/nba_news_watch.json'];
     const results=await Promise.allSettled(paths.map(jsonFile));
-    if(results[0].status==='fulfilled'&&Array.isArray(results[0].value.rows))forecast=results[0].value.rows;
+    if(results[0].status==='fulfilled'&&Array.isArray(results[0].value.rows))forecast=results[0].value.rows.filter(r=>!rosterHeld(r));
     else errors.push('Player projections unavailable');
     if(results[1].status==='fulfilled'&&Array.isArray(results[1].value.rows)){injuryRows=results[1].value.rows;injUpdated=results[1].value.updated_at_utc;}
     else {injuryRows=[];injUpdated=null;errors.push('ESPN injury watch unavailable');}
@@ -277,7 +289,7 @@ async function refresh(){
  const b=el('gs-market-refresh');b.disabled=true;
  try{
   const r=await fetch(dataPath+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);
-  const d=await r.json();if(!Array.isArray(d.rows))throw Error('Missing rows');snapshot=d;items=d.rows;
+  const d=await r.json();if(!Array.isArray(d.rows))throw Error('Missing rows');snapshot=d;items=d.rows.filter(r=>!rosterHeld(r));
   const books=[...new Map(items.map(r=>[r.bookmaker_key,r.bookmaker_title])).entries()].filter(([k,v])=>k&&v).sort((a,b)=>String(a[1]).localeCompare(String(b[1])));
   const selected=el('gs-market-book').value;
   el('gs-market-book').innerHTML='<option value="all">All sportsbooks</option>'+books.map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v)+'</option>').join('');
