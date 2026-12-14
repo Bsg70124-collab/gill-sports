@@ -7568,9 +7568,9 @@
       "away_id": "3",
       "home": "Sacramento Kings",
       "away": "New Orleans Pelicans",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 110.0,
+      "away_score": 122.0,
+      "completed": true
     },
     "nfl-401873119": {
       "id": "nfl-401873119",
@@ -7724,9 +7724,9 @@
       "away_id": "2",
       "home": "Green Bay Packers",
       "away": "Buffalo Bills",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 37.0,
+      "away_score": 40.0,
+      "completed": true
     },
     "nba-401910104": {
       "id": "nba-401910104",
@@ -11788,7 +11788,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-12T01:32:45.181800+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-14T20:56:58.553753+00:00",
+      "final_score": "New Orleans Pelicans 122 – Sacramento Kings 110"
     },
     "nfl-401873119": {
       "id": "nfl-401873119",
@@ -12072,7 +12074,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-12T01:32:45.181800+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-14T20:56:58.553753+00:00",
+      "final_score": "Buffalo Bills 40 – Green Bay Packers 37"
     },
     "nba-401910104": {
       "id": "nba-401910104",
@@ -12356,7 +12360,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-14T03:48:02.190620+00:00",
+  "last_refresh": "2026-12-14T20:56:58.553753+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -12681,6 +12685,28 @@
       ],
       "result": "loss",
       "settled_at": "2026-12-14T03:48:41.641227+00:00"
+    },
+    "2026-12-14-nba-team-winners": {
+      "date": "2026-12-14",
+      "sport": "nba",
+      "locked_at": "2026-12-14T20:57:34.399324+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910114",
+          "team": "Los Angeles Lakers",
+          "opponent": "New Orleans Pelicans",
+          "win_probability": 0.7849,
+          "start": "2026-12-15T03:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910107",
+          "team": "Boston Celtics",
+          "opponent": "Washington Wizards",
+          "win_probability": 0.782,
+          "start": "2026-12-15T00:30:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
