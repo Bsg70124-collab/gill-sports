@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T06:37:05.520633+00:00",
+  "generated_at_utc": "2026-12-14T07:01:37.880233+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-14T03:48:02.190620+00:00",
-      "age_minutes": 169.1,
+      "age_minutes": 193.6,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
-      "observed_at_utc": "2026-12-14T06:36:36.826668+00:00",
-      "age_minutes": 0.5,
+      "observed_at_utc": "2026-12-14T07:01:26.943457+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-12T16:55:37.639045+00:00",
-      "age_minutes": 2261.5,
+      "age_minutes": 2286.0,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-14T06:36:47.507715+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 24.8,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-14T06:36:48.123313+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 24.8,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-14T03:57:21.977514+00:00",
-      "age_minutes": 159.7,
+      "age_minutes": 184.3,
       "max_age_minutes": 240
     }
   },
@@ -588,18 +588,6 @@
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
-        "game_id": "401910105",
-        "game_date": "2026-12-14",
-        "player_id": "1629611",
-        "player_name": "Terance Mann",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
         "game_id": "401910109",
         "game_date": "2026-12-14",
         "player_id": "1630230",
@@ -628,18 +616,6 @@
         "game_date": "2026-12-14",
         "player_id": "1630314",
         "player_name": "Brandon Williams",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401910114",
-        "game_date": "2026-12-14",
-        "player_id": "1630530",
-        "player_name": "Trey Murphy III",
         "injury_status": "NOT_LISTED_IN_ESPN_FEED",
         "review_state": "UNVERIFIED",
         "availability_verified": false,
@@ -1169,18 +1145,6 @@
           "rebounds_if_minutes_25pct_lower": 4.07,
           "assists_if_minutes_25pct_lower": 1.8
         },
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401910114",
-        "game_date": "2026-12-14",
-        "player_id": "1629673",
-        "player_name": "Jordan Poole",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -2708,18 +2672,6 @@
         "game_date": "2026-12-14",
         "player_id": "1628969",
         "player_name": "Mikal Bridges",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401910105",
-        "game_date": "2026-12-14",
-        "player_id": "1629008",
-        "player_name": "Michael Porter Jr.",
         "injury_status": "NOT_LISTED_IN_ESPN_FEED",
         "review_state": "UNVERIFIED",
         "availability_verified": false,
@@ -5162,7 +5114,7 @@
     ],
     "counts": {
       "BLOCK_RESEARCH": 44,
-      "UNVERIFIED": 362,
+      "UNVERIFIED": 358,
       "CAUTION_RESEARCH": 14
     },
     "source_fresh": true,
