@@ -837,10 +837,10 @@ function renderParlays() {
 function renderFeedHealth() {
   const now=Date.now();
   const specs=[
-    ['Game predictions',live?.last_refresh,24*60,'data/live.json'],
-    ['Player projections / grading',livePlayerFeed?.updated_at_utc,24*60,'data/player_live.json'],
+    ['Game predictions',live?.last_refresh,120,'data/live.json'],
+    ['Player projections / grading',livePlayerFeed?.updated_at_utc,180,'data/player_live.json'],
     ['Sportsbook quote capture',liveMarketFeed?.odds_captured_at_utc,30,'data/nba_market_comparison.json'],
-    ['Injury watch',injuryFeed?.updated_at_utc,12*60,'data/injury_watch.json'],
+    ['Injury watch',injuryFeed?.updated_at_utc,240,'data/injury_watch.json'],
     ['Research previews',parlayResearch?.generated_at_utc,12*60,'data/parlay_research_previews.json'],
     ['Strict parlay generator',parlayRunStatus?.checked_at_utc,12*60,'data/parlay_generation_status.json'],
     ['Probability calibration',parlayCalibration?.generated_at_utc,7*24*60,'data/calibration/nba_prop_probability_calibration_latest.json'],
@@ -848,11 +848,11 @@ function renderFeedHealth() {
   ];
   $('feed-health').innerHTML=specs.map(([name,stamp,maxMins,file])=>{
     const time=Date.parse(stamp||'');
-    const age=Number.isFinite(time)?Math.round((now-time)/60000):null;
+    const age=Number.isFinite(time)?(now-time)/60000:null;
     const missing=age===null||age<0;
     const stale=missing||age>maxMins;
     const state=missing?'Missing timestamp':stale?'Old snapshot':'Recent snapshot';
-    const ageText=missing?'unknown':age>=60?(age/60).toFixed(1)+' hours':age+' minutes';
+    const ageText=missing?'unknown':age>=60?(age/60).toFixed(1)+' hours':Math.floor(age)+' minutes';
     return '<div><strong>'+esc(name)+'</strong><span class="'+(stale?'mid':'high')+'">'+esc(state)+'</span>'+
       '<div class="small">Last: '+esc(date(stamp))+' · '+esc(ageText)+' old</div>'+
       '<div class="small">'+esc(file)+'</div></div>';
