@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T00:03:37.796753+00:00",
-  "player_source_updated_at_utc": "2026-12-14T00:03:29.510579+00:00",
+  "generated_at_utc": "2026-12-14T03:57:21.053775+00:00",
+  "player_source_updated_at_utc": "2026-12-14T03:57:12.241151+00:00",
   "market_quote_captured_at_utc": "2026-12-12T16:55:37.639045+00:00",
-  "market_quote_age_minutes": 1868.0,
+  "market_quote_age_minutes": 2101.7,
   "counts": {
     "forecast_rows": 4853,
-    "settled": 2648,
-    "pending": 483,
-    "dnp_or_unmatched": 1722,
+    "settled": 2707,
+    "pending": 388,
+    "dnp_or_unmatched": 1758,
     "data_error": 0,
     "independent_settled_dates": 20
   },
@@ -41,95 +41,95 @@
       "points": {
         "status": "research_only",
         "training_count": 2003,
-        "holdout_count": 645,
+        "holdout_count": 704,
         "correction": 0.5747,
         "baseline": {
-          "count": 645,
-          "mae": 4.483,
-          "bias": -0.268,
-          "rmse": 5.898
+          "count": 704,
+          "mae": 4.561,
+          "bias": -0.338,
+          "rmse": 6.06
         },
         "candidate": {
-          "count": 645,
-          "mae": 4.556,
-          "bias": 0.307,
-          "rmse": 5.9
+          "count": 704,
+          "mae": 4.63,
+          "bias": 0.237,
+          "rmse": 6.055
         },
         "improved": false
       },
       "rebounds": {
         "status": "research_only",
         "training_count": 2003,
-        "holdout_count": 645,
+        "holdout_count": 704,
         "correction": 0.2846,
         "baseline": {
-          "count": 645,
-          "mae": 1.854,
-          "bias": -0.16,
-          "rmse": 2.455
+          "count": 704,
+          "mae": 1.86,
+          "bias": -0.159,
+          "rmse": 2.454
         },
         "candidate": {
-          "count": 645,
-          "mae": 1.885,
+          "count": 704,
+          "mae": 1.889,
           "bias": 0.125,
-          "rmse": 2.453
+          "rmse": 2.452
         },
         "improved": false
       },
       "assists": {
         "status": "research_only",
         "training_count": 2003,
-        "holdout_count": 645,
+        "holdout_count": 704,
         "correction": 0.1989,
         "baseline": {
-          "count": 645,
-          "mae": 1.321,
-          "bias": -0.042,
-          "rmse": 1.871
+          "count": 704,
+          "mae": 1.311,
+          "bias": -0.061,
+          "rmse": 1.853
         },
         "candidate": {
-          "count": 645,
-          "mae": 1.36,
-          "bias": 0.157,
-          "rmse": 1.877
+          "count": 704,
+          "mae": 1.346,
+          "bias": 0.138,
+          "rmse": 1.857
         },
         "improved": false
       },
       "pra": {
         "status": "research_only",
         "training_count": 2003,
-        "holdout_count": 645,
+        "holdout_count": 704,
         "correction": 1.0583,
         "baseline": {
-          "count": 645,
-          "mae": 5.775,
-          "bias": -0.47,
-          "rmse": 7.568
+          "count": 704,
+          "mae": 5.851,
+          "bias": -0.558,
+          "rmse": 7.722
         },
         "candidate": {
-          "count": 645,
-          "mae": 5.887,
-          "bias": 0.588,
-          "rmse": 7.576
+          "count": 704,
+          "mae": 5.962,
+          "bias": 0.501,
+          "rmse": 7.718
         },
         "improved": false
       },
       "minutes": {
         "status": "research_only",
         "training_count": 2003,
-        "holdout_count": 645,
+        "holdout_count": 704,
         "correction": 0.2007,
         "baseline": {
-          "count": 645,
-          "mae": 4.442,
-          "bias": 0.496,
-          "rmse": 5.649
+          "count": 704,
+          "mae": 4.45,
+          "bias": 0.299,
+          "rmse": 5.656
         },
         "candidate": {
-          "count": 645,
-          "mae": 4.452,
-          "bias": 0.697,
-          "rmse": 5.671
+          "count": 704,
+          "mae": 4.456,
+          "bias": 0.5,
+          "rmse": 5.67
         },
         "improved": false
       }
@@ -139,66 +139,66 @@
   "metrics": {
     "all": {
       "points": {
-        "count": 2648,
-        "mae": 4.489,
-        "bias": -0.5,
-        "rmse": 5.906
+        "count": 2707,
+        "mae": 4.509,
+        "bias": -0.513,
+        "rmse": 5.948
       },
       "rebounds": {
-        "count": 2648,
-        "mae": 1.862,
-        "bias": -0.254,
-        "rmse": 2.486
+        "count": 2707,
+        "mae": 1.863,
+        "bias": -0.252,
+        "rmse": 2.485
       },
       "assists": {
-        "count": 2648,
-        "mae": 1.335,
-        "bias": -0.161,
-        "rmse": 1.881
+        "count": 2707,
+        "mae": 1.332,
+        "bias": -0.163,
+        "rmse": 1.876
       },
       "pra": {
-        "count": 2648,
-        "mae": 5.865,
-        "bias": -0.915,
-        "rmse": 7.676
+        "count": 2707,
+        "mae": 5.883,
+        "bias": -0.928,
+        "rmse": 7.714
       },
       "minutes": {
-        "count": 2648,
-        "mae": 4.503,
-        "bias": -0.031,
-        "rmse": 5.788
+        "count": 2707,
+        "mae": 4.504,
+        "bias": -0.071,
+        "rmse": 5.787
       }
     },
     "last_7_game_dates": {
       "points": {
-        "count": 798,
-        "mae": 4.453,
-        "bias": -0.262,
-        "rmse": 5.849
+        "count": 857,
+        "mae": 4.519,
+        "bias": -0.32,
+        "rmse": 5.987
       },
       "rebounds": {
-        "count": 798,
-        "mae": 1.812,
-        "bias": -0.109,
-        "rmse": 2.397
+        "count": 857,
+        "mae": 1.82,
+        "bias": -0.111,
+        "rmse": 2.4
       },
       "assists": {
-        "count": 798,
-        "mae": 1.319,
-        "bias": -0.046,
-        "rmse": 1.845
+        "count": 857,
+        "mae": 1.311,
+        "bias": -0.061,
+        "rmse": 1.831
       },
       "pra": {
-        "count": 798,
-        "mae": 5.723,
-        "bias": -0.416,
-        "rmse": 7.5
+        "count": 857,
+        "mae": 5.789,
+        "bias": -0.492,
+        "rmse": 7.633
       },
       "minutes": {
-        "count": 798,
-        "mae": 4.465,
-        "bias": 0.524,
-        "rmse": 5.661
+        "count": 857,
+        "mae": 4.471,
+        "bias": 0.36,
+        "rmse": 5.665
       }
     },
     "previous_7_game_dates": {
@@ -235,34 +235,34 @@
     },
     "last_30_game_dates": {
       "points": {
-        "count": 2648,
-        "mae": 4.489,
-        "bias": -0.5,
-        "rmse": 5.906
+        "count": 2707,
+        "mae": 4.509,
+        "bias": -0.513,
+        "rmse": 5.948
       },
       "rebounds": {
-        "count": 2648,
-        "mae": 1.862,
-        "bias": -0.254,
-        "rmse": 2.486
+        "count": 2707,
+        "mae": 1.863,
+        "bias": -0.252,
+        "rmse": 2.485
       },
       "assists": {
-        "count": 2648,
-        "mae": 1.335,
-        "bias": -0.161,
-        "rmse": 1.881
+        "count": 2707,
+        "mae": 1.332,
+        "bias": -0.163,
+        "rmse": 1.876
       },
       "pra": {
-        "count": 2648,
-        "mae": 5.865,
-        "bias": -0.915,
-        "rmse": 7.676
+        "count": 2707,
+        "mae": 5.883,
+        "bias": -0.928,
+        "rmse": 7.714
       },
       "minutes": {
-        "count": 2648,
-        "mae": 4.503,
-        "bias": -0.031,
-        "rmse": 5.788
+        "count": 2707,
+        "mae": 4.504,
+        "bias": -0.071,
+        "rmse": 5.787
       }
     }
   },
@@ -306,6 +306,43 @@
       }
     },
     {
+      "player_id": "1642868",
+      "player_name": "Carter Bryant",
+      "settled_games": 10,
+      "last_10_games": {
+        "points": {
+          "count": 10,
+          "mae": 3.591,
+          "bias": 0.213,
+          "rmse": 4.394
+        },
+        "rebounds": {
+          "count": 10,
+          "mae": 2.779,
+          "bias": -1.795,
+          "rmse": 3.273
+        },
+        "assists": {
+          "count": 10,
+          "mae": 0.923,
+          "bias": -0.391,
+          "rmse": 1.102
+        },
+        "pra": {
+          "count": 10,
+          "mae": 5.884,
+          "bias": -1.972,
+          "rmse": 7.391
+        },
+        "minutes": {
+          "count": 10,
+          "mae": 5.971,
+          "bias": -4.249,
+          "rmse": 7.634
+        }
+      }
+    },
+    {
       "player_id": "1628401",
       "player_name": "Derrick White",
       "settled_games": 10,
@@ -343,6 +380,43 @@
       }
     },
     {
+      "player_id": "1630170",
+      "player_name": "Devin Vassell",
+      "settled_games": 10,
+      "last_10_games": {
+        "points": {
+          "count": 10,
+          "mae": 4.472,
+          "bias": 0.644,
+          "rmse": 4.821
+        },
+        "rebounds": {
+          "count": 10,
+          "mae": 1.37,
+          "bias": -0.046,
+          "rmse": 1.586
+        },
+        "assists": {
+          "count": 10,
+          "mae": 1.477,
+          "bias": -0.093,
+          "rmse": 2.257
+        },
+        "pra": {
+          "count": 10,
+          "mae": 5.36,
+          "bias": 0.506,
+          "rmse": 6.045
+        },
+        "minutes": {
+          "count": 10,
+          "mae": 5.106,
+          "bias": -3.37,
+          "rmse": 5.864
+        }
+      }
+    },
+    {
       "player_id": "1628369",
       "player_name": "Jayson Tatum",
       "settled_games": 10,
@@ -376,6 +450,43 @@
           "mae": 3.553,
           "bias": -2.347,
           "rmse": 3.741
+        }
+      }
+    },
+    {
+      "player_id": "1630577",
+      "player_name": "Julian Champagnie",
+      "settled_games": 10,
+      "last_10_games": {
+        "points": {
+          "count": 10,
+          "mae": 6.635,
+          "bias": 1.391,
+          "rmse": 7.714
+        },
+        "rebounds": {
+          "count": 10,
+          "mae": 1.603,
+          "bias": -0.559,
+          "rmse": 2.316
+        },
+        "assists": {
+          "count": 10,
+          "mae": 1.1,
+          "bias": -0.206,
+          "rmse": 1.323
+        },
+        "pra": {
+          "count": 10,
+          "mae": 7.598,
+          "bias": 0.63,
+          "rmse": 9.272
+        },
+        "minutes": {
+          "count": 10,
+          "mae": 4.457,
+          "bias": -2.699,
+          "rmse": 5.484
         }
       }
     },
@@ -528,6 +639,43 @@
       }
     },
     {
+      "player_id": "1629614",
+      "player_name": "Andrew Nembhard",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 4.726,
+          "bias": 2.286,
+          "rmse": 5.349
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 0.804,
+          "bias": 0.236,
+          "rmse": 0.932
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.636,
+          "bias": -0.404,
+          "rmse": 3.099
+        },
+        "pra": {
+          "count": 9,
+          "mae": 5.673,
+          "bias": 2.122,
+          "rmse": 6.745
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.649,
+          "bias": -0.931,
+          "rmse": 5.119
+        }
+      }
+    },
+    {
       "player_id": "203952",
       "player_name": "Andrew Wiggins",
       "settled_games": 9,
@@ -598,6 +746,43 @@
           "mae": 3.942,
           "bias": 1.813,
           "rmse": 5.033
+        }
+      }
+    },
+    {
+      "player_id": "1641709",
+      "player_name": "Ausar Thompson",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 2.704,
+          "bias": -1.438,
+          "rmse": 3.976
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.743,
+          "bias": -0.986,
+          "rmse": 3.307
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.204,
+          "bias": -1.524,
+          "rmse": 2.655
+        },
+        "pra": {
+          "count": 9,
+          "mae": 5.84,
+          "bias": -3.947,
+          "rmse": 8.328
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.388,
+          "bias": -1.654,
+          "rmse": 4.476
         }
       }
     },
@@ -824,6 +1009,80 @@
       }
     },
     {
+      "player_id": "201572",
+      "player_name": "Brook Lopez",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 8.251,
+          "bias": 4.964,
+          "rmse": 9.265
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.244,
+          "bias": 0.267,
+          "rmse": 2.777
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.701,
+          "bias": 0.168,
+          "rmse": 0.774
+        },
+        "pra": {
+          "count": 9,
+          "mae": 10.464,
+          "bias": 5.4,
+          "rmse": 11.593
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.982,
+          "bias": 1.196,
+          "rmse": 4.876
+        }
+      }
+    },
+    {
+      "player_id": "1627741",
+      "player_name": "Buddy Hield",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 6.438,
+          "bias": -2.282,
+          "rmse": 8.796
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.279,
+          "bias": -0.61,
+          "rmse": 2.655
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.44,
+          "bias": 0.033,
+          "rmse": 2.841
+        },
+        "pra": {
+          "count": 9,
+          "mae": 9.476,
+          "bias": -2.858,
+          "rmse": 12.716
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 7.296,
+          "bias": -1.567,
+          "rmse": 9.183
+        }
+      }
+    },
+    {
       "player_id": "1642285",
       "player_name": "Cam Spencer",
       "settled_games": 9,
@@ -894,43 +1153,6 @@
           "mae": 5.278,
           "bias": 0.684,
           "rmse": 6.145
-        }
-      }
-    },
-    {
-      "player_id": "1642868",
-      "player_name": "Carter Bryant",
-      "settled_games": 9,
-      "last_10_games": {
-        "points": {
-          "count": 9,
-          "mae": 3.832,
-          "bias": 0.394,
-          "rmse": 4.607
-        },
-        "rebounds": {
-          "count": 9,
-          "mae": 2.732,
-          "bias": -1.639,
-          "rmse": 3.281
-        },
-        "assists": {
-          "count": 9,
-          "mae": 0.907,
-          "bias": -0.316,
-          "rmse": 1.106
-        },
-        "pra": {
-          "count": 9,
-          "mae": 5.907,
-          "bias": -1.56,
-          "rmse": 7.557
-        },
-        "minutes": {
-          "count": 9,
-          "mae": 5.016,
-          "bias": -3.102,
-          "rmse": 6.417
         }
       }
     },
@@ -1009,6 +1231,43 @@
       }
     },
     {
+      "player_id": "1642450",
+      "player_name": "Daniss Jenkins",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 6.282,
+          "bias": -2.369,
+          "rmse": 7.25
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.096,
+          "bias": 0.307,
+          "rmse": 1.225
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.773,
+          "bias": 0.176,
+          "rmse": 2.296
+        },
+        "pra": {
+          "count": 9,
+          "mae": 6.971,
+          "bias": -1.887,
+          "rmse": 7.462
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.327,
+          "bias": -1.056,
+          "rmse": 3.655
+        }
+      }
+    },
+    {
       "player_id": "1642874",
       "player_name": "Danny Wolf",
       "settled_games": 9,
@@ -1042,6 +1301,43 @@
           "mae": 3.286,
           "bias": -2.432,
           "rmse": 3.989
+        }
+      }
+    },
+    {
+      "player_id": "1629636",
+      "player_name": "Darius Garland",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 6.718,
+          "bias": 1.771,
+          "rmse": 7.674
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.098,
+          "bias": 0.387,
+          "rmse": 1.231
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.139,
+          "bias": -0.546,
+          "rmse": 1.367
+        },
+        "pra": {
+          "count": 9,
+          "mae": 6.472,
+          "bias": 1.612,
+          "rmse": 7.82
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 2.994,
+          "bias": 1.003,
+          "rmse": 4.95
         }
       }
     },
@@ -1194,6 +1490,43 @@
       }
     },
     {
+      "player_id": "1627884",
+      "player_name": "Derrick Jones Jr.",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.506,
+          "bias": -2.706,
+          "rmse": 7.271
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.532,
+          "bias": -0.574,
+          "rmse": 1.823
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.019,
+          "bias": -0.034,
+          "rmse": 1.214
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.984,
+          "bias": -3.316,
+          "rmse": 7.972
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.192,
+          "bias": -1.528,
+          "rmse": 3.766
+        }
+      }
+    },
+    {
       "player_id": "1626164",
       "player_name": "Devin Booker",
       "settled_games": 9,
@@ -1227,43 +1560,6 @@
           "mae": 2.44,
           "bias": -2.396,
           "rmse": 3.528
-        }
-      }
-    },
-    {
-      "player_id": "1630170",
-      "player_name": "Devin Vassell",
-      "settled_games": 9,
-      "last_10_games": {
-        "points": {
-          "count": 9,
-          "mae": 4.64,
-          "bias": 0.387,
-          "rmse": 4.985
-        },
-        "rebounds": {
-          "count": 9,
-          "mae": 1.426,
-          "bias": 0.046,
-          "rmse": 1.646
-        },
-        "assists": {
-          "count": 9,
-          "mae": 1.371,
-          "bias": -0.373,
-          "rmse": 2.237
-        },
-        "pra": {
-          "count": 9,
-          "mae": 5.452,
-          "bias": 0.059,
-          "rmse": 6.19
-        },
-        "minutes": {
-          "count": 9,
-          "mae": 4.914,
-          "bias": -2.986,
-          "rmse": 5.747
         }
       }
     },
@@ -1379,6 +1675,43 @@
       }
     },
     {
+      "player_id": "203084",
+      "player_name": "Harrison Barnes",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 3.213,
+          "bias": 2.753,
+          "rmse": 3.981
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.3,
+          "bias": 0.987,
+          "rmse": 1.72
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.667,
+          "bias": -0.124,
+          "rmse": 0.919
+        },
+        "pra": {
+          "count": 9,
+          "mae": 3.993,
+          "bias": 3.616,
+          "rmse": 5.079
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 5.232,
+          "bias": 2.334,
+          "rmse": 6.779
+        }
+      }
+    },
+    {
       "player_id": "1642864",
       "player_name": "Hugo González",
       "settled_games": 9,
@@ -1412,6 +1745,154 @@
           "mae": 5.787,
           "bias": -0.56,
           "rmse": 7.219
+        }
+      }
+    },
+    {
+      "player_id": "1630171",
+      "player_name": "Isaac Okoro",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 4.243,
+          "bias": 0.703,
+          "rmse": 5.014
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.667,
+          "bias": -0.062,
+          "rmse": 2.048
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.729,
+          "bias": -0.069,
+          "rmse": 0.876
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.939,
+          "bias": 0.572,
+          "rmse": 6.085
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 5.273,
+          "bias": -0.5,
+          "rmse": 7.048
+        }
+      }
+    },
+    {
+      "player_id": "1630543",
+      "player_name": "Isaiah Jackson",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 2.398,
+          "bias": -2.184,
+          "rmse": 3.037
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.781,
+          "bias": -1.263,
+          "rmse": 1.988
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.86,
+          "bias": -0.198,
+          "rmse": 0.953
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.719,
+          "bias": -3.646,
+          "rmse": 5.089
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.633,
+          "bias": 0.602,
+          "rmse": 5.41
+        }
+      }
+    },
+    {
+      "player_id": "1630198",
+      "player_name": "Isaiah Joe",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 8.369,
+          "bias": -6.804,
+          "rmse": 9.378
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.808,
+          "bias": -0.746,
+          "rmse": 2.465
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.869,
+          "bias": -1.993,
+          "rmse": 3.818
+        },
+        "pra": {
+          "count": 9,
+          "mae": 10.696,
+          "bias": -9.547,
+          "rmse": 12.275
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 8.881,
+          "bias": -8.881,
+          "rmse": 9.51
+        }
+      }
+    },
+    {
+      "player_id": "1627826",
+      "player_name": "Ivica Zubac",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.339,
+          "bias": -2.319,
+          "rmse": 7.102
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 5.697,
+          "bias": -4.53,
+          "rmse": 5.934
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.07,
+          "bias": -0.454,
+          "rmse": 1.332
+        },
+        "pra": {
+          "count": 9,
+          "mae": 9.367,
+          "bias": -7.302,
+          "rmse": 11.618
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 5.474,
+          "bias": -3.308,
+          "rmse": 6.31
         }
       }
     },
@@ -1601,6 +2082,43 @@
       }
     },
     {
+      "player_id": "1628381",
+      "player_name": "John Collins",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.917,
+          "bias": -3.268,
+          "rmse": 8.134
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.572,
+          "bias": 1.697,
+          "rmse": 2.764
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.523,
+          "bias": 0.314,
+          "rmse": 0.692
+        },
+        "pra": {
+          "count": 9,
+          "mae": 6.572,
+          "bias": -1.254,
+          "rmse": 8.345
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 2.782,
+          "bias": -0.756,
+          "rmse": 3.458
+        }
+      }
+    },
+    {
       "player_id": "1630228",
       "player_name": "Jonathan Kuminga",
       "settled_games": 9,
@@ -1749,43 +2267,6 @@
       }
     },
     {
-      "player_id": "1630577",
-      "player_name": "Julian Champagnie",
-      "settled_games": 9,
-      "last_10_games": {
-        "points": {
-          "count": 9,
-          "mae": 6.371,
-          "bias": 0.544,
-          "rmse": 7.556
-        },
-        "rebounds": {
-          "count": 9,
-          "mae": 1.688,
-          "bias": -0.714,
-          "rmse": 2.425
-        },
-        "assists": {
-          "count": 9,
-          "mae": 0.994,
-          "bias": -0.457,
-          "rmse": 1.216
-        },
-        "pra": {
-          "count": 9,
-          "mae": 7.12,
-          "bias": -0.622,
-          "rmse": 8.933
-        },
-        "minutes": {
-          "count": 9,
-          "mae": 4.731,
-          "bias": -2.778,
-          "rmse": 5.742
-        }
-      }
-    },
-    {
       "player_id": "203944",
       "player_name": "Julius Randle",
       "settled_games": 9,
@@ -1823,6 +2304,43 @@
       }
     },
     {
+      "player_id": "1643413",
+      "player_name": "Keaton Wagler",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 4.836,
+          "bias": -0.782,
+          "rmse": 7.554
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.658,
+          "bias": 0.267,
+          "rmse": 2.157
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.411,
+          "bias": 0.307,
+          "rmse": 1.558
+        },
+        "pra": {
+          "count": 9,
+          "mae": 5.96,
+          "bias": -0.209,
+          "rmse": 8.555
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.898,
+          "bias": 1.544,
+          "rmse": 4.741
+        }
+      }
+    },
+    {
       "player_id": "1642276",
       "player_name": "Kel'el Ware",
       "settled_games": 9,
@@ -1856,6 +2374,43 @@
           "mae": 3.559,
           "bias": -3.559,
           "rmse": 4.662
+        }
+      }
+    },
+    {
+      "player_id": "1626162",
+      "player_name": "Kelly Oubre Jr.",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 3.673,
+          "bias": -0.951,
+          "rmse": 4.354
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.036,
+          "bias": 0.147,
+          "rmse": 1.194
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.917,
+          "bias": 0.199,
+          "rmse": 0.967
+        },
+        "pra": {
+          "count": 9,
+          "mae": 3.957,
+          "bias": -0.608,
+          "rmse": 4.704
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.952,
+          "bias": -2.266,
+          "rmse": 5.67
         }
       }
     },
@@ -2082,6 +2637,43 @@
       }
     },
     {
+      "player_id": "1627739",
+      "player_name": "Kris Dunn",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 3.433,
+          "bias": 0.9,
+          "rmse": 3.904
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.368,
+          "bias": -1.003,
+          "rmse": 2.63
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.034,
+          "bias": 0.621,
+          "rmse": 1.332
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.013,
+          "bias": 0.52,
+          "rmse": 5.093
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.28,
+          "bias": 1.658,
+          "rmse": 4.39
+        }
+      }
+    },
+    {
       "player_id": "1631200",
       "player_name": "Kris Murray",
       "settled_games": 9,
@@ -2226,6 +2818,80 @@
           "mae": 3.762,
           "bias": 0.9,
           "rmse": 5.233
+        }
+      }
+    },
+    {
+      "player_id": "1641824",
+      "player_name": "Matas Buzelis",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.394,
+          "bias": -2.33,
+          "rmse": 6.317
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.291,
+          "bias": -0.353,
+          "rmse": 1.69
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.521,
+          "bias": -0.194,
+          "rmse": 1.744
+        },
+        "pra": {
+          "count": 9,
+          "mae": 5.659,
+          "bias": -2.877,
+          "rmse": 6.642
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.582,
+          "bias": -1.813,
+          "rmse": 5.981
+        }
+      }
+    },
+    {
+      "player_id": "1629622",
+      "player_name": "Max Strus",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 4.696,
+          "bias": 4.367,
+          "rmse": 5.811
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.981,
+          "bias": -1.008,
+          "rmse": 2.524
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.559,
+          "bias": 0.057,
+          "rmse": 1.763
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.939,
+          "bias": 3.417,
+          "rmse": 5.639
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 2.707,
+          "bias": 0.2,
+          "rmse": 3.304
         }
       }
     },
@@ -2526,6 +3192,43 @@
       }
     },
     {
+      "player_id": "1642855",
+      "player_name": "Noa Essengue",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 2.464,
+          "bias": -1.96,
+          "rmse": 3.083
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.222,
+          "bias": -0.447,
+          "rmse": 1.507
+        },
+        "assists": {
+          "count": 9,
+          "mae": 0.628,
+          "bias": 0.052,
+          "rmse": 0.727
+        },
+        "pra": {
+          "count": 9,
+          "mae": 2.857,
+          "bias": -2.354,
+          "rmse": 3.995
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.072,
+          "bias": 0.143,
+          "rmse": 5.443
+        }
+      }
+    },
+    {
       "player_id": "1641730",
       "player_name": "Noah Clowney",
       "settled_games": 9,
@@ -2559,6 +3262,43 @@
           "mae": 3.25,
           "bias": -2.694,
           "rmse": 3.895
+        }
+      }
+    },
+    {
+      "player_id": "1630167",
+      "player_name": "Obi Toppin",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 3.647,
+          "bias": 0.691,
+          "rmse": 4.319
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.449,
+          "bias": 0.024,
+          "rmse": 1.624
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.266,
+          "bias": -0.017,
+          "rmse": 1.452
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.671,
+          "bias": 0.702,
+          "rmse": 5.903
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 2.8,
+          "bias": 0.358,
+          "rmse": 3.357
         }
       }
     },
@@ -2600,6 +3340,80 @@
       }
     },
     {
+      "player_id": "1627783",
+      "player_name": "Pascal Siakam",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.414,
+          "bias": 0.754,
+          "rmse": 7.208
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.593,
+          "bias": 2.033,
+          "rmse": 3.269
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.362,
+          "bias": 1.227,
+          "rmse": 1.702
+        },
+        "pra": {
+          "count": 9,
+          "mae": 6.52,
+          "bias": 4.016,
+          "rmse": 8.71
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.323,
+          "bias": 2.53,
+          "rmse": 4.374
+        }
+      }
+    },
+    {
+      "player_id": "1630172",
+      "player_name": "Patrick Williams",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 2.729,
+          "bias": 1.184,
+          "rmse": 3.457
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.996,
+          "bias": 0.791,
+          "rmse": 2.083
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.021,
+          "bias": -0.028,
+          "rmse": 1.128
+        },
+        "pra": {
+          "count": 9,
+          "mae": 3.716,
+          "bias": 1.947,
+          "rmse": 4.284
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 2.684,
+          "bias": 1.364,
+          "rmse": 3.281
+        }
+      }
+    },
+    {
       "player_id": "1630202",
       "player_name": "Payton Pritchard",
       "settled_games": 9,
@@ -2633,6 +3447,43 @@
           "mae": 3.251,
           "bias": -1.249,
           "rmse": 3.947
+        }
+      }
+    },
+    {
+      "player_id": "1641842",
+      "player_name": "Ronald Holland II",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 3.512,
+          "bias": -1.477,
+          "rmse": 4.672
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.408,
+          "bias": -0.221,
+          "rmse": 1.855
+        },
+        "assists": {
+          "count": 9,
+          "mae": 1.054,
+          "bias": -0.461,
+          "rmse": 1.722
+        },
+        "pra": {
+          "count": 9,
+          "mae": 3.306,
+          "bias": -2.161,
+          "rmse": 4.639
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 3.914,
+          "bias": -0.628,
+          "rmse": 4.237
         }
       }
     },
@@ -2822,6 +3673,43 @@
       }
     },
     {
+      "player_id": "1642264",
+      "player_name": "Stephon Castle",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 5.274,
+          "bias": -4.09,
+          "rmse": 6.772
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 2.046,
+          "bias": -1.286,
+          "rmse": 2.728
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.524,
+          "bias": -1.547,
+          "rmse": 2.975
+        },
+        "pra": {
+          "count": 9,
+          "mae": 8.019,
+          "bias": -6.923,
+          "rmse": 10.916
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 4.041,
+          "bias": -3.546,
+          "rmse": 4.763
+        }
+      }
+    },
+    {
       "player_id": "1641707",
       "player_name": "Taylor Hendricks",
       "settled_games": 9,
@@ -2892,6 +3780,43 @@
           "mae": 2.932,
           "bias": -2.239,
           "rmse": 3.693
+        }
+      }
+    },
+    {
+      "player_id": "1630200",
+      "player_name": "Tre Jones",
+      "settled_games": 9,
+      "last_10_games": {
+        "points": {
+          "count": 9,
+          "mae": 2.92,
+          "bias": -1.958,
+          "rmse": 3.807
+        },
+        "rebounds": {
+          "count": 9,
+          "mae": 1.291,
+          "bias": -0.471,
+          "rmse": 1.619
+        },
+        "assists": {
+          "count": 9,
+          "mae": 2.662,
+          "bias": -0.4,
+          "rmse": 3.122
+        },
+        "pra": {
+          "count": 9,
+          "mae": 4.684,
+          "bias": -2.829,
+          "rmse": 5.758
+        },
+        "minutes": {
+          "count": 9,
+          "mae": 5.631,
+          "bias": -1.44,
+          "rmse": 7.157
         }
       }
     },
@@ -3155,6 +4080,43 @@
       }
     },
     {
+      "player_id": "1630174",
+      "player_name": "Aaron Nesmith",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 6.765,
+          "bias": -3.668,
+          "rmse": 9.154
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 1.51,
+          "bias": -0.59,
+          "rmse": 1.712
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.332,
+          "bias": -0.458,
+          "rmse": 1.519
+        },
+        "pra": {
+          "count": 8,
+          "mae": 8.79,
+          "bias": -4.715,
+          "rmse": 10.977
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 4.451,
+          "bias": -3.489,
+          "rmse": 4.761
+        }
+      }
+    },
+    {
       "player_id": "1630598",
       "player_name": "Aaron Wiggins",
       "settled_games": 8,
@@ -3303,76 +4265,76 @@
       }
     },
     {
-      "player_id": "1629614",
-      "player_name": "Andrew Nembhard",
+      "player_id": "1630578",
+      "player_name": "Alperen Sengun",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 5.168,
-          "bias": 2.72,
-          "rmse": 5.658
+          "mae": 3.44,
+          "bias": -2.322,
+          "rmse": 5.44
         },
         "rebounds": {
           "count": 8,
-          "mae": 0.826,
-          "bias": 0.344,
-          "rmse": 0.963
+          "mae": 2.396,
+          "bias": 0.799,
+          "rmse": 3.025
         },
         "assists": {
           "count": 8,
-          "mae": 2.385,
-          "bias": 0.125,
-          "rmse": 2.848
+          "mae": 2.974,
+          "bias": -2.569,
+          "rmse": 3.407
         },
         "pra": {
           "count": 8,
-          "mae": 5.576,
-          "bias": 3.194,
-          "rmse": 6.781
+          "mae": 5.084,
+          "bias": -4.094,
+          "rmse": 7.754
         },
         "minutes": {
           "count": 8,
-          "mae": 4.287,
-          "bias": -0.105,
-          "rmse": 4.73
+          "mae": 2.12,
+          "bias": -1.235,
+          "rmse": 2.934
         }
       }
     },
     {
-      "player_id": "1641709",
-      "player_name": "Ausar Thompson",
+      "player_id": "1641708",
+      "player_name": "Amen Thompson",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 2.888,
-          "bias": -1.772,
-          "rmse": 4.194
+          "mae": 5.565,
+          "bias": -3.305,
+          "rmse": 6.805
         },
         "rebounds": {
           "count": 8,
-          "mae": 3.025,
-          "bias": -1.048,
-          "rmse": 3.503
+          "mae": 2.08,
+          "bias": 0.253,
+          "rmse": 2.427
         },
         "assists": {
           "count": 8,
-          "mae": 2.14,
-          "bias": -2.055,
-          "rmse": 2.646
+          "mae": 1.636,
+          "bias": 0.374,
+          "rmse": 1.736
         },
         "pra": {
           "count": 8,
-          "mae": 6.136,
-          "bias": -4.874,
-          "rmse": 8.748
+          "mae": 5.719,
+          "bias": -2.679,
+          "rmse": 6.685
         },
         "minutes": {
           "count": 8,
-          "mae": 3.77,
-          "bias": -1.903,
-          "rmse": 4.746
+          "mae": 5.096,
+          "bias": -0.846,
+          "rmse": 5.389
         }
       }
     },
@@ -3451,6 +4413,43 @@
       }
     },
     {
+      "player_id": "1627742",
+      "player_name": "Brandon Ingram",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 6.564,
+          "bias": -4.709,
+          "rmse": 8.045
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 1.948,
+          "bias": -1.528,
+          "rmse": 2.226
+        },
+        "assists": {
+          "count": 8,
+          "mae": 2.442,
+          "bias": -2.442,
+          "rmse": 2.984
+        },
+        "pra": {
+          "count": 8,
+          "mae": 9.714,
+          "bias": -8.679,
+          "rmse": 10.619
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 4.656,
+          "bias": -4.441,
+          "rmse": 5.382
+        }
+      }
+    },
+    {
       "player_id": "1641706",
       "player_name": "Brandon Miller",
       "settled_games": 8,
@@ -3484,80 +4483,6 @@
           "mae": 2.811,
           "bias": -2.041,
           "rmse": 3.229
-        }
-      }
-    },
-    {
-      "player_id": "201572",
-      "player_name": "Brook Lopez",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 7.816,
-          "bias": 4.119,
-          "rmse": 8.909
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 2.12,
-          "bias": -0.105,
-          "rmse": 2.714
-        },
-        "assists": {
-          "count": 8,
-          "mae": 0.744,
-          "bias": 0.234,
-          "rmse": 0.811
-        },
-        "pra": {
-          "count": 8,
-          "mae": 9.946,
-          "bias": 4.249,
-          "rmse": 11.159
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 4.229,
-          "bias": 1.596,
-          "rmse": 5.123
-        }
-      }
-    },
-    {
-      "player_id": "1627741",
-      "player_name": "Buddy Hield",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 7.056,
-          "bias": -2.381,
-          "rmse": 9.315
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 2.479,
-          "bias": -0.771,
-          "rmse": 2.805
-        },
-        "assists": {
-          "count": 8,
-          "mae": 2.603,
-          "bias": -0.105,
-          "rmse": 2.986
-        },
-        "pra": {
-          "count": 8,
-          "mae": 10.619,
-          "bias": -3.256,
-          "rmse": 13.487
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 7.542,
-          "bias": -2.428,
-          "rmse": 9.556
         }
       }
     },
@@ -3747,80 +4672,6 @@
       }
     },
     {
-      "player_id": "1642450",
-      "player_name": "Daniss Jenkins",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 5.85,
-          "bias": -1.448,
-          "rmse": 6.876
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.12,
-          "bias": 0.232,
-          "rmse": 1.26
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.985,
-          "bias": 0.188,
-          "rmse": 2.435
-        },
-        "pra": {
-          "count": 8,
-          "mae": 6.747,
-          "bias": -1.027,
-          "rmse": 7.283
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 3.61,
-          "bias": -1.055,
-          "rmse": 3.858
-        }
-      }
-    },
-    {
-      "player_id": "1629636",
-      "player_name": "Darius Garland",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 6.473,
-          "bias": 3.078,
-          "rmse": 7.539
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.025,
-          "bias": 0.645,
-          "rmse": 1.163
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.266,
-          "bias": -0.599,
-          "rmse": 1.449
-        },
-        "pra": {
-          "count": 8,
-          "mae": 5.973,
-          "bias": 3.123,
-          "rmse": 7.422
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 2.73,
-          "bias": 1.767,
-          "rmse": 4.929
-        }
-      }
-    },
-    {
       "player_id": "201942",
       "player_name": "DeMar DeRozan",
       "settled_games": 8,
@@ -3854,43 +4705,6 @@
           "mae": 4.197,
           "bias": 0.937,
           "rmse": 6.062
-        }
-      }
-    },
-    {
-      "player_id": "1627884",
-      "player_name": "Derrick Jones Jr.",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 5.381,
-          "bias": -2.231,
-          "rmse": 7.361
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.564,
-          "bias": -0.806,
-          "rmse": 1.879
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.012,
-          "bias": -0.172,
-          "rmse": 1.231
-        },
-        "pra": {
-          "count": 8,
-          "mae": 5.089,
-          "bias": -3.211,
-          "rmse": 8.327
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 2.944,
-          "bias": -1.071,
-          "rmse": 3.55
         }
       }
     },
@@ -4191,80 +5005,6 @@
       }
     },
     {
-      "player_id": "203084",
-      "player_name": "Harrison Barnes",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 3.378,
-          "bias": 2.86,
-          "rmse": 4.169
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.461,
-          "bias": 1.111,
-          "rmse": 1.824
-        },
-        "assists": {
-          "count": 8,
-          "mae": 0.746,
-          "bias": -0.144,
-          "rmse": 0.975
-        },
-        "pra": {
-          "count": 8,
-          "mae": 4.253,
-          "bias": 3.828,
-          "rmse": 5.344
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 5.34,
-          "bias": 3.172,
-          "rmse": 7.022
-        }
-      }
-    },
-    {
-      "player_id": "1630171",
-      "player_name": "Isaac Okoro",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 3.614,
-          "bias": 1.951,
-          "rmse": 4.185
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.404,
-          "bias": 0.401,
-          "rmse": 1.715
-        },
-        "assists": {
-          "count": 8,
-          "mae": 0.786,
-          "bias": -0.044,
-          "rmse": 0.925
-        },
-        "pra": {
-          "count": 8,
-          "mae": 3.893,
-          "bias": 2.308,
-          "rmse": 4.417
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 5.771,
-          "bias": -0.401,
-          "rmse": 7.461
-        }
-      }
-    },
-    {
       "player_id": "1628392",
       "player_name": "Isaiah Hartenstein",
       "settled_games": 8,
@@ -4298,80 +5038,6 @@
           "mae": 3.985,
           "bias": -3.355,
           "rmse": 4.538
-        }
-      }
-    },
-    {
-      "player_id": "1630543",
-      "player_name": "Isaiah Jackson",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 2.649,
-          "bias": -2.506,
-          "rmse": 3.218
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.738,
-          "bias": -1.155,
-          "rmse": 1.969
-        },
-        "assists": {
-          "count": 8,
-          "mae": 0.827,
-          "bias": -0.082,
-          "rmse": 0.93
-        },
-        "pra": {
-          "count": 8,
-          "mae": 4.952,
-          "bias": -3.745,
-          "rmse": 5.303
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 4.182,
-          "bias": 1.708,
-          "rmse": 4.944
-        }
-      }
-    },
-    {
-      "player_id": "1630198",
-      "player_name": "Isaiah Joe",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 8.535,
-          "bias": -8.535,
-          "rmse": 9.63
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.951,
-          "bias": -0.756,
-          "rmse": 2.604
-        },
-        "assists": {
-          "count": 8,
-          "mae": 3.076,
-          "bias": -2.091,
-          "rmse": 4.027
-        },
-        "pra": {
-          "count": 8,
-          "mae": 11.386,
-          "bias": -11.386,
-          "rmse": 12.89
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 9.364,
-          "bias": -9.364,
-          "rmse": 9.929
         }
       }
     },
@@ -4413,43 +5079,6 @@
       }
     },
     {
-      "player_id": "1627826",
-      "player_name": "Ivica Zubac",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 3.891,
-          "bias": -0.494,
-          "rmse": 4.579
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 5.484,
-          "bias": -4.171,
-          "rmse": 5.724
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.03,
-          "bias": -0.338,
-          "rmse": 1.325
-        },
-        "pra": {
-          "count": 8,
-          "mae": 7.324,
-          "bias": -5.001,
-          "rmse": 8.32
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 4.955,
-          "bias": -2.518,
-          "rmse": 5.762
-        }
-      }
-    },
-    {
       "player_id": "1642266",
       "player_name": "Ja'Kobe Walter",
       "settled_games": 8,
@@ -4483,6 +5112,43 @@
           "mae": 5.026,
           "bias": -0.249,
           "rmse": 6.015
+        }
+      }
+    },
+    {
+      "player_id": "1631095",
+      "player_name": "Jabari Smith Jr.",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 3.056,
+          "bias": -0.944,
+          "rmse": 3.732
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 2.639,
+          "bias": 1.504,
+          "rmse": 2.787
+        },
+        "assists": {
+          "count": 8,
+          "mae": 0.936,
+          "bias": 0.424,
+          "rmse": 1.073
+        },
+        "pra": {
+          "count": 8,
+          "mae": 4.529,
+          "bias": 0.986,
+          "rmse": 5.03
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.917,
+          "bias": 0.175,
+          "rmse": 4.359
         }
       }
     },
@@ -4594,6 +5260,80 @@
           "mae": 5.665,
           "bias": 2.63,
           "rmse": 9.345
+        }
+      }
+    },
+    {
+      "player_id": "1641771",
+      "player_name": "Jalen Slawson",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 2.841,
+          "bias": -1.356,
+          "rmse": 4.652
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 2.274,
+          "bias": -0.744,
+          "rmse": 3.213
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.154,
+          "bias": -0.404,
+          "rmse": 1.393
+        },
+        "pra": {
+          "count": 8,
+          "mae": 5.296,
+          "bias": -2.504,
+          "rmse": 8.136
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 4.16,
+          "bias": 0.702,
+          "rmse": 5.015
+        }
+      }
+    },
+    {
+      "player_id": "1630188",
+      "player_name": "Jalen Smith",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 6.867,
+          "bias": -0.97,
+          "rmse": 8.884
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 3.329,
+          "bias": -0.841,
+          "rmse": 3.77
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.555,
+          "bias": -1.047,
+          "rmse": 1.724
+        },
+        "pra": {
+          "count": 8,
+          "mae": 7.014,
+          "bias": -2.864,
+          "rmse": 8.339
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.672,
+          "bias": -1.307,
+          "rmse": 5.126
         }
       }
     },
@@ -4820,39 +5560,76 @@
       }
     },
     {
-      "player_id": "1628381",
-      "player_name": "John Collins",
+      "player_id": "1641722",
+      "player_name": "Jordan Hawkins",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 5.936,
-          "bias": -2.956,
-          "rmse": 8.384
+          "mae": 8.607,
+          "bias": -4.705,
+          "rmse": 9.753
         },
         "rebounds": {
           "count": 8,
-          "mae": 2.546,
-          "bias": 2.256,
-          "rmse": 2.762
+          "mae": 1.109,
+          "bias": -0.314,
+          "rmse": 1.301
         },
         "assists": {
           "count": 8,
-          "mae": 0.471,
-          "bias": 0.471,
-          "rmse": 0.654
+          "mae": 1.304,
+          "bias": -0.849,
+          "rmse": 1.404
         },
         "pra": {
           "count": 8,
-          "mae": 6.21,
-          "bias": -0.228,
-          "rmse": 8.193
+          "mae": 9.791,
+          "bias": -5.871,
+          "rmse": 11.047
         },
         "minutes": {
           "count": 8,
-          "mae": 2.179,
-          "bias": 0.101,
-          "rmse": 2.493
+          "mae": 6.36,
+          "bias": -4.01,
+          "rmse": 7.923
+        }
+      }
+    },
+    {
+      "player_id": "1629162",
+      "player_name": "Jordan McLaughlin",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 2.81,
+          "bias": 0.295,
+          "rmse": 3.203
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 0.542,
+          "bias": 0.067,
+          "rmse": 0.618
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.689,
+          "bias": 1.486,
+          "rmse": 1.9
+        },
+        "pra": {
+          "count": 8,
+          "mae": 2.871,
+          "bias": 1.849,
+          "rmse": 3.737
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.714,
+          "bias": 2.936,
+          "rmse": 5.037
         }
       }
     },
@@ -4931,43 +5708,6 @@
       }
     },
     {
-      "player_id": "1643413",
-      "player_name": "Keaton Wagler",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 5.176,
-          "bias": -1.144,
-          "rmse": 7.977
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.73,
-          "bias": 0.165,
-          "rmse": 2.256
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.46,
-          "bias": 0.473,
-          "rmse": 1.613
-        },
-        "pra": {
-          "count": 8,
-          "mae": 6.434,
-          "bias": -0.506,
-          "rmse": 9.041
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 4.089,
-          "bias": 1.441,
-          "rmse": 4.958
-        }
-      }
-    },
-    {
       "player_id": "1629640",
       "player_name": "Keldon Johnson",
       "settled_games": 8,
@@ -5005,39 +5745,76 @@
       }
     },
     {
-      "player_id": "1626162",
-      "player_name": "Kelly Oubre Jr.",
+      "player_id": "201142",
+      "player_name": "Kevin Durant",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 3.368,
-          "bias": -1.835,
-          "rmse": 4.08
+          "mae": 6.251,
+          "bias": 2.154,
+          "rmse": 7.148
         },
         "rebounds": {
           "count": 8,
-          "mae": 1.045,
-          "bias": 0.045,
-          "rmse": 1.22
+          "mae": 3.351,
+          "bias": 1.536,
+          "rmse": 3.64
         },
         "assists": {
           "count": 8,
-          "mae": 0.938,
-          "bias": 0.317,
-          "rmse": 0.991
+          "mae": 2.41,
+          "bias": 0.2,
+          "rmse": 2.842
         },
         "pra": {
           "count": 8,
-          "mae": 3.661,
-          "bias": -1.474,
-          "rmse": 4.461
+          "mae": 9.003,
+          "bias": 3.893,
+          "rmse": 10.775
         },
         "minutes": {
           "count": 8,
-          "mae": 5.387,
-          "bias": -2.365,
-          "rmse": 5.992
+          "mae": 3.081,
+          "bias": 0.536,
+          "rmse": 4.158
+        }
+      }
+    },
+    {
+      "player_id": "1628989",
+      "player_name": "Kevin Huerter",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 3.761,
+          "bias": 3.591,
+          "rmse": 5.123
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 2.195,
+          "bias": -0.812,
+          "rmse": 2.617
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.196,
+          "bias": -0.224,
+          "rmse": 1.483
+        },
+        "pra": {
+          "count": 8,
+          "mae": 4.67,
+          "bias": 2.553,
+          "rmse": 6.091
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.074,
+          "bias": 1.721,
+          "rmse": 3.571
         }
       }
     },
@@ -5116,39 +5893,39 @@
       }
     },
     {
-      "player_id": "1627739",
-      "player_name": "Kris Dunn",
+      "player_id": "1642920",
+      "player_name": "Kobe Sanders",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 3.695,
-          "bias": 0.845,
-          "rmse": 4.114
+          "mae": 3.269,
+          "bias": 1.249,
+          "rmse": 3.764
         },
         "rebounds": {
           "count": 8,
-          "mae": 2.28,
-          "bias": -1.512,
-          "rmse": 2.569
+          "mae": 1.702,
+          "bias": 0.082,
+          "rmse": 1.975
         },
         "assists": {
           "count": 8,
-          "mae": 0.951,
-          "bias": 0.486,
-          "rmse": 1.278
+          "mae": 1.146,
+          "bias": 0.784,
+          "rmse": 1.266
         },
         "pra": {
           "count": 8,
-          "mae": 3.75,
-          "bias": -0.18,
-          "rmse": 4.95
+          "mae": 5.498,
+          "bias": 2.117,
+          "rmse": 6.413
         },
         "minutes": {
           "count": 8,
-          "mae": 2.801,
-          "bias": 0.976,
-          "rmse": 3.919
+          "mae": 9.106,
+          "bias": 4.416,
+          "rmse": 10.976
         }
       }
     },
@@ -5190,6 +5967,43 @@
       }
     },
     {
+      "player_id": "1626204",
+      "player_name": "Larry Nance Jr.",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 3.169,
+          "bias": -0.044,
+          "rmse": 3.794
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 1.97,
+          "bias": 0.647,
+          "rmse": 2.44
+        },
+        "assists": {
+          "count": 8,
+          "mae": 0.777,
+          "bias": 0.185,
+          "rmse": 0.817
+        },
+        "pra": {
+          "count": 8,
+          "mae": 4.605,
+          "bias": 0.79,
+          "rmse": 5.715
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 4.959,
+          "bias": 2.969,
+          "rmse": 5.534
+        }
+      }
+    },
+    {
       "player_id": "1630568",
       "player_name": "Luka Garza",
       "settled_games": 8,
@@ -5227,76 +6041,76 @@
       }
     },
     {
-      "player_id": "1641824",
-      "player_name": "Matas Buzelis",
+      "player_id": "1628436",
+      "player_name": "Luke Kornet",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 5.69,
-          "bias": -2.242,
-          "rmse": 6.614
+          "mae": 3.537,
+          "bias": -0.963,
+          "rmse": 5.74
         },
         "rebounds": {
           "count": 8,
-          "mae": 1.01,
-          "bias": 0.045,
-          "rmse": 1.283
+          "mae": 2.239,
+          "bias": -0.471,
+          "rmse": 3.365
         },
         "assists": {
           "count": 8,
-          "mae": 1.705,
-          "bias": -0.225,
-          "rmse": 1.85
+          "mae": 1.197,
+          "bias": -0.665,
+          "rmse": 1.441
         },
         "pra": {
           "count": 8,
-          "mae": 5.551,
-          "bias": -2.421,
-          "rmse": 6.658
+          "mae": 6.16,
+          "bias": -2.103,
+          "rmse": 9.789
         },
         "minutes": {
           "count": 8,
-          "mae": 4.101,
-          "bias": -0.986,
-          "rmse": 5.6
+          "mae": 4.37,
+          "bias": -2.272,
+          "rmse": 6.67
         }
       }
     },
     {
-      "player_id": "1629622",
-      "player_name": "Max Strus",
+      "player_id": "203935",
+      "player_name": "Marcus Smart",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 4.404,
-          "bias": 4.034,
-          "rmse": 5.64
+          "mae": 3.685,
+          "bias": 1.703,
+          "rmse": 3.852
         },
         "rebounds": {
           "count": 8,
-          "mae": 1.573,
-          "bias": -0.477,
-          "rmse": 1.929
+          "mae": 0.607,
+          "bias": 0.065,
+          "rmse": 0.827
         },
         "assists": {
           "count": 8,
-          "mae": 1.551,
-          "bias": -0.139,
-          "rmse": 1.78
+          "mae": 1.031,
+          "bias": -0.404,
+          "rmse": 1.399
         },
         "pra": {
           "count": 8,
-          "mae": 5.132,
-          "bias": 3.42,
-          "rmse": 5.86
+          "mae": 3.723,
+          "bias": 1.365,
+          "rmse": 3.958
         },
         "minutes": {
           "count": 8,
-          "mae": 2.994,
-          "bias": 0.174,
-          "rmse": 3.502
+          "mae": 3.139,
+          "bias": -0.174,
+          "rmse": 3.685
         }
       }
     },
@@ -5449,6 +6263,43 @@
       }
     },
     {
+      "player_id": "1629651",
+      "player_name": "Nic Claxton",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 3.552,
+          "bias": 0.55,
+          "rmse": 3.87
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 1.622,
+          "bias": 0.802,
+          "rmse": 2.031
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.229,
+          "bias": 0.519,
+          "rmse": 1.311
+        },
+        "pra": {
+          "count": 8,
+          "mae": 3.989,
+          "bias": 1.871,
+          "rmse": 4.384
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.956,
+          "bias": 0.386,
+          "rmse": 4.566
+        }
+      }
+    },
+    {
       "player_id": "1629638",
       "player_name": "Nickeil Alexander-Walker",
       "settled_games": 8,
@@ -5519,80 +6370,6 @@
           "mae": 6.089,
           "bias": 2.461,
           "rmse": 6.869
-        }
-      }
-    },
-    {
-      "player_id": "1642855",
-      "player_name": "Noa Essengue",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 2.489,
-          "bias": -2.489,
-          "rmse": 3.17
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.333,
-          "bias": -0.46,
-          "rmse": 1.594
-        },
-        "assists": {
-          "count": 8,
-          "mae": 0.668,
-          "bias": 0.098,
-          "rmse": 0.763
-        },
-        "pra": {
-          "count": 8,
-          "mae": 3.011,
-          "bias": -2.851,
-          "rmse": 4.199
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 4.515,
-          "bias": 0.095,
-          "rmse": 5.77
-        }
-      }
-    },
-    {
-      "player_id": "1630167",
-      "player_name": "Obi Toppin",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 4.047,
-          "bias": 0.723,
-          "rmse": 4.578
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.609,
-          "bias": 0.006,
-          "rmse": 1.721
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.216,
-          "bias": 0.189,
-          "rmse": 1.424
-        },
-        "pra": {
-          "count": 8,
-          "mae": 5.124,
-          "bias": 0.921,
-          "rmse": 6.25
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 2.876,
-          "bias": 0.129,
-          "rmse": 3.475
         }
       }
     },
@@ -5671,80 +6448,6 @@
       }
     },
     {
-      "player_id": "1627783",
-      "player_name": "Pascal Siakam",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 5.629,
-          "bias": 0.386,
-          "rmse": 7.532
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 2.675,
-          "bias": 2.045,
-          "rmse": 3.399
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.399,
-          "bias": 1.246,
-          "rmse": 1.765
-        },
-        "pra": {
-          "count": 8,
-          "mae": 6.496,
-          "bias": 3.679,
-          "rmse": 8.929
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 3.369,
-          "bias": 2.476,
-          "rmse": 4.52
-        }
-      }
-    },
-    {
-      "player_id": "1630172",
-      "player_name": "Patrick Williams",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 2.697,
-          "bias": 0.96,
-          "rmse": 3.512
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.865,
-          "bias": 0.51,
-          "rmse": 1.93
-        },
-        "assists": {
-          "count": 8,
-          "mae": 1.036,
-          "bias": 0.081,
-          "rmse": 1.154
-        },
-        "pra": {
-          "count": 8,
-          "mae": 3.54,
-          "bias": 1.55,
-          "rmse": 4.168
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 2.789,
-          "bias": 1.304,
-          "rmse": 3.418
-        }
-      }
-    },
-    {
       "player_id": "1641796",
       "player_name": "Pelle Larsson",
       "settled_games": 8,
@@ -5819,39 +6522,39 @@
       }
     },
     {
-      "player_id": "1641842",
-      "player_name": "Ronald Holland II",
+      "player_id": "1642263",
+      "player_name": "Reed Sheppard",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 3.74,
-          "bias": -1.873,
-          "rmse": 4.92
+          "mae": 4.884,
+          "bias": -2.004,
+          "rmse": 5.746
         },
         "rebounds": {
           "count": 8,
-          "mae": 1.349,
-          "bias": -0.014,
-          "rmse": 1.852
+          "mae": 0.915,
+          "bias": 0.158,
+          "rmse": 1.088
         },
         "assists": {
           "count": 8,
-          "mae": 1.121,
-          "bias": -0.454,
-          "rmse": 1.817
+          "mae": 1.676,
+          "bias": -0.444,
+          "rmse": 2.116
         },
         "pra": {
           "count": 8,
-          "mae": 3.629,
-          "bias": -2.341,
-          "rmse": 4.914
+          "mae": 5.312,
+          "bias": -2.29,
+          "rmse": 6.428
         },
         "minutes": {
           "count": 8,
-          "mae": 4.197,
-          "bias": -0.5,
-          "rmse": 4.456
+          "mae": 3.156,
+          "bias": 1.241,
+          "rmse": 3.52
         }
       }
     },
@@ -5889,6 +6592,43 @@
           "mae": 3.609,
           "bias": -1.491,
           "rmse": 3.987
+        }
+      }
+    },
+    {
+      "player_id": "1629060",
+      "player_name": "Rui Hachimura",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 3.356,
+          "bias": -1.919,
+          "rmse": 3.906
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 3.479,
+          "bias": -1.014,
+          "rmse": 3.978
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.528,
+          "bias": -0.568,
+          "rmse": 1.889
+        },
+        "pra": {
+          "count": 8,
+          "mae": 6.231,
+          "bias": -3.496,
+          "rmse": 7.283
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.56,
+          "bias": -1.49,
+          "rmse": 4.743
         }
       }
     },
@@ -6004,39 +6744,39 @@
       }
     },
     {
-      "player_id": "1642264",
-      "player_name": "Stephon Castle",
+      "player_id": "1631106",
+      "player_name": "Tari Eason",
       "settled_games": 8,
       "last_10_games": {
         "points": {
           "count": 8,
-          "mae": 5.832,
-          "bias": -4.5,
-          "rmse": 7.177
+          "mae": 2.945,
+          "bias": -0.017,
+          "rmse": 3.68
         },
         "rebounds": {
           "count": 8,
-          "mae": 2.244,
-          "bias": -1.389,
-          "rmse": 2.889
+          "mae": 2.636,
+          "bias": 1.461,
+          "rmse": 3.102
         },
         "assists": {
           "count": 8,
-          "mae": 2.811,
-          "bias": -1.711,
-          "rmse": 3.155
+          "mae": 1.596,
+          "bias": -0.381,
+          "rmse": 1.804
         },
         "pra": {
           "count": 8,
-          "mae": 8.834,
-          "bias": -7.601,
-          "rmse": 11.566
+          "mae": 5.119,
+          "bias": 1.059,
+          "rmse": 6.4
         },
         "minutes": {
           "count": 8,
-          "mae": 3.526,
-          "bias": -2.969,
-          "rmse": 4.147
+          "mae": 3.975,
+          "bias": 2.737,
+          "rmse": 5.312
         }
       }
     },
@@ -6152,43 +6892,6 @@
       }
     },
     {
-      "player_id": "1630200",
-      "player_name": "Tre Jones",
-      "settled_games": 8,
-      "last_10_games": {
-        "points": {
-          "count": 8,
-          "mae": 3.196,
-          "bias": -2.291,
-          "rmse": 4.03
-        },
-        "rebounds": {
-          "count": 8,
-          "mae": 1.109,
-          "bias": -0.874,
-          "rmse": 1.415
-        },
-        "assists": {
-          "count": 8,
-          "mae": 2.9,
-          "bias": -0.355,
-          "rmse": 3.3
-        },
-        "pra": {
-          "count": 8,
-          "mae": 4.932,
-          "bias": -3.52,
-          "rmse": 6.032
-        },
-        "minutes": {
-          "count": 8,
-          "mae": 5.858,
-          "bias": -1.142,
-          "rmse": 7.47
-        }
-      }
-    },
-    {
       "player_id": "1641783",
       "player_name": "Tristan da Silva",
       "settled_games": 8,
@@ -6296,6 +6999,43 @@
           "mae": 4.683,
           "bias": 2.42,
           "rmse": 6.357
+        }
+      }
+    },
+    {
+      "player_id": "1641705",
+      "player_name": "Victor Wembanyama",
+      "settled_games": 8,
+      "last_10_games": {
+        "points": {
+          "count": 8,
+          "mae": 15.032,
+          "bias": -15.032,
+          "rmse": 16.592
+        },
+        "rebounds": {
+          "count": 8,
+          "mae": 3.446,
+          "bias": -0.979,
+          "rmse": 3.725
+        },
+        "assists": {
+          "count": 8,
+          "mae": 1.619,
+          "bias": 0.559,
+          "rmse": 1.981
+        },
+        "pra": {
+          "count": 8,
+          "mae": 15.45,
+          "bias": -15.45,
+          "rmse": 17.719
+        },
+        "minutes": {
+          "count": 8,
+          "mae": 3.708,
+          "bias": -3.308,
+          "rmse": 3.955
         }
       }
     },
@@ -6485,43 +7225,6 @@
       }
     },
     {
-      "player_id": "1630174",
-      "player_name": "Aaron Nesmith",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 4.653,
-          "bias": -1.113,
-          "rmse": 5.425
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 1.401,
-          "bias": -0.35,
-          "rmse": 1.617
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.441,
-          "bias": -0.441,
-          "rmse": 1.61
-        },
-        "pra": {
-          "count": 7,
-          "mae": 6.561,
-          "bias": -1.904,
-          "rmse": 7.261
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.464,
-          "bias": -3.364,
-          "rmse": 4.816
-        }
-      }
-    },
-    {
       "player_id": "1627936",
       "player_name": "Alex Caruso",
       "settled_games": 7,
@@ -6596,80 +7299,6 @@
       }
     },
     {
-      "player_id": "1630578",
-      "player_name": "Alperen Sengun",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.521,
-          "bias": -3.064,
-          "rmse": 5.714
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.491,
-          "bias": 0.666,
-          "rmse": 3.167
-        },
-        "assists": {
-          "count": 7,
-          "mae": 2.703,
-          "bias": -2.24,
-          "rmse": 3.143
-        },
-        "pra": {
-          "count": 7,
-          "mae": 5.771,
-          "bias": -4.64,
-          "rmse": 8.289
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 2.319,
-          "bias": -1.516,
-          "rmse": 3.125
-        }
-      }
-    },
-    {
-      "player_id": "1641708",
-      "player_name": "Amen Thompson",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 4.157,
-          "bias": -1.574,
-          "rmse": 4.353
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.231,
-          "bias": 0.434,
-          "rmse": 2.566
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.579,
-          "bias": 0.136,
-          "rmse": 1.688
-        },
-        "pra": {
-          "count": 7,
-          "mae": 4.479,
-          "bias": -1.004,
-          "rmse": 4.632
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.894,
-          "bias": -0.037,
-          "rmse": 5.21
-        }
-      }
-    },
-    {
       "player_id": "1641710",
       "player_name": "Anthony Black",
       "settled_games": 7,
@@ -6740,43 +7369,6 @@
           "mae": 3.101,
           "bias": -1.73,
           "rmse": 3.536
-        }
-      }
-    },
-    {
-      "player_id": "1627742",
-      "player_name": "Brandon Ingram",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 6.806,
-          "bias": -4.686,
-          "rmse": 8.401
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.04,
-          "bias": -1.56,
-          "rmse": 2.328
-        },
-        "assists": {
-          "count": 7,
-          "mae": 2.563,
-          "bias": -2.563,
-          "rmse": 3.132
-        },
-        "pra": {
-          "count": 7,
-          "mae": 9.991,
-          "bias": -8.809,
-          "rmse": 10.966
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.211,
-          "bias": -3.966,
-          "rmse": 4.948
         }
       }
     },
@@ -7188,6 +7780,43 @@
       }
     },
     {
+      "player_id": "1627832",
+      "player_name": "Fred VanVleet",
+      "settled_games": 7,
+      "last_10_games": {
+        "points": {
+          "count": 7,
+          "mae": 5.743,
+          "bias": 5.743,
+          "rmse": 6.595
+        },
+        "rebounds": {
+          "count": 7,
+          "mae": 1.016,
+          "bias": 0.95,
+          "rmse": 1.273
+        },
+        "assists": {
+          "count": 7,
+          "mae": 1.771,
+          "bias": -0.411,
+          "rmse": 2.268
+        },
+        "pra": {
+          "count": 7,
+          "mae": 6.283,
+          "bias": 6.283,
+          "rmse": 7.521
+        },
+        "minutes": {
+          "count": 7,
+          "mae": 3.534,
+          "bias": 1.129,
+          "rmse": 4.758
+        }
+      }
+    },
+    {
       "player_id": "1627780",
       "player_name": "Gary Payton II",
       "settled_games": 7,
@@ -7336,43 +7965,6 @@
       }
     },
     {
-      "player_id": "1631095",
-      "player_name": "Jabari Smith Jr.",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 2.65,
-          "bias": -1.921,
-          "rmse": 3.308
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.863,
-          "bias": 1.871,
-          "rmse": 2.951
-        },
-        "assists": {
-          "count": 7,
-          "mae": 0.96,
-          "bias": 0.374,
-          "rmse": 1.109
-        },
-        "pra": {
-          "count": 7,
-          "mae": 4.376,
-          "bias": 0.327,
-          "rmse": 4.943
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.074,
-          "bias": 0.603,
-          "rmse": 4.536
-        }
-      }
-    },
-    {
       "player_id": "1642942",
       "player_name": "Jahmai Mashack",
       "settled_games": 7,
@@ -7480,80 +8072,6 @@
           "mae": 5.606,
           "bias": -0.751,
           "rmse": 6.922
-        }
-      }
-    },
-    {
-      "player_id": "1641771",
-      "player_name": "Jalen Slawson",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.051,
-          "bias": -1.354,
-          "rmse": 4.946
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.599,
-          "bias": -0.85,
-          "rmse": 3.435
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.189,
-          "bias": -0.591,
-          "rmse": 1.449
-        },
-        "pra": {
-          "count": 7,
-          "mae": 5.987,
-          "bias": -2.796,
-          "rmse": 8.696
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.449,
-          "bias": 1.109,
-          "rmse": 5.3
-        }
-      }
-    },
-    {
-      "player_id": "1630188",
-      "player_name": "Jalen Smith",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 6.679,
-          "bias": -2.279,
-          "rmse": 8.979
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 3.236,
-          "bias": -0.393,
-          "rmse": 3.738
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.453,
-          "bias": -0.873,
-          "rmse": 1.631
-        },
-        "pra": {
-          "count": 7,
-          "mae": 7.739,
-          "bias": -3.55,
-          "rmse": 8.884
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.126,
-          "bias": -1.566,
-          "rmse": 5.477
         }
       }
     },
@@ -7854,80 +8372,6 @@
       }
     },
     {
-      "player_id": "1641722",
-      "player_name": "Jordan Hawkins",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 7.869,
-          "bias": -3.409,
-          "rmse": 9.033
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 1.194,
-          "bias": -0.431,
-          "rmse": 1.377
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.363,
-          "bias": -1.097,
-          "rmse": 1.462
-        },
-        "pra": {
-          "count": 7,
-          "mae": 9.42,
-          "bias": -4.94,
-          "rmse": 10.842
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 5.654,
-          "bias": -2.969,
-          "rmse": 7.314
-        }
-      }
-    },
-    {
-      "player_id": "1629162",
-      "player_name": "Jordan McLaughlin",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 2.896,
-          "bias": 0.021,
-          "rmse": 3.32
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 0.504,
-          "bias": 0.193,
-          "rmse": 0.585
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.814,
-          "bias": 1.814,
-          "rmse": 2.008
-        },
-        "pra": {
-          "count": 7,
-          "mae": 3.199,
-          "bias": 2.03,
-          "rmse": 3.989
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 3.903,
-          "bias": 3.697,
-          "rmse": 5.308
-        }
-      }
-    },
-    {
       "player_id": "1629673",
       "player_name": "Jordan Poole",
       "settled_games": 7,
@@ -7961,6 +8405,43 @@
           "mae": 3.193,
           "bias": 2.859,
           "rmse": 3.84
+        }
+      }
+    },
+    {
+      "player_id": "1630581",
+      "player_name": "Josh Giddey",
+      "settled_games": 7,
+      "last_10_games": {
+        "points": {
+          "count": 7,
+          "mae": 5.349,
+          "bias": 0.574,
+          "rmse": 6.439
+        },
+        "rebounds": {
+          "count": 7,
+          "mae": 3.661,
+          "bias": -0.036,
+          "rmse": 4.276
+        },
+        "assists": {
+          "count": 7,
+          "mae": 4.923,
+          "bias": -3.249,
+          "rmse": 6.639
+        },
+        "pra": {
+          "count": 7,
+          "mae": 9.214,
+          "bias": -2.711,
+          "rmse": 13.752
+        },
+        "minutes": {
+          "count": 7,
+          "mae": 4.65,
+          "bias": -1.267,
+          "rmse": 6.182
         }
       }
     },
@@ -8113,117 +8594,6 @@
       }
     },
     {
-      "player_id": "201142",
-      "player_name": "Kevin Durant",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 6.91,
-          "bias": 2.696,
-          "rmse": 7.617
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 3.353,
-          "bias": 1.279,
-          "rmse": 3.68
-        },
-        "assists": {
-          "count": 7,
-          "mae": 2.619,
-          "bias": 0.364,
-          "rmse": 3.017
-        },
-        "pra": {
-          "count": 7,
-          "mae": 10.18,
-          "bias": 4.34,
-          "rmse": 11.515
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 2.916,
-          "bias": 1.219,
-          "rmse": 4.147
-        }
-      }
-    },
-    {
-      "player_id": "1628989",
-      "player_name": "Kevin Huerter",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 4.113,
-          "bias": 3.919,
-          "rmse": 5.455
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.197,
-          "bias": -1.24,
-          "rmse": 2.674
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.194,
-          "bias": -0.429,
-          "rmse": 1.518
-        },
-        "pra": {
-          "count": 7,
-          "mae": 4.667,
-          "bias": 2.247,
-          "rmse": 6.266
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 2.859,
-          "bias": 1.313,
-          "rmse": 3.402
-        }
-      }
-    },
-    {
-      "player_id": "1642920",
-      "player_name": "Kobe Sanders",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.597,
-          "bias": 1.566,
-          "rmse": 4.007
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 1.766,
-          "bias": 0.274,
-          "rmse": 2.056
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.301,
-          "bias": 0.887,
-          "rmse": 1.353
-        },
-        "pra": {
-          "count": 7,
-          "mae": 5.973,
-          "bias": 2.73,
-          "rmse": 6.806
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 10.241,
-          "bias": 4.881,
-          "rmse": 11.726
-        }
-      }
-    },
-    {
       "player_id": "1628398",
       "player_name": "Kyle Kuzma",
       "settled_games": 7,
@@ -8294,43 +8664,6 @@
           "mae": 6.491,
           "bias": 2.709,
           "rmse": 7.768
-        }
-      }
-    },
-    {
-      "player_id": "1626204",
-      "player_name": "Larry Nance Jr.",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 2.886,
-          "bias": -0.786,
-          "rmse": 3.558
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 1.629,
-          "bias": 0.117,
-          "rmse": 2.022
-        },
-        "assists": {
-          "count": 7,
-          "mae": 0.739,
-          "bias": 0.361,
-          "rmse": 0.778
-        },
-        "pra": {
-          "count": 7,
-          "mae": 4.054,
-          "bias": -0.306,
-          "rmse": 5.207
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.887,
-          "bias": 2.613,
-          "rmse": 5.544
         }
       }
     },
@@ -8442,80 +8775,6 @@
           "mae": 4.606,
           "bias": 0.586,
           "rmse": 5.102
-        }
-      }
-    },
-    {
-      "player_id": "1628436",
-      "player_name": "Luke Kornet",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.519,
-          "bias": -1.624,
-          "rmse": 5.978
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.169,
-          "bias": -0.929,
-          "rmse": 3.446
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.363,
-          "bias": -0.754,
-          "rmse": 1.54
-        },
-        "pra": {
-          "count": 7,
-          "mae": 6.131,
-          "bias": -3.311,
-          "rmse": 10.185
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.77,
-          "bias": -2.821,
-          "rmse": 7.106
-        }
-      }
-    },
-    {
-      "player_id": "203935",
-      "player_name": "Marcus Smart",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.741,
-          "bias": 2.416,
-          "rmse": 3.926
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 0.686,
-          "bias": 0.083,
-          "rmse": 0.884
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.133,
-          "bias": -0.507,
-          "rmse": 1.491
-        },
-        "pra": {
-          "count": 7,
-          "mae": 3.821,
-          "bias": 1.993,
-          "rmse": 4.074
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 3.489,
-          "bias": -0.297,
-          "rmse": 3.93
         }
       }
     },
@@ -8705,43 +8964,6 @@
       }
     },
     {
-      "player_id": "1629651",
-      "player_name": "Nic Claxton",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.089,
-          "bias": 1.6,
-          "rmse": 3.243
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 1.84,
-          "bias": 0.931,
-          "rmse": 2.171
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.211,
-          "bias": 0.4,
-          "rmse": 1.305
-        },
-        "pra": {
-          "count": 7,
-          "mae": 3.766,
-          "bias": 2.931,
-          "rmse": 4.191
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.11,
-          "bias": 0.853,
-          "rmse": 4.759
-        }
-      }
-    },
-    {
       "player_id": "202696",
       "player_name": "Nikola Vučević",
       "settled_games": 7,
@@ -8927,43 +9149,6 @@
       }
     },
     {
-      "player_id": "1642263",
-      "player_name": "Reed Sheppard",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 4.316,
-          "bias": -3.556,
-          "rmse": 5.149
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 0.783,
-          "bias": -0.083,
-          "rmse": 0.932
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.897,
-          "bias": -0.489,
-          "rmse": 2.261
-        },
-        "pra": {
-          "count": 7,
-          "mae": 4.56,
-          "bias": -4.129,
-          "rmse": 5.589
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 2.674,
-          "bias": 0.486,
-          "rmse": 2.84
-        }
-      }
-    },
-    {
       "player_id": "1631199",
       "player_name": "Ron Harper Jr.",
       "settled_games": 7,
@@ -8997,43 +9182,6 @@
           "mae": 4.311,
           "bias": 1.543,
           "rmse": 5.058
-        }
-      }
-    },
-    {
-      "player_id": "1629060",
-      "player_name": "Rui Hachimura",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.74,
-          "bias": -2.097,
-          "rmse": 4.168
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 3.646,
-          "bias": -0.829,
-          "rmse": 4.162
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.681,
-          "bias": -0.713,
-          "rmse": 2.012
-        },
-        "pra": {
-          "count": 7,
-          "mae": 6.76,
-          "bias": -3.634,
-          "rmse": 7.726
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 3.676,
-          "bias": -1.31,
-          "rmse": 4.963
         }
       }
     },
@@ -9260,43 +9408,6 @@
       }
     },
     {
-      "player_id": "1631106",
-      "player_name": "Tari Eason",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 3.244,
-          "bias": 0.101,
-          "rmse": 3.921
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 2.749,
-          "bias": 1.406,
-          "rmse": 3.242
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.739,
-          "bias": -0.521,
-          "rmse": 1.915
-        },
-        "pra": {
-          "count": 7,
-          "mae": 5.623,
-          "bias": 0.983,
-          "rmse": 6.815
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 4.539,
-          "bias": 3.133,
-          "rmse": 5.679
-        }
-      }
-    },
-    {
       "player_id": "1629660",
       "player_name": "Ty Jerome",
       "settled_games": 7,
@@ -9330,43 +9441,6 @@
           "mae": 1.077,
           "bias": 0.614,
           "rmse": 1.33
-        }
-      }
-    },
-    {
-      "player_id": "1641705",
-      "player_name": "Victor Wembanyama",
-      "settled_games": 7,
-      "last_10_games": {
-        "points": {
-          "count": 7,
-          "mae": 13.59,
-          "bias": -13.59,
-          "rmse": 14.98
-        },
-        "rebounds": {
-          "count": 7,
-          "mae": 3.456,
-          "bias": -0.636,
-          "rmse": 3.772
-        },
-        "assists": {
-          "count": 7,
-          "mae": 1.286,
-          "bias": 1.203,
-          "rmse": 1.502
-        },
-        "pra": {
-          "count": 7,
-          "mae": 13.021,
-          "bias": -13.021,
-          "rmse": 14.436
-        },
-        "minutes": {
-          "count": 7,
-          "mae": 3.399,
-          "bias": -2.941,
-          "rmse": 3.6
         }
       }
     },
@@ -9630,6 +9704,43 @@
       }
     },
     {
+      "player_id": "1643552",
+      "player_name": "Braden Smith",
+      "settled_games": 6,
+      "last_10_games": {
+        "points": {
+          "count": 6,
+          "mae": 2.67,
+          "bias": -0.033,
+          "rmse": 3.054
+        },
+        "rebounds": {
+          "count": 6,
+          "mae": 1.26,
+          "bias": -0.31,
+          "rmse": 1.5
+        },
+        "assists": {
+          "count": 6,
+          "mae": 3.52,
+          "bias": -1.37,
+          "rmse": 4.253
+        },
+        "pra": {
+          "count": 6,
+          "mae": 6.698,
+          "bias": -1.712,
+          "rmse": 8.137
+        },
+        "minutes": {
+          "count": 6,
+          "mae": 8.493,
+          "bias": -1.71,
+          "rmse": 9.441
+        }
+      }
+    },
+    {
       "player_id": "1642382",
       "player_name": "Branden Carlson",
       "settled_games": 6,
@@ -9889,43 +10000,6 @@
       }
     },
     {
-      "player_id": "1627832",
-      "player_name": "Fred VanVleet",
-      "settled_games": 6,
-      "last_10_games": {
-        "points": {
-          "count": 6,
-          "mae": 4.833,
-          "bias": 4.833,
-          "rmse": 5.462
-        },
-        "rebounds": {
-          "count": 6,
-          "mae": 0.82,
-          "bias": 0.743,
-          "rmse": 1.045
-        },
-        "assists": {
-          "count": 6,
-          "mae": 1.905,
-          "bias": -0.318,
-          "rmse": 2.418
-        },
-        "pra": {
-          "count": 6,
-          "mae": 5.258,
-          "bias": 5.258,
-          "rmse": 6.343
-        },
-        "minutes": {
-          "count": 6,
-          "mae": 3.502,
-          "bias": 1.938,
-          "rmse": 4.908
-        }
-      }
-    },
-    {
       "player_id": "1628960",
       "player_name": "Grayson Allen",
       "settled_games": 6,
@@ -10074,39 +10148,39 @@
       }
     },
     {
-      "player_id": "1630581",
-      "player_name": "Josh Giddey",
+      "player_id": "1630643",
+      "player_name": "Jay Huff",
       "settled_games": 6,
       "last_10_games": {
         "points": {
           "count": 6,
-          "mae": 5.63,
-          "bias": 0.06,
-          "rmse": 6.792
+          "mae": 7.288,
+          "bias": -2.932,
+          "rmse": 8.464
         },
         "rebounds": {
           "count": 6,
-          "mae": 3.555,
-          "bias": -0.758,
-          "rmse": 4.272
+          "mae": 1.61,
+          "bias": -0.42,
+          "rmse": 2.087
         },
         "assists": {
           "count": 6,
-          "mae": 5.06,
-          "bias": -3.107,
-          "rmse": 6.973
+          "mae": 0.495,
+          "bias": 0.245,
+          "rmse": 0.532
         },
         "pra": {
           "count": 6,
-          "mae": 10.108,
-          "bias": -3.805,
-          "rmse": 14.771
+          "mae": 8.905,
+          "bias": -3.105,
+          "rmse": 9.897
         },
         "minutes": {
           "count": 6,
-          "mae": 4.727,
-          "bias": -2.177,
-          "rmse": 6.455
+          "mae": 9.623,
+          "bias": 2.723,
+          "rmse": 10.203
         }
       }
     },
@@ -10666,6 +10740,43 @@
       }
     },
     {
+      "player_id": "1643542",
+      "player_name": "Tarris Reed Jr.",
+      "settled_games": 6,
+      "last_10_games": {
+        "points": {
+          "count": 6,
+          "mae": 2.863,
+          "bias": 1.107,
+          "rmse": 3.082
+        },
+        "rebounds": {
+          "count": 6,
+          "mae": 2.213,
+          "bias": -0.66,
+          "rmse": 2.756
+        },
+        "assists": {
+          "count": 6,
+          "mae": 0.463,
+          "bias": 0.24,
+          "rmse": 0.478
+        },
+        "pra": {
+          "count": 6,
+          "mae": 4.828,
+          "bias": 0.688,
+          "rmse": 5.64
+        },
+        "minutes": {
+          "count": 6,
+          "mae": 4.17,
+          "bias": 1.747,
+          "rmse": 4.878
+        }
+      }
+    },
+    {
       "player_id": "1628418",
       "player_name": "Thomas Bryant",
       "settled_games": 6,
@@ -11036,43 +11147,6 @@
       }
     },
     {
-      "player_id": "1643552",
-      "player_name": "Braden Smith",
-      "settled_games": 5,
-      "last_10_games": {
-        "points": {
-          "count": 5,
-          "mae": 3.044,
-          "bias": -0.2,
-          "rmse": 3.326
-        },
-        "rebounds": {
-          "count": 5,
-          "mae": 1.098,
-          "bias": 0.042,
-          "rmse": 1.358
-        },
-        "assists": {
-          "count": 5,
-          "mae": 3.988,
-          "bias": -1.88,
-          "rmse": 4.629
-        },
-        "pra": {
-          "count": 5,
-          "mae": 8.02,
-          "bias": -2.036,
-          "rmse": 8.913
-        },
-        "minutes": {
-          "count": 5,
-          "mae": 9.368,
-          "bias": -2.876,
-          "rmse": 10.176
-        }
-      }
-    },
-    {
       "player_id": "1642964",
       "player_name": "Brooks Barnhizer",
       "settled_games": 5,
@@ -11258,6 +11332,43 @@
       }
     },
     {
+      "player_id": "1629130",
+      "player_name": "Duncan Robinson",
+      "settled_games": 5,
+      "last_10_games": {
+        "points": {
+          "count": 5,
+          "mae": 3.078,
+          "bias": 0.498,
+          "rmse": 3.631
+        },
+        "rebounds": {
+          "count": 5,
+          "mae": 0.656,
+          "bias": 0.232,
+          "rmse": 0.766
+        },
+        "assists": {
+          "count": 5,
+          "mae": 0.47,
+          "bias": -0.074,
+          "rmse": 0.554
+        },
+        "pra": {
+          "count": 5,
+          "mae": 2.794,
+          "bias": 0.654,
+          "rmse": 3.499
+        },
+        "minutes": {
+          "count": 5,
+          "mae": 3.574,
+          "bias": -2.214,
+          "rmse": 3.614
+        }
+      }
+    },
+    {
       "player_id": "1629216",
       "player_name": "Gabe Vincent",
       "settled_games": 5,
@@ -11439,43 +11550,6 @@
           "mae": 11.194,
           "bias": 11.194,
           "rmse": 11.501
-        }
-      }
-    },
-    {
-      "player_id": "1630643",
-      "player_name": "Jay Huff",
-      "settled_games": 5,
-      "last_10_games": {
-        "points": {
-          "count": 5,
-          "mae": 7.478,
-          "bias": -4.786,
-          "rmse": 8.828
-        },
-        "rebounds": {
-          "count": 5,
-          "mae": 1.464,
-          "bias": -0.972,
-          "rmse": 2.033
-        },
-        "assists": {
-          "count": 5,
-          "mae": 0.45,
-          "bias": 0.15,
-          "rmse": 0.486
-        },
-        "pra": {
-          "count": 5,
-          "mae": 8.808,
-          "bias": -5.604,
-          "rmse": 9.995
-        },
-        "minutes": {
-          "count": 5,
-          "mae": 9.02,
-          "bias": 0.74,
-          "rmse": 9.643
         }
       }
     },
@@ -11739,6 +11813,43 @@
       }
     },
     {
+      "player_id": "204456",
+      "player_name": "T.J. McConnell",
+      "settled_games": 5,
+      "last_10_games": {
+        "points": {
+          "count": 5,
+          "mae": 3.488,
+          "bias": -1.68,
+          "rmse": 4.382
+        },
+        "rebounds": {
+          "count": 5,
+          "mae": 1.096,
+          "bias": 0.492,
+          "rmse": 1.144
+        },
+        "assists": {
+          "count": 5,
+          "mae": 1.528,
+          "bias": -0.044,
+          "rmse": 1.647
+        },
+        "pra": {
+          "count": 5,
+          "mae": 3.494,
+          "bias": -1.234,
+          "rmse": 5.571
+        },
+        "minutes": {
+          "count": 5,
+          "mae": 2.034,
+          "bias": -0.826,
+          "rmse": 2.451
+        }
+      }
+    },
+    {
       "player_id": "1629605",
       "player_name": "Tacko Fall",
       "settled_games": 5,
@@ -11776,43 +11887,6 @@
       }
     },
     {
-      "player_id": "1643542",
-      "player_name": "Tarris Reed Jr.",
-      "settled_games": 5,
-      "last_10_games": {
-        "points": {
-          "count": 5,
-          "mae": 3.004,
-          "bias": 0.896,
-          "rmse": 3.235
-        },
-        "rebounds": {
-          "count": 5,
-          "mae": 2.296,
-          "bias": -1.152,
-          "rmse": 2.91
-        },
-        "assists": {
-          "count": 5,
-          "mae": 0.472,
-          "bias": 0.204,
-          "rmse": 0.488
-        },
-        "pra": {
-          "count": 5,
-          "mae": 4.916,
-          "bias": -0.052,
-          "rmse": 5.858
-        },
-        "minutes": {
-          "count": 5,
-          "mae": 3.526,
-          "bias": 0.618,
-          "rmse": 4.199
-        }
-      }
-    },
-    {
       "player_id": "1642275",
       "player_name": "Tidjane Salaün",
       "settled_games": 5,
@@ -11846,6 +11920,43 @@
           "mae": 3.994,
           "bias": 2.394,
           "rmse": 4.592
+        }
+      }
+    },
+    {
+      "player_id": "1642449",
+      "player_name": "Tolu Smith",
+      "settled_games": 5,
+      "last_10_games": {
+        "points": {
+          "count": 5,
+          "mae": 4.334,
+          "bias": -3.094,
+          "rmse": 5.754
+        },
+        "rebounds": {
+          "count": 5,
+          "mae": 4.83,
+          "bias": -4.502,
+          "rmse": 5.649
+        },
+        "assists": {
+          "count": 5,
+          "mae": 1.016,
+          "bias": -0.632,
+          "rmse": 1.548
+        },
+        "pra": {
+          "count": 5,
+          "mae": 9.602,
+          "bias": -8.226,
+          "rmse": 11.705
+        },
+        "minutes": {
+          "count": 5,
+          "mae": 7.962,
+          "bias": -4.602,
+          "rmse": 9.47
         }
       }
     },
@@ -12035,6 +12146,43 @@
       }
     },
     {
+      "player_id": "203991",
+      "player_name": "Clint Capela",
+      "settled_games": 4,
+      "last_10_games": {
+        "points": {
+          "count": 4,
+          "mae": 1.885,
+          "bias": 1.885,
+          "rmse": 2.086
+        },
+        "rebounds": {
+          "count": 4,
+          "mae": 1.887,
+          "bias": 1.667,
+          "rmse": 2.531
+        },
+        "assists": {
+          "count": 4,
+          "mae": 0.775,
+          "bias": -0.35,
+          "rmse": 0.945
+        },
+        "pra": {
+          "count": 4,
+          "mae": 3.587,
+          "bias": 3.203,
+          "rmse": 4.79
+        },
+        "minutes": {
+          "count": 4,
+          "mae": 5.43,
+          "bias": 5.07,
+          "rmse": 6.977
+        }
+      }
+    },
+    {
       "player_id": "1631342",
       "player_name": "Daeqwon Plowden",
       "settled_games": 4,
@@ -12072,43 +12220,6 @@
       }
     },
     {
-      "player_id": "1629130",
-      "player_name": "Duncan Robinson",
-      "settled_games": 4,
-      "last_10_games": {
-        "points": {
-          "count": 4,
-          "mae": 2.805,
-          "bias": 1.665,
-          "rmse": 3.484
-        },
-        "rebounds": {
-          "count": 4,
-          "mae": 0.648,
-          "bias": 0.463,
-          "rmse": 0.784
-        },
-        "assists": {
-          "count": 4,
-          "mae": 0.513,
-          "bias": -0.167,
-          "rmse": 0.601
-        },
-        "pra": {
-          "count": 4,
-          "mae": 2.35,
-          "bias": 1.96,
-          "rmse": 3.176
-        },
-        "minutes": {
-          "count": 4,
-          "mae": 3.385,
-          "bias": -1.685,
-          "rmse": 3.412
-        }
-      }
-    },
-    {
       "player_id": "1642268",
       "player_name": "Isaiah Collier",
       "settled_games": 4,
@@ -12142,6 +12253,43 @@
           "mae": 3.57,
           "bias": 0.425,
           "rmse": 3.92
+        }
+      }
+    },
+    {
+      "player_id": "1643551",
+      "player_name": "Ja'Kobi Gillespie",
+      "settled_games": 4,
+      "last_10_games": {
+        "points": {
+          "count": 4,
+          "mae": 5.235,
+          "bias": -2.74,
+          "rmse": 7.952
+        },
+        "rebounds": {
+          "count": 4,
+          "mae": 0.885,
+          "bias": -0.585,
+          "rmse": 0.998
+        },
+        "assists": {
+          "count": 4,
+          "mae": 1.567,
+          "bias": -0.887,
+          "rmse": 1.956
+        },
+        "pra": {
+          "count": 4,
+          "mae": 7.348,
+          "bias": -4.212,
+          "rmse": 9.487
+        },
+        "minutes": {
+          "count": 4,
+          "mae": 8.25,
+          "bias": -4.98,
+          "rmse": 9.687
         }
       }
     },
@@ -12590,43 +12738,6 @@
       }
     },
     {
-      "player_id": "204456",
-      "player_name": "T.J. McConnell",
-      "settled_games": 4,
-      "last_10_games": {
-        "points": {
-          "count": 4,
-          "mae": 3.965,
-          "bias": -1.705,
-          "rmse": 4.836
-        },
-        "rebounds": {
-          "count": 4,
-          "mae": 1.232,
-          "bias": 0.752,
-          "rmse": 1.25
-        },
-        "assists": {
-          "count": 4,
-          "mae": 1.41,
-          "bias": -0.555,
-          "rmse": 1.546
-        },
-        "pra": {
-          "count": 4,
-          "mae": 4.332,
-          "bias": -1.507,
-          "rmse": 6.228
-        },
-        "minutes": {
-          "count": 4,
-          "mae": 2.078,
-          "bias": -0.568,
-          "rmse": 2.578
-        }
-      }
-    },
-    {
       "player_id": "1629611",
       "player_name": "Terance Mann",
       "settled_games": 4,
@@ -12660,43 +12771,6 @@
           "mae": 8.957,
           "bias": 8.957,
           "rmse": 9.227
-        }
-      }
-    },
-    {
-      "player_id": "1642449",
-      "player_name": "Tolu Smith",
-      "settled_games": 4,
-      "last_10_games": {
-        "points": {
-          "count": 4,
-          "mae": 5.242,
-          "bias": -3.692,
-          "rmse": 6.424
-        },
-        "rebounds": {
-          "count": 4,
-          "mae": 4.828,
-          "bias": -4.418,
-          "rmse": 5.834
-        },
-        "assists": {
-          "count": 4,
-          "mae": 0.443,
-          "bias": 0.038,
-          "rmse": 0.508
-        },
-        "pra": {
-          "count": 4,
-          "mae": 9.793,
-          "bias": -8.073,
-          "rmse": 12.317
-        },
-        "minutes": {
-          "count": 4,
-          "mae": 8.802,
-          "bias": -4.602,
-          "rmse": 10.335
         }
       }
     },
@@ -13034,43 +13108,6 @@
       }
     },
     {
-      "player_id": "203991",
-      "player_name": "Clint Capela",
-      "settled_games": 3,
-      "last_10_games": {
-        "points": {
-          "count": 3,
-          "mae": 1.773,
-          "bias": 1.773,
-          "rmse": 2.04
-        },
-        "rebounds": {
-          "count": 3,
-          "mae": 1.533,
-          "bias": 1.24,
-          "rmse": 2.375
-        },
-        "assists": {
-          "count": 3,
-          "mae": 0.927,
-          "bias": -0.573,
-          "rmse": 1.076
-        },
-        "pra": {
-          "count": 3,
-          "mae": 2.95,
-          "bias": 2.437,
-          "rmse": 4.528
-        },
-        "minutes": {
-          "count": 3,
-          "mae": 5.067,
-          "bias": 4.587,
-          "rmse": 7.123
-        }
-      }
-    },
-    {
       "player_id": "1641854",
       "player_name": "Craig Porter Jr.",
       "settled_games": 3,
@@ -13289,43 +13326,6 @@
           "mae": 5.78,
           "bias": 5.78,
           "rmse": 5.998
-        }
-      }
-    },
-    {
-      "player_id": "1643551",
-      "player_name": "Ja'Kobi Gillespie",
-      "settled_games": 3,
-      "last_10_games": {
-        "points": {
-          "count": 3,
-          "mae": 1.817,
-          "bias": 1.51,
-          "rmse": 2.082
-        },
-        "rebounds": {
-          "count": 3,
-          "mae": 0.987,
-          "bias": -0.587,
-          "rmse": 1.102
-        },
-        "assists": {
-          "count": 3,
-          "mae": 1.623,
-          "bias": -0.717,
-          "rmse": 2.109
-        },
-        "pra": {
-          "count": 3,
-          "mae": 3.973,
-          "bias": 0.207,
-          "rmse": 4.275
-        },
-        "minutes": {
-          "count": 3,
-          "mae": 5.78,
-          "bias": -1.42,
-          "rmse": 6.586
         }
       }
     },
