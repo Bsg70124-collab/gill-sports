@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-14T06:36:36.826668+00:00",
+  "updated_at_utc": "2026-12-14T07:01:26.943457+00:00",
   "source": "Gill Sports private NBA engine (sanitized display feed)",
   "notice": "Unverified model candidates. No injury or sportsbook odds verification. Not betting advice.",
   "counts": {
     "SETTLED": 2707,
-    "PENDING": 454,
+    "PENDING": 450,
     "DNP_OR_UNMATCHED": 1758,
     "DATA_ERROR": 0
   },
@@ -104295,23 +104295,6 @@
       "status": "PENDING"
     },
     {
-      "game_id": "401910105",
-      "matchup": "BKN@DET",
-      "game_date": "2026-12-14",
-      "player_id": 1629611,
-      "player_name": "Terance Mann",
-      "team_id": 1610612751,
-      "opponent_team_id": 1610612765,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 2.36,
-      "pred_rebounds": 1.88,
-      "pred_assists": 1.17,
-      "pred_minutes": 11.72,
-      "pred_pra": 5.41,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
       "game_id": "401910109",
       "matchup": "MIL@DAL",
       "game_date": "2026-12-14",
@@ -104359,23 +104342,6 @@
       "pred_assists": 1.77,
       "pred_minutes": 16.92,
       "pred_pra": 11.87,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
-      "game_id": "401910114",
-      "matchup": "NO@LAL",
-      "game_date": "2026-12-14",
-      "player_id": 1630530,
-      "player_name": "Trey Murphy III",
-      "team_id": 1610612740,
-      "opponent_team_id": 1610612747,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 16.72,
-      "pred_rebounds": 4.27,
-      "pred_assists": 2.54,
-      "pred_minutes": 31.58,
-      "pred_pra": 23.53,
       "model_verified_for_betting": false,
       "status": "PENDING"
     },
@@ -105107,23 +105073,6 @@
       "pred_assists": 2.4,
       "pred_minutes": 26.63,
       "pred_pra": 21.91,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
-      "game_id": "401910114",
-      "matchup": "NO@LAL",
-      "game_date": "2026-12-14",
-      "player_id": 1629673,
-      "player_name": "Jordan Poole",
-      "team_id": 1610612740,
-      "opponent_team_id": 1610612747,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 11.74,
-      "pred_rebounds": 1.83,
-      "pred_assists": 2.61,
-      "pred_minutes": 21.44,
-      "pred_pra": 16.17,
       "model_verified_for_betting": false,
       "status": "PENDING"
     },
@@ -107266,23 +107215,6 @@
       "pred_assists": 3.28,
       "pred_minutes": 31.14,
       "pred_pra": 21.31,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
-      "game_id": "401910105",
-      "matchup": "BKN@DET",
-      "game_date": "2026-12-14",
-      "player_id": 1629008,
-      "player_name": "Michael Porter Jr.",
-      "team_id": 1610612751,
-      "opponent_team_id": 1610612765,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 19.65,
-      "pred_rebounds": 7.07,
-      "pred_assists": 1.87,
-      "pred_minutes": 34.77,
-      "pred_pra": 28.59,
       "model_verified_for_betting": false,
       "status": "PENDING"
     },
@@ -110702,6 +110634,40 @@
       "pred_pra": 4.09,
       "model_verified_for_betting": false,
       "status": "PENDING"
+    }
+  ],
+  "withheld_roster_mismatches": [
+    {
+      "game_id": "401910105",
+      "player_id": "1629611",
+      "game_date": "2026-12-14",
+      "player_name": "Terance Mann",
+      "confirmed_team": "New Orleans Pelicans",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910114",
+      "player_id": "1630530",
+      "game_date": "2026-12-14",
+      "player_name": "Trey Murphy III",
+      "confirmed_team": "Brooklyn Nets",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910114",
+      "player_id": "1629673",
+      "game_date": "2026-12-14",
+      "player_name": "Jordan Poole",
+      "confirmed_team": "Brooklyn Nets",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910105",
+      "player_id": "1629008",
+      "game_date": "2026-12-14",
+      "player_name": "Michael Porter Jr.",
+      "confirmed_team": "New Orleans Pelicans",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
     }
   ],
   "history_scope": "all_available_private_dated_forecasts",
