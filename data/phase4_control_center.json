@@ -1,53 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T03:57:47.515755+00:00",
-  "overall_state": "DEGRADED",
+  "generated_at_utc": "2026-12-14T05:55:29.008374+00:00",
+  "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-14T03:48:02.190620+00:00",
-      "age_minutes": 9.8,
+      "age_minutes": 127.4,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-14T03:57:12.241151+00:00",
-      "age_minutes": 0.6,
+      "age_minutes": 118.3,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-12T16:55:37.639045+00:00",
-      "age_minutes": 2102.2,
+      "age_minutes": 2219.9,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-12-14T03:57:23.115559+00:00",
-      "age_minutes": 0.4,
+      "observed_at_utc": "2026-12-14T05:55:16.386146+00:00",
+      "age_minutes": 0.2,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
-      "observed_at_utc": "2026-12-14T03:57:21.053775+00:00",
-      "age_minutes": 0.4,
+      "observed_at_utc": "2026-12-14T03:58:15.196591+00:00",
+      "age_minutes": 117.2,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-14T03:57:21.977514+00:00",
-      "age_minutes": 0.4,
+      "age_minutes": 118.1,
       "max_age_minutes": 240
     }
   },
   "alerts": {
-    "critical": [],
+    "critical": [
+      {
+        "key": "games",
+        "reason": "STALE"
+      }
+    ],
     "warning": [
       {
         "key": "odds",
