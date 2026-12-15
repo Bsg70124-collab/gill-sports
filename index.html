@@ -612,6 +612,19 @@ function renderPlayers() {
   }).join('') || blank(7,'No matching player projections.');
 }
 
+const officialReport='https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf';
+const officialAsOf=Date.parse('2026-12-15T00:45:00Z');
+const officialRows=[
+ ['401910105','1629750','Javonte Green','Out'],['401910105','1630595','Cade Cunningham','Out'],
+ ['401910114','1629029','Luka Doncic','Out'],['401910115','1628368',"De'Aaron Fox",'Out'],
+ ['401910115','1628436','Luke Kornet','Out'],['401910115','1629640','Keldon Johnson','Out'],
+ ['401910115','1642844','Dylan Harper','Questionable']
+];
+function officialStatus(row,fallbackGame){
+ const game=String(row.game_id??fallbackGame??'');
+ const canon=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ return officialRows.find(([g,id,name])=>g===game&&(row.player_id!=null?String(row.player_id)===id:canon(row.player_name)===canon(name)))?.[3];
+}
 function marketRows() {
   const data=Array.isArray(liveMarketFeed?.rows)?liveMarketFeed.rows:[];
   const now=Date.now();
@@ -629,6 +642,7 @@ function marketRows() {
       && now>=captured && now-captured<=30*60000
       && now<tipoff-20*60000
       && r.quote_stale_at_capture!==true;
+    if(mode!=='expired' && now<tipoff && officialStatus(r,liveMarketFeed?.game?.game_id)==='Out')return false;
     if(mode==='fresh' && !fresh)return false;
     if(mode==='expired' && fresh)return false;
     if(mode==='validated' && r.validated_edge!==true)return false;
