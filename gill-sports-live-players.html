@@ -170,6 +170,7 @@ function paint(){
 async function refresh(){
  const b=$('refresh');b.disabled=true;
  try{
+  await window.gillOfficialAvailability?.ready;
   const res=await fetch('data/player_live.json?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('player_live.json HTTP '+res.status);const d=await res.json();if(!Array.isArray(d.rows))throw Error('Player feed has no rows array');feed=d;
   injuries=new Map();injury=null;
   try{const ir=await fetch('data/injury_watch.json?v='+Date.now(),{cache:'no-store'});if(!ir.ok)throw Error('injury_watch.json HTTP '+ir.status);const obj=await ir.json();if(!Array.isArray(obj.rows))throw Error('Injury feed has no rows array');injury=obj;for(const row of obj.rows)injuries.set(key(row),row);}catch(err){console.warn('Injury feed unavailable:',err);}
@@ -186,6 +187,9 @@ async function refresh(){
    link.href=window.gillOfficialAvailability?.report??officialReport;link.textContent='linked NBA injury report';link.target='_blank';link.rel='noopener noreferrer';
    $('notice').append(' Hidden from current projections: '+[...new Set(inactive.map(r=>r.player_name))].join(', ')+'. Official Out as of the ',link,'. Status may change; historical records are unchanged.');
   }
+  const issued=window.gillOfficialAvailability?.updated;
+  if(issued)$('notice').append(' Official report issued '+issued+' (matched players only).');
+  else $('notice').append(' No fresh automated NBA report: unlisted availability remains unverified.');
   $('notice').style.borderLeftColor=held.length?'#f0b35d':'#58dfab';
   if(injury){const age=Date.now()-Date.parse(injury.updated_at_utc);$('injury-note').textContent=`ESPN injury-feed warnings: ${injury.flagged_rows??'?'} / ${injury.candidate_rows??'?'}. Last checked: ${injury.updated_at_utc||'unknown'}. ${!Number.isFinite(age)||age>4*3600000?'WARNING: Injury feed is stale or time is invalid. ':''}Name-only matches require official verification.`;}else{$('injury-note').textContent='Injury feed is unavailable. Every player availability status is unverified.';}
   $('updated').textContent='Forecasts published: '+(feed.updated_at_utc||'unknown')+' · Gill Sports experimental tracker';paint();
