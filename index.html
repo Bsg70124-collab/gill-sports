@@ -365,6 +365,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 Gill Sports | Independent research dashboard · Experimental forecasts; no guaranteed betting outcomes.
 </footer>
 
+<script src="official-availability.js"></script>
 <script>
 'use strict';
 
@@ -615,6 +616,8 @@ function renderPlayers() {
 const officialReport='https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_45PM.pdf';
 const officialTipoffs={'401910105':'2026-12-15T00:00:00Z','401910114':'2026-12-15T03:00:00Z','401910115':'2026-12-16T01:00:00Z','401910116':'2026-12-16T04:00:00Z'};
 function upcomingOfficialStatus(row,fallbackGame,now=Date.now()){
+ const shared=typeof window==='undefined'?null:window.gillOfficialAvailability;
+ if(shared)return shared.status(row,fallbackGame,now);
  const game=String(row.game_id??fallbackGame??'');
  return now<Date.parse(officialTipoffs[game]??'')?officialStatus(row,fallbackGame):undefined;
 }
