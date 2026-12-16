@@ -866,6 +866,7 @@ function renderFeedHealth() {
     ['Game predictions',live?.last_refresh,120,'data/live.json'],
     ['Player projections / grading',livePlayerFeed?.updated_at_utc,180,'data/player_live.json'],
     ['Sportsbook quote capture',liveMarketFeed?.odds_captured_at_utc,30,'data/nba_market_comparison.json'],
+    ['Official NBA report (matched only)',window.gillOfficialAvailability?.updated,360,'data/official_availability.json'],
     ['Injury watch',injuryFeed?.updated_at_utc,240,'data/injury_watch.json'],
     ['Research previews',parlayResearch?.generated_at_utc,12*60,'data/parlay_research_previews.json'],
     ['Strict parlay generator',parlayRunStatus?.checked_at_utc,12*60,'data/parlay_generation_status.json'],
@@ -980,6 +981,7 @@ async function loadAll(tabName=null) {
   b.textContent='Loading...';
 
   try {
+    await window.gillOfficialAvailability?.ready;
     const entries=[
       ['data/live.json','live'],
       ['data/forecasts.json','history'],
