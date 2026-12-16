@@ -1,3 +1,5 @@
+(() => {
+'use strict';
 /* Reviewed display-only NBA availability overlay. Replace report URL and game-scoped
  * records together when newer NBA official reports supersede them. Only future
  * fixtures are eligible; a missing or unreviewed player is not declared active.
@@ -24,3 +26,6 @@ function officialStatus(row,fallbackGame){
  const canon=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
  return officialRows.find(([g,id,name])=>g===game&&(row.player_id!=null?String(row.player_id)===id:canon(row.player_name)===canon(name)))?.[3];
 }
+
+window.gillOfficialAvailability=Object.freeze({report:officialReport,status:upcomingOfficialStatus});
+})();
