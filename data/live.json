@@ -7880,9 +7880,9 @@
       "away_id": "24",
       "home": "Cleveland Cavaliers",
       "away": "San Antonio Spurs",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 113.0,
+      "away_score": 117.0,
+      "completed": true
     },
     "nba-401910116": {
       "id": "nba-401910116",
@@ -7892,9 +7892,9 @@
       "away_id": "7",
       "home": "Portland Trail Blazers",
       "away": "Denver Nuggets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 111.0,
+      "away_score": 120.0,
+      "completed": true
     },
     "nba-401910117": {
       "id": "nba-401910117",
@@ -8048,6 +8048,54 @@
       "away_id": "13",
       "home": "Minnesota Timberwolves",
       "away": "Los Angeles Lakers",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
+    },
+    "nba-401910130": {
+      "id": "nba-401910130",
+      "sport": "nba",
+      "start": "2026-12-18T00:00Z",
+      "home_id": "11",
+      "away_id": "22",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
+    },
+    "nba-401910131": {
+      "id": "nba-401910131",
+      "sport": "nba",
+      "start": "2026-12-18T00:00Z",
+      "home_id": "20",
+      "away_id": "6",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
+    },
+    "nba-401910132": {
+      "id": "nba-401910132",
+      "sport": "nba",
+      "start": "2026-12-18T02:00Z",
+      "home_id": "7",
+      "away_id": "1",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
+    },
+    "nfl-401873124": {
+      "id": "nfl-401873124",
+      "sport": "nfl",
+      "start": "2026-12-18T01:15Z",
+      "home_id": "24",
+      "away_id": "25",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
       "home_score": null,
       "away_score": null,
       "completed": false
@@ -12516,7 +12564,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-14T03:48:02.190620+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-16T09:12:49.583362+00:00",
+      "final_score": "San Antonio Spurs 117 – Cleveland Cavaliers 113"
     },
     "nba-401910116": {
       "id": "nba-401910116",
@@ -12536,7 +12586,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-14T03:48:02.190620+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-16T09:12:49.583362+00:00",
+      "final_score": "Denver Nuggets 120 – Portland Trail Blazers 111"
     },
     "nba-401910117": {
       "id": "nba-401910117",
@@ -12797,10 +12849,90 @@
       "k": 18,
       "locked_at": "2026-12-15T19:34:19.807230+00:00",
       "result": "pending"
+    },
+    "nba-401910130": {
+      "id": "nba-401910130",
+      "sport": "nba",
+      "start": "2026-12-18T00:00Z",
+      "home_id": "11",
+      "away_id": "22",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.5083,
+      "away_probability": 0.4917,
+      "pick": "Indiana Pacers",
+      "confidence": 0.5083,
+      "model": "elo-v1",
+      "k": 18,
+      "locked_at": "2026-12-16T09:12:49.583362+00:00",
+      "result": "pending"
+    },
+    "nba-401910131": {
+      "id": "nba-401910131",
+      "sport": "nba",
+      "start": "2026-12-18T00:00Z",
+      "home_id": "20",
+      "away_id": "6",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.6273,
+      "away_probability": 0.3727,
+      "pick": "Philadelphia 76ers",
+      "confidence": 0.6273,
+      "model": "elo-v1",
+      "k": 18,
+      "locked_at": "2026-12-16T09:12:49.583362+00:00",
+      "result": "pending"
+    },
+    "nba-401910132": {
+      "id": "nba-401910132",
+      "sport": "nba",
+      "start": "2026-12-18T02:00Z",
+      "home_id": "7",
+      "away_id": "1",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.5739,
+      "away_probability": 0.4261,
+      "pick": "Denver Nuggets",
+      "confidence": 0.5739,
+      "model": "elo-v1",
+      "k": 18,
+      "locked_at": "2026-12-16T09:12:49.583362+00:00",
+      "result": "pending"
+    },
+    "nfl-401873124": {
+      "id": "nfl-401873124",
+      "sport": "nfl",
+      "start": "2026-12-18T01:15Z",
+      "home_id": "24",
+      "away_id": "25",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.2826,
+      "away_probability": 0.7174,
+      "pick": "San Francisco 49ers",
+      "confidence": 0.7174,
+      "model": "elo-v1",
+      "k": 28,
+      "locked_at": "2026-12-16T09:12:49.583362+00:00",
+      "result": "pending"
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-15T19:34:19.807230+00:00",
+  "last_refresh": "2026-12-16T09:12:49.583362+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -13163,14 +13295,41 @@
           "team": "San Antonio Spurs",
           "opponent": "Cleveland Cavaliers",
           "win_probability": 0.6071,
-          "start": "2026-12-16T01:00:00+00:00"
+          "start": "2026-12-16T01:00:00+00:00",
+          "result": "win",
+          "final_score": "San Antonio Spurs 117 – Cleveland Cavaliers 113"
         },
         {
           "game_id": "nba-401910116",
           "team": "Portland Trail Blazers",
           "opponent": "Denver Nuggets",
           "win_probability": 0.603,
-          "start": "2026-12-16T04:00:00+00:00"
+          "start": "2026-12-16T04:00:00+00:00",
+          "result": "loss",
+          "final_score": "Denver Nuggets 120 – Portland Trail Blazers 111"
+        }
+      ],
+      "result": "loss",
+      "settled_at": "2026-12-16T09:13:21.476181+00:00"
+    },
+    "2026-12-16-nba-team-winners": {
+      "date": "2026-12-16",
+      "sport": "nba",
+      "locked_at": "2026-12-16T09:13:21.476181+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910128",
+          "team": "Houston Rockets",
+          "opponent": "Milwaukee Bucks",
+          "win_probability": 0.8025,
+          "start": "2026-12-17T01:30:00+00:00"
+        },
+        {
+          "game_id": "nba-401910117",
+          "team": "Boston Celtics",
+          "opponent": "Washington Wizards",
+          "win_probability": 0.7773,
+          "start": "2026-12-17T00:00:00+00:00"
         }
       ],
       "result": "pending"
