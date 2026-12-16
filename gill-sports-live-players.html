@@ -118,13 +118,22 @@ function rosterHeld(row){
  return rosterTradeHold.has(String(row.game_id)+':'+String(row.player_id)) ||
         rosterTradeHold.has(String(row.game_id)+':'+String(row.player_name));
 }
-const officialReport='https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf';
-const officialAsOf=Date.parse('2026-12-15T00:45:00Z');
+const officialReport='https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_45PM.pdf';
+const officialTipoffs={'401910105':'2026-12-15T00:00:00Z','401910114':'2026-12-15T03:00:00Z','401910115':'2026-12-16T01:00:00Z','401910116':'2026-12-16T04:00:00Z'};
+function upcomingOfficialStatus(row,fallbackGame,now=Date.now()){
+ const game=String(row.game_id??fallbackGame??'');
+ return now<Date.parse(officialTipoffs[game]??'')?officialStatus(row,fallbackGame):undefined;
+}
 const officialRows=[
  ['401910105','1629750','Javonte Green','Out'],['401910105','1630595','Cade Cunningham','Out'],
  ['401910114','1629029','Luka Doncic','Out'],['401910115','1628368',"De'Aaron Fox",'Out'],
  ['401910115','1628436','Luke Kornet','Out'],['401910115','1629640','Keldon Johnson','Out'],
- ['401910115','1642844','Dylan Harper','Questionable']
+ ['401910115','1642844','Dylan Harper','Out'],
+ ['401910116','201950','Jrue Holiday','Out'],['401910116','1630249','Vit Krejci','Out'],
+ ['401910116','1642905','Yang Hansen','Out'],['401910116','1642461','Spencer Jones','Out'],
+ ['401910116','1643624','Bryce Hopkins','Out'],['401910116','1641715','Cam Whitmore','Out'],
+ ['401910116','1641747','DaRon Holmes II','Out'],['401910116','203081','Damian Lillard','Doubtful'],
+ ['401910116','1641739','Toumani Camara','Questionable']
 ];
 function officialStatus(row,fallbackGame){
  const game=String(row.game_id??fallbackGame??'');
@@ -146,11 +155,11 @@ function paint(){
  const mae=graded.length?graded.reduce((s,r)=>s+Math.abs(numeric(r['pred_'+stat])-numeric(r['actual_'+stat])),0)/graded.length:null;
  $('total').textContent=all.length;$('settled').textContent=settled.length;$('pending').textContent=all.filter(r=>r.status==='PENDING').length;$('mae').textContent=mae===null?'—':mae.toFixed(2);
  $('injury-count').textContent=injury?all.filter(r=>injuryFor(r)?.reported_injury===true).length:'—';
- visible=all.filter(r=>!(r.status==='PENDING'&&officialStatus(r)==='Out')&&(q.trim()||rotationMatch(r))&&(mode==='all'||r.status===mode)&&(day==='all'||r.game_date===day)&&[r.player_name,r.matchup,r.team_id].join(' ').toLowerCase().includes(q)&&(filter==='all'||(filter==='flagged'&&injuryFor(r)?.reported_injury===true)||(filter==='unverified'&&injuryFor(r)?.reported_injury!==true))).sort((a,b)=>String(b.game_date).localeCompare(String(a.game_date))||(numeric(b.pred_minutes)??-1)-(numeric(a.pred_minutes)??-1)||String(a.player_name).localeCompare(String(b.player_name)));
+ visible=all.filter(r=>!(r.status==='PENDING'&&upcomingOfficialStatus(r)==='Out')&&(q.trim()||rotationMatch(r))&&(mode==='all'||r.status===mode)&&(day==='all'||r.game_date===day)&&[r.player_name,r.matchup,r.team_id].join(' ').toLowerCase().includes(q)&&(filter==='all'||(filter==='flagged'&&injuryFor(r)?.reported_injury===true)||(filter==='unverified'&&injuryFor(r)?.reported_injury!==true))).sort((a,b)=>String(b.game_date).localeCompare(String(a.game_date))||(numeric(b.pred_minutes)??-1)-(numeric(a.pred_minutes)??-1)||String(a.player_name).localeCompare(String(b.player_name)));
  $('summary').textContent=`${visible.length} matching player-games · ${graded.length} settled records scored for ${stat.toUpperCase()} · last published ${feed.updated_at_utc||'unknown'}`;
  $('rows').innerHTML=visible.slice(0,600).map(r=>{
   const p=numeric(r['pred_'+stat]),a=numeric(r['actual_'+stat]),done=r.status==='SETTLED'&&p!==null&&a!==null,error=done?p-a:null,cls=error===null?'muted':Math.abs(error)<=2?'good':Math.abs(error)<=5?'warn':'bad';
-  const it=injuryFor(r),official=officialStatus(r),flag=!!official||it?.reported_injury===true,label=official?'NBA report: '+official:flag?it.injury_status||'Reported injury':'Not verified';
+  const it=injuryFor(r),official=upcomingOfficialStatus(r),flag=!!official||it?.reported_injury===true,label=official?'NBA report: '+official:flag?it.injury_status||'Reported injury':'Not verified';
   const st=r.status||'PENDING',stClass=st==='SETTLED'?'gs-green':st==='PENDING'?'gs-amber':st==='DATA_ERROR'?'gs-red':'gs-gray',rowClass=st==='SETTLED'?'gs-row-settled':st==='PENDING'?'gs-row-pending':'gs-row-error',injClass=flag?(/out|inactive|doubtful/i.test(label)?'gs-red':'gs-amber'):'gs-gray';
   return `<tr class="${rowClass}"><td>${esc(r.game_date)}</td><td><strong>${esc(r.player_name)}</strong></td><td>${esc(r.matchup)}</td><td>${format(p)}</td><td>${done?format(a):'—'}</td><td class="gs-error ${cls}">${done?(error>0?'+':'')+error.toFixed(1):'—'}</td><td><span class="gs-pill ${stClass}">${esc(st)}</span></td><td title="${esc(it?.injury_note||'Availability not independently verified')}"><span class="gs-pill ${injClass}">${esc(label)}</span></td></tr>`;
  }).join('')||'<tr><td colspan="8">No matching records</td></tr>';
@@ -168,10 +177,10 @@ async function refresh(){
    const names=[...new Set(held.map(r=>r.player_name))].join(', ');
    $('notice').textContent+=' Withheld incorrect pre-trade matchups for '+names+'. Original snapshots are retained.';
   }
-  const inactive=feed.rows.filter(r=>r.status==='PENDING'&&officialStatus(r)==='Out');
+  const inactive=feed.rows.filter(r=>r.status==='PENDING'&&upcomingOfficialStatus(r)==='Out');
   if(inactive.length){
    const link=document.createElement('a');
-   link.href=officialReport;link.textContent='NBA report (Dec. 14, 7:45 p.m. ET)';link.target='_blank';link.rel='noopener noreferrer';
+   link.href=officialReport;link.textContent='NBA report (Dec. 15, 7:45 p.m. ET)';link.target='_blank';link.rel='noopener noreferrer';
    $('notice').append(' Hidden from current projections: '+[...new Set(inactive.map(r=>r.player_name))].join(', ')+'. Official Out as of the ',link,'. Status may change; historical records are unchanged.');
   }
   $('notice').style.borderLeftColor=held.length?'#f0b35d':'#58dfab';
@@ -289,7 +298,7 @@ function render(){
  const now=Date.now(),captured=time(snapshot?.odds_captured_at_utc),tip=time(snapshot?.game?.tipoff_utc);
  const old=!captured||now-captured>30*60*1000||now<captured-2*60*1000;
  const started=tip!==null&&now>=tip;
- let visible=items.filter(r=>(old||started||officialStatus(r,snapshot?.game?.game_id)!=='Out')&&(stat==='all'||r.stat===stat)&&(side==='all'||r.side===side)&&(book==='all'||r.bookmaker_key===book)&&[r.player_name,r.matchup,r.bookmaker_title].join(' ').toLowerCase().includes(q));
+ let visible=items.filter(r=>(old||started||upcomingOfficialStatus(r,snapshot?.game?.game_id,now)!=='Out')&&(stat==='all'||r.stat===stat)&&(side==='all'||r.side===side)&&(book==='all'||r.bookmaker_key===book)&&[r.player_name,r.matchup,r.bookmaker_title].join(' ').toLowerCase().includes(q));
  const scored=r=>{const delta=Number(r.projection_minus_line);return Number.isFinite(delta)?(r.side==='Over'?delta:-delta):null};
  visible=visible.sort((a,b)=>Math.abs(scored(b)??0)-Math.abs(scored(a)??0)||String(a.player_name).localeCompare(String(b.player_name)));
  const badge=(label,cls)=>'<span class="gs-pill '+cls+'">'+esc(label)+'</span>';
