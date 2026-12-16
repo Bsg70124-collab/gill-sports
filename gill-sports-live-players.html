@@ -323,6 +323,7 @@ function render(){
 async function refresh(){
  const b=el('gs-market-refresh');b.disabled=true;
  try{
+  await window.gillOfficialAvailability?.ready;
   const r=await fetch(dataPath+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);
   const d=await r.json();if(!Array.isArray(d.rows))throw Error('Missing rows');snapshot=d;items=d.rows.filter(r=>!rosterHeld(r));
   const books=[...new Map(items.map(r=>[r.bookmaker_key,r.bookmaker_title])).entries()].filter(([k,v])=>k&&v).sort((a,b)=>String(a[1]).localeCompare(String(b[1])));
