@@ -1,0 +1,38 @@
+name: Gill Sports - Official NBA Availability
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9,39 0-5,18-23 * * *'
+  push:
+    branches: [main]
+    paths: [official_availability.py, .github/workflows/official-nba-availability.yml]
+permissions:
+  contents: write
+concurrency:
+  group: official-nba-availability
+  cancel-in-progress: false
+jobs:
+  overlay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Extract and validate official report
+        run: |
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          python3 official_availability.py
+      - name: Publish only the official availability overlay
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/official_availability.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Update NBA official availability overlay'
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git fetch origin main
+            git rebase origin/main
+          done
+          exit 1
