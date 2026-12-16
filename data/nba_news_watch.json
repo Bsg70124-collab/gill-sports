@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-15T12:17:06.398043+00:00",
+  "updated_at_utc": "2026-12-16T06:09:31.943293+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 18,
-  "forecast_rows": 4915,
+  "matched_headline_count": 16,
+  "forecast_rows": 5333,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -28,7 +28,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -38,370 +39,338 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Anthony Davis on the move? Predicting 7 major NBA trade decisions",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-move-predicting-7-110648067.html",
-      "published_at_utc": "2026-12-15T11:06:48+00:00",
+      "title": "Warriors trade for Anthony Davis likely would include veteran All-Star",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-trade-anthony-davis-likely-040312378.html",
+      "published_at_utc": "2026-12-16T04:03:12+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-player-grades-075423184.html",
-      "published_at_utc": "2026-12-15T07:54:23+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Lakers’ offense is hitting all the right notes with Austin Reaves orchestrating",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-offense-hitting-notes-austin-071344338.html",
-      "published_at_utc": "2026-12-15T07:13:44+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks bench Andre Drummond for James Wiseman — and it pays off immediately",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bench-andre-drummond-james-064405369.html",
-      "published_at_utc": "2026-12-15T06:44:05+00:00",
-      "matched_players": [
-        "Andre Drummond",
-        "James Wiseman"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wolves 119, Jazz 115: Welcome Back LaMelo Ball!",
-      "url": "https://sports.yahoo.com/nba/articles/wolves-119-jazz-115-welcome-062208341.html",
-      "published_at_utc": "2026-12-15T06:22:08+00:00",
-      "matched_players": [
-        "LaMelo Ball"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Grizzlies player grades: Steph Curry, De’Anthony Melton, and Brandon Williams go ballistic in loss",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-grizzlies-player-grades-061505591.html",
-      "published_at_utc": "2026-12-15T06:15:05+00:00",
-      "matched_players": [
-        "Brandon Williams",
-        "De'Anthony Melton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors lose to Grizzlies as Cedric Coward has career-high 44 points",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-lose-grizzlies-cedric-coward-060343319.html",
-      "published_at_utc": "2026-12-15T06:03:43+00:00",
-      "matched_players": [
-        "Cedric Coward"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trolled by Celtics announcers over injury history",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trolled-celtics-announcers-054234203.html",
-      "published_at_utc": "2026-12-15T05:42:34+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jake LaRavia’s strong fourth leads Lakers past Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/jake-laravia-strong-fourth-leads-053322001.html",
-      "published_at_utc": "2026-12-15T05:33:22+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets for needed win",
-      "url": "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
-      "published_at_utc": "2026-12-15T04:33:56+00:00",
-      "matched_players": [
-        "Landry Shamet",
-        "Mikal Bridges"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick says Luka Doncic’s defense is up there with Victor Wembanyama’s this season",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-says-luka-doncic-040606684.html",
-      "published_at_utc": "2026-12-15T04:06:06+00:00",
+      "title": "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-goes-off-late-for-spurs-to-deliver-another-tough-loss-to-cavaliers-034931156.html",
+      "published_at_utc": "2026-12-16T03:49:31+00:00",
       "matched_players": [
         "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Mavs' P.J. Washington, Bucks' Ryan Rollins ejected after fight that spills into the stands",
-      "url": "https://sports.yahoo.com/nba/article/mavs-pj-washington-bucks-ryan-rollins-ejected-after-fight-that-spills-into-the-stands-034712201.html",
-      "published_at_utc": "2026-12-15T03:47:12+00:00",
+      "title": "Nets are already loving Jordan Poole’s ‘energy’ after big trade: ‘Enjoyed my first Poole Party’",
+      "url": "https://sports.yahoo.com/nba/articles/nets-already-loving-jordan-poole-033108240.html",
+      "published_at_utc": "2026-12-16T03:31:08+00:00",
       "matched_players": [
-        "P.J. Washington",
-        "Ryan Rollins"
+        "Jordan Poole"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Julius Randle’s last-second jumper gives Nets dramatic win over Pistons to avoid collapse",
-      "url": "https://sports.yahoo.com/nba/articles/julius-randle-last-second-jumper-032532278.html",
-      "published_at_utc": "2026-12-15T03:25:32+00:00",
+      "title": "Cavs still believe ‘the sky is the limit’ for Evan Mobley",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-still-believe-sky-limit-021522908.html",
+      "published_at_utc": "2026-12-16T02:15:22+00:00",
       "matched_players": [
-        "Julius Randle"
+        "Evan Mobley"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nets stun Pistons with Julius Randle buzzer beater, 108-106",
-      "url": "https://sports.yahoo.com/nba/articles/nets-stun-pistons-julius-randle-031950486.html",
-      "published_at_utc": "2026-12-15T03:19:50+00:00",
+      "title": "NBA trade rumors 2026-27: What direction will 76ers go at deadline? Chase Anthony Davis?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-010446014.html",
+      "published_at_utc": "2026-12-16T01:04:46+00:00",
       "matched_players": [
-        "Julius Randle"
+        "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Julius Randle hits wild fadeaway buzzer-beater to lift Nets past Pistons",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/julius-randle-hits-wild-fadeaway-buzzer-beater-to-lift-nets-past-pistons-030648700.html",
-      "published_at_utc": "2026-12-15T03:06:48+00:00",
+      "title": "76ers’ staggering slide summed up in telling Joel Embiid statement",
+      "url": "https://sports.yahoo.com/nba/articles/76ers-staggering-slide-summed-telling-001429764.html",
+      "published_at_utc": "2026-12-16T00:14:29+00:00",
       "matched_players": [
-        "Julius Randle"
+        "Joel Embiid"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Shorthanded Magic roll to blowout win over LeBron James and the 76ers, extending their rough losing skid",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/shorthanded-magic-roll-to-blowout-win-over-lebron-james-and-the-76ers-extending-their-rough-losing-skid-023921983.html",
-      "published_at_utc": "2026-12-15T02:39:04+00:00",
+      "title": "Damian Lillard says he does not have blood clot. He still awaits NBA clearance, per report",
+      "url": "https://sports.yahoo.com/nba/articles/damian-lillards-latest-calf-injury-222240445.html",
+      "published_at_utc": "2026-12-15T22:22:40+00:00",
       "matched_players": [
-        "LeBron James"
+        "Damian Lillard"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Austin Reaves scores 31 as Lakers overcome more late struggles to beat Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-hopeful-luka-doncic-return-021242247.html",
-      "published_at_utc": "2026-12-15T02:12:42+00:00",
+      "title": "The Lakers praised Jake LaRavia’s ability to make ‘winning plays’ after clutch performance vs. Pelicans",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-praised-jake-laravia-ability-210059900.html",
+      "published_at_utc": "2026-12-15T21:00:59+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "Jake LaRavia"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Michael Porter Jr. knew of trade talks, jokes (?) about ‘sabotaging’ Nets",
-      "url": "https://sports.yahoo.com/nba/articles/michael-porter-jr-knew-trade-004823588.html",
-      "published_at_utc": "2026-12-15T00:48:23+00:00",
+      "title": "The curious case of Devin Booker’s 2 missing words",
+      "url": "https://sports.yahoo.com/nba/articles/curious-case-devin-booker-2-210000915.html",
+      "published_at_utc": "2026-12-15T21:00:00+00:00",
       "matched_players": [
-        "Michael Porter Jr."
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson gets prestigious honor after leading Knicks to championship",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-prestigious-honor-202452793.html",
+      "published_at_utc": "2026-12-15T20:24:52+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jazz rookie Darryn Peterson reportedly out 1 to 2 weeks with groin strain",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/jazz-rookie-darryn-peterson-reportedly-out-1-to-2-weeks-with-groin-strain-192112330.html",
+      "published_at_utc": "2026-12-15T19:21:12+00:00",
+      "matched_players": [
+        "Darryn Peterson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The history making Cooper Flagg does it again",
+      "url": "https://sports.yahoo.com/nba/articles/history-making-cooper-flagg-does-173000290.html",
+      "published_at_utc": "2026-12-15T17:30:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-wins-ap-male-172155635.html",
+      "published_at_utc": "2026-12-15T17:21:55+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Report: Sixers interested in Jalen Smith, Moussa Cisse",
+      "url": "https://sports.yahoo.com/nba/articles/report-sixers-interested-jalen-smith-170038817.html",
+      "published_at_utc": "2026-12-15T17:00:38+00:00",
+      "matched_players": [
+        "Jalen Smith",
+        "Moussa Cisse"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Devin Booker made history while everyone else made mock trades",
+      "url": "https://sports.yahoo.com/nba/articles/devin-booker-made-history-while-170000743.html",
+      "published_at_utc": "2026-12-15T17:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pro Blue Hoops: Yaxel Lendeborg continues to shine with Warriors",
+      "url": "https://sports.yahoo.com/nba/articles/pro-blue-hoops-yaxel-lendeborg-170000578.html",
+      "published_at_utc": "2026-12-15T17:00:00+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Kentucky Wildcat News: Trent Noah working his way back",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-wildcat-news-trent-noah-114500337.html",
-      "published_at_utc": "2026-12-15T11:45:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis on the move? Predicting 7 major NBA trade decisions",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-move-predicting-7-110648067.html",
-      "published_at_utc": "2026-12-15T11:06:48+00:00",
+      "title": "Warriors trade for Anthony Davis likely would include veteran All-Star",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-trade-anthony-davis-likely-040312378.html",
+      "published_at_utc": "2026-12-16T04:03:12+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers Mailbag: Another test awaits",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-mailbag-another-test-awaits-083203000.html",
-      "published_at_utc": "2026-12-15T08:32:03+00:00",
+      "title": "Cavs fight hard but succumb to Wemby’s 39 points in fourth straight loss",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-fight-hard-succumb-wemby-035144811.html",
+      "published_at_utc": "2026-12-16T03:51:44+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Preview: San Antonio Spurs at Cleveland Cavaliers",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000136.html",
-      "published_at_utc": "2026-12-15T08:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pelicans-player-grades-075423184.html",
-      "published_at_utc": "2026-12-15T07:54:23+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Lakers’ offense is hitting all the right notes with Austin Reaves orchestrating",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-offense-hitting-notes-austin-071344338.html",
-      "published_at_utc": "2026-12-15T07:13:44+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks bench Andre Drummond for James Wiseman — and it pays off immediately",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bench-andre-drummond-james-064405369.html",
-      "published_at_utc": "2026-12-15T06:44:05+00:00",
-      "matched_players": [
-        "Andre Drummond",
-        "James Wiseman"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wolves 119, Jazz 115: Welcome Back LaMelo Ball!",
-      "url": "https://sports.yahoo.com/nba/articles/wolves-119-jazz-115-welcome-062208341.html",
-      "published_at_utc": "2026-12-15T06:22:08+00:00",
-      "matched_players": [
-        "LaMelo Ball"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka-less Lakers continue eye-opening streak with win over Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/luka-less-lakers-continue-eye-061815214.html",
-      "published_at_utc": "2026-12-15T06:18:15+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Two players ejected as wild fight spills into front row during Mavericks-Bucks game",
-      "url": "https://sports.yahoo.com/nba/articles/two-players-ejected-wild-fight-061552856.html",
-      "published_at_utc": "2026-12-15T06:15:52+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Grizzlies player grades: Steph Curry, De’Anthony Melton, and Brandon Williams go ballistic in loss",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-grizzlies-player-grades-061505591.html",
-      "published_at_utc": "2026-12-15T06:15:05+00:00",
-      "matched_players": [
-        "Brandon Williams",
-        "De'Anthony Melton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors lose to Grizzlies as Cedric Coward has career-high 44 points",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-lose-grizzlies-cedric-coward-060343319.html",
-      "published_at_utc": "2026-12-15T06:03:43+00:00",
-      "matched_players": [
-        "Cedric Coward"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Assassination of Steph Curry by the Coward, Cedric",
-      "url": "https://sports.yahoo.com/nba/articles/assassination-steph-curry-coward-cedric-054350977.html",
-      "published_at_utc": "2026-12-15T05:43:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trolled by Celtics announcers over injury history",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trolled-celtics-announcers-054234203.html",
-      "published_at_utc": "2026-12-15T05:42:34+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jake LaRavia’s strong fourth leads Lakers past Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/jake-laravia-strong-fourth-leads-053322001.html",
-      "published_at_utc": "2026-12-15T05:33:22+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks 113, Rockets 107: Scenes from a rib-cracker in Houston",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-113-rockets-107-scenes-050730680.html",
-      "published_at_utc": "2026-12-15T05:07:30+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks have no answer for Suns’ backcourt in 124-106 loss",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-no-answer-suns-backcourt-044103898.html",
-      "published_at_utc": "2026-12-15T04:41:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Recap: Booker sets franchise record, Gillespie exits with injury in win, 124-106",
-      "url": "https://sports.yahoo.com/nba/articles/game-recap-booker-sets-franchise-043604762.html",
-      "published_at_utc": "2026-12-15T04:36:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Minnesota Timberwolves vs Utah Jazz: Recap and Final Score",
-      "url": "https://sports.yahoo.com/nba/articles/minnesota-timberwolves-vs-utah-jazz-043437227.html",
-      "published_at_utc": "2026-12-15T04:34:37+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets for needed win",
-      "url": "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
-      "published_at_utc": "2026-12-15T04:33:56+00:00",
-      "matched_players": [
-        "Landry Shamet",
-        "Mikal Bridges"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić injury update: Lakers star could return vs. Timberwolves",
-      "url": "https://sports.yahoo.com/nba/articles/luka-don-injury-lakers-star-043217334.html",
-      "published_at_utc": "2026-12-15T04:32:17+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stats Rundown: 3 numbers to know from the Mavericks’ 119-104 win over the Milwaukee Bucks",
-      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-043100741.html",
-      "published_at_utc": "2026-12-15T04:31:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick says Luka Doncic’s defense is up there with Victor Wembanyama’s this season",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-says-luka-doncic-040606684.html",
-      "published_at_utc": "2026-12-15T04:06:06+00:00",
+      "title": "Victor Wembanyama goes off late for Spurs to deliver another tough loss to Cavaliers",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-goes-off-late-for-spurs-to-deliver-another-tough-loss-to-cavaliers-034931156.html",
+      "published_at_utc": "2026-12-16T03:49:31+00:00",
       "matched_players": [
         "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Mavericks 119, Bucks 104: “Way too sloppy”",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-119-bucks-104-way-040009283.html",
-      "published_at_utc": "2026-12-15T04:00:09+00:00",
+      "title": "3 things to watch when the Mavericks travel to Brooklyn to face the new-look Nets",
+      "url": "https://sports.yahoo.com/nba/articles/3-things-watch-mavericks-travel-034123769.html",
+      "published_at_utc": "2026-12-16T03:41:23+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NBA world weighs in on Lakers’  TV beef — and the reactions are priceless",
-      "url": "https://sports.yahoo.com/sports-business/articles/nba-world-weighs-lakers-tv-035519395.html",
-      "published_at_utc": "2026-12-15T03:55:19+00:00",
+      "title": "Officials said Damon Jones used info from Ty Lue without his knowledge in gambling scheme, attempted to bribe Malik Beasley",
+      "url": "https://sports.yahoo.com/nba/article/officials-said-damon-jones-used-info-from-ty-lue-without-his-knowledge-in-gambling-scheme-attempted-to-bribe-malik-beasley-033230268.html",
+      "published_at_utc": "2026-12-16T03:32:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets are already loving Jordan Poole’s ‘energy’ after big trade: ‘Enjoyed my first Poole Party’",
+      "url": "https://sports.yahoo.com/nba/articles/nets-already-loving-jordan-poole-033108240.html",
+      "published_at_utc": "2026-12-16T03:31:08+00:00",
+      "matched_players": [
+        "Jordan Poole"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Egor Demin’s confidence will go a long way in answering big Nets question",
+      "url": "https://sports.yahoo.com/nba/articles/egor-demin-confidence-long-way-024427800.html",
+      "published_at_utc": "2026-12-16T02:44:27+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mo Diawara adds to growing list of Knicks injuries with calf strain",
+      "url": "https://sports.yahoo.com/nba/articles/mo-diawara-adds-growing-list-023041291.html",
+      "published_at_utc": "2026-12-16T02:30:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs still believe ‘the sky is the limit’ for Evan Mobley",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-still-believe-sky-limit-021522908.html",
+      "published_at_utc": "2026-12-16T02:15:22+00:00",
+      "matched_players": [
+        "Evan Mobley"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić injury update as Lakers star nears return vs. Timberwolves",
+      "url": "https://sports.yahoo.com/nba/articles/luka-don-injury-lakers-star-020553561.html",
+      "published_at_utc": "2026-12-16T02:05:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors 2026-27: What direction will 76ers go at deadline? Chase Anthony Davis?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-010446014.html",
+      "published_at_utc": "2026-12-16T01:04:46+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs vs. Spurs game thread",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-spurs-game-thread-010000427.html",
+      "published_at_utc": "2026-12-16T01:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "U.S. vs. World is back for All-Star 2027 in Phoenix: Here’s how it works",
+      "url": "https://sports.yahoo.com/nba/articles/u-vs-world-back-star-010000844.html",
+      "published_at_utc": "2026-12-16T01:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "It’s time for Basketball: San Antonio Spurs at Cleveland Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-003000512.html",
+      "published_at_utc": "2026-12-16T00:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: Wizards get instant rematch vs. Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/preview-wizards-instant-rematch-vs-002837201.html",
+      "published_at_utc": "2026-12-16T00:28:37+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Two additional Cavaliers are now eligible to be traded",
+      "url": "https://sports.yahoo.com/nba/articles/two-additional-cavaliers-now-eligible-001941161.html",
+      "published_at_utc": "2026-12-16T00:19:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "76ers’ staggering slide summed up in telling Joel Embiid statement",
+      "url": "https://sports.yahoo.com/nba/articles/76ers-staggering-slide-summed-telling-001429764.html",
+      "published_at_utc": "2026-12-16T00:14:29+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back + Free $10 Pick for Tuesday’s NBA Action",
+      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back--free-10-pick-for-tuesdays-nba-action-000000940.html",
+      "published_at_utc": "2026-12-16T00:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers receive encouraging Luka Doncic injury update",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-receive-encouraging-luka-doncic-234857776.html",
+      "published_at_utc": "2026-12-15T23:48:57+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers president says Spectrum's 'outrageous' plan to back out of $200M TV deal 'amounts to theft'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-president-says-spectrums-outrageous-plan-to-back-out-of-200m-tv-deal-amounts-to-theft-234449569.html",
+      "published_at_utc": "2026-12-15T23:44:49+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers threaten legal action against Spectrum over TV rights deal dispute",
+      "url": "https://sports.yahoo.com/sports-business/articles/lakers-blast-companys-plans-back-234246340.html",
+      "published_at_utc": "2026-12-15T23:42:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Packers Discussion: What are you hoping to see for the rest of the season?",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-discussion-hoping-see-rest-222606568.html",
+      "published_at_utc": "2026-12-15T22:26:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nuggets reportedly won't trade Nikola Jokić ahead of deadline amid team's struggles, but rest of roster is available",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-reportedly-wont-trade-nikola-jokic-ahead-of-deadline-amid-teams-struggles-but-rest-of-roster-is-available-224219033.html",
+      "published_at_utc": "2026-12-15T22:24:29+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Damian Lillard says he does not have blood clot. He still awaits NBA clearance, per report",
+      "url": "https://sports.yahoo.com/nba/articles/damian-lillards-latest-calf-injury-222240445.html",
+      "published_at_utc": "2026-12-15T22:22:40+00:00",
+      "matched_players": [
+        "Damian Lillard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics Daily Links 12/15/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-220012038.html",
+      "published_at_utc": "2026-12-15T22:00:12+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
