@@ -109,6 +109,7 @@
 </section>
 <!-- GILL_MARKET_PANEL_V1_END -->
 </main><footer id="updated">—</footer>
+<script src="official-availability.js"></script>
 <script>
 'use strict';
 // Confirmed NBA trade: https://www.nba.com/nets/news/brooklyn-nets-acquire-trey-murphy-iii-and-jordan-poole
@@ -121,6 +122,8 @@ function rosterHeld(row){
 const officialReport='https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_45PM.pdf';
 const officialTipoffs={'401910105':'2026-12-15T00:00:00Z','401910114':'2026-12-15T03:00:00Z','401910115':'2026-12-16T01:00:00Z','401910116':'2026-12-16T04:00:00Z'};
 function upcomingOfficialStatus(row,fallbackGame,now=Date.now()){
+ const shared=typeof window==='undefined'?null:window.gillOfficialAvailability;
+ if(shared)return shared.status(row,fallbackGame,now);
  const game=String(row.game_id??fallbackGame??'');
  return now<Date.parse(officialTipoffs[game]??'')?officialStatus(row,fallbackGame):undefined;
 }
@@ -180,7 +183,7 @@ async function refresh(){
   const inactive=feed.rows.filter(r=>r.status==='PENDING'&&upcomingOfficialStatus(r)==='Out');
   if(inactive.length){
    const link=document.createElement('a');
-   link.href=officialReport;link.textContent='NBA report (Dec. 15, 7:45 p.m. ET)';link.target='_blank';link.rel='noopener noreferrer';
+   link.href=window.gillOfficialAvailability?.report??officialReport;link.textContent='linked NBA injury report';link.target='_blank';link.rel='noopener noreferrer';
    $('notice').append(' Hidden from current projections: '+[...new Set(inactive.map(r=>r.player_name))].join(', ')+'. Official Out as of the ',link,'. Status may change; historical records are unchanged.');
   }
   $('notice').style.borderLeftColor=held.length?'#f0b35d':'#58dfab';
