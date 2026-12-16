@@ -27,5 +27,26 @@ function officialStatus(row,fallbackGame){
  return officialRows.find(([g,id,name])=>g===game&&(row.player_id!=null?String(row.player_id)===id:canon(row.player_name)===canon(name)))?.[3];
 }
 
-window.gillOfficialAvailability=Object.freeze({report:officialReport,status:upcomingOfficialStatus});
+let feed=null;
+const maxAge=6*60*60*1000, nbaReport=/^https:\/\/ak-static\.cms\.nba\.com\/referee\/injury\/Injury-Report_[\w-]+\.pdf$/;
+const ready=fetch('./data/official_availability.json',{cache:'no-store',signal:AbortSignal.timeout(6500)})
+ .then(r=>{if(!r.ok)throw Error('unavailable');return r.json()})
+ .then(d=>{if(d.schema_version!==1||!Array.isArray(d.rows)||!nbaReport.test(d.source_url)||!Number.isFinite(Date.parse(d.issued_at_utc)))throw Error('invalid');feed=d;})
+ .catch(()=>{});
+function isFresh(now=Date.now()){const age=now-Date.parse(feed?.issued_at_utc??'');return age>=0&&age<=maxAge;}
+function liveStatus(row,fallbackGame,now=Date.now()){
+ if(isFresh(now)){
+   const game=String(row.game_id??fallbackGame??'');
+   const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+   const hits=feed.rows.filter(r=>r.game_id===game&&now<Date.parse(r.tipoff_utc)&&
+      (row.player_id!=null?String(row.player_id)===r.player_id:norm(row.player_name)===norm(r.player_name)));
+   const status=hits.length===1?hits[0].status:null;
+   return ['Out','Doubtful','Questionable','Probable','Available'].includes(status)?status:undefined;
+ }
+ return upcomingOfficialStatus(row,fallbackGame,now);
+}
+window.gillOfficialAvailability=Object.freeze({
+ ready,status:liveStatus,get report(){return isFresh()?feed.source_url:officialReport;},
+ get updated(){return isFresh()?feed.issued_at_utc:null;},
+});
 })();
