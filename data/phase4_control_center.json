@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T18:01:39.637471+00:00",
+  "generated_at_utc": "2026-12-17T18:04:54.954681+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-17T15:06:53.544117+00:00",
-      "age_minutes": 174.8,
+      "age_minutes": 178.0,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "FRESH",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-17T18:01:02.288895+00:00",
-      "age_minutes": 0.6,
+      "age_minutes": 3.9,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-17T00:58:27.154121+00:00",
-      "age_minutes": 1023.2,
+      "age_minutes": 1026.5,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-12-17T18:01:14.274915+00:00",
-      "age_minutes": 0.4,
+      "observed_at_utc": "2026-12-17T18:04:39.536628+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-17T18:01:33.666011+00:00",
-      "age_minutes": 0.1,
+      "age_minutes": 3.4,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-17T18:01:21.567407+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 3.6,
       "max_age_minutes": 240
     }
   },
@@ -812,11 +812,15 @@
         "game_date": "2026-12-17",
         "player_id": "1631133",
         "player_name": "Jabari Walker",
-        "injury_status": "NOT_LISTED_IN_ESPN_FEED",
-        "review_state": "UNVERIFIED",
+        "injury_status": "Day-To-Day",
+        "review_state": "CAUTION_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
+        "illustrative_minutes_sensitivity": {
+          "points_if_minutes_25pct_lower": 2.94,
+          "rebounds_if_minutes_25pct_lower": 2.44,
+          "assists_if_minutes_25pct_lower": 0.5
+        },
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
@@ -5973,9 +5977,9 @@
       }
     ],
     "counts": {
-      "UNVERIFIED": 405,
+      "UNVERIFIED": 404,
       "BLOCK_RESEARCH": 42,
-      "CAUTION_RESEARCH": 34
+      "CAUTION_RESEARCH": 35
     },
     "source_fresh": true,
     "availability_verified": false,
