@@ -7,6 +7,7 @@ name: Gill Sports - Daily Parlay Generator V2
     paths:
       - "data/nba_market_comparison.json"
       - "data/validated_player_edges.json"
+      - ".github/workflows/gill-sports-daily-parlay-generator-v2.yml"
   workflow_run:
     workflows:
       - Gill Sports - Validated NBA Prop Edge Gate
@@ -292,7 +293,7 @@ jobs:
           fi
           git commit -m "Refresh Gill Sports daily parlay generation and status"
           git fetch origin main
-          if ! git diff --quiet HEAD^ origin/main -- data/nba_market_comparison.json data/validated_player_edges.json; then
+          if ! git diff --quiet HEAD^ origin/main -- data/nba_market_comparison.json data/validated_player_edges.json data/parlays.json; then
             echo 'Inputs changed while evaluating; skip stale publication and let the newer input-triggered run report.'
             exit 0
           fi
