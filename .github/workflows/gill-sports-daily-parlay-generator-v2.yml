@@ -36,6 +36,36 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Align the current published market and qualification snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5; do
+            git pull --ff-only origin main
+            if python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          def load(path):
+              p=Path(path)
+              return json.loads(p.read_text()) if p.exists() else {}
+          def dt(value):
+              try: return datetime.fromisoformat(value.replace('Z','+00:00'))
+              except (TypeError, ValueError, AttributeError): return None
+          feed=load('data/nba_market_comparison.json')
+          gate=load('data/validated_player_edges.json')
+          captured=dt(feed.get('odds_captured_at_utc'))
+          now=datetime.now(timezone.utc)
+          fresh=bool(captured and 0 <= (now-captured).total_seconds() <= 1800)
+          checked=dt(gate.get('generated_at_utc'))
+          synced=bool(checked and 0 <= (now-checked).total_seconds() <= 1800
+                      and gate.get('market_snapshot_captured_at_utc')==feed.get('odds_captured_at_utc'))
+          print('RECENT_CAPTURE:',fresh,'MATCHING_QUALIFICATION_GATE:',synced)
+          raise SystemExit(0 if not fresh or synced else 1)
+          PY
+            then break; fi
+            if test "$attempt" != 5; then sleep 4; fi
+          done
       - name: Generate only validated, fresh paper parlay slips
         shell: bash
         run: |
@@ -117,6 +147,12 @@ jobs:
               age = ((NOW - captured).total_seconds()/60) if captured else None
               if not report_fresh or not same_capture:
                   reasons['edge_gate_missing_stale_or_different_snapshot'] += 1
+              if report_fresh and same_capture:
+                  blocked = edge_report.get('excluded') or {}
+                  for reason in ('no_approved_current_stat_calibration','availability_unverified','player_availability_unverified'):
+                      count=blocked.get(reason) if isinstance(blocked,dict) else None
+                      if type(count) is int and count>0:
+                          reasons[reason] += count
               if age is None or age < 0 or age > MAX_QUOTE_MINUTES:
                   reasons['snapshot_missing_or_expired'] += 1
               else:
@@ -223,6 +259,9 @@ jobs:
                   'odds_age_minutes':round(age,1) if age is not None else None,
                   'market_outcomes':len(market_rows), 'validated_edge_gate_candidates':len(validated_rows),
                   'distinct_games_in_fresh_feed':len(games_available),
+                  'published_quote_games':len({str(r.get('game_id')) for r in market_rows if isinstance(r,dict) and r.get('game_id')}),
+                  'edge_gate_matches_snapshot':bool(report_fresh and same_capture),
+                  'edge_gate_generated_at_utc':edge_report.get('generated_at_utc') if isinstance(edge_report,dict) else None,
                   'eligible_player_candidates':len(eligible),
                   'verified_distinct_games':len(used_games),
                   'generated_slips':slips_added, 'supported_leg_counts':[2,3,4], 'reasons':dict(reasons),
@@ -253,5 +292,9 @@ jobs:
           fi
           git commit -m "Refresh Gill Sports daily parlay generation and status"
           git fetch origin main
+          if ! git diff --quiet HEAD^ origin/main -- data/nba_market_comparison.json data/validated_player_edges.json; then
+            echo 'Inputs changed while evaluating; skip stale publication and let the newer input-triggered run report.'
+            exit 0
+          fi
           git rebase origin/main
           git push origin HEAD:main
