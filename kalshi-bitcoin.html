@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitcoin 15-minute research | Gill Sports</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui;--ink:#e7effa;--muted:#9cacbf;--card:#132132;--line:#2e4157;--a:#61dac6}*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 8% 0%,#18354a,#0b1522 48%);color:var(--ink)}main{max-width:64rem;margin:auto;padding:1.5rem clamp(1rem,4vw,3rem) 3rem}
+a{color:var(--a)}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1;margin:.8rem 0}h2{font-size:1.17rem;margin:0 0 .4rem}
+p{margin:.35rem 0 .65rem}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem}
+.badge{display:inline-block;color:var(--a);font-size:.78rem;letter-spacing:.12em;font-weight:750;text-transform:uppercase}.price{font-size:clamp(1.9rem,7vw,2.9rem);font-weight:750;font-variant-numeric:tabular-nums;color:var(--a)}
+button{border:1px solid var(--line);border-radius:.7rem;background:#1c3949;color:var(--ink);padding:.65rem 1rem;min-height:44px;font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:default}
+.toolbar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}.table{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.45rem .65rem;border-bottom:1px solid var(--line);white-space:nowrap}
+@media(max-width:42rem){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<a href="./">← Gill Sports</a><p class="badge">Paper research • No orders</p>
+<h1>Bitcoin: next 15-minute close</h1>
+<p class="muted">A price baseline to test, not a pick. Bitcoin can move quickly and neither the reference price nor the exchange quote is a verified betting edge.</p>
+<div class="toolbar"><button id="refresh">Refresh now</button><span class="muted">Refreshes every 10 seconds while this tab is visible.</span></div>
+<div class="grid">
+<section class="card"><h2>No-change price forecast</h2><div class="price" id="forecast">—</div><p id="reference" class="muted" aria-live="polite">Checking Coinbase BTC/USD…</p><p id="timer"></p><p>Baseline: use the latest fresh Coinbase trade as the estimate at the next quarter-hour boundary. Coinbase is a single-exchange proxy, <strong>not Kalshi’s settlement index</strong>.</p><button id="save" disabled>Save paper baseline on this device</button></section>
+<section class="card"><h2>Kalshi contract &amp; market odds</h2><p id="kalshi" aria-live="polite">Checking public Kalshi Bitcoin markets…</p><p id="odds"></p><p><strong>Model probability and edge withheld.</strong> Displayed odds, if available, are Kalshi quotes, not model forecasts or guaranteed execution prices.</p><a href="https://kalshi.com/category/crypto/frequency/fifteen_min">Open official Kalshi 15-minute markets</a></section>
+</div>
+<section class="card"><h2>How the contract settles</h2><p>Kalshi compares the CF Benchmarks Bitcoin Real-Time Index (BRTI) average in the 60 seconds before close to its average in the 60 seconds before opening. The current contract’s rules control, including its comparison and tie treatment. This page does not reconstruct BRTI or infer the winner from Coinbase.</p><a href="https://help.kalshi.com/en/articles/13823838-crypto-markets">Official settlement explanation</a> · <a href="https://assets.kalshi.com/contract_terms/CRYPTO15M.pdf">Contract terms</a></section>
+<section class="card" style="margin-top:1rem"><h2>Paper forward test</h2><p class="muted">Save once per interval before it closes. Rows are stored in this browser only and never backfilled. The same-time market midpoint is recorded only if quoted for the same close. For a future scored test, compare the price baseline against the frozen official closing BRTI average and score market probabilities against the official result. Do not substitute later Coinbase data for settlement. No live BRTI average or scored result is fetched here.</p><p id="logmsg" aria-live="polite"></p><div class="table"><table><thead><tr><th>Close (local)</th><th>Locked (local)</th><th>Price baseline</th><th>Kalshi ticker</th><th>Market midpoint</th></tr></thead><tbody id="ledger"></tbody></table></div><p><button id="csv">Download paper log</button></p></section>
+</main><script>
+'use strict';
+const el=id=>document.getElementById(id), iso=t=>new Date(t).toISOString(), clock=t=>new Date(t).toLocaleString(), usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const num=v=>v===null||v===undefined||v===''?NaN:Number(v);
+const boundary=t=>(Math.floor(t/900000)+1)*900000, maxAge=20000, validAge=(stamp,now)=>Number.isFinite(stamp)&&now-stamp>=-2000&&now-stamp<=maxAge;
+const key='gill-btc15m-paper-v1';let spot=null,market=null,busy=false,marketError='';
+function read(){try{const x=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(x)?x:[]}catch{return []}}
+function log(){el('ledger').replaceChildren();const rows=read();el('csv').disabled=!rows.length;for(const row of rows.slice().reverse()){const tr=document.createElement('tr');for(const s of [clock(row.close),clock(row.locked),usd(row.price),row.ticker||'Not available',Number.isFinite(row.mid)?(row.mid*100).toFixed(1)+'¢':'Not available']){const td=document.createElement('td');td.textContent=s;tr.append(td)}el('ledger').append(tr)}}
+async function get(url){const ctrl=new AbortController();const timeout=setTimeout(()=>ctrl.abort(),5500);try{const r=await fetch(url,{cache:'no-store',credentials:'omit',signal:ctrl.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(timeout)}}
+function quote(v){const n=num(v);return n>=0&&n<=1?n:NaN}
+function parseMarket(d,now){return (Array.isArray(d.markets)?d.markets:[]).filter(m=>/^KXBTC15M-[A-Z0-9-]+$/i.test(m.ticker||'')&&['active','open'].includes(m.status)&&Date.parse(m.open_time)<=now&&Date.parse(m.close_time)>now&&Date.parse(m.close_time)<=now+900000).sort((a,b)=>Date.parse(a.close_time)-Date.parse(b.close_time))[0]||null}
+function paint(){const now=Date.now(),end=boundary(now);const fresh=spot&&validAge(spot.observed,now)&&validAge(spot.received,now);
+ const m=market&&validAge(market.received,now)&&market.close>now?market:null;
+ el('forecast').textContent=fresh?usd(spot.price):'—';
+ el('reference').textContent=fresh?'Coinbase BTC/USD trade at '+clock(spot.observed)+'. No-change baseline for the close below.':'Fresh Coinbase price unavailable. Forecast withheld.';
+ el('timer').textContent='Next quarter-hour: '+clock(end)+' · '+Math.ceil((end-now)/1000)+'s remaining';
+ el('kalshi').textContent=m?m.ticker+' · closes '+clock(m.close)+' · checked '+clock(market.received):'Live Kalshi contract unavailable'+(marketError?' ('+marketError+')':'')+'. No quotes shown; check the official market directly.';
+ el('odds').textContent=m?(Number.isFinite(m.strike)?'Kalshi published threshold: '+usd(m.strike)+'. ':'')+(Number.isFinite(m.bid)&&Number.isFinite(m.ask)&&m.bid<=m.ask?'Yes bid / ask: '+(m.bid*100).toFixed(0)+'¢ / '+(m.ask*100).toFixed(0)+'¢. Quoted midpoint '+((m.bid+m.ask)*50).toFixed(1)+'¢.':'Two-sided Yes quote unavailable.'):'';
+ el('save').disabled=!fresh||read().some(r=>r.close===end)||end-now<2000;
+}
+async function refresh(){if(busy||document.hidden)return;busy=true;el('refresh').disabled=true;try{await Promise.all([
+ get('https://api.exchange.coinbase.com/products/BTC-USD/ticker').then(d=>{const price=num(d.price),observed=Date.parse(d.time);spot=price>0&&Number.isFinite(price)?{price,observed,received:Date.now()}:null}).catch(()=>{spot=null;}),
+ get('https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=KXBTC15M&status=open&limit=10').then(d=>{const t=Date.now(),m=parseMarket(d,t);market=m?{ticker:m.ticker,close:Date.parse(m.close_time),strike:num(m.floor_strike),bid:quote(m.yes_bid_dollars),ask:quote(m.yes_ask_dollars),received:t}:null;marketError='';}).catch(()=>{market=null;marketError='public feed inaccessible in this browser';})
+ ]);}finally{busy=false;el('refresh').disabled=false;paint()}}
+el('refresh').onclick=refresh;el('save').onclick=()=>{const t=Date.now(),close=boundary(t),rows=read();if(!spot||!validAge(spot.observed,t)||!validAge(spot.received,t)||close-t<2000||rows.some(r=>r.close===close))return;const m=market&&market.close===close&&validAge(market.received,t)?market:null;
+ rows.push({close,locked:t,price:spot.price,spotAt:spot.observed,ticker:m?.ticker??null,mid:m&&Number.isFinite(m.bid)&&Number.isFinite(m.ask)&&m.bid<=m.ask?(m.bid+m.ask)/2:null,quoteAt:m?.received??null});
+ try{localStorage.setItem(key,JSON.stringify(rows));el('logmsg').textContent='Saved this pre-close baseline.'}catch{el('logmsg').textContent='Browser storage unavailable. Nothing was saved.'}log();paint();};
+el('csv').onclick=()=>{const rows=read();const body=['close_utc,locked_utc,coinbase_no_change_usd,coinbase_trade_utc,kalshi_ticker,yes_midpoint,kalshi_checked_utc',...rows.map(r=>[iso(r.close),iso(r.locked),r.price,iso(r.spotAt),r.ticker??'',r.mid??'',r.quoteAt?iso(r.quoteAt):''].join(','))].join('\n');const u=URL.createObjectURL(new Blob([body],{type:'text/csv'}));const a=document.createElement('a');a.href=u;a.download='gill-bitcoin-paper.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){paint();refresh();}});log();paint();refresh();setInterval(paint,1000);setInterval(refresh,10000);
+</script></body></html>
