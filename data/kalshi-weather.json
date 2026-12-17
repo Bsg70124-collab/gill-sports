@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2026-12-17T16:58:18.283105Z",
+  "at": "2026-12-17T21:21:09.783693Z",
   "payload": {
     "markets": [
       {
@@ -46,8 +46,8 @@
         "strike_type": "between",
         "floor_strike": 48,
         "cap_strike": 49,
-        "yes_bid_dollars": "0.1300",
-        "yes_ask_dollars": "0.1400",
+        "yes_bid_dollars": "0.1200",
+        "yes_ask_dollars": "0.1300",
         "close_time": "2026-12-19T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +58,8 @@
         "strike_type": "between",
         "floor_strike": 46,
         "cap_strike": 47,
-        "yes_bid_dollars": "0.6600",
-        "yes_ask_dollars": "0.6700",
+        "yes_bid_dollars": "0.7100",
+        "yes_ask_dollars": "0.7200",
         "close_time": "2026-12-19T04:59:00Z",
         "status": "active"
       },
@@ -70,8 +70,8 @@
         "strike_type": "between",
         "floor_strike": 44,
         "cap_strike": 45,
-        "yes_bid_dollars": "0.1500",
-        "yes_ask_dollars": "0.1700",
+        "yes_bid_dollars": "0.1400",
+        "yes_ask_dollars": "0.1500",
         "close_time": "2026-12-19T04:59:00Z",
         "status": "active"
       },
@@ -118,8 +118,8 @@
         "strike_type": "between",
         "floor_strike": 45,
         "cap_strike": 46,
-        "yes_bid_dollars": "0.0500",
-        "yes_ask_dollars": "0.0700",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-18T04:59:00Z",
         "status": "active"
       },
@@ -130,8 +130,8 @@
         "strike_type": "between",
         "floor_strike": 43,
         "cap_strike": 44,
-        "yes_bid_dollars": "0.9200",
-        "yes_ask_dollars": "0.9400",
+        "yes_bid_dollars": "0.9900",
+        "yes_ask_dollars": "1.0000",
         "close_time": "2026-12-18T04:59:00Z",
         "status": "active"
       },
@@ -142,8 +142,8 @@
         "strike_type": "between",
         "floor_strike": 41,
         "cap_strike": 42,
-        "yes_bid_dollars": "0.0300",
-        "yes_ask_dollars": "0.0400",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-18T04:59:00Z",
         "status": "active"
       }
@@ -152,7 +152,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.12385845184326172,
+    "generationtime_ms": 0.040411949157714844,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -167,20 +167,20 @@
         "2026-12-18"
       ],
       "temperature_2m_max": [
-        40.9,
-        43.3
+        42.4,
+        44.0
       ]
     }
   },
   "nws": {
     "properties": {
-      "updateTime": "2026-12-17T06:21:03+00:00",
+      "updateTime": "2026-12-17T20:31:26+00:00",
       "periods": [
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 43,
-          "startTime": "2026-12-17T06:00:00-05:00"
+          "temperature": 44,
+          "startTime": "2026-12-17T15:00:00-05:00"
         },
         {
           "isDaytime": false,
@@ -191,13 +191,13 @@
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 45,
+          "temperature": 47,
           "startTime": "2026-12-18T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 35,
+          "temperature": 34,
           "startTime": "2026-12-18T18:00:00-05:00"
         },
         {
@@ -215,25 +215,25 @@
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 41,
+          "temperature": 42,
           "startTime": "2026-12-20T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 35,
+          "temperature": 37,
           "startTime": "2026-12-20T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 48,
+          "temperature": 50,
           "startTime": "2026-12-21T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 35,
+          "temperature": 37,
           "startTime": "2026-12-21T18:00:00-05:00"
         },
         {
@@ -251,13 +251,13 @@
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 63,
+          "temperature": 64,
           "startTime": "2026-12-23T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 53,
+          "temperature": 56,
           "startTime": "2026-12-23T18:00:00-05:00"
         }
       ]
