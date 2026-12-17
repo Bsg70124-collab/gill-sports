@@ -833,9 +833,16 @@ function renderParlays() {
     : 'Independent edge validation has not completed. No edge is approved.';
   const st=parlayRunStatus;
   const reasons=st?.reasons||{};
-  const why=Object.entries(reasons).filter(([,count])=>count>0).map(([reason,count])=>`${reason.replace(/_/g,' ')} (${count})`).slice(0,5).join('; ');
+  const labels={
+    no_approved_current_stat_calibration:'Quotes had no approved model calibration',
+    snapshot_missing_or_expired:'Odds snapshot missing or expired',
+    edge_gate_expired:'Matching validation expired',
+    edge_gate_different_snapshot:'Waiting for validation of this odds snapshot',
+    edge_gate_missing:'No matching validation report yet',
+  };
+  const why=Object.entries(reasons).filter(([,count])=>count>0).map(([reason,count])=>`${labels[reason]||reason.replace(/_/g,' ')} (${count})`).slice(0,5).join('; ');
   $('parlay-run-status').textContent=st
-    ? `Latest generator check: ${date(st.checked_at_utc)} · ${st.state==='generated'?'New slips generated':'No qualifying new parlays'} · Eligible candidates: ${st.eligible_player_candidates??'—'}${why?' · '+why:''}.`
+    ? `Latest generator check: ${date(st.checked_at_utc)} · ${st.state==='generated'?'New slips generated':'No qualifying new parlays'} · Quoted games: ${st.published_quote_games??'—'} · Eligible candidates: ${st.eligible_player_candidates??'—'}${why?' · '+why:''}.`
     : 'Latest generator status is unavailable; saved historical parlays may still display.';
 
   $('parlay-list').innerHTML = a.map(x => `
