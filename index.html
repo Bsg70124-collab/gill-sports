@@ -109,6 +109,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
  .scroll table{min-width:480px}
  .panel h2{font-size:18px}
 }
+.kalshi-research-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:10px;margin:14px 0 18px}
+.kalshi-research-links a{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:72px;padding:12px 14px;border-radius:10px;border:1px solid #38577e;background:#172b45;color:#eff6ff;text-decoration:none}
+.kalshi-research-links a:hover,.kalshi-research-links a:focus-visible{outline:2px solid #95c9fc;outline-offset:2px}
+.kalshi-research-links span{font-size:.9em;color:#d0deef}
 </style>
 </head>
 <body>
@@ -314,10 +318,15 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 
 <section class="page" id="tab-kalshi">
 <h2>Kalshi research &amp; paper tracking</h2>
+<div class="kalshi-research-links" aria-label="Kalshi forecast research">
+  <a href="./kalshi-weather.html"><strong>Daily high temperatures</strong><span>Compare official weather forecasts with Kalshi temperature ranges.</span></a>
+  <a href="./kalshi-bitcoin.html"><strong>Bitcoin · 15 minutes</strong><span>See the active Up/Down contract, reference estimate and settlement rules.</span></a>
+</div>
 <p>Market prices are not independently validated predictions. No real orders are placed.</p>
+<h3>Saved combo market snapshot</h3>
 <p>Paper budget: $15 total. No automatic allocation or recommended trades.</p>
-<button class="secondary" id="kalshi-refresh">Refresh market research</button>
-<p id="kalshi-status" aria-live="polite">Waiting for published market data.</p>
+<button class="secondary" id="kalshi-refresh">Reload saved combo snapshot</button>
+<p id="kalshi-status" aria-live="polite">Waiting for the published market snapshot.</p>
 <div class="scroll"><table><thead><tr><th>Market</th><th>Yes ask</th><th>No ask</th><th>Model probability</th><th>Result</th></tr></thead><tbody id="kalshi-rows"></tbody></table></div>
 <p><a href="https://kalshi.com/" target="_blank" rel="noopener noreferrer">Official Kalshi market information</a></p>
 </section>
