@@ -146,8 +146,12 @@ jobs:
               games_available = set()
               captured = dt(feed.get('odds_captured_at_utc'))
               age = ((NOW - captured).total_seconds()/60) if captured else None
-              if not report_fresh or not same_capture:
-                  reasons['edge_gate_missing_stale_or_different_snapshot'] += 1
+              if report_checked is None:
+                  reasons['edge_gate_missing'] += 1
+              elif not same_capture:
+                  reasons['edge_gate_different_snapshot'] += 1
+              elif not report_fresh:
+                  reasons['edge_gate_expired'] += 1
               if report_fresh and same_capture:
                   blocked = edge_report.get('excluded') or {}
                   for reason in ('no_approved_current_stat_calibration','availability_unverified','player_availability_unverified'):
@@ -261,7 +265,8 @@ jobs:
                   'market_outcomes':len(market_rows), 'validated_edge_gate_candidates':len(validated_rows),
                   'distinct_games_in_fresh_feed':len(games_available),
                   'published_quote_games':len({str(r.get('game_id')) for r in market_rows if isinstance(r,dict) and r.get('game_id')}),
-                  'edge_gate_matches_snapshot':bool(report_fresh and same_capture),
+                  'edge_gate_matches_snapshot':bool(same_capture),
+                  'edge_gate_report_fresh':bool(report_fresh),
                   'edge_gate_generated_at_utc':edge_report.get('generated_at_utc') if isinstance(edge_report,dict) else None,
                   'eligible_player_candidates':len(eligible),
                   'verified_distinct_games':len(used_games),
