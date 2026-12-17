@@ -1,0 +1,67 @@
+name: Kalshi Bitcoin research snapshot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/kalshi-bitcoin-research.yml']
+  schedule:
+    - cron: '48 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: kalshi-bitcoin-research
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read public contract metadata and quotes only
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, re, urllib.error, urllib.request
+          from pathlib import Path
+          def now():
+              return dt.datetime.now(dt.timezone.utc).isoformat().replace('+00:00','Z')
+          endpoints = ['https://external-api.kalshi.com', 'https://api.elections.kalshi.com']
+          query = '/trade-api/v2/markets?series_ticker=KXBTC15M&status=open&limit=10'
+          out={'schema':1,'checked_at_utc':now(),'errors':[]}
+          keys='ticker open_time close_time status floor_strike yes_bid_dollars yes_ask_dollars'.split()
+          for host in endpoints:
+              try:
+                  req=urllib.request.Request(host+query,headers={'User-Agent':'GillSportsPublicResearch/1','Accept':'application/json'})
+                  with urllib.request.urlopen(req,timeout=8) as res:
+                      raw=json.load(res)
+                  rows=raw.get('markets')
+                  if not isinstance(rows,list):raise ValueError('Invalid market payload')
+                  out.update(source=host,captured_at_utc=now(),markets=[
+                    {k:r.get(k) for k in keys} for r in rows
+                    if isinstance(r,dict) and re.fullmatch(r'KXBTC15M-[A-Z0-9-]+',r.get('ticker') or '')
+                  ])
+                  break
+              except (ValueError,urllib.error.URLError,TimeoutError) as exc:
+                  out['errors'].append(host.split('//')[1]+': '+str(getattr(exc,'code',type(exc).__name__)))
+          path=Path('data/kalshi-bitcoin-snapshot.json')
+          if 'captured_at_utc' not in out and path.exists():
+              old=json.loads(path.read_text())
+              out.update({k:old[k] for k in ('captured_at_utc','source','markets') if k in old})
+          path.write_text(json.dumps(out,indent=2)+'\n')
+          print('PUBLIC_MARKET_CAPTURE:',out.get('captured_at_utc'),'MARKETS:',len(out.get('markets',[])),'ERRORS:',out['errors'])
+          PY
+      - name: Publish only the read-only snapshot
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/kalshi-bitcoin-snapshot.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh Kalshi Bitcoin research snapshot'
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 3
+          done
+          exit 1
