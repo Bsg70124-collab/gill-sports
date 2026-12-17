@@ -26,24 +26,34 @@ button{border:1px solid var(--line);border-radius:.7rem;background:#1c3949;color
 const el=id=>document.getElementById(id), iso=t=>new Date(t).toISOString(), clock=t=>new Date(t).toLocaleString(), usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
 const num=v=>v===null||v===undefined||v===''?NaN:Number(v);
 const boundary=t=>(Math.floor(t/900000)+1)*900000, maxAge=20000, validAge=(stamp,now)=>Number.isFinite(stamp)&&now-stamp>=-2000&&now-stamp<=maxAge;
-const key='gill-btc15m-paper-v1';let spot=null,market=null,busy=false,marketError='';
+const key='gill-btc15m-paper-v1';let spot=null,market=null,archive=null,busy=false,marketError='';
 function read(){try{const x=JSON.parse(localStorage.getItem(key)||'[]');return Array.isArray(x)?x:[]}catch{return []}}
 function log(){el('ledger').replaceChildren();const rows=read();el('csv').disabled=!rows.length;for(const row of rows.slice().reverse()){const tr=document.createElement('tr');for(const s of [clock(row.close),clock(row.locked),usd(row.price),row.ticker||'Not available',Number.isFinite(row.mid)?(row.mid*100).toFixed(1)+'¢':'Not available']){const td=document.createElement('td');td.textContent=s;tr.append(td)}el('ledger').append(tr)}}
 async function get(url){const ctrl=new AbortController();const timeout=setTimeout(()=>ctrl.abort(),5500);try{const r=await fetch(url,{cache:'no-store',credentials:'omit',signal:ctrl.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(timeout)}}
 function quote(v){const n=num(v);return n>=0&&n<=1?n:NaN}
 function parseMarket(d,now){return (Array.isArray(d.markets)?d.markets:[]).filter(m=>/^KXBTC15M-[A-Z0-9-]+$/i.test(m.ticker||'')&&['active','open'].includes(m.status)&&Date.parse(m.open_time)<=now&&Date.parse(m.close_time)>now&&Date.parse(m.close_time)<=now+900000).sort((a,b)=>Date.parse(a.close_time)-Date.parse(b.close_time))[0]||null}
+function showArchive(now){
+ if(!archive||archive.schema!==1)return '';
+ const a=Date.parse(archive.captured_at_utc);
+ const last=Array.isArray(archive.markets)?archive.markets[0]:null;
+ if(!last||!Number.isFinite(a))return ' Scheduled source check did not obtain a public quote.';
+ const bid=quote(last.yes_bid_dollars),ask=quote(last.yes_ask_dollars);
+ const current=validAge(a,now)&&Date.parse(last.open_time)<=now&&Date.parse(last.close_time)>now;
+ return (current?' Recent server snapshot (indicative only): ':' Last server observation (historical, not executable): ')+String(last.ticker)+' · '+clock(a)+(Number.isFinite(bid)&&Number.isFinite(ask)&&bid<=ask?' · Yes '+(100*bid).toFixed(0)+'¢ / '+(100*ask).toFixed(0)+'¢.':'.');
+}
 function paint(){const now=Date.now(),end=boundary(now);const fresh=spot&&validAge(spot.observed,now)&&validAge(spot.received,now);
  const m=market&&validAge(market.received,now)&&market.close>now?market:null;
  el('forecast').textContent=fresh?usd(spot.price):'—';
  el('reference').textContent=fresh?'Coinbase BTC/USD trade at '+clock(spot.observed)+'. No-change baseline for the close below.':'Fresh Coinbase price unavailable. Forecast withheld.';
  el('timer').textContent='Next quarter-hour: '+clock(end)+' · '+Math.ceil((end-now)/1000)+'s remaining';
- el('kalshi').textContent=m?m.ticker+' · closes '+clock(m.close)+' · checked '+clock(market.received):'Live Kalshi contract unavailable'+(marketError?' ('+marketError+')':'')+'. No quotes shown; check the official market directly.';
+ el('kalshi').textContent=m?m.ticker+' · closes '+clock(m.close)+' · checked '+clock(market.received):'Live Kalshi contract unavailable'+(marketError?' ('+marketError+')':'')+'. No live quotes shown; check the official market directly.'+showArchive(now);
  el('odds').textContent=m?(Number.isFinite(m.strike)?'Kalshi published threshold: '+usd(m.strike)+'. ':'')+(Number.isFinite(m.bid)&&Number.isFinite(m.ask)&&m.bid<=m.ask?'Yes bid / ask: '+(m.bid*100).toFixed(0)+'¢ / '+(m.ask*100).toFixed(0)+'¢. Quoted midpoint '+((m.bid+m.ask)*50).toFixed(1)+'¢.':'Two-sided Yes quote unavailable.'):'';
  el('save').disabled=!fresh||read().some(r=>r.close===end)||end-now<2000;
 }
 async function refresh(){if(busy||document.hidden)return;busy=true;el('refresh').disabled=true;try{await Promise.all([
  get('https://api.exchange.coinbase.com/products/BTC-USD/ticker').then(d=>{const price=num(d.price),observed=Date.parse(d.time);spot=price>0&&Number.isFinite(price)?{price,observed,received:Date.now()}:null}).catch(()=>{spot=null;}),
  get('https://external-api.kalshi.com/trade-api/v2/markets?series_ticker=KXBTC15M&status=open&limit=10').then(d=>{const t=Date.now(),m=parseMarket(d,t);market=m?{ticker:m.ticker,close:Date.parse(m.close_time),strike:num(m.floor_strike),bid:quote(m.yes_bid_dollars),ask:quote(m.yes_ask_dollars),received:t}:null;marketError='';}).catch(()=>{market=null;marketError='public feed inaccessible in this browser';})
+ .then(async()=>{if(!market)await get('./data/kalshi-bitcoin-snapshot.json').then(d=>{archive=d;}).catch(()=>{archive=null;});})
  ]);}finally{busy=false;el('refresh').disabled=false;paint()}}
 el('refresh').onclick=refresh;el('save').onclick=()=>{const t=Date.now(),close=boundary(t),rows=read();if(!spot||!validAge(spot.observed,t)||!validAge(spot.received,t)||close-t<2000||rows.some(r=>r.close===close))return;const m=market&&market.close===close&&validAge(market.received,t)?market:null;
  rows.push({close,locked:t,price:spot.price,spotAt:spot.observed,ticker:m?.ticker??null,mid:m&&Number.isFinite(m.bid)&&Number.isFinite(m.ask)&&m.bid<=m.ask?(m.bid+m.ask)/2:null,quoteAt:m?.received??null});
