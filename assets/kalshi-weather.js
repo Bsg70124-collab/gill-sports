@@ -39,7 +39,7 @@ if(typeof document!=='undefined'){
  const now=Date.now(),day=$('day').value;
  $('rule').href='https://kalshi.com/markets/kxhighny/highest-temperature-in-nyc/'+eventTicker(day).toLowerCase();
  const forecastJob=(async()=>{const point=(await get(nws)).properties;const target=new URL(point.forecast);if(target.origin!=='https://api.weather.gov'||!/^\/gridpoints\/[A-Z]+\/\d+,\d+\/forecast$/.test(target.pathname)||point.timeZone!==station.zone)throw Error('Unexpected forecast source');return pickForecast(await get(target.href),day,now);})();
- const [live, f, fallback, modeled]=await Promise.allSettled([get(kalshi),forecastJob,get('./data/kalshi-weather.json'),get(gfs)]);
+ const [live, f, fallback, modeled]=await Promise.allSettled([get(kalshi),forecastJob,get('https://raw.githubusercontent.com/Bsg70124-collab/gill-sports/main/data/kalshi-weather.json').catch(()=>get('./data/kalshi-weather.json')),get(gfs)]);
  let q=live.status==='fulfilled'?{payload:live.value,at:new Date().toISOString(),archive:false}:null;
  if(!q&&fallback.status==='fulfilled'&&fallback.value.schema===1&&Array.isArray(fallback.value.payload?.markets)&&Date.parse(fallback.value.at)<=now&&now-Date.parse(fallback.value.at)<30*60000)q={...fallback.value,archive:true};
  const rows=q?marketRows(q.payload,day,now):[], official=(f.status==='fulfilled'?f.value:null)||(fallback.status==='fulfilled'&&fallback.value.schema===1?pickForecast(fallback.value.nws||{},day,now):null);
