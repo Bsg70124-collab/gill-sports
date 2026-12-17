@@ -9,7 +9,7 @@ const eventTicker=(iso)=>'KXHIGHNY-'+iso.slice(2,4)+new Date(iso+'T12:00:00Z').t
 function matchBand(m,v){return m.type==='less'?v<m.cap:m.type==='greater'?v>m.floor:m.type==='between'?v>=m.floor&&v<=m.cap:false;}
 function marketRows(payload, day, now){
  const prefix='If the maximum temperature recorded at New York City (CLINYC) for '+ruleDate(day)+', is ';
- return (payload.markets||[]).flatMap(m=>{
+ return (payload?.markets||[]).flatMap(m=>{
  const {strike_type:type,floor_strike:floor,cap_strike:cap}=m;
  const clause=type==='less'&&Number.isInteger(cap)?'less than '+cap:type==='greater'&&Number.isInteger(floor)?'greater than '+floor:type==='between'&&Number.isInteger(floor)&&Number.isInteger(cap)&&cap>=floor?'between '+floor+'-'+cap:null;
  const expected=prefix+clause+'° fahrenheit according to The Weather Company, then the market resolves to Yes.';
@@ -41,8 +41,8 @@ if(typeof document!=='undefined'){
  const forecastJob=(async()=>{const point=(await get(nws)).properties;const target=new URL(point.forecast);if(target.origin!=='https://api.weather.gov'||!/^\/gridpoints\/[A-Z]+\/\d+,\d+\/forecast$/.test(target.pathname)||point.timeZone!==station.zone)throw Error('Unexpected forecast source');return pickForecast(await get(target.href),day,now);})();
  const [live, f, fallback, modeled]=await Promise.allSettled([get(kalshi),forecastJob,get('./data/kalshi-weather.json'),get(gfs)]);
  let q=live.status==='fulfilled'?{payload:live.value,at:new Date().toISOString(),archive:false}:null;
- if(!q&&fallback.status==='fulfilled'&&fallback.value.schema===1&&Date.parse(fallback.value.at)<=now&&now-Date.parse(fallback.value.at)<30*60000)q={...fallback.value,archive:true};
- const rows=q?marketRows(q.payload,day,now):[], official=f.status==='fulfilled'?f.value:null;
+ if(!q&&fallback.status==='fulfilled'&&fallback.value.schema===1&&Array.isArray(fallback.value.payload?.markets)&&Date.parse(fallback.value.at)<=now&&now-Date.parse(fallback.value.at)<30*60000)q={...fallback.value,archive:true};
+ const rows=q?marketRows(q.payload,day,now):[], official=(f.status==='fulfilled'?f.value:null)||(fallback.status==='fulfilled'&&fallback.value.schema===1?pickForecast(fallback.value.nws||{},day,now):null);
  const snapModel=fallback.status==='fulfilled'&&fallback.value.schema===1&&Date.parse(fallback.value.at)<=now&&now-Date.parse(fallback.value.at)<6*3600000?fallback.value.model:null;
  const model=modelForecast(modeled.status==='fulfilled'?modeled.value:snapModel,day);
  const v=official||model;
