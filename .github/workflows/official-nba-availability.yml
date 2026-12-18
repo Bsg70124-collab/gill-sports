@@ -2,7 +2,7 @@ name: Gill Sports - Official NBA Availability
 on:
   workflow_dispatch:
   schedule:
-    - cron: '9,39 0-5,18-23 * * *'
+    - cron: '9,39 0-5,13-23 * * *'
   push:
     branches: [main]
     paths: [official_availability.py, .github/workflows/official-nba-availability.yml]
