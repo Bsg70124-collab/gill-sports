@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T00:31:53.468614+00:00",
+  "generated_at_utc": "2026-12-18T01:05:35.449275+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-17T20:35:14.637675+00:00",
-      "age_minutes": 236.6,
+      "age_minutes": 270.3,
       "max_age_minutes": 120
     },
     "player_projections": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/player_live.json",
-      "observed_at_utc": "2026-12-17T20:40:57.288693+00:00",
-      "age_minutes": 230.9,
+      "observed_at_utc": "2026-12-18T01:05:19.825738+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-17T00:58:27.154121+00:00",
-      "age_minutes": 1413.4,
+      "age_minutes": 1447.1,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-17T22:31:24.545246+00:00",
-      "age_minutes": 120.5,
+      "age_minutes": 154.2,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-17T22:55:46.757084+00:00",
-      "age_minutes": 96.1,
+      "age_minutes": 129.8,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-17T22:56:22.952068+00:00",
-      "age_minutes": 95.5,
+      "observed_at_utc": "2026-12-18T01:05:30.155386+00:00",
+      "age_minutes": 0.1,
       "max_age_minutes": 240
     }
   },
@@ -50,10 +50,6 @@
     "critical": [
       {
         "key": "games",
-        "reason": "STALE"
-      },
-      {
-        "key": "player_projections",
         "reason": "STALE"
       }
     ],
@@ -1176,18 +1172,6 @@
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
-        "game_id": "401910134",
-        "game_date": "2026-12-18",
-        "player_id": "1629060",
-        "player_name": "Rui Hachimura",
-        "injury_status": "Out",
-        "review_state": "BLOCK_RESEARCH",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
         "game_id": "401910142",
         "game_date": "2026-12-18",
         "player_id": "1629680",
@@ -1814,18 +1798,6 @@
         "player_name": "Karl-Anthony Towns",
         "injury_status": "NOT_LISTED_IN_ESPN_FEED",
         "review_state": "UNVERIFIED",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
-        "game_id": "401910134",
-        "game_date": "2026-12-18",
-        "player_id": "1627739",
-        "player_name": "Kris Dunn",
-        "injury_status": "Out",
-        "review_state": "BLOCK_RESEARCH",
         "availability_verified": false,
         "original_projection_unchanged": true,
         "illustrative_minutes_sensitivity": {},
@@ -3536,18 +3508,6 @@
         "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
       },
       {
-        "game_id": "401910134",
-        "game_date": "2026-12-18",
-        "player_id": "1627884",
-        "player_name": "Derrick Jones Jr.",
-        "injury_status": "Out",
-        "review_state": "BLOCK_RESEARCH",
-        "availability_verified": false,
-        "original_projection_unchanged": true,
-        "illustrative_minutes_sensitivity": {},
-        "note": "Unverified ESPN name/game match; no official confirmed lineup. Research gate only."
-      },
-      {
         "game_id": "401910144",
         "game_date": "2026-12-18",
         "player_id": "1628368",
@@ -4814,7 +4774,7 @@
     ],
     "counts": {
       "UNVERIFIED": 327,
-      "BLOCK_RESEARCH": 35,
+      "BLOCK_RESEARCH": 32,
       "CAUTION_RESEARCH": 25
     },
     "source_fresh": true,
