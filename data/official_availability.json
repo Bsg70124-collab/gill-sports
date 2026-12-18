@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "issued_at_utc": "2026-12-18T07:00:00+00:00",
-  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00AM.pdf",
+  "issued_at_utc": "2026-12-18T17:30:00+00:00",
+  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_30PM.pdf",
   "scope": "PARTIAL_MATCHED_ONLY",
   "rows": [
     {
@@ -146,10 +146,17 @@
     },
     {
       "game_id": "401910137",
+      "player_id": "1628976",
+      "tipoff_utc": "2026-12-19T00:30:00+00:00",
+      "player_name": "Wendell Carter Jr.",
+      "status": "Questionable"
+    },
+    {
+      "game_id": "401910137",
       "player_id": "1629021",
       "tipoff_utc": "2026-12-19T00:30:00+00:00",
       "player_name": "Moritz Wagner",
-      "status": "Probable"
+      "status": "Available"
     },
     {
       "game_id": "401910137",
@@ -171,6 +178,13 @@
       "tipoff_utc": "2026-12-19T00:30:00+00:00",
       "player_name": "Nolan Traore",
       "status": "Out"
+    },
+    {
+      "game_id": "401910137",
+      "player_id": "1642856",
+      "tipoff_utc": "2026-12-19T00:30:00+00:00",
+      "player_name": "Egor Dëmin",
+      "status": "Questionable"
     },
     {
       "game_id": "401910137",
