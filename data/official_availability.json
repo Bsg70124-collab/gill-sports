@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "issued_at_utc": "2026-12-18T17:30:00+00:00",
-  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_30PM.pdf",
+  "issued_at_utc": "2026-12-18T21:15:00+00:00",
+  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_04_15PM.pdf",
   "scope": "PARTIAL_MATCHED_ONLY",
   "rows": [
     {
@@ -55,10 +55,31 @@
     },
     {
       "game_id": "401910134",
+      "player_id": "1630558",
+      "tipoff_utc": "2026-12-19T01:00:00+00:00",
+      "player_name": "Davion Mitchell",
+      "status": "Doubtful"
+    },
+    {
+      "game_id": "401910134",
       "player_id": "1641796",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Pelle Larsson",
       "status": "Available"
+    },
+    {
+      "game_id": "401910134",
+      "player_id": "1642352",
+      "tipoff_utc": "2026-12-19T01:00:00+00:00",
+      "player_name": "Keshad Johnson",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910134",
+      "player_id": "203952",
+      "tipoff_utc": "2026-12-19T01:00:00+00:00",
+      "player_name": "Andrew Wiggins",
+      "status": "Out"
     },
     {
       "game_id": "401910135",
@@ -66,6 +87,13 @@
       "tipoff_utc": "2026-12-19T00:00:00+00:00",
       "player_name": "Miles McBride",
       "status": "Out"
+    },
+    {
+      "game_id": "401910135",
+      "player_id": "1642259",
+      "tipoff_utc": "2026-12-19T00:00:00+00:00",
+      "player_name": "Alex Sarr",
+      "status": "Questionable"
     },
     {
       "game_id": "401910135",
@@ -219,14 +247,14 @@
       "player_id": "1629750",
       "tipoff_utc": "2026-12-19T00:30:00+00:00",
       "player_name": "Javonte Green",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910138",
       "player_id": "1630194",
       "tipoff_utc": "2026-12-19T00:30:00+00:00",
       "player_name": "Paul Reed",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910138",
@@ -247,6 +275,13 @@
       "player_id": "1631215",
       "tipoff_utc": "2026-12-19T00:30:00+00:00",
       "player_name": "Khalifa Diop",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910138",
+      "player_id": "1642403",
+      "tipoff_utc": "2026-12-19T00:30:00+00:00",
+      "player_name": "Isaac Jones",
       "status": "Out"
     },
     {
@@ -317,7 +352,7 @@
       "player_id": "203110",
       "tipoff_utc": "2026-12-19T00:00:00+00:00",
       "player_name": "Draymond Green",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910140",
@@ -377,6 +412,13 @@
     },
     {
       "game_id": "401910141",
+      "player_id": "1627747",
+      "tipoff_utc": "2026-12-19T01:00:00+00:00",
+      "player_name": "Caris LeVert",
+      "status": "Questionable"
+    },
+    {
+      "game_id": "401910141",
       "player_id": "1628379",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Luke Kennard",
@@ -387,7 +429,7 @@
       "player_id": "1628398",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Kyle Kuzma",
-      "status": "Probable"
+      "status": "Available"
     },
     {
       "game_id": "401910141",
@@ -429,7 +471,7 @@
       "player_id": "1643417",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Nate Ament",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910141",
@@ -457,21 +499,21 @@
       "player_id": "1630228",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Jonathan Kuminga",
-      "status": "Questionable"
+      "status": "Available"
     },
     {
       "game_id": "401910142",
       "player_id": "1630538",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Bones Hyland",
-      "status": "Questionable"
+      "status": "Available"
     },
     {
       "game_id": "401910142",
       "player_id": "1630545",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Terrence Shannon Jr",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910142",
@@ -513,7 +555,7 @@
       "player_id": "1631121",
       "tipoff_utc": "2026-12-19T01:00:00+00:00",
       "player_name": "Bryce McGowens",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910143",
