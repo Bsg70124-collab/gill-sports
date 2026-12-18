@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-17T20:03:33.055213+00:00",
+  "updated_at_utc": "2026-12-18T01:02:47.595768+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 18,
+  "matched_headline_count": 21,
   "forecast_rows": 5814,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -41,8 +41,82 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Clippers announce Kawhi Leonard undergoes left knee surgery, out at least two months",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/clippers-announce-kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-195520539.html",
+      "title": "Austin Reaves, despite stunning response, deserves NBA All-Star spot",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-despite-stunning-response-001636546.html",
+      "published_at_utc": "2026-12-18T00:16:36+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What Kawhi Leonard's knee surgery means for the Raptors and their trade deadline approach",
+      "url": "https://sports.yahoo.com/nba/article/what-kawhi-leonards-knee-surgery-means-for-the-raptors-and-their-trade-deadline-approach-224959803.html",
+      "published_at_utc": "2026-12-17T22:49:59+00:00",
+      "matched_players": [
+        "Kawhi Leonard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves explains why he doesn’t care about All-Star candidacy",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-explains-why-210520598.html",
+      "published_at_utc": "2026-12-17T21:05:20+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Minutes Report: Jaren Jackson Jr. and LaMelo Ball return, Jalen Johnson hurt, more",
+      "url": "https://sports.yahoo.com/nba/articles/nba-minutes-report-jaren-jackson-204230249.html",
+      "published_at_utc": "2026-12-17T20:42:30+00:00",
+      "matched_players": [
+        "Jalen Johnson",
+        "Jaren Jackson Jr.",
+        "LaMelo Ball"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves’ double-double puts aggressive side on display",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-double-double-puts-203312032.html",
+      "published_at_utc": "2026-12-17T20:33:12+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kawhi Leonard injury: Raptors star to miss two more months after knee surgery",
+      "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-miss-least-two-201534220.html",
+      "published_at_utc": "2026-12-17T20:15:34+00:00",
+      "matched_players": [
+        "Kawhi Leonard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves 'doesn't care' about being an All-Star; Lakers firmly disagree",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesnt-care-being-194909814.html",
+      "published_at_utc": "2026-12-17T19:49:09+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kawhi Leonard undergoes knee surgery, timetable revealed as misery continues after leaving Clippers",
+      "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-undergoes-knee-surgery-193638437.html",
+      "published_at_utc": "2026-12-17T19:36:38+00:00",
+      "matched_players": [
+        "Kawhi Leonard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kawhi Leonard undergoes left knee surgery, out at least two months, Raptors announce",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-raptors-announce-204209067.html",
       "published_at_utc": "2026-12-17T19:26:21+00:00",
       "matched_players": [
         "Kawhi Leonard"
@@ -59,7 +133,16 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jaylen Brown nearing return? 76ers star could play vs. Mavericks",
+      "title": "VOTE: Does Kevin Durant need more shot attempts?",
+      "url": "https://sports.yahoo.com/nba/articles/vote-does-kevin-durant-more-182521171.html",
+      "published_at_utc": "2026-12-17T18:25:21+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jaylen Brown makes return: 76ers star in starting lineup vs. Mavericks",
       "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-nearing-return-76ers-181427920.html",
       "published_at_utc": "2026-12-17T18:14:27+00:00",
       "matched_players": [
@@ -149,67 +232,170 @@
         "Ja Morant"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "Nuggets deal Aaron Gordon to Clippers: What trade means for fantasy basketball",
-      "url": "https://sports.yahoo.com/fantasy/article/nuggets-deal-aaron-gordon-to-clippers-what-trade-means-for-fantasy-basketball-153352877.html",
-      "published_at_utc": "2026-12-17T15:33:52+00:00",
+      "title": "Austin Reaves, despite stunning response, deserves NBA All-Star spot",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-despite-stunning-response-001636546.html",
+      "published_at_utc": "2026-12-18T00:16:36+00:00",
       "matched_players": [
-        "Aaron Gordon"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Clippers were reportedly blindsided by Kawhi Leonard punishment, inability to challenge findings",
-      "url": "https://sports.yahoo.com/nba/article/clippers-were-reportedly-blindsided-by-kawhi-leonard-punishment-inability-to-challenge-findings-152956946.html",
-      "published_at_utc": "2026-12-17T15:29:56+00:00",
+      "title": "Luka Doncic’s status for Timberwolves rematch suddenly in doubt with latest update",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-surprising-news-luka-234559913.html",
+      "published_at_utc": "2026-12-17T23:45:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What Kawhi Leonard's knee surgery means for the Raptors and their trade deadline approach",
+      "url": "https://sports.yahoo.com/nba/article/what-kawhi-leonards-knee-surgery-means-for-the-raptors-and-their-trade-deadline-approach-224959803.html",
+      "published_at_utc": "2026-12-17T22:49:59+00:00",
       "matched_players": [
         "Kawhi Leonard"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fawning or Warning? Veteran inconsistencies, Nate Ament’s hidden talent, and a Christmas wish list",
-      "url": "https://sports.yahoo.com/nba/articles/fawning-warning-veteran-inconsistencies-nate-150000097.html",
-      "published_at_utc": "2026-12-17T15:00:00+00:00",
+      "title": "NBA reportedly proposes letting teams protect full roster from expansion draft in exchange for future second-round picks",
+      "url": "https://sports.yahoo.com/nba/article/nba-reportedly-proposes-letting-teams-protect-full-roster-from-expansion-draft-in-exchange-for-future-second-round-picks-225008311.html",
+      "published_at_utc": "2026-12-17T22:49:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers stars make NBA history with offensive explosion: ‘Unreal basketball’",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-stars-nba-history-offensive-224036651.html",
+      "published_at_utc": "2026-12-17T22:40:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics get good injury news ahead of Utah Jazz game",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-news-ahead-223553454.html",
+      "published_at_utc": "2026-12-17T22:35:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics Daily Links 12/17/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-220234197.html",
+      "published_at_utc": "2026-12-17T22:02:34+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What we learned from the Spurs win over the Raptors",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-raptors-214016340.html",
+      "published_at_utc": "2026-12-17T21:40:16+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What's next for Nikola Jokić and the Nuggets? Why Denver might not be done dealing",
+      "url": "https://sports.yahoo.com/nba/article/whats-next-for-nikola-jokic-and-the-nuggets-why-denver-might-not-be-done-dealing-214111753.html",
+      "published_at_utc": "2026-12-17T21:40:12+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nikola Jokic growing frustrated with Nuggets lends to dreams of Lakers deal in free agency",
+      "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-growing-frustrated-nuggets-212732941.html",
+      "published_at_utc": "2026-12-17T21:27:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick hysterically quotes Hollywood classic hit to describe Timberwolves two-way guard",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-quotes-superbad-describe-211809591.html",
+      "published_at_utc": "2026-12-17T21:18:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves explains why he doesn’t care about All-Star candidacy",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-explains-why-210520598.html",
+      "published_at_utc": "2026-12-17T21:05:20+00:00",
       "matched_players": [
-        "Nate Ament"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Drake Powell builds confidence through consistency on Long Island",
-      "url": "https://sports.yahoo.com/nba/articles/drake-powell-builds-confidence-consistency-134237776.html",
-      "published_at_utc": "2026-12-17T13:42:37+00:00",
+      "title": "Grading Bobby Marks’ proposed trades for the Phoenix Suns",
+      "url": "https://sports.yahoo.com/nba/articles/grading-bobby-marks-proposed-trades-210000462.html",
+      "published_at_utc": "2026-12-17T21:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Minutes Report: Jaren Jackson Jr. and LaMelo Ball return, Jalen Johnson hurt, more",
+      "url": "https://sports.yahoo.com/nba/articles/nba-minutes-report-jaren-jackson-204230249.html",
+      "published_at_utc": "2026-12-17T20:42:30+00:00",
       "matched_players": [
-        "Drake Powell"
+        "Jalen Johnson",
+        "Jaren Jackson Jr.",
+        "LaMelo Ball"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jabari Walker’s parents provide guidance, guardrails",
-      "url": "https://sports.yahoo.com/nba/articles/jabari-walker-parents-guidance-guardrails-120000441.html",
-      "published_at_utc": "2026-12-17T12:00:00+00:00",
+      "title": "Austin Reaves’ double-double puts aggressive side on display",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-double-double-puts-203312032.html",
+      "published_at_utc": "2026-12-17T20:33:12+00:00",
       "matched_players": [
-        "Jabari Walker"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Winners, losers from Nuggets trading Aaron Gordon, Zeke Nnaji to Clippers for three players",
-      "url": "https://sports.yahoo.com/nba/articles/winners-losers-nuggets-trading-aaron-104515053.html",
-      "published_at_utc": "2026-12-17T10:45:15+00:00",
+      "title": "Kawhi Leonard injury: Raptors star to miss two more months after knee surgery",
+      "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-miss-least-two-201534220.html",
+      "published_at_utc": "2026-12-17T20:15:34+00:00",
       "matched_players": [
-        "Aaron Gordon",
-        "Zeke Nnaji"
+        "Kawhi Leonard"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
     {
-      "title": "Clippers announce Kawhi Leonard undergoes left knee surgery, out at least two months",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/clippers-announce-kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-195520539.html",
+      "title": "Luka Doncic Magic on full display in historic night: ‘I saw the rim [get] pretty wide’",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-magic-full-display-195820033.html",
+      "published_at_utc": "2026-12-17T19:58:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves 'doesn't care' about being an All-Star; Lakers firmly disagree",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesnt-care-being-194909814.html",
+      "published_at_utc": "2026-12-17T19:49:09+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Report: Haywood Highsmith expected to be traded to Delaware for reunion with Blue Coats",
+      "url": "https://sports.yahoo.com/wnba/articles/report-haywood-highsmith-expected-traded-194332558.html",
+      "published_at_utc": "2026-12-17T19:43:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kawhi Leonard undergoes knee surgery, timetable revealed as misery continues after leaving Clippers",
+      "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-undergoes-knee-surgery-193638437.html",
+      "published_at_utc": "2026-12-17T19:36:38+00:00",
+      "matched_players": [
+        "Kawhi Leonard"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kawhi Leonard undergoes left knee surgery, out at least two months, Raptors announce",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-raptors-announce-204209067.html",
       "published_at_utc": "2026-12-17T19:26:21+00:00",
       "matched_players": [
         "Kawhi Leonard"
@@ -233,179 +419,19 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Boston Celtics extend Brad Steven's contract to remain as head of basketball operations",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-extend-brad-stevens-181808297.html",
-      "published_at_utc": "2026-12-17T18:18:08+00:00",
+      "title": "Knicks Bulletin: ‘It’s like standing in front of a train’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-standing-front-train-183000685.html",
+      "published_at_utc": "2026-12-17T18:30:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jaylen Brown nearing return? 76ers star could play vs. Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-nearing-return-76ers-181427920.html",
-      "published_at_utc": "2026-12-17T18:14:27+00:00",
+      "title": "VOTE: Does Kevin Durant need more shot attempts?",
+      "url": "https://sports.yahoo.com/nba/articles/vote-does-kevin-durant-more-182521171.html",
+      "published_at_utc": "2026-12-17T18:25:21+00:00",
       "matched_players": [
-        "Jaylen Brown"
+        "Kevin Durant"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Darius Acuff Jr. leads pack in wide-open NBA Rookie of the Year race",
-      "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-pack-175128814.html",
-      "published_at_utc": "2026-12-17T17:51:28+00:00",
-      "matched_players": [
-        "Darius Acuff Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nikola Jokic, Ja Morant each fined $25,000 by NBA for altercation Tuesday",
-      "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-ja-morant-fined-174145052.html",
-      "published_at_utc": "2026-12-17T17:41:45+00:00",
-      "matched_players": [
-        "Ja Morant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nuggets-Clippers trade grades: Breaking down the Aaron Gordon deal",
-      "url": "https://sports.yahoo.com/nba/article/nuggets-clippers-trade-grades-breaking-down-the-aaron-gordon-deal-172521767.html",
-      "published_at_utc": "2026-12-17T17:21:56+00:00",
-      "matched_players": [
-        "Aaron Gordon"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Rockets’ terrifying new offense is the NBA’s best, and it should be built to last",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-terrifying-offense-nba-best-171600215.html",
-      "published_at_utc": "2026-12-17T17:16:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Maybe the Suns aren’t as hopeless as they look",
-      "url": "https://sports.yahoo.com/nba/articles/maybe-suns-aren-t-hopeless-170000002.html",
-      "published_at_utc": "2026-12-17T17:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Rookie Rankings: Who to start, stash and add the rest of December",
-      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-rookie-rankings-who-to-start-stash-and-add-the-rest-of-december-192620593.html",
-      "published_at_utc": "2026-12-17T16:50:51+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves credited Lakers for resiliency in second half against Minnesota",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-credited-lakers-resiliency-164500098.html",
-      "published_at_utc": "2026-12-17T16:45:00+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick puts past failures into game-sealing decision using next-level thinking",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-playing-chess-not-164104481.html",
-      "published_at_utc": "2026-12-17T16:41:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Knicks’ paint struggles fueling inconsistent offensive play",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-paint-struggles-fueling-inconsistent-163000995.html",
-      "published_at_utc": "2026-12-17T16:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Luka Doncic, gets real on Austin Reaves’ All-Star campaign",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-coach-drop-162625216.html",
-      "published_at_utc": "2026-12-17T16:26:25+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joel Embiid-Anthony Davis trade rumors gaining steam as 76ers coach weighs in",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-anthony-davis-trade-161432054.html",
-      "published_at_utc": "2026-12-17T16:14:32+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Former All-Star sends stern warning to NBA as Luka Doncic, Lakers put league on notice",
-      "url": "https://sports.yahoo.com/nba/articles/former-star-sends-stern-warning-161353091.html",
-      "published_at_utc": "2026-12-17T16:13:53+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Sixers ‘have not seriously engaged’ Wizards on Anthony Davis-Joel Embiid trade",
-      "url": "https://sports.yahoo.com/nba/articles/report-sixers-not-seriously-engaged-161302604.html",
-      "published_at_utc": "2026-12-17T16:13:02+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Top 200 Rankings: Darius Acuff Jr. continues to impress",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-17T16:05:00+00:00",
-      "matched_players": [
-        "Darius Acuff Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Star and Grand Rapids Native Sport Red Wings Nike Shoes in Hometown Return to Little Caesars Arena",
-      "url": "https://sports.yahoo.com/nba/articles/nba-star-grand-rapids-native-155910565.html",
-      "published_at_utc": "2026-12-17T15:59:10+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA trade tracker 2026-27: Full deal details, grades, analysis",
-      "url": "https://sports.yahoo.com/nba/article/nba-trade-tracker-2026-27-full-deal-details-grades-analysis-155545891.html",
-      "published_at_utc": "2026-12-17T15:55:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA fines Nikola Jokić, Ja Morant $25,000 after ejections in Nuggets' win over Trail Blazers",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-fines-nikola-jokic-ja-morant-25000-after-ejections-in-nuggets-win-over-trail-blazers-155236081.html",
-      "published_at_utc": "2026-12-17T15:52:36+00:00",
-      "matched_players": [
-        "Ja Morant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards fall to Celtics. Again.",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-fall-celtics-again-155234540.html",
-      "published_at_utc": "2026-12-17T15:52:34+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić left his teammates speechless with his first quarter performance vs. Wolves",
-      "url": "https://sports.yahoo.com/nba/articles/luka-don-left-teammates-speechless-154500100.html",
-      "published_at_utc": "2026-12-17T15:45:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Celtics “pinch hitter” came through when they needed him most",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-pinch-hitter-came-needed-154054438.html",
-      "published_at_utc": "2026-12-17T15:40:54+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
