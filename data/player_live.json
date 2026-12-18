@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T20:40:57.288693+00:00",
+  "updated_at_utc": "2026-12-18T01:05:19.825738+00:00",
   "source": "Gill Sports private NBA engine (sanitized display feed)",
   "notice": "Unverified model candidates. No injury or sportsbook odds verification. Not betting advice.",
   "counts": {
     "SETTLED": 3298,
-    "PENDING": 481,
+    "PENDING": 476,
     "DNP_OR_UNMATCHED": 2035,
     "DATA_ERROR": 0
   },
@@ -124400,23 +124400,6 @@
       "status": "PENDING"
     },
     {
-      "game_id": "401910132",
-      "matchup": "ATL@DEN",
-      "game_date": "2026-12-17",
-      "player_id": 1630192,
-      "player_name": "Zeke Nnaji",
-      "team_id": 1610612743,
-      "opponent_team_id": 1610612737,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 1.7,
-      "pred_rebounds": 0.68,
-      "pred_assists": 0.12,
-      "pred_minutes": 6.82,
-      "pred_pra": 2.5,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
       "game_id": "401910130",
       "matchup": "POR@IND",
       "game_date": "2026-12-17",
@@ -124464,23 +124447,6 @@
       "pred_assists": 1.58,
       "pred_minutes": 26.4,
       "pred_pra": 13.02,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
-      "game_id": "401910132",
-      "matchup": "ATL@DEN",
-      "game_date": "2026-12-17",
-      "player_id": 203932,
-      "player_name": "Aaron Gordon",
-      "team_id": 1610612743,
-      "opponent_team_id": 1610612737,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 11.45,
-      "pred_rebounds": 5.03,
-      "pred_assists": 2.54,
-      "pred_minutes": 26.74,
-      "pred_pra": 19.02,
       "model_verified_for_betting": false,
       "status": "PENDING"
     },
@@ -126797,23 +126763,6 @@
       "status": "PENDING"
     },
     {
-      "game_id": "401910134",
-      "matchup": "LAC@MIA",
-      "game_date": "2026-12-18",
-      "player_id": 1629060,
-      "player_name": "Rui Hachimura",
-      "team_id": 1610612746,
-      "opponent_team_id": 1610612748,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 11.86,
-      "pred_rebounds": 5.65,
-      "pred_assists": 1.32,
-      "pred_minutes": 30.17,
-      "pred_pra": 18.83,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
       "game_id": "401910142",
       "matchup": "LAL@MIN",
       "game_date": "2026-12-18",
@@ -127677,23 +127626,6 @@
       "pred_assists": 4.43,
       "pred_minutes": 33.35,
       "pred_pra": 38.65,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
-      "game_id": "401910134",
-      "matchup": "LAC@MIA",
-      "game_date": "2026-12-18",
-      "player_id": 1627739,
-      "player_name": "Kris Dunn",
-      "team_id": 1610612746,
-      "opponent_team_id": 1610612748,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 4.79,
-      "pred_rebounds": 2.8,
-      "pred_assists": 2.92,
-      "pred_minutes": 21.03,
-      "pred_pra": 10.52,
       "model_verified_for_betting": false,
       "status": "PENDING"
     },
@@ -130061,23 +129993,6 @@
       "status": "PENDING"
     },
     {
-      "game_id": "401910134",
-      "matchup": "LAC@MIA",
-      "game_date": "2026-12-18",
-      "player_id": 1627884,
-      "player_name": "Derrick Jones Jr.",
-      "team_id": 1610612746,
-      "opponent_team_id": 1610612748,
-      "playing_status": "UNVERIFIED_CANDIDATE",
-      "pred_points": 9.07,
-      "pred_rebounds": 3.86,
-      "pred_assists": 0.99,
-      "pred_minutes": 26.8,
-      "pred_pra": 13.92,
-      "model_verified_for_betting": false,
-      "status": "PENDING"
-    },
-    {
       "game_id": "401910144",
       "matchup": "CHI@SA",
       "game_date": "2026-12-18",
@@ -131860,6 +131775,46 @@
       "game_date": "2026-12-14",
       "player_name": "Michael Porter Jr.",
       "confirmed_team": "New Orleans Pelicans",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910132",
+      "player_id": "1630192",
+      "game_date": "2026-12-17",
+      "player_name": "Zeke Nnaji",
+      "confirmed_team": "LA Clippers",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910132",
+      "player_id": "203932",
+      "game_date": "2026-12-17",
+      "player_name": "Aaron Gordon",
+      "confirmed_team": "LA Clippers",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910134",
+      "player_id": "1629060",
+      "game_date": "2026-12-18",
+      "player_name": "Rui Hachimura",
+      "confirmed_team": "Denver Nuggets",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910134",
+      "player_id": "1627739",
+      "game_date": "2026-12-18",
+      "player_name": "Kris Dunn",
+      "confirmed_team": "Denver Nuggets",
+      "reason": "CONFIRMED_ROSTER_MISMATCH"
+    },
+    {
+      "game_id": "401910134",
+      "player_id": "1627884",
+      "game_date": "2026-12-18",
+      "player_name": "Derrick Jones Jr.",
+      "confirmed_team": "Denver Nuggets",
       "reason": "CONFIRMED_ROSTER_MISMATCH"
     }
   ],
