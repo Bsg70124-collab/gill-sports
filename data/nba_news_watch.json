@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-19T17:22:13.689953+00:00",
+  "updated_at_utc": "2026-12-19T21:46:19.109780+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 15,
+  "matched_headline_count": 17,
   "forecast_rows": 5809,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -40,6 +40,88 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Stephen Curry won't close door on playing in 2028 Los Angeles Olympics",
+      "url": "https://sports.yahoo.com/olympics/articles/stephen-curry-wont-close-door-195512679.html",
+      "published_at_utc": "2026-12-19T19:55:12+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Thunder lose star Ajay Mitchell to ACL, MCL tear as season of injury horror worsens",
+      "url": "https://sports.yahoo.com/nba/articles/thunder-lose-star-ajay-mitchell-192646479.html",
+      "published_at_utc": "2026-12-19T19:26:46+00:00",
+      "matched_players": [
+        "Ajay Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
+      "url": "https://sports.yahoo.com/nba/articles/thunders-ajay-mitchell-carried-off-184945337.html",
+      "published_at_utc": "2026-12-19T18:49:45+00:00",
+      "matched_players": [
+        "Ajay Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Santi Aldama brings a different dimension to the Mavericks",
+      "url": "https://sports.yahoo.com/nba/articles/santi-aldama-brings-different-dimension-184653730.html",
+      "published_at_utc": "2026-12-19T18:46:53+00:00",
+      "matched_players": [
+        "Santi Aldama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 53 points in slugfest versus Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-dylan-harper-184500043.html",
+      "published_at_utc": "2026-12-19T18:45:00+00:00",
+      "matched_players": [
+        "Dylan Harper",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jonathan Kuminga on why he chose Timberwolves over Lakers: ‘Things were just up and down’",
+      "url": "https://sports.yahoo.com/nba/articles/jonathan-kuminga-why-chose-timberwolves-184003004.html",
+      "published_at_utc": "2026-12-19T18:40:03+00:00",
+      "matched_players": [
+        "Jonathan Kuminga"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Forget All-Star, Luka Doncic says Austin Reaves should be All-NBA",
+      "url": "https://sports.yahoo.com/nba/articles/forget-star-luka-doncic-says-175529715.html",
+      "published_at_utc": "2026-12-19T17:55:29+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Morning After: Jordi Fernández stands by costly decision, backs Mikel Brown Jr.",
+      "url": "https://sports.yahoo.com/nba/articles/morning-jordi-fern-ndez-stands-171446066.html",
+      "published_at_utc": "2026-12-19T17:14:46+00:00",
+      "matched_players": [
+        "Mikel Brown Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves doesn’t care about being an All-Star, but his teammates are campaigning for him",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesn-t-care-162400418.html",
+      "published_at_utc": "2026-12-19T16:24:00+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "How has the Mavericks’ offense changed since Cooper Flagg took over?",
       "url": "https://sports.yahoo.com/nba/articles/mavericks-offense-changed-since-cooper-120700864.html",
@@ -111,73 +193,140 @@
         "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
+    }
+  ],
+  "recent_headlines": [
+    {
+      "title": "Lakers reveal surprising status for Luka Doncic vs Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-surprising-status-luka-203023601.html",
+      "published_at_utc": "2026-12-19T20:30:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-drops-career-high-035243270.html",
-      "published_at_utc": "2026-12-19T03:52:43+00:00",
+      "title": "Stephen Curry won't close door on playing in 2028 Los Angeles Olympics",
+      "url": "https://sports.yahoo.com/olympics/articles/stephen-curry-wont-close-door-195512679.html",
+      "published_at_utc": "2026-12-19T19:55:12+00:00",
       "matched_players": [
-        "Jalen Suggs"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-shine-034448566.html",
-      "published_at_utc": "2026-12-19T03:44:48+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
+      "title": "Why the Mavericks should pass on ESPN’s PJ Washington trade idea",
+      "url": "https://sports.yahoo.com/nba/articles/why-mavericks-pass-espn-pj-193000644.html",
+      "published_at_utc": "2026-12-19T19:30:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nets start strong but fizzle in loss to Magic as Jalen Suggs torches them",
-      "url": "https://sports.yahoo.com/nba/articles/nets-start-strong-fizzle-second-033831654.html",
-      "published_at_utc": "2026-12-19T03:38:31+00:00",
-      "matched_players": [
-        "Jalen Suggs"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Timberwolves' Bones Hyland accidentally shoves ref amid battle with Lakers' Ziaire Williams",
-      "url": "https://sports.yahoo.com/nba/articles/timberwolves-bones-hyland-accidentally-shoves-032851809.html",
-      "published_at_utc": "2026-12-19T03:28:51+00:00",
-      "matched_players": [
-        "Bones Hyland",
-        "Ziaire Williams"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder’s Ajay Mitchell carried to locker room after apparent knee injury in nightmare",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-ajay-mitchell-carried-locker-031611530.html",
-      "published_at_utc": "2026-12-19T03:16:11+00:00",
+      "title": "Thunder lose star Ajay Mitchell to ACL, MCL tear as season of injury horror worsens",
+      "url": "https://sports.yahoo.com/nba/articles/thunder-lose-star-ajay-mitchell-192646479.html",
+      "published_at_utc": "2026-12-19T19:26:46+00:00",
       "matched_players": [
         "Ajay Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jayson Tatum, Celtics beat Utah Jazz to extend 8-game win streak",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-celtics-beat-utah-025522853.html",
-      "published_at_utc": "2026-12-19T02:55:22+00:00",
+      "title": "Who would Rockets protect if the NBA was expanding this summer?",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-protect-nba-expanding-summer-185514897.html",
+      "published_at_utc": "2026-12-19T18:55:14+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Nets’ 2-10 home record is becoming impossible to ignore",
+      "url": "https://sports.yahoo.com/nba/articles/nets-2-10-home-record-185502356.html",
+      "published_at_utc": "2026-12-19T18:55:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
+      "url": "https://sports.yahoo.com/nba/articles/thunders-ajay-mitchell-carried-off-184945337.html",
+      "published_at_utc": "2026-12-19T18:49:45+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Ajay Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Matisse Thybulle exits Lakers-Timberwolves game with knee injury",
-      "url": "https://sports.yahoo.com/nba/articles/matisse-thybulle-exits-lakers-timberwolves-025340922.html",
-      "published_at_utc": "2026-12-19T02:53:40+00:00",
+      "title": "Santi Aldama brings a different dimension to the Mavericks",
+      "url": "https://sports.yahoo.com/nba/articles/santi-aldama-brings-different-dimension-184653730.html",
+      "published_at_utc": "2026-12-19T18:46:53+00:00",
       "matched_players": [
-        "Matisse Thybulle"
+        "Santi Aldama"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
+    {
+      "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 53 points in slugfest versus Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-dylan-harper-184500043.html",
+      "published_at_utc": "2026-12-19T18:45:00+00:00",
+      "matched_players": [
+        "Dylan Harper",
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jonathan Kuminga on why he chose Timberwolves over Lakers: ‘Things were just up and down’",
+      "url": "https://sports.yahoo.com/nba/articles/jonathan-kuminga-why-chose-timberwolves-184003004.html",
+      "published_at_utc": "2026-12-19T18:40:03+00:00",
+      "matched_players": [
+        "Jonathan Kuminga"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Which 8 players should Phoenix protect from NBA expansion?",
+      "url": "https://sports.yahoo.com/nba/articles/8-players-phoenix-protect-nba-180000706.html",
+      "published_at_utc": "2026-12-19T18:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Forget All-Star, Luka Doncic says Austin Reaves should be All-NBA",
+      "url": "https://sports.yahoo.com/nba/articles/forget-star-luka-doncic-says-175529715.html",
+      "published_at_utc": "2026-12-19T17:55:29+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks’ shocking trade stance revealed as doldrums continue",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-shocking-trade-stance-revealed-175341278.html",
+      "published_at_utc": "2026-12-19T17:53:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What we learned from the Spurs’ home loss to the Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-home-loss-bulls-173407376.html",
+      "published_at_utc": "2026-12-19T17:34:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Morning After: Jordi Fernández stands by costly decision, backs Mikel Brown Jr.",
+      "url": "https://sports.yahoo.com/nba/articles/morning-jordi-fern-ndez-stands-171446066.html",
+      "published_at_utc": "2026-12-19T17:14:46+00:00",
+      "matched_players": [
+        "Mikel Brown Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves doesn’t care about being an All-Star, but his teammates are campaigning for him",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesn-t-care-162400418.html",
+      "published_at_utc": "2026-12-19T16:24:00+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Oklahoma City Thunder's nightmare season continues with latest injury",
       "url": "https://sports.yahoo.com/nba/articles/oklahoma-city-thunders-nightmare-season-162212776.html",
@@ -238,128 +387,6 @@
       "title": "Death Lineups and Ego Deaths: The Warriors and the Wolves",
       "url": "https://sports.yahoo.com/nba/articles/death-lineups-ego-deaths-warriors-130000268.html",
       "published_at_utc": "2026-12-19T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Knicks are squandering their margin for error",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-squandering-margin-error-123610150.html",
-      "published_at_utc": "2026-12-19T12:36:10+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How has the Mavericks’ offense changed since Cooper Flagg took over?",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-offense-changed-since-cooper-120700864.html",
-      "published_at_utc": "2026-12-19T12:07:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "10 Takeaways from Celtics Shooting Clinic vs Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-shooting-clinic-120000021.html",
-      "published_at_utc": "2026-12-19T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Devin Vassell spreads holiday cheer at local elementary school",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-devin-vassell-spreads-120000746.html",
-      "published_at_utc": "2026-12-19T12:00:00+00:00",
-      "matched_players": [
-        "Devin Vassell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Suns nearly wasted a dominant performance against Milwaukee",
-      "url": "https://sports.yahoo.com/nba/articles/suns-nearly-wasted-dominant-performance-120000013.html",
-      "published_at_utc": "2026-12-19T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What do the Wizards need in an Anthony Davis trade?",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-anthony-davis-trade-114209146.html",
-      "published_at_utc": "2026-12-19T11:42:09+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "YouTube Gold: The Greatest Centers Of the 1960s",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/youtube-gold-greatest-centers-1960s-113600922.html",
-      "published_at_utc": "2026-12-19T11:36:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards 108, Knicks 105: “We never had the lead.”",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-108-knicks-105-never-112825120.html",
-      "published_at_utc": "2026-12-19T11:28:25+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics love getting close to breaking the three-point record",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-love-getting-close-breaking-110000424.html",
-      "published_at_utc": "2026-12-19T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs’ rally falls short in 111-107 home loss to Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-rally-falls-short-111-063406373.html",
-      "published_at_utc": "2026-12-19T06:34:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Raptors player grades: Steph Curry and the bench excel in a disappointing loss",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-raptors-player-grades-063217720.html",
-      "published_at_utc": "2026-12-19T06:32:17+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic and Austin Reaves are rolling — but it wasn’t always that way: ‘He hated me’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
-      "published_at_utc": "2026-12-19T06:19:50+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Trade season is upon NBA — and Nets could look to Magic for more help",
-      "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
-      "published_at_utc": "2026-12-19T06:14:14+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers up-and-comer solidifying spot in rotation after frustrating start",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
-      "published_at_utc": "2026-12-19T06:08:30+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
-      "published_at_utc": "2026-12-19T06:01:25+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "4 thoughts ahead of the Mavericks’ next bounce-back opportunity against the Chicago Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/4-thoughts-ahead-mavericks-next-052505334.html",
-      "published_at_utc": "2026-12-19T05:25:05+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
