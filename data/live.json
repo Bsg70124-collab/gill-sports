@@ -14270,7 +14270,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-19T05:16:08.010399+00:00",
+  "last_refresh": "2026-12-19T14:14:15.033742+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -14730,6 +14730,50 @@
       ],
       "result": "win",
       "settled_at": "2026-12-19T05:16:50.734510+00:00"
+    },
+    "2026-12-19-nba-team-winners": {
+      "date": "2026-12-19",
+      "sport": "nba",
+      "locked_at": "2026-12-19T14:14:51.157297+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910146",
+          "team": "Atlanta Hawks",
+          "opponent": "Orlando Magic",
+          "win_probability": 0.6391,
+          "start": "2026-12-20T00:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910147",
+          "team": "Dallas Mavericks",
+          "opponent": "Chicago Bulls",
+          "win_probability": 0.6363,
+          "start": "2026-12-20T01:00:00+00:00"
+        }
+      ],
+      "result": "pending"
+    },
+    "2026-12-19-nfl-team-winners": {
+      "date": "2026-12-19",
+      "sport": "nfl",
+      "locked_at": "2026-12-19T14:14:51.157297+00:00",
+      "legs": [
+        {
+          "game_id": "nfl-401873126",
+          "team": "Buffalo Bills",
+          "opponent": "Chicago Bears",
+          "win_probability": 0.5744,
+          "start": "2026-12-20T01:20:00+00:00"
+        },
+        {
+          "game_id": "nfl-401873125",
+          "team": "Seattle Seahawks",
+          "opponent": "Philadelphia Eagles",
+          "win_probability": 0.5675,
+          "start": "2026-12-19T22:00:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
