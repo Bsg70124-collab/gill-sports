@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-19T05:47:11.374846+00:00",
+  "updated_at_utc": "2026-12-19T12:50:11.943726+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 21,
+  "matched_headline_count": 19,
   "forecast_rows": 5809,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -41,11 +41,38 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Luka Doncic and Austin Reaves are rolling — but it wasn’t always that way: ‘He hated me’",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
+      "published_at_utc": "2026-12-19T06:19:50+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
+      "published_at_utc": "2026-12-19T06:01:25+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Still no update on Miles McBride’s injury status in troubling Knicks development",
       "url": "https://sports.yahoo.com/nba/articles/still-no-miles-mcbride-injury-045509546.html",
       "published_at_utc": "2026-12-19T04:55:09+00:00",
       "matched_players": [
         "Miles McBride"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Raptors beating Stephen Curry doesn’t excuse their lineups",
+      "url": "https://sports.yahoo.com/nba/articles/raptors-beating-stephen-curry-doesn-043227573.html",
+      "published_at_utc": "2026-12-19T04:32:27+00:00",
+      "matched_players": [
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -59,11 +86,29 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-drops-career-high-035243270.html",
+      "published_at_utc": "2026-12-19T03:52:43+00:00",
+      "matched_players": [
+        "Jalen Suggs"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test",
       "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-shine-034448566.html",
       "published_at_utc": "2026-12-19T03:44:48+00:00",
       "matched_players": [
         "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets start strong but fizzle in loss to Magic as Jalen Suggs torches them",
+      "url": "https://sports.yahoo.com/nba/articles/nets-start-strong-fizzle-second-033831654.html",
+      "published_at_utc": "2026-12-19T03:38:31+00:00",
+      "matched_players": [
+        "Jalen Suggs"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -168,72 +213,76 @@
         "Davion Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Raptors injury report: Steph Curry questionable, Draymond Green out",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-raptors-injury-report-233107554.html",
-      "published_at_utc": "2026-12-18T23:31:07+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Tyrese Haliburton out for ‘extended time’ for Pacers after aggravating hamstring strain",
-      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-extended-time-pacers-222219325.html",
-      "published_at_utc": "2026-12-18T22:22:19+00:00",
-      "matched_players": [
-        "Tyrese Haliburton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs Jarrett Allen selected for NBA Cares Bob Lanier Community Assist Award",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-jarrett-allen-selected-nba-221502186.html",
-      "published_at_utc": "2026-12-18T22:15:02+00:00",
-      "matched_players": [
-        "Jarrett Allen"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Precious Achiuwa sees hope for future after Kings finally get win over Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/precious-achiuwa-sees-hope-future-210805998.html",
-      "published_at_utc": "2026-12-18T21:08:05+00:00",
-      "matched_players": [
-        "Precious Achiuwa"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA All-Star 2027: Cooper Flagg and 9 other players who could become first-time All-Stars",
-      "url": "https://sports.yahoo.com/nba/article/nba-all-star-2027-cooper-flagg-and-9-other-players-who-could-become-first-time-all-stars-205733534.html",
-      "published_at_utc": "2026-12-18T20:57:33+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Tyrese Haliburton will miss extended time as Pacers get bad news on injury",
-      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-miss-extended-time-205343330.html",
-      "published_at_utc": "2026-12-18T20:53:43+00:00",
-      "matched_players": [
-        "Tyrese Haliburton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Tyrese Haliburton reportedly re-strains left hamstring, will miss 'extended' time",
-      "url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-reportedly-strains-left-204411192.html",
-      "published_at_utc": "2026-12-18T20:44:11+00:00",
-      "matched_players": [
-        "Tyrese Haliburton"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "YouTube Gold: The Greatest Centers Of the 1960s",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/youtube-gold-greatest-centers-1960s-113600922.html",
+      "published_at_utc": "2026-12-19T11:36:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Spurs’ rally falls short in 111-107 home loss to Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/spurs-rally-falls-short-111-063406373.html",
+      "published_at_utc": "2026-12-19T06:34:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors vs. Raptors player grades: Steph Curry and the bench excel in a disappointing loss",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-raptors-player-grades-063217720.html",
+      "published_at_utc": "2026-12-19T06:32:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic and Austin Reaves are rolling — but it wasn’t always that way: ‘He hated me’",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
+      "published_at_utc": "2026-12-19T06:19:50+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Trade season is upon NBA — and Nets could look to Magic for more help",
+      "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
+      "published_at_utc": "2026-12-19T06:14:14+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers up-and-comer solidifying spot in rotation after frustrating start",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
+      "published_at_utc": "2026-12-19T06:08:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
+      "published_at_utc": "2026-12-19T06:01:25+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "4 thoughts ahead of the Mavericks’ next bounce-back opportunity against the Chicago Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/4-thoughts-ahead-mavericks-next-052505334.html",
+      "published_at_utc": "2026-12-19T05:25:05+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers 131, Wolves 116: Not Enough Firepower",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-131-wolves-116-not-045908280.html",
+      "published_at_utc": "2026-12-19T04:59:08+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Still no update on Miles McBride’s injury status in troubling Knicks development",
       "url": "https://sports.yahoo.com/nba/articles/still-no-miles-mcbride-injury-045509546.html",
@@ -251,9 +300,32 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "Lakers vs. Wolves Player Grades: A statement sweep in Minnesota",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-wolves-player-grades-044348231.html",
+      "published_at_utc": "2026-12-19T04:43:48+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Timberwolves star shoves referee as Lakers drive them over the edge in back-to-back victories",
       "url": "https://sports.yahoo.com/nba/articles/timberwolves-star-shoves-referee-lakers-044213346.html",
       "published_at_utc": "2026-12-19T04:42:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Raptors beating Stephen Curry doesn’t excuse their lineups",
+      "url": "https://sports.yahoo.com/nba/articles/raptors-beating-stephen-curry-doesn-043227573.html",
+      "published_at_utc": "2026-12-19T04:32:27+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Nuggets Preview: A new look foe",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-nuggets-preview-look-042704702.html",
+      "published_at_utc": "2026-12-19T04:27:04+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -274,9 +346,32 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "Jalen Suggs drops career-high 45 points as Nets lose vs. shorthanded Magic",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-drops-career-high-035243270.html",
+      "published_at_utc": "2026-12-19T03:52:43+00:00",
+      "matched_players": [
+        "Jalen Suggs"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Suns 119, Bucks 113: “Signs of fight, at least”",
+      "url": "https://sports.yahoo.com/nba/articles/suns-119-bucks-113-signs-035149538.html",
+      "published_at_utc": "2026-12-19T03:51:49+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Celtics legend clears air on controversial Kobe Bryant claim",
       "url": "https://sports.yahoo.com/nba/articles/celtics-legend-clears-air-controversial-034711385.html",
       "published_at_utc": "2026-12-19T03:47:11+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio vs. Chicago, Final Score: Spurs wither from Bulls’ relentless charges, 107-111",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-chicago-final-034520140.html",
+      "published_at_utc": "2026-12-19T03:45:20+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -290,10 +385,19 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nets start strong but fizzle in second half in disappointing loss to Magic",
+      "title": "Game Recap: Suns overcome 22 turnovers to secure 119-113 road victory over Milwaukee",
+      "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-overcome-22-034029453.html",
+      "published_at_utc": "2026-12-19T03:40:29+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets start strong but fizzle in loss to Magic as Jalen Suggs torches them",
       "url": "https://sports.yahoo.com/nba/articles/nets-start-strong-fizzle-second-033831654.html",
       "published_at_utc": "2026-12-19T03:38:31+00:00",
-      "matched_players": [],
+      "matched_players": [
+        "Jalen Suggs"
+      ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -303,131 +407,6 @@
       "matched_players": [
         "Bones Hyland",
         "Ziaire Williams"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors come up short against Raptors in Steph Curry’s return",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-come-short-against-raptors-032248397.html",
-      "published_at_utc": "2026-12-19T03:22:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder’s Ajay Mitchell carried to locker room after apparent knee injury in nightmare",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-ajay-mitchell-carried-locker-031611530.html",
-      "published_at_utc": "2026-12-19T03:16:11+00:00",
-      "matched_players": [
-        "Ajay Mitchell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks gift game to bottom-feeding Wizards in latest disastrous loss",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-gift-game-bottom-feeding-031339815.html",
-      "published_at_utc": "2026-12-19T03:13:39+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Shorthanded Pistons dispatch Cavs 118-109",
-      "url": "https://sports.yahoo.com/nba/articles/shorthanded-pistons-dispatch-cavs-118-031152880.html",
-      "published_at_utc": "2026-12-19T03:11:52+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry, Warriors comeback effort falls short in 115-112 loss to Raptors",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-warriors-comeback-effort-030323359.html",
-      "published_at_utc": "2026-12-19T03:03:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz vs Boston Celtics: Recap and Final Score",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-030244649.html",
-      "published_at_utc": "2026-12-19T03:02:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum, Celtics beat Utah Jazz to extend 8-game win streak",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-celtics-beat-utah-025522853.html",
-      "published_at_utc": "2026-12-19T02:55:22+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Matisse Thybulle exits Lakers-Timberwolves game with knee injury",
-      "url": "https://sports.yahoo.com/nba/articles/matisse-thybulle-exits-lakers-timberwolves-025340922.html",
-      "published_at_utc": "2026-12-19T02:53:40+00:00",
-      "matched_players": [
-        "Matisse Thybulle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards 108, Knicks 105: Scenes from the first loss in D.C. since 2020.",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-108-knicks-105-scenes-025133600.html",
-      "published_at_utc": "2026-12-19T02:51:33+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics provide Neemias Queta injury update",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-neemias-queta-injury-023752920.html",
-      "published_at_utc": "2026-12-19T02:37:52+00:00",
-      "matched_players": [
-        "Neemias Queta"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Recap: Wizards snap three-game skid, down Knicks, 108-105",
-      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-snap-three-game-023519380.html",
-      "published_at_utc": "2026-12-19T02:35:19+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers starter taken out of game against Timberwolves with knee injury",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-starter-taken-game-against-022045176.html",
-      "published_at_utc": "2026-12-19T02:20:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry, back from injury, makes Warriors fans’ dreams come true in Toronto",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-back-injury-makes-021722987.html",
-      "published_at_utc": "2026-12-19T02:17:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Trey Murphy III knows what needs to change as he gets chance to reintroduce himself with Nets",
-      "url": "https://sports.yahoo.com/nba/articles/trey-murphy-iii-knows-needs-015805306.html",
-      "published_at_utc": "2026-12-19T01:58:05+00:00",
-      "matched_players": [
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors’ Steph Curry records rare scoring mark",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-records-rare-015409605.html",
-      "published_at_utc": "2026-12-19T01:54:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html",
-      "published_at_utc": "2026-12-19T01:30:00+00:00",
-      "matched_players": [
-        "Austin Reaves",
-        "Walker Kessler"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
