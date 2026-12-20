@@ -1,8 +1,80 @@
 {
   "schema": 1,
-  "at": "2026-12-20T10:57:13.638771Z",
+  "at": "2026-12-20T16:13:52.286874Z",
   "payload": {
     "markets": [
+      {
+        "ticker": "KXHIGHNY-26DEC21-T54",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is greater than 54\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "greater",
+        "floor_strike": 54,
+        "cap_strike": null,
+        "yes_bid_dollars": "0.0200",
+        "yes_ask_dollars": "0.0300",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
+      {
+        "ticker": "KXHIGHNY-26DEC21-T47",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is less than 47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "less",
+        "floor_strike": null,
+        "cap_strike": 47,
+        "yes_bid_dollars": "0.0100",
+        "yes_ask_dollars": "0.0200",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
+      {
+        "ticker": "KXHIGHNY-26DEC21-B53.5",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is between 53-54\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "between",
+        "floor_strike": 53,
+        "cap_strike": 54,
+        "yes_bid_dollars": "0.4800",
+        "yes_ask_dollars": "0.4900",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
+      {
+        "ticker": "KXHIGHNY-26DEC21-B51.5",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is between 51-52\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "between",
+        "floor_strike": 51,
+        "cap_strike": 52,
+        "yes_bid_dollars": "0.3400",
+        "yes_ask_dollars": "0.3500",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
+      {
+        "ticker": "KXHIGHNY-26DEC21-B49.5",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is between 49-50\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "between",
+        "floor_strike": 49,
+        "cap_strike": 50,
+        "yes_bid_dollars": "0.0600",
+        "yes_ask_dollars": "0.0800",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
+      {
+        "ticker": "KXHIGHNY-26DEC21-B47.5",
+        "event_ticker": "KXHIGHNY-26DEC21",
+        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 21, 2026, is between 47-48\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+        "strike_type": "between",
+        "floor_strike": 47,
+        "cap_strike": 48,
+        "yes_bid_dollars": "0.0300",
+        "yes_ask_dollars": "0.0400",
+        "close_time": "2026-12-22T04:59:00Z",
+        "status": "active"
+      },
       {
         "ticker": "KXHIGHNY-26DEC20-T48",
         "event_ticker": "KXHIGHNY-26DEC20",
@@ -34,8 +106,8 @@
         "strike_type": "between",
         "floor_strike": 47,
         "cap_strike": 48,
-        "yes_bid_dollars": "0.0100",
-        "yes_ask_dollars": "0.0200",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-21T04:59:00Z",
         "status": "active"
       },
@@ -46,8 +118,8 @@
         "strike_type": "between",
         "floor_strike": 45,
         "cap_strike": 46,
-        "yes_bid_dollars": "0.2300",
-        "yes_ask_dollars": "0.2400",
+        "yes_bid_dollars": "0.1800",
+        "yes_ask_dollars": "0.1900",
         "close_time": "2026-12-21T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +130,8 @@
         "strike_type": "between",
         "floor_strike": 43,
         "cap_strike": 44,
-        "yes_bid_dollars": "0.7200",
-        "yes_ask_dollars": "0.7300",
+        "yes_bid_dollars": "0.7400",
+        "yes_ask_dollars": "0.7700",
         "close_time": "2026-12-21T04:59:00Z",
         "status": "active"
       },
@@ -70,8 +142,8 @@
         "strike_type": "between",
         "floor_strike": 41,
         "cap_strike": 42,
-        "yes_bid_dollars": "0.0200",
-        "yes_ask_dollars": "0.0300",
+        "yes_bid_dollars": "0.0400",
+        "yes_ask_dollars": "0.0600",
         "close_time": "2026-12-21T04:59:00Z",
         "status": "active"
       }
@@ -80,7 +152,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.04315376281738281,
+    "generationtime_ms": 0.1074075698852539,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -95,8 +167,8 @@
         "2026-12-21"
       ],
       "temperature_2m_max": [
-        42.6,
-        48.7
+        42.7,
+        49.1
       ]
     }
   },
@@ -104,12 +176,6 @@
     "properties": {
       "updateTime": "2026-12-20T06:20:20+00:00",
       "periods": [
-        {
-          "isDaytime": false,
-          "temperatureUnit": "F",
-          "temperature": 30,
-          "startTime": "2026-12-20T01:00:00-05:00"
-        },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
@@ -187,6 +253,12 @@
           "temperatureUnit": "F",
           "temperature": 49,
           "startTime": "2026-12-26T06:00:00-05:00"
+        },
+        {
+          "isDaytime": false,
+          "temperatureUnit": "F",
+          "temperature": 40,
+          "startTime": "2026-12-26T18:00:00-05:00"
         }
       ]
     }
