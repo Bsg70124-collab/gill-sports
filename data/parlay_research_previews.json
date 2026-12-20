@@ -1,13 +1,83 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-20T05:19:31.672237+00:00",
-  "state": "insufficient_fresh_games",
-  "source_capture_utc": "2026-12-20T01:13:39.994481+00:00",
-  "independent_games_covered": 0,
-  "candidate_player_games": 11,
-  "fresh_player_games": 0,
+  "generated_at_utc": "2026-12-20T22:36:35.468478+00:00",
+  "state": "fresh_previews",
+  "source_capture_utc": "2026-12-20T22:35:16.024264+00:00",
+  "independent_games_covered": 2,
+  "candidate_player_games": 37,
+  "fresh_player_games": 26,
   "excluded": {},
-  "previews": [],
+  "previews": [
+    {
+      "id": "2026-12-20-2-research",
+      "size": 2,
+      "day": "2026-12-20",
+      "strategy": "Exploratory model-vs-line discrepancy ranking; distinct games; no joint probability",
+      "classification": "RESEARCH_ONLY_NOT_BETTABLE",
+      "created_at_utc": "2026-12-20T22:36:35.468478+00:00",
+      "any_expired_quote": false,
+      "all_availability_verified": false,
+      "diversification": {
+        "different_games": 2,
+        "different_players": 2,
+        "different_stat_families": 2
+      },
+      "risk_flags": [
+        "PLAYER_AVAILABILITY_UNVERIFIED",
+        "JOINT_WIN_PROBABILITY_NOT_CALIBRATED"
+      ],
+      "validated_win_probability": null,
+      "validated_ev": null,
+      "legs": [
+        {
+          "game_id": "401910152",
+          "player_id": "1628991",
+          "player_name": "Jaren Jackson Jr.",
+          "matchup": "UTA@CLE",
+          "game_date": "2026-12-20",
+          "tipoff_utc": "2026-12-20T23:10:00+00:00",
+          "stat": "rebounds",
+          "side": "Over",
+          "line": 2.5,
+          "model_projection": 5.74,
+          "projection_minus_line": 3.24,
+          "relative_gap": 1.296,
+          "american_price": -275.0,
+          "bookmaker": "Bovada",
+          "odds_captured_at_utc": "2026-12-20T22:35:16.024264+00:00",
+          "quote_updated_at_utc": "2026-12-20T22:34:39+00:00",
+          "quote_is_fresh_now": true,
+          "availability_verified": false,
+          "validated_edge": false,
+          "model_probability": null,
+          "estimated_ev": null
+        },
+        {
+          "game_id": "401910153",
+          "player_id": "203897",
+          "player_name": "Zach LaVine",
+          "matchup": "SAC@MIA",
+          "game_date": "2026-12-20",
+          "tipoff_utc": "2026-12-20T23:10:00+00:00",
+          "stat": "assists",
+          "side": "Over",
+          "line": 1.5,
+          "model_projection": 2.88,
+          "projection_minus_line": 1.38,
+          "relative_gap": 0.92,
+          "american_price": -275.0,
+          "bookmaker": "Bovada",
+          "odds_captured_at_utc": "2026-12-20T22:35:15.890312+00:00",
+          "quote_updated_at_utc": "2026-12-20T22:34:50+00:00",
+          "quote_is_fresh_now": true,
+          "availability_verified": false,
+          "validated_edge": false,
+          "model_probability": null,
+          "estimated_ev": null
+        }
+      ]
+    }
+  ],
   "research_only": true,
   "warning": "These are historical or unverified model-versus-sportsbook comparisons, NOT verified betting recommendations, live executable lines, calibrated win probabilities, positive EV, or tracked picks. Confirm latest prices, official player status and calibration first."
 }
