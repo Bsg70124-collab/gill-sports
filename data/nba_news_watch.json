@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-20T00:11:20.660755+00:00",
+  "updated_at_utc": "2026-12-20T05:44:23.939108+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 15,
-  "forecast_rows": 5809,
+  "matched_headline_count": 18,
+  "forecast_rows": 6169,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -31,7 +31,9 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -40,6 +42,80 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Fantasy Basketball Waiver Wire Week 9: Add Keaton Wagler and Kingston Flemings",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-032041252.html",
+      "published_at_utc": "2026-12-20T03:20:41+00:00",
+      "matched_players": [
+        "Keaton Wagler",
+        "Kingston Flemings"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-stripped-two-first-round-024453554.html",
+      "published_at_utc": "2026-12-20T02:44:53+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA strips Milwaukee of two first-round picks, fines it $15 million for cap circumvention with Gary Trent Jr.",
+      "url": "https://sports.yahoo.com/nba/articles/nba-strips-milwaukee-two-first-024142903.html",
+      "published_at_utc": "2026-12-20T02:41:42+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wendell Carter Jr. ejected after shoving match with Lu Dort in Magic-Hawks: 'S*** happens'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/wendell-carter-jr-ejected-after-shoving-match-with-lu-dort-in-magic-hawks-s-happens-040916392.html",
+      "published_at_utc": "2026-12-20T02:39:23+00:00",
+      "matched_players": [
+        "Wendell Carter Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks hit with big penalties for Gary Trent Jr. contract shenanigans",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-hit-big-penalties-gary-022332919.html",
+      "published_at_utc": "2026-12-20T02:23:32+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA crushes Milwaukee Bucks for cap circumvention scandal over Gary Trent Jr. signing",
+      "url": "https://sports.yahoo.com/nba/articles/nba-crushes-milwaukee-bucks-cap-021226745.html",
+      "published_at_utc": "2026-12-20T02:12:26+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves and Quentin Grimes lead Luka-less Lakers to win over Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/four-lakers-including-luka-doncic-012428832.html",
+      "published_at_utc": "2026-12-20T01:24:28+00:00",
+      "matched_players": [
+        "Austin Reaves",
+        "Quentin Grimes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-takes-crybaby-shot-000327411.html",
+      "published_at_utc": "2026-12-20T00:03:27+00:00",
+      "matched_players": [
+        "Anthony Edwards"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Stephen Curry won't close door on playing in 2028 Los Angeles Olympics",
       "url": "https://sports.yahoo.com/olympics/articles/stephen-curry-wont-close-door-195512679.html",
@@ -130,54 +206,146 @@
         "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Devin Vassell spreads holiday cheer at local elementary school",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-devin-vassell-spreads-120000746.html",
-      "published_at_utc": "2026-12-19T12:00:00+00:00",
-      "matched_players": [
-        "Devin Vassell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What do the Wizards need in an Anthony Davis trade?",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-anthony-davis-trade-114209146.html",
-      "published_at_utc": "2026-12-19T11:42:09+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic and Austin Reaves are rolling — but it wasn’t always that way: ‘He hated me’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
-      "published_at_utc": "2026-12-19T06:19:50+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
-      "published_at_utc": "2026-12-19T06:01:25+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Still no update on Miles McBride’s injury status in troubling Knicks development",
-      "url": "https://sports.yahoo.com/nba/articles/still-no-miles-mcbride-injury-045509546.html",
-      "published_at_utc": "2026-12-19T04:55:09+00:00",
-      "matched_players": [
-        "Miles McBride"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "Knicks assistants reportedly receive championship rings after being handed empty boxes before season-opener",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-assistants-reportedly-receive-championship-rings-after-being-handed-empty-boxes-before-season-opener-045300081.html",
+      "published_at_utc": "2026-12-20T04:53:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs vs. Jazz: Preview, how to watch, odds, and injury report",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-jazz-preview-watch-040000283.html",
+      "published_at_utc": "2026-12-20T04:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "3 things from Flagg’s latest masterpiece in the Mavericks’ 128-107 win over the Chicago Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/3-things-flagg-latest-masterpiece-032921946.html",
+      "published_at_utc": "2026-12-20T03:29:21+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Waiver Wire Week 9: Add Keaton Wagler and Kingston Flemings",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-032041252.html",
+      "published_at_utc": "2026-12-20T03:20:41+00:00",
+      "matched_players": [
+        "Keaton Wagler",
+        "Kingston Flemings"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-stripped-two-first-round-024453554.html",
+      "published_at_utc": "2026-12-20T02:44:53+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA strips Milwaukee of two first-round picks, fines it $15 million for cap circumvention with Gary Trent Jr.",
+      "url": "https://sports.yahoo.com/nba/articles/nba-strips-milwaukee-two-first-024142903.html",
+      "published_at_utc": "2026-12-20T02:41:42+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wendell Carter Jr. ejected after shoving match with Lu Dort in Magic-Hawks: 'S*** happens'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/wendell-carter-jr-ejected-after-shoving-match-with-lu-dort-in-magic-hawks-s-happens-040916392.html",
+      "published_at_utc": "2026-12-20T02:39:23+00:00",
+      "matched_players": [
+        "Wendell Carter Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA rules Bucks guilty of salary cap circumvention",
+      "url": "https://sports.yahoo.com/nba/articles/nba-rules-bucks-guilty-salary-023423953.html",
+      "published_at_utc": "2026-12-20T02:34:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks hit with big penalties for Gary Trent Jr. contract shenanigans",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-hit-big-penalties-gary-022332919.html",
+      "published_at_utc": "2026-12-20T02:23:32+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA crushes Milwaukee Bucks for cap circumvention scandal over Gary Trent Jr. signing",
+      "url": "https://sports.yahoo.com/nba/articles/nba-crushes-milwaukee-bucks-cap-021226745.html",
+      "published_at_utc": "2026-12-20T02:12:26+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary-cap circumvention",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-strips-bucks-of-2-first-round-picks-suspends-gm-and-fines-team-15-million-for-salary-cap-circumvention-014700910.html",
+      "published_at_utc": "2026-12-20T01:47:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why are Los Angeles Lakers being cautious with Luka Doncic?",
+      "url": "https://sports.yahoo.com/nba/articles/why-los-angeles-lakers-being-012541034.html",
+      "published_at_utc": "2026-12-20T01:25:41+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves and Quentin Grimes lead Luka-less Lakers to win over Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/four-lakers-including-luka-doncic-012428832.html",
+      "published_at_utc": "2026-12-20T01:24:28+00:00",
+      "matched_players": [
+        "Austin Reaves",
+        "Quentin Grimes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mike Brown bewildered by Knicks’ ‘middle school’ defensive breakdowns",
+      "url": "https://sports.yahoo.com/nba/articles/mike-brown-bewildered-knicks-middle-004503063.html",
+      "published_at_utc": "2026-12-20T00:45:03+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-takes-crybaby-shot-000327411.html",
+      "published_at_utc": "2026-12-20T00:03:27+00:00",
+      "matched_players": [
+        "Anthony Edwards"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mavericks vs Bulls Preview and Injury Update: Bounce back against Chicago?",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-bulls-preview-injury-000000077.html",
+      "published_at_utc": "2026-12-20T00:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Magic at Hawks: start time, TV, streaming, radio, game thread",
+      "url": "https://sports.yahoo.com/nba/articles/magic-hawks-start-time-tv-230000234.html",
+      "published_at_utc": "2026-12-19T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Lakers surge in Post’s NBA Power Rankings",
       "url": "https://sports.yahoo.com/nba/articles/lakers-surge-post-nba-power-221217140.html",
@@ -236,140 +404,6 @@
       "matched_players": [
         "Ajay Mitchell"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Who would Rockets protect if the NBA was expanding this summer?",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-protect-nba-expanding-summer-185514897.html",
-      "published_at_utc": "2026-12-19T18:55:14+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Nets’ 2-10 home record is becoming impossible to ignore",
-      "url": "https://sports.yahoo.com/nba/articles/nets-2-10-home-record-185502356.html",
-      "published_at_utc": "2026-12-19T18:55:02+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
-      "url": "https://sports.yahoo.com/nba/articles/thunders-ajay-mitchell-carried-off-184945337.html",
-      "published_at_utc": "2026-12-19T18:49:45+00:00",
-      "matched_players": [
-        "Ajay Mitchell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Santi Aldama brings a different dimension to the Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/santi-aldama-brings-different-dimension-184653730.html",
-      "published_at_utc": "2026-12-19T18:46:53+00:00",
-      "matched_players": [
-        "Santi Aldama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 53 points in slugfest versus Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-dylan-harper-184500043.html",
-      "published_at_utc": "2026-12-19T18:45:00+00:00",
-      "matched_players": [
-        "Dylan Harper",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jonathan Kuminga on why he chose Timberwolves over Lakers: ‘Things were just up and down’",
-      "url": "https://sports.yahoo.com/nba/articles/jonathan-kuminga-why-chose-timberwolves-184003004.html",
-      "published_at_utc": "2026-12-19T18:40:03+00:00",
-      "matched_players": [
-        "Jonathan Kuminga"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Which 8 players should Phoenix protect from NBA expansion?",
-      "url": "https://sports.yahoo.com/nba/articles/8-players-phoenix-protect-nba-180000706.html",
-      "published_at_utc": "2026-12-19T18:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Forget All-Star, Luka Doncic says Austin Reaves should be All-NBA",
-      "url": "https://sports.yahoo.com/nba/articles/forget-star-luka-doncic-says-175529715.html",
-      "published_at_utc": "2026-12-19T17:55:29+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks’ shocking trade stance revealed as doldrums continue",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-shocking-trade-stance-revealed-175341278.html",
-      "published_at_utc": "2026-12-19T17:53:41+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "What we learned from the Spurs’ home loss to the Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-home-loss-bulls-173407376.html",
-      "published_at_utc": "2026-12-19T17:34:07+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Morning After: Jordi Fernández stands by costly decision, backs Mikel Brown Jr.",
-      "url": "https://sports.yahoo.com/nba/articles/morning-jordi-fern-ndez-stands-171446066.html",
-      "published_at_utc": "2026-12-19T17:14:46+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves doesn’t care about being an All-Star, but his teammates are campaigning for him",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesn-t-care-162400418.html",
-      "published_at_utc": "2026-12-19T16:24:00+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Oklahoma City Thunder's nightmare season continues with latest injury",
-      "url": "https://sports.yahoo.com/nba/articles/oklahoma-city-thunders-nightmare-season-162212776.html",
-      "published_at_utc": "2026-12-19T16:22:12+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Week Preview: December 20-26, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-december-20-150100208.html",
-      "published_at_utc": "2026-12-19T15:01:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks Reacts Survey Results: The (Dairy) Bird is the word",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-results-dairy-150000977.html",
-      "published_at_utc": "2026-12-19T15:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Next man up: George, Sarr, and Ayton push Wizards past New York",
-      "url": "https://sports.yahoo.com/nba/articles/next-man-george-sarr-ayton-150000253.html",
-      "published_at_utc": "2026-12-19T15:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The 20 game rule is a joke",
-      "url": "https://sports.yahoo.com/nba/articles/20-game-rule-joke-145529080.html",
-      "published_at_utc": "2026-12-19T14:55:29+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
