@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "checked_at_utc": "2026-12-20T18:54:40.332628Z",
+  "checked_at_utc": "2026-12-20T22:54:03.301147Z",
   "errors": [],
   "source": "https://external-api.kalshi.com",
-  "captured_at_utc": "2026-12-20T18:54:40.494283Z",
+  "captured_at_utc": "2026-12-20T22:54:03.530362Z",
   "markets": [
     {
-      "ticker": "KXBTC15M-26DEC201400-00",
-      "open_time": "2026-12-20T18:45:00Z",
-      "close_time": "2026-12-20T19:00:00Z",
+      "ticker": "KXBTC15M-26DEC201800-00",
+      "open_time": "2026-12-20T22:45:00Z",
+      "close_time": "2026-12-20T23:00:00Z",
       "status": "active",
-      "floor_strike": 46712.19,
-      "yes_bid_dollars": "0.9900",
-      "yes_ask_dollars": "0.9910"
+      "floor_strike": 46106.64,
+      "yes_bid_dollars": "0.0580",
+      "yes_ask_dollars": "0.0590"
     }
   ]
 }
