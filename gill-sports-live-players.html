@@ -69,7 +69,8 @@
 .gs-featured-proj b{font-size:17px}
 </style>
 <section class="panel"><h2>Main player projections &amp; results</h2><p class="small">Main rotation is based on projected minutes, not confirmed starters. Search any name to include bench players. All historical records remain available.</p><div class="gs-key" aria-label="Color legend"><b>Color guide:</b><span class="gs-pill gs-green">Settled / small error</span><span class="gs-pill gs-amber">Pending / injury / medium error</span><span class="gs-pill gs-red">Data problem / large error</span><span class="gs-pill gs-gray">Unverified</span></div>
-<div class="toolbar"><input id="search" aria-label="Search players" placeholder="Search player or matchup"><select id="rotation" aria-label="Player importance"><option value="main">Main players (20+ projected min)</option><option value="stars">Heavy rotation (30+ projected min)</option><option value="all">Show all players</option></select><select id="stat" aria-label="Statistic"><option value="points">Points</option><option value="rebounds">Rebounds</option><option value="assists">Assists</option><option value="pra">PRA</option><option value="minutes">Minutes</option></select><select id="view" aria-label="Result filter"><option value="all">All results</option><option value="SETTLED">Settled</option><option value="PENDING">Pending</option><option value="DNP_OR_UNMATCHED">DNP / Unmatched</option><option value="DATA_ERROR">Data errors</option></select><select id="day" aria-label="Date filter"><option value="all">All dates</option></select><select id="injury-filter" aria-label="Injury filter"><option value="all">All injury statuses</option><option value="flagged">Reported injuries only</option><option value="unverified">Not listed / unverified</option></select><button id="csv">Export CSV</button></div>
+<div class="toolbar"><input id="search" aria-label="Search players" placeholder="Search player or matchup"><select id="rotation" aria-label="Player importance"><option value="main">Up to 10 main players per game</option><option value="stars">Heavy rotation within top 10 (30+ min)</option><option value="all">All players / full history</option></select><select id="stat" aria-label="Statistic"><option value="points">Points</option><option value="rebounds">Rebounds</option><option value="assists">Assists</option><option value="pra">PRA</option><option value="minutes">Minutes</option></select><select id="view" aria-label="Result filter"><option value="all">All results</option><option value="SETTLED">Settled</option><option value="PENDING">Pending</option><option value="DNP_OR_UNMATCHED">DNP / Unmatched</option><option value="DATA_ERROR">Data errors</option></select><select id="day" aria-label="Date filter"><option value="all">All dates</option></select><select id="injury-filter" aria-label="Injury filter"><option value="all">All injury statuses</option><option value="flagged">Reported injuries only</option><option value="unverified">Not listed / unverified</option></select><button id="csv">Export CSV</button></div>
+<p class="small" id="rotation-note">Default: up to 10 players per game with at least 20 projected minutes, sorted by projected minutes. This is not a confirmed lineup. Choose “All players / full history” to see more; search and filters do not refill the shortlist.</p>
 <p class="small" id="summary"></p><p class="small" id="injury-note"></p>
 <div class="scroll"><table><thead><tr><th>Date</th><th>Player</th><th>Matchup</th><th>Predicted</th><th>Actual</th><th>Error (Pred − Actual)</th><th>Result</th><th>Injury watch</th></tr></thead><tbody id="rows"><tr><td colspan="8">Loading…</td></tr></tbody></table></div>
 </section><section class="panel"><h2>How to interpret this data</h2><p class="small">MAE is the average absolute difference between predicted and actual statistics, calculated on settled player-games only. Error colors represent size of prediction error, not betting confidence. Green does not establish a profitable betting edge. ESPN injury-feed entries are unofficial, may be stale, and match names only. “Not listed” does not verify a player will play. All forecasts remain unverified candidates, not wagering recommendations.</p></section>
@@ -150,7 +151,29 @@ const format=v=>numeric(v)===null?'—':numeric(v).toFixed(1);
 const key=x=>[x.game_date,x.game_id,x.player_name].map(v=>String(v??'').trim().toLowerCase()).join('|');
 let feed={rows:[],dates:[]},injury=null,injuries=new Map(),visible=[];
 function injuryFor(x){return injuries.get(key(x));}
-function rotationMatch(r){const mode=$('rotation').value;return mode==='all'||(numeric(r.pred_minutes)??-1)>=(mode==='stars'?30:20);}
+const compareText=(a,b)=>a<b?-1:a>b?1:0;
+function comparePlayerRank(a,b){
+ return (numeric(b.pred_minutes)??-1)-(numeric(a.pred_minutes)??-1)
+     || compareText(String(a.player_name??''),String(b.player_name??''))
+     || compareText(String(a.player_id??''),String(b.player_id??''));
+}
+function shortList(players){
+ const games=new Map();
+ for(const r of players){
+  const game=String(r.game_id??''), player=String(r.player_id??'');
+  if(!/^\d+$/.test(game)||!/^\d+$/.test(player)||(numeric(r.pred_minutes)??-1)<20)continue;
+  if(!games.has(game)) games.set(game,[]);
+  games.get(game).push(r);
+ }
+ return Array.from(games.values()).flatMap(rows=>{
+  const seen=new Set();
+  return rows.slice().sort(comparePlayerRank).filter(r=>{
+   const id=String(r.player_id);
+   if(seen.has(id))return false;
+   seen.add(id);return true;
+  }).slice(0,10);
+ });
+}
 function paint(){
  const all=Array.isArray(feed.rows)?feed.rows.filter(r=>!rosterHeld(r)):[],stat=$('stat').value,mode=$('view').value,day=$('day').value,filter=$('injury-filter').value,q=$('search').value.toLowerCase();
  const settled=all.filter(r=>r.status==='SETTLED');
@@ -158,7 +181,10 @@ function paint(){
  const mae=graded.length?graded.reduce((s,r)=>s+Math.abs(numeric(r['pred_'+stat])-numeric(r['actual_'+stat])),0)/graded.length:null;
  $('total').textContent=all.length;$('settled').textContent=settled.length;$('pending').textContent=all.filter(r=>r.status==='PENDING').length;$('mae').textContent=mae===null?'—':mae.toFixed(2);
  $('injury-count').textContent=injury?all.filter(r=>injuryFor(r)?.reported_injury===true).length:'—';
- visible=all.filter(r=>!(r.status==='PENDING'&&upcomingOfficialStatus(r)==='Out')&&(q.trim()||rotationMatch(r))&&(mode==='all'||r.status===mode)&&(day==='all'||r.game_date===day)&&[r.player_name,r.matchup,r.team_id].join(' ').toLowerCase().includes(q)&&(filter==='all'||(filter==='flagged'&&injuryFor(r)?.reported_injury===true)||(filter==='unverified'&&injuryFor(r)?.reported_injury!==true))).sort((a,b)=>String(b.game_date).localeCompare(String(a.game_date))||(numeric(b.pred_minutes)??-1)-(numeric(a.pred_minutes)??-1)||String(a.player_name).localeCompare(String(b.player_name)));
+ const rotation=$('rotation').value;
+ const available=all.filter(r=>!(r.status==='PENDING'&&upcomingOfficialStatus(r)==='Out'));
+ const choices=rotation==='all'?available:shortList(available);
+ visible=choices.filter(r=>(rotation!=='stars'||(numeric(r.pred_minutes)??-1)>=30)&&(mode==='all'||r.status===mode)&&(day==='all'||r.game_date===day)&&[r.player_name,r.matchup,r.team_id].join(' ').toLowerCase().includes(q)&&(filter==='all'||(filter==='flagged'&&injuryFor(r)?.reported_injury===true)||(filter==='unverified'&&injuryFor(r)?.reported_injury!==true))).sort((a,b)=>compareText(String(b.game_date),String(a.game_date))||compareText(String(a.game_id),String(b.game_id))||comparePlayerRank(a,b));
  $('summary').textContent=`${visible.length} matching player-games · ${graded.length} settled records scored for ${stat.toUpperCase()} · last published ${feed.updated_at_utc||'unknown'}`;
  $('rows').innerHTML=visible.slice(0,600).map(r=>{
   const p=numeric(r['pred_'+stat]),a=numeric(r['actual_'+stat]),done=r.status==='SETTLED'&&p!==null&&a!==null,error=done?p-a:null,cls=error===null?'muted':Math.abs(error)<=2?'good':Math.abs(error)<=5?'warn':'bad';
