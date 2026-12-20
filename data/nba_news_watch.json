@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-20T17:34:52.938480+00:00",
+  "updated_at_utc": "2026-12-20T21:58:28.623603+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 17,
+  "matched_headline_count": 13,
   "forecast_rows": 6495,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -44,11 +44,20 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "NBA Hammers Bucks for Salary-Cap Circumvention in Gary Trent Jr. Deal",
-      "url": "https://sports.yahoo.com/nba/articles/nba-hammers-bucks-salary-cap-162130514.html",
-      "published_at_utc": "2026-12-20T16:21:30+00:00",
+      "title": "Goga Bitadze injury update: Magic center to miss rest of season with ruptured pec",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/goga-bitadze-injury-update-magic-center-to-miss-rest-of-season-with-ruptured-pec-203705662.html",
+      "published_at_utc": "2026-12-20T20:37:05+00:00",
       "matched_players": [
-        "Gary Trent Jr."
+        "Goga Bitadze"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid misses Sunday practice due to rolled ankle in win over Mavs",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-misses-sunday-practice-191718001.html",
+      "published_at_utc": "2026-12-20T19:17:18+00:00",
+      "matched_players": [
+        "Joel Embiid"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -152,61 +161,130 @@
         "Gary Trent Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-edwards-takes-crybaby-shot-000327411.html",
-      "published_at_utc": "2026-12-20T00:03:27+00:00",
-      "matched_players": [
-        "Anthony Edwards"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry won't close door on playing in 2028 Los Angeles Olympics",
-      "url": "https://sports.yahoo.com/olympics/articles/stephen-curry-wont-close-door-195512679.html",
-      "published_at_utc": "2026-12-19T19:55:12+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder lose star Ajay Mitchell to ACL, MCL tear as season of injury horror worsens",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-lose-star-ajay-mitchell-192646479.html",
-      "published_at_utc": "2026-12-19T19:26:46+00:00",
-      "matched_players": [
-        "Ajay Mitchell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
-      "url": "https://sports.yahoo.com/nba/articles/thunders-ajay-mitchell-carried-off-184945337.html",
-      "published_at_utc": "2026-12-19T18:49:45+00:00",
-      "matched_players": [
-        "Ajay Mitchell"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Santi Aldama brings a different dimension to the Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/santi-aldama-brings-different-dimension-184653730.html",
-      "published_at_utc": "2026-12-19T18:46:53+00:00",
-      "matched_players": [
-        "Santi Aldama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "NBA Hammers Bucks for Salary-Cap Circumvention in Gary Trent Jr. Deal",
+      "title": "Goga Bitadze injury update: Magic center to miss rest of season with ruptured pec",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/goga-bitadze-injury-update-magic-center-to-miss-rest-of-season-with-ruptured-pec-203705662.html",
+      "published_at_utc": "2026-12-20T20:37:05+00:00",
+      "matched_players": [
+        "Goga Bitadze"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LIVE DISCUSSION: Brooklyn Nets vs. Washington Wizards, 3 p.m. ET",
+      "url": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-193000747.html",
+      "published_at_utc": "2026-12-20T19:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid misses Sunday practice due to rolled ankle in win over Mavs",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-misses-sunday-practice-191718001.html",
+      "published_at_utc": "2026-12-20T19:17:18+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards at Nets discussion",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-nets-discussion-190000049.html",
+      "published_at_utc": "2026-12-20T19:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics get good injury report news before Pistons game",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-report-news-184906149.html",
+      "published_at_utc": "2026-12-20T18:49:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Timothee Chalamet apologizes to Tina Fey for Knicks ‘manspreading’ incident during ‘SNL’",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/timothee-chalamet-apologizes-tina-fey-182056732.html",
+      "published_at_utc": "2026-12-20T18:20:56+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What would an expansion draft look like for the Knicks?",
+      "url": "https://sports.yahoo.com/nba/articles/expansion-draft-look-knicks-180500123.html",
+      "published_at_utc": "2026-12-20T18:05:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Week 9 Fantasy Basketball Week Ahead: Luka Dončić is back; Bucks' rebuild takes a major hit",
+      "url": "https://sports.yahoo.com/fantasy/articles/week-9-fantasy-basketball-week-173000022.html",
+      "published_at_utc": "2026-12-20T17:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets prepare for international incident vs. Raptors",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-prepare-international-incident-vs-173000407.html",
+      "published_at_utc": "2026-12-20T17:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "One of Lakers’ best ‘film players’ saves the day against Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/one-lakers-best-film-players-172826880.html",
+      "published_at_utc": "2026-12-20T17:28:26+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "No Luka Doncic, no problem; Lakers beat Nuggets for fourth straight win",
+      "url": "https://sports.yahoo.com/nba/articles/no-luka-doncic-no-problem-172322495.html",
+      "published_at_utc": "2026-12-20T17:23:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers ‘passed the test’ with best win of their season without Luka Doncic",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-passed-test-best-win-172113622.html",
+      "published_at_utc": "2026-12-20T17:21:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets vs. Wizards Preview: looking to bounce back after heartbreaking loss to Magic",
+      "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-bounce-back-171622710.html",
+      "published_at_utc": "2026-12-20T17:16:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: The Suns’ winning streak faces a Memphis-sized test",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-winning-streak-170000321.html",
+      "published_at_utc": "2026-12-20T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Utah Jazz vs. Cleveland Cavaliers: Preview, start time, how to watch",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-cleveland-cavaliers-164936413.html",
+      "published_at_utc": "2026-12-20T16:49:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Courtside with her ‘best friend,’ Skylah Lee got her wish night with the Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/courtside-her-best-friend-skylah-164204976.html",
+      "published_at_utc": "2026-12-20T16:42:04+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Hammers Bucks for Salary-Cap Circumvention in Trent Jr. Deal",
       "url": "https://sports.yahoo.com/nba/articles/nba-hammers-bucks-salary-cap-162130514.html",
       "published_at_utc": "2026-12-20T16:21:30+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -267,128 +345,6 @@
       "url": "https://sports.yahoo.com/nba/articles/5-silver-linings-milwaukee-cap-130000234.html",
       "published_at_utc": "2026-12-20T13:00:00+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Hits Milwaukee Hard For Gary Trent Contract",
-      "url": "https://sports.yahoo.com/nba/articles/nba-hits-milwaukee-hard-gary-124400111.html",
-      "published_at_utc": "2026-12-20T12:44:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Happy birthday to De’Aaron Fox",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-happy-birthday-aaron-120000991.html",
-      "published_at_utc": "2026-12-20T12:00:00+00:00",
-      "matched_players": [
-        "De'Aaron Fox"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Breakout player faces health setback as injuries mount",
-      "url": "https://sports.yahoo.com/nba/articles/breakout-player-faces-health-setback-120000777.html",
-      "published_at_utc": "2026-12-20T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Inside the Suns: Dejounte Murray, Dillon Brooks, Two-Way contracts",
-      "url": "https://sports.yahoo.com/nba/articles/inside-suns-dejounte-murray-dillon-120000704.html",
-      "published_at_utc": "2026-12-20T12:00:00+00:00",
-      "matched_players": [
-        "Dejounte Murray",
-        "Dillon Brooks"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks fined $15m for Trent Jr salary cap breach",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-fined-15m-trent-jr-095039362.html",
-      "published_at_utc": "2026-12-20T10:41:27+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "All Cooper Flagg’s statistical superlatives ahead of his 20th birthday",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-statistical-superlatives-ahead-103500833.html",
-      "published_at_utc": "2026-12-20T10:35:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers vs. Nuggets Player Grades: Defense steps up in clutch",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-nuggets-player-grades-071529489.html",
-      "published_at_utc": "2026-12-20T07:15:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Latest Utah Jazz injury report",
-      "url": "https://sports.yahoo.com/nba/articles/latest-utah-jazz-injury-report-065949503.html",
-      "published_at_utc": "2026-12-20T06:59:49+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "‘I’ve had 50 before’ — Flagg showed ‘character as a human being’ in asking out of blowout over Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/ve-had-50-flagg-showed-052300168.html",
-      "published_at_utc": "2026-12-20T05:23:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Houston Rockets vs. Toronto Raptors game preview",
-      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-toronto-raptors-050000538.html",
-      "published_at_utc": "2026-12-20T05:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks assistants reportedly receive championship rings after being handed empty boxes before season-opener",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-assistants-reportedly-receive-championship-rings-after-being-handed-empty-boxes-before-season-opener-045300081.html",
-      "published_at_utc": "2026-12-20T04:53:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers rally late for huge road win over Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-rally-huge-road-win-044451157.html",
-      "published_at_utc": "2026-12-20T04:44:51+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stats Rundown: 3 numbers to know as the Mavericks thump the Chicago Bulls, 128-107",
-      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-043000986.html",
-      "published_at_utc": "2026-12-20T04:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs vs. Jazz: Preview, how to watch, odds, and injury report",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-jazz-preview-watch-040000283.html",
-      "published_at_utc": "2026-12-20T04:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 things from Flagg’s latest masterpiece in the Mavericks’ 128-107 win over the Chicago Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/3-things-flagg-latest-masterpiece-032921946.html",
-      "published_at_utc": "2026-12-20T03:29:21+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Waiver Wire Week 9: Add Keaton Wagler and Kingston Flemings",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-032041252.html",
-      "published_at_utc": "2026-12-20T03:20:41+00:00",
-      "matched_players": [
-        "Keaton Wagler",
-        "Kingston Flemings"
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
