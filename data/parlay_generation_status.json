@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "checked_at_utc": "2026-12-20T01:15:19.917974+00:00",
+  "checked_at_utc": "2026-12-20T04:44:35.930307+00:00",
   "date_pacific": "2026-12-19",
   "odds_captured_at_utc": "2026-12-20T01:13:39.994481+00:00",
-  "odds_age_minutes": 1.7,
+  "odds_age_minutes": 210.9,
   "market_outcomes": 700,
   "validated_edge_gate_candidates": 0,
   "distinct_games_in_fresh_feed": 0,
   "published_quote_games": 1,
   "edge_gate_matches_snapshot": true,
   "edge_gate_report_fresh": true,
-  "edge_gate_generated_at_utc": "2026-12-20T01:14:52.539346+00:00",
+  "edge_gate_generated_at_utc": "2026-12-20T04:44:21.492822+00:00",
   "eligible_player_candidates": 0,
   "verified_distinct_games": 0,
   "generated_slips": [],
@@ -21,6 +21,7 @@
   ],
   "reasons": {
     "no_approved_current_stat_calibration": 700,
+    "snapshot_missing_or_expired": 1,
     "insufficient_distinct_verified_games_for_2_legs": 1,
     "insufficient_distinct_verified_games_for_3_legs": 1,
     "insufficient_distinct_verified_games_for_4_legs": 1
