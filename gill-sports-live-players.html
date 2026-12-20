@@ -43,8 +43,9 @@
 <main>
 <div class="notice" id="notice">Loading published data…</div>
 <div class="metrics"><div class="metric"><div class="small">Archived forecasts</div><b id="total">—</b></div><div class="metric"><div class="small">Settled player-games</div><b id="settled">—</b></div><div class="metric"><div class="small">Pending player-games</div><b id="pending">—</b></div><div class="metric"><div class="small">Mean absolute error</div><b id="mae">—</b><div class="small">Selected stat, settled only</div></div><div class="metric"><div class="small">Injury-feed warnings</div><b id="injury-count">—</b></div></div>
-<section class="panel" id="featured-player-panel">
- <div class="rowhead"><h2>★ Featured &amp; Favorite NBA Players</h2><span class="gs-pill gs-gray">Research watchlist · Not betting recommendations</span></div>
+<details class="panel" id="featured-player-panel">
+ <summary>★ Featured &amp; favorite players (optional watchlist)</summary>
+ <p class="small">Separate from the main shortlist. Not betting recommendations.</p>
  <p class="small">Follow players without searching through every projection. Favorites are stored in this browser. Featured names are a curated watchlist, not a claim about live popularity. The model-gap view excludes expired odds and does not claim a betting edge.</p>
  <div class="toolbar">
   <select id="featured-mode" aria-label="Featured player display">
@@ -58,7 +59,7 @@
  </div>
  <p id="featured-summary" class="small" aria-live="polite">Loading featured players...</p>
  <div id="featured-cards" class="gs-featured-grid"></div>
-</section>
+</details>
 <style>
 .gs-featured-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin-top:12px}
 .gs-featured-card{border:1px solid #355071;background:#172b45;border-radius:11px;padding:15px;min-height:128px}
@@ -68,7 +69,7 @@
 .gs-featured-proj{margin:12px 0 6px;font-size:15px}
 .gs-featured-proj b{font-size:17px}
 </style>
-<section class="panel"><h2>Main player projections &amp; results</h2><p class="small">Main rotation is based on projected minutes, not confirmed starters. Search any name to include bench players. All historical records remain available.</p><div class="gs-key" aria-label="Color legend"><b>Color guide:</b><span class="gs-pill gs-green">Settled / small error</span><span class="gs-pill gs-amber">Pending / injury / medium error</span><span class="gs-pill gs-red">Data problem / large error</span><span class="gs-pill gs-gray">Unverified</span></div>
+<section class="panel"><h2>Main player projections &amp; results</h2><p class="small">Each row is one player; switch the stat to see points, rebounds, assists, PRA or minutes. A shortlist is not a set of parlay legs.</p><div class="gs-key" aria-label="Color legend"><b>Color guide:</b><span class="gs-pill gs-green">Settled / small error</span><span class="gs-pill gs-amber">Pending / injury / medium error</span><span class="gs-pill gs-red">Data problem / large error</span><span class="gs-pill gs-gray">Unverified</span></div>
 <div class="toolbar"><input id="search" aria-label="Search players" placeholder="Search player or matchup"><select id="rotation" aria-label="Player importance"><option value="main">Up to 10 main players per game</option><option value="stars">Heavy rotation within top 10 (30+ min)</option><option value="all">All players / full history</option></select><select id="stat" aria-label="Statistic"><option value="points">Points</option><option value="rebounds">Rebounds</option><option value="assists">Assists</option><option value="pra">PRA</option><option value="minutes">Minutes</option></select><select id="view" aria-label="Result filter"><option value="all">All results</option><option value="SETTLED">Settled</option><option value="PENDING">Pending</option><option value="DNP_OR_UNMATCHED">DNP / Unmatched</option><option value="DATA_ERROR">Data errors</option></select><select id="day" aria-label="Date filter"><option value="all">All dates</option></select><select id="injury-filter" aria-label="Injury filter"><option value="all">All injury statuses</option><option value="flagged">Reported injuries only</option><option value="unverified">Not listed / unverified</option></select><button id="csv">Export CSV</button></div>
 <p class="small" id="rotation-note">Default: up to 10 players per game with at least 20 projected minutes, sorted by projected minutes. This is not a confirmed lineup. Choose “All players / full history” to see more; search and filters do not refill the shortlist.</p>
 <p class="small" id="summary"></p><p class="small" id="injury-note"></p>
