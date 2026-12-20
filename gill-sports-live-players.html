@@ -150,7 +150,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const numeric=v=>v===null||v===undefined||v===''?null:Number.isFinite(Number(v))?Number(v):null;
 const format=v=>numeric(v)===null?'—':numeric(v).toFixed(1);
 const key=x=>[x.game_date,x.game_id,x.player_name].map(v=>String(v??'').trim().toLowerCase()).join('|');
-let feed={rows:[],dates:[]},injury=null,injuries=new Map(),visible=[];
+let feed={rows:[],dates:[]},injury=null,injuries=new Map(),visible=[],dateInitialized=false;
 function injuryFor(x){return injuries.get(key(x));}
 const compareText=(a,b)=>a<b?-1:a>b?1:0;
 function comparePlayerRank(a,b){
@@ -201,7 +201,16 @@ async function refresh(){
   const res=await fetch('data/player_live.json?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('player_live.json HTTP '+res.status);const d=await res.json();if(!Array.isArray(d.rows))throw Error('Player feed has no rows array');feed=d;
   injuries=new Map();injury=null;
   try{const ir=await fetch('data/injury_watch.json?v='+Date.now(),{cache:'no-store'});if(!ir.ok)throw Error('injury_watch.json HTTP '+ir.status);const obj=await ir.json();if(!Array.isArray(obj.rows))throw Error('Injury feed has no rows array');injury=obj;for(const row of obj.rows)injuries.set(key(row),row);}catch(err){console.warn('Injury feed unavailable:',err);}
-  $('day').innerHTML='<option value="all">All dates</option>'+(feed.dates||[]).map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
+  const dates=(feed.dates||[]).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d));
+  const current=$('day').value;
+  const local=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(Date.now());
+  const field=type=>local.find(x=>x.type===type)?.value;
+  const today=`${field('year')}-${field('month')}-${field('day')}`;
+  const pendingDates=new Set(feed.rows.filter(r=>r.status==='PENDING').map(r=>r.game_date));
+  const next=dates.filter(d=>d>=today&&pendingDates.has(d)).sort(compareText)[0];
+  $('day').innerHTML='<option value="all">All dates</option>'+dates.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
+  $('day').value=dateInitialized&&(current==='all'||dates.includes(current))?current:next||dates[0]||'all';
+  dateInitialized=true;
   $('notice').textContent='Connected to published player forecasts. Injury warnings are informational, not official game-day availability confirmations.';
   const held=[...(Array.isArray(feed.withheld_roster_mismatches)?feed.withheld_roster_mismatches:[]),...feed.rows.filter(rosterHeld)];
   if(held.length){
