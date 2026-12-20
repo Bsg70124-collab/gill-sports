@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "issued_at_utc": "2026-12-20T08:30:00+00:00",
-  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30AM.pdf",
+  "issued_at_utc": "2026-12-20T17:30:00+00:00",
+  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_30PM.pdf",
   "scope": "PARTIAL_MATCHED_ONLY",
   "rows": [
     {
@@ -156,7 +156,7 @@
       "player_id": "1643409",
       "tipoff_utc": "2026-12-20T21:00:00+00:00",
       "player_name": "Cameron Boozer",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910151",
