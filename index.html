@@ -679,9 +679,19 @@ function renderMarket() {
   const capture=liveMarketFeed?.odds_captured_at_utc;
   const captureTime=Date.parse(capture||'');
   const minutes=Number.isFinite(captureTime)?Math.round((Date.now()-captureTime)/60000):null;
-  const freshness=minutes!==null && minutes>=0&&minutes<=30 ? 'recently captured' : 'archive / expired';
+  const now=Date.now();
+  const captureRecent=Number.isFinite(captureTime)&&now-captureTime>=0&&now-captureTime<=1800000;
+  const currentQuotes=published.filter(r=>{
+    const quoteAt=Date.parse(r.market_last_update||'');
+    const perCapture=Date.parse(r.odds_captured_at_utc||capture||'');
+    const tip=Date.parse(r.tipoff_utc||'');
+    return [quoteAt,perCapture,tip].every(Number.isFinite)&&now-quoteAt>=0&&now-quoteAt<=1800000
+      &&now-perCapture>=0&&now-perCapture<=1800000&&now<tip-1200000&&r.quote_stale_at_capture!==true;
+  });
+  const verifiedCurrent=currentQuotes.filter(r=>r.availability_verified===true&&r.validated_edge===true).length;
+  const freshness=!captureRecent?'archive / expired':currentQuotes.length?'recent snapshot':'recent capture · no current quotes';
   $('market-live-status').textContent=liveMarketFeed
-    ? `${published.length} observed sportsbook outcomes across ${liveMarketFeed.summary?.games??'?'} games · snapshot: ${date(capture)} · ${freshness} (${minutes===null?'unknown':minutes+' min'} old) · 0 validated betting edges unless independently confirmed. Prices and availability can change.`
+    ? `${published.length} observed sportsbook outcomes across ${liveMarketFeed.summary?.games??'?'} games · snapshot: ${date(capture)} · ${freshness} (${minutes===null?'unknown':minutes+' min'} old) · ${currentQuotes.length} current quotes · ${verifiedCurrent} validated with independent availability evidence. Prices and availability can change.`
     : 'Published market comparison feed unavailable. Historical archive is displayed separately below.';
   $('market-feed-state').textContent=liveMarketFeed
     ? `Published NBA sportsbook snapshot: ${date(capture)} · ${freshness} · ${published.length} outcomes; no verified live streaming`
@@ -710,8 +720,13 @@ function renderMarket() {
 }
 function renderLivePlayerStatus() {
   const counts=livePlayerFeed?.counts||{};
+  const pending=(Array.isArray(livePlayerFeed?.rows)?livePlayerFeed.rows:[]).filter(r=>r.status==='PENDING');
+  const games=live?.games||{};
+  const finals=new Set(pending.filter(r=>games['nba-'+r.game_id]?.completed===true).map(r=>String(r.game_id)));
+  const overdue=pending.filter(r=>finals.has(String(r.game_id))).length;
+  const official=window.gillOfficialAvailability?.updated;
   $('player-live-status').textContent=livePlayerFeed
-    ? `Published ${date(livePlayerFeed.updated_at_utc)} · ${counts.SETTLED??0} settled · ${counts.PENDING??0} pending · ${counts.DNP_OR_UNMATCHED??0} DNP/unmatched · Player availability remains unverified unless explicitly confirmed.`
+    ? `Published ${date(livePlayerFeed.updated_at_utc)} · ${counts.SETTLED??0} settled · ${counts.PENDING??0} pending${overdue?`; ${overdue} awaiting grading across ${finals.size} final games`:''} · ${counts.DNP_OR_UNMATCHED??0} DNP/unmatched. ${official?`Official injury report ${date(official)}; matched players only.`:'No current official injury report loaded.'} Injury reports and news are not confirmed starting lineups; unlisted players are not marked active.`
     : 'Live player feed unavailable. The embedded dashboard will report its own data status.';
 }
 function buildProps() {
