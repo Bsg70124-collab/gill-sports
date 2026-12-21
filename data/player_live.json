@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-21T18:09:46.477196+00:00",
+  "updated_at_utc": "2026-12-21T21:16:13.658689+00:00",
   "source": "Gill Sports private NBA engine (sanitized display feed)",
   "notice": "Unverified model candidates. No injury or sportsbook odds verification. Not betting advice.",
   "counts": {
@@ -150251,7 +150251,7 @@
       "reason": "CONFIRMED_ROSTER_MISMATCH"
     }
   ],
-  "source_engine_commit": "28ab5ef6b3d8c45c318ece10ee45bc92d95759c1",
+  "source_engine_commit": "5fd179226fc17e40b0ecc482088129a577d3223a",
   "history_scope": "all_available_private_dated_forecasts",
   "dates": [
     "2026-12-22",
