@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T18:00:48.245754+00:00",
+  "generated_at_utc": "2026-12-21T18:10:25.650180+00:00",
   "status": "EXPERIMENTAL_NO_VERIFIED_JOINT_PROBABILITIES",
   "readiness": {
-    "independent_settled_dates": 26,
-    "graded_player_games": 3616,
-    "training_dates": 21,
+    "independent_settled_dates": 27,
+    "graded_player_games": 3817,
+    "training_dates": 22,
     "holdout_dates": 5,
-    "training_samples": 2965,
-    "holdout_samples": 651,
+    "training_samples": 3006,
+    "holdout_samples": 811,
     "sample_size_gate_passed": true,
     "minimum_training_dates": 15,
     "minimum_holdout_dates": 5,
@@ -18,45 +18,43 @@
     "verified_player_availability": false,
     "fresh_odds_snapshot": false
   },
-  "odds_quote_age_minutes": 1165.5,
+  "odds_quote_age_minutes": 1175.2,
   "residual_correlations": {
     "points_vs_rebounds": {
-      "paired_player_games": 3616,
-      "pearson": 0.2659
+      "paired_player_games": 3817,
+      "pearson": 0.2625
     },
     "points_vs_assists": {
-      "paired_player_games": 3616,
-      "pearson": 0.1974
+      "paired_player_games": 3817,
+      "pearson": 0.1961
     },
     "rebounds_vs_assists": {
-      "paired_player_games": 3616,
-      "pearson": 0.228
+      "paired_player_games": 3817,
+      "pearson": 0.2321
     },
     "points_vs_pra": {
-      "paired_player_games": 3616,
-      "pearson": 0.9055
+      "paired_player_games": 3817,
+      "pearson": 0.9046
     },
     "rebounds_vs_pra": {
-      "paired_player_games": 3616,
-      "pearson": 0.5823
+      "paired_player_games": 3817,
+      "pearson": 0.5812
     },
     "assists_vs_pra": {
-      "paired_player_games": 3616,
-      "pearson": 0.4683
+      "paired_player_games": 3817,
+      "pearson": 0.4695
     }
   },
   "simulation_count_per_preview": 10000,
   "preview_simulations": [],
   "research_tracking_summary": {
     "total_forward_eligible": 2,
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "voids": 0,
-    "pending": 1,
+    "pending": 0,
     "excluded_current_previews": {},
-    "grading_blockers": {
-      "not_yet_settled": 2
-    }
+    "grading_blockers": {}
   },
   "notice": "Monte Carlo uses historical residuals, not a validated joint-probability or betting edge model. Joint probabilities, EV and confidence intervals are intentionally suppressed pending forward holdout calibration, confirmed availability and fresh odds."
 }
