@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2026-12-22T16:57:58.476231Z",
+  "at": "2026-12-22T22:10:42.331308Z",
   "payload": {
     "markets": [
       {
@@ -22,8 +22,8 @@
         "strike_type": "less",
         "floor_strike": null,
         "cap_strike": 58,
-        "yes_bid_dollars": "0.0100",
-        "yes_ask_dollars": "0.0200",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-24T04:59:00Z",
         "status": "active"
       },
@@ -34,8 +34,8 @@
         "strike_type": "between",
         "floor_strike": 64,
         "cap_strike": 65,
-        "yes_bid_dollars": "0.1500",
-        "yes_ask_dollars": "0.1600",
+        "yes_bid_dollars": "0.0900",
+        "yes_ask_dollars": "0.1000",
         "close_time": "2026-12-24T04:59:00Z",
         "status": "active"
       },
@@ -46,8 +46,8 @@
         "strike_type": "between",
         "floor_strike": 62,
         "cap_strike": 63,
-        "yes_bid_dollars": "0.4900",
-        "yes_ask_dollars": "0.5000",
+        "yes_bid_dollars": "0.3800",
+        "yes_ask_dollars": "0.3900",
         "close_time": "2026-12-24T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +58,8 @@
         "strike_type": "between",
         "floor_strike": 60,
         "cap_strike": 61,
-        "yes_bid_dollars": "0.2800",
-        "yes_ask_dollars": "0.2900",
+        "yes_bid_dollars": "0.4600",
+        "yes_ask_dollars": "0.4700",
         "close_time": "2026-12-24T04:59:00Z",
         "status": "active"
       },
@@ -70,8 +70,8 @@
         "strike_type": "between",
         "floor_strike": 58,
         "cap_strike": 59,
-        "yes_bid_dollars": "0.0400",
-        "yes_ask_dollars": "0.0500",
+        "yes_bid_dollars": "0.0500",
+        "yes_ask_dollars": "0.0600",
         "close_time": "2026-12-24T04:59:00Z",
         "status": "active"
       },
@@ -106,8 +106,8 @@
         "strike_type": "between",
         "floor_strike": 49,
         "cap_strike": 50,
-        "yes_bid_dollars": "0.0200",
-        "yes_ask_dollars": "0.0300",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-23T04:59:00Z",
         "status": "active"
       },
@@ -118,8 +118,8 @@
         "strike_type": "between",
         "floor_strike": 47,
         "cap_strike": 48,
-        "yes_bid_dollars": "0.7000",
-        "yes_ask_dollars": "0.7100",
+        "yes_bid_dollars": "0.9900",
+        "yes_ask_dollars": "1.0000",
         "close_time": "2026-12-23T04:59:00Z",
         "status": "active"
       },
@@ -130,8 +130,8 @@
         "strike_type": "between",
         "floor_strike": 45,
         "cap_strike": 46,
-        "yes_bid_dollars": "0.2500",
-        "yes_ask_dollars": "0.2600",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2026-12-23T04:59:00Z",
         "status": "active"
       },
@@ -152,7 +152,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.018477439880371094,
+    "generationtime_ms": 0.047087669372558594,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -167,20 +167,20 @@
         "2026-12-23"
       ],
       "temperature_2m_max": [
-        46.6,
-        58.1
+        47.5,
+        56.7
       ]
     }
   },
   "nws": {
     "properties": {
-      "updateTime": "2026-12-22T14:22:32+00:00",
+      "updateTime": "2026-12-22T19:11:53+00:00",
       "periods": [
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 46,
-          "startTime": "2026-12-22T10:00:00-05:00"
+          "temperature": 47,
+          "startTime": "2026-12-22T14:00:00-05:00"
         },
         {
           "isDaytime": false,
@@ -197,7 +197,7 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 59,
+          "temperature": 60,
           "startTime": "2026-12-23T18:00:00-05:00"
         },
         {
@@ -209,13 +209,13 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 40,
+          "temperature": 38,
           "startTime": "2026-12-24T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 43,
+          "temperature": 41,
           "startTime": "2026-12-25T06:00:00-05:00"
         },
         {
@@ -239,25 +239,25 @@
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 50,
+          "temperature": 51,
           "startTime": "2026-12-27T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 39,
+          "temperature": 42,
           "startTime": "2026-12-27T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 49,
+          "temperature": 48,
           "startTime": "2026-12-28T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 38,
+          "temperature": 36,
           "startTime": "2026-12-28T18:00:00-05:00"
         }
       ]
