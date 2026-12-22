@@ -1,57 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T17:30:54.250149+00:00",
+  "generated_at_utc": "2026-12-22T19:22:32.154197+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/live.json",
-      "observed_at_utc": "2026-12-22T11:39:26.412575+00:00",
-      "age_minutes": 351.5,
+      "observed_at_utc": "2026-12-22T19:21:41.088880+00:00",
+      "age_minutes": 0.9,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-21T23:11:00.063697+00:00",
-      "age_minutes": 1099.9,
+      "age_minutes": 1211.5,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-20T22:35:16.024264+00:00",
-      "age_minutes": 2575.6,
+      "age_minutes": 2687.3,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-22T10:49:55.404587+00:00",
-      "age_minutes": 401.0,
+      "age_minutes": 512.6,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-22T01:40:07.335919+00:00",
-      "age_minutes": 950.8,
+      "age_minutes": 1062.4,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-22T15:17:51.486828+00:00",
-      "age_minutes": 133.0,
+      "age_minutes": 244.7,
       "max_age_minutes": 240
     }
   },
   "alerts": {
     "critical": [
-      {
-        "key": "games",
-        "reason": "STALE"
-      },
       {
         "key": "player_projections",
         "reason": "STALE"
@@ -64,6 +60,10 @@
       },
       {
         "key": "injuries",
+        "reason": "STALE"
+      },
+      {
+        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
