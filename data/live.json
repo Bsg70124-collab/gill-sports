@@ -8588,9 +8588,9 @@
       "away_id": "20",
       "home": "Charlotte Hornets",
       "away": "Philadelphia 76ers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 107.0,
+      "away_score": 96.0,
+      "completed": true
     },
     "nba-401910160": {
       "id": "nba-401910160",
@@ -8600,9 +8600,9 @@
       "away_id": "18",
       "home": "Cleveland Cavaliers",
       "away": "New York Knicks",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 107.0,
+      "away_score": 100.0,
+      "completed": true
     },
     "nba-401910161": {
       "id": "nba-401910161",
@@ -8612,9 +8612,9 @@
       "away_id": "23",
       "home": "Orlando Magic",
       "away": "Sacramento Kings",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 136.0,
+      "away_score": 103.0,
+      "completed": true
     },
     "nba-401910162": {
       "id": "nba-401910162",
@@ -8624,9 +8624,9 @@
       "away_id": "22",
       "home": "Brooklyn Nets",
       "away": "Portland Trail Blazers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 112.0,
+      "away_score": 95.0,
+      "completed": true
     },
     "nba-401910163": {
       "id": "nba-401910163",
@@ -8636,9 +8636,9 @@
       "away_id": "4",
       "home": "Miami Heat",
       "away": "Chicago Bulls",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 128.0,
+      "away_score": 122.0,
+      "completed": true
     },
     "nba-401910164": {
       "id": "nba-401910164",
@@ -8648,9 +8648,9 @@
       "away_id": "21",
       "home": "Minnesota Timberwolves",
       "away": "Phoenix Suns",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 113.0,
+      "away_score": 119.0,
+      "completed": true
     },
     "nba-401910165": {
       "id": "nba-401910165",
@@ -8660,9 +8660,9 @@
       "away_id": "29",
       "home": "New Orleans Pelicans",
       "away": "Memphis Grizzlies",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 90.0,
+      "away_score": 102.0,
+      "completed": true
     },
     "nba-401910166": {
       "id": "nba-401910166",
@@ -8672,9 +8672,9 @@
       "away_id": "15",
       "home": "San Antonio Spurs",
       "away": "Milwaukee Bucks",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 118.0,
+      "away_score": 103.0,
+      "completed": true
     },
     "nba-401910167": {
       "id": "nba-401910167",
@@ -8684,9 +8684,9 @@
       "away_id": "11",
       "home": "Los Angeles Lakers",
       "away": "Indiana Pacers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 109.0,
+      "away_score": 108.0,
+      "completed": true
     },
     "nba-401910168": {
       "id": "nba-401910168",
@@ -8696,9 +8696,9 @@
       "away_id": "7",
       "home": "LA Clippers",
       "away": "Denver Nuggets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 88.0,
+      "away_score": 126.0,
+      "completed": true
     },
     "nfl-401873139": {
       "id": "nfl-401873139",
@@ -8708,9 +8708,9 @@
       "away_id": "17",
       "home": "Kansas City Chiefs",
       "away": "New England Patriots",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 20.0,
+      "away_score": 23.0,
+      "completed": true
     },
     "nba-401910169": {
       "id": "nba-401910169",
@@ -14688,7 +14688,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Philadelphia 76ers 96 – Charlotte Hornets 107"
     },
     "nba-401910160": {
       "id": "nba-401910160",
@@ -14708,7 +14710,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "New York Knicks 100 – Cleveland Cavaliers 107"
     },
     "nba-401910161": {
       "id": "nba-401910161",
@@ -14728,7 +14732,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Sacramento Kings 103 – Orlando Magic 136"
     },
     "nba-401910162": {
       "id": "nba-401910162",
@@ -14748,7 +14754,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Portland Trail Blazers 95 – Brooklyn Nets 112"
     },
     "nba-401910163": {
       "id": "nba-401910163",
@@ -14768,7 +14776,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Chicago Bulls 122 – Miami Heat 128"
     },
     "nba-401910164": {
       "id": "nba-401910164",
@@ -14788,7 +14798,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Phoenix Suns 119 – Minnesota Timberwolves 113"
     },
     "nba-401910165": {
       "id": "nba-401910165",
@@ -14808,7 +14820,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Memphis Grizzlies 102 – New Orleans Pelicans 90"
     },
     "nba-401910166": {
       "id": "nba-401910166",
@@ -14828,7 +14842,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Milwaukee Bucks 103 – San Antonio Spurs 118"
     },
     "nba-401910167": {
       "id": "nba-401910167",
@@ -14848,7 +14864,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Indiana Pacers 108 – Los Angeles Lakers 109"
     },
     "nba-401910168": {
       "id": "nba-401910168",
@@ -14868,7 +14886,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "Denver Nuggets 126 – LA Clippers 88"
     },
     "nfl-401873139": {
       "id": "nfl-401873139",
@@ -14888,7 +14908,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-20T05:05:21.817595+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-22T11:39:26.412575+00:00",
+      "final_score": "New England Patriots 23 – Kansas City Chiefs 20"
     },
     "nba-401910169": {
       "id": "nba-401910169",
@@ -15252,7 +15274,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-22T02:10:13.976898+00:00",
+  "last_refresh": "2026-12-22T11:39:26.412575+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -15831,14 +15853,41 @@
           "team": "San Antonio Spurs",
           "opponent": "Milwaukee Bucks",
           "win_probability": 0.828,
-          "start": "2026-12-22T01:00:00+00:00"
+          "start": "2026-12-22T01:00:00+00:00",
+          "result": "win",
+          "final_score": "Milwaukee Bucks 103 – San Antonio Spurs 118"
         },
         {
           "game_id": "nba-401910161",
           "team": "Orlando Magic",
           "opponent": "Sacramento Kings",
           "win_probability": 0.7942,
-          "start": "2026-12-22T00:00:00+00:00"
+          "start": "2026-12-22T00:00:00+00:00",
+          "result": "win",
+          "final_score": "Sacramento Kings 103 – Orlando Magic 136"
+        }
+      ],
+      "result": "win",
+      "settled_at": "2026-12-22T11:40:00.917648+00:00"
+    },
+    "2026-12-22-nba-team-winners": {
+      "date": "2026-12-22",
+      "sport": "nba",
+      "locked_at": "2026-12-22T11:40:00.917648+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910171",
+          "team": "Golden State Warriors",
+          "opponent": "Dallas Mavericks",
+          "win_probability": 0.5892,
+          "start": "2026-12-23T03:30:00+00:00"
+        },
+        {
+          "game_id": "nba-401910169",
+          "team": "Washington Wizards",
+          "opponent": "Toronto Raptors",
+          "win_probability": 0.5617,
+          "start": "2026-12-23T00:00:00+00:00"
         }
       ],
       "result": "pending"
