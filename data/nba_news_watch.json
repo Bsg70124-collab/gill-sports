@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-21T16:20:35.818760+00:00",
+  "updated_at_utc": "2026-12-22T01:03:35.522221+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 16,
+  "matched_headline_count": 26,
   "forecast_rows": 6588,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -45,352 +45,446 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Kevin Durant loses rare lifetime Nike partnership after joining rival youth basketball venture",
+      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
+      "published_at_utc": "2026-12-22T00:08:44+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Is Victor Wembanyama choking at the free-throw line in crunch time? Here are the facts",
+      "url": "https://sports.yahoo.com/nba/article/is-victor-wembanyama-choking-at-the-free-throw-line-in-crunch-time-here-are-the-facts-232206818.html",
+      "published_at_utc": "2026-12-21T23:22:06+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike terminates partnership with Kevin Durant",
+      "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-partnership-kevin-durant-225241557.html",
+      "published_at_utc": "2026-12-21T22:52:41+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson gets shot in ailing wrist ahead of first DNP of season",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-shot-ailing-224600307.html",
+      "published_at_utc": "2026-12-21T22:46:00+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike dumps Kevin Durant after 19 years in surprising move",
+      "url": "https://sports.yahoo.com/nba/articles/nike-cuts-ties-kevin-durant-222423189.html",
+      "published_at_utc": "2026-12-21T22:24:23+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Devin Booker had a week worthy of Player of the Week",
+      "url": "https://sports.yahoo.com/nba/articles/devin-booker-had-week-worthy-221547864.html",
+      "published_at_utc": "2026-12-21T22:15:47+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "SB Nation Reacts results: Does Kevin Durant need more shot attempts?",
+      "url": "https://sports.yahoo.com/nba/articles/sb-nation-reacts-results-does-221428084.html",
+      "published_at_utc": "2026-12-21T22:14:28+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves does something for first time in NBA career",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-does-something-221402351.html",
+      "published_at_utc": "2026-12-21T22:14:02+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Victor Wembanyama out for Spurs vs. Bucks",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-spurs-vs-bucks-220920705.html",
+      "published_at_utc": "2026-12-21T22:09:20+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Alarming Yaxel Lendeborg stat pours cold water on Warriors breakout",
+      "url": "https://sports.yahoo.com/nba/articles/alarming-yaxel-lendeborg-stat-pours-220834703.html",
+      "published_at_utc": "2026-12-21T22:08:34+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Walker Kessler is very optimistic about the Lakers after sweeping their road trip",
+      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-very-optimistic-lakers-220000525.html",
+      "published_at_utc": "2026-12-21T22:00:00+00:00",
+      "matched_players": [
+        "Walker Kessler"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike reportedly ends partnership with Kevin Durant",
+      "url": "https://sports.yahoo.com/nba/article/nike-reportedly-ends-partnership-with-kevin-durant-215352642.html",
+      "published_at_utc": "2026-12-21T21:53:52+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick admitted he needs to improve use of challenges with Austin Reaves, Luka Dončić",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-admitted-needs-improve-213000284.html",
+      "published_at_utc": "2026-12-21T21:30:00+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors 2026-27: Latest on market for Anthony Davis, Naz Reid wants to stay in Charlotte",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+      "published_at_utc": "2026-12-21T21:18:29+00:00",
+      "matched_players": [
+        "Anthony Davis",
+        "Naz Reid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio to rest Victor Wembanyama against Bucks on Monday night",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-rest-victor-wembanyama-201835507.html",
+      "published_at_utc": "2026-12-21T20:18:35+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Can Devin Booker keep the Suns rolling in Minnesota?",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-devin-booker-keep-190000850.html",
+      "published_at_utc": "2026-12-21T19:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Spurs resting star center Victor Wembanyama Monday vs. Bucks",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-resting-star-center-victor-wembanyama-monday-vs-bucks-185942206.html",
+      "published_at_utc": "2026-12-21T18:59:42+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way with monster Week 8",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-high-score-perfect-lineup-cooper-flagg-leads-the-way-with-monster-week-8-184201197.html",
+      "published_at_utc": "2026-12-21T18:42:01+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike terminates relationship with Kevin Durant after nearly 20 years together",
+      "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-relationship-kevin-durant-183744985.html",
+      "published_at_utc": "2026-12-21T18:37:44+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How Kawhi, Haliburton and Ajay Mitchell’s injuries could help the Sixers",
+      "url": "https://sports.yahoo.com/nba/articles/kawhi-haliburton-ajay-mitchell-injuries-181625829.html",
+      "published_at_utc": "2026-12-21T18:16:25+00:00",
+      "matched_players": [
+        "Ajay Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg was a teenage superstar, and his 20s should terrify the NBA",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-teenage-superstar-20s-175404617.html",
+      "published_at_utc": "2026-12-21T17:54:04+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Shams Charania got caught carrying water for the Bucks’ Gary Trent Jr. scandal",
+      "url": "https://sports.yahoo.com/nba/articles/shams-charania-got-caught-carrying-165930085.html",
+      "published_at_utc": "2026-12-21T16:59:30+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Should Sixers pursue Gary Trent Jr. after Bucks’ circumvention scandal?",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-pursue-gary-trent-jr-164106519.html",
+      "published_at_utc": "2026-12-21T16:41:06+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Grading the Mavericks: Cooper Flagg has ascended, and he is taking the franchise with him",
+      "url": "https://sports.yahoo.com/nba/articles/grading-mavericks-cooper-flagg-ascended-162538395.html",
+      "published_at_utc": "2026-12-21T16:25:38+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: Nets Look to build on Wizards win against Ja Morant and the Trail Blazers",
+      "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-build-wizards-160938553.html",
+      "published_at_utc": "2026-12-21T16:09:38+00:00",
+      "matched_players": [
+        "Ja Morant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Cooper Flagg turns 20. Is he the most accomplished teenager in NBA history?",
       "url": "https://sports.yahoo.com/nba/article/cooper-flagg-turns-20-is-he-the-most-accomplished-teenager-in-nba-history-150036153.html",
       "published_at_utc": "2026-12-21T15:00:36+00:00",
       "matched_players": [
         "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "'It was harsher than I thought it would be': What's next for Bucks after punishment for Gary Trent Jr. deal?",
-      "url": "https://sports.yahoo.com/nba/article/it-was-harsher-than-i-thought-it-would-be-whats-next-for-bucks-after-punishment-for-gary-trent-jr-deal-150129073.html",
-      "published_at_utc": "2026-12-21T14:55:37+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBAPA's Fred VanVleet warns of 'slippery slope' on salary cap penalties",
-      "url": "https://sports.yahoo.com/nba/articles/nbapas-fred-vanvleet-warns-slippery-142454031.html",
-      "published_at_utc": "2026-12-21T14:24:54+00:00",
-      "matched_players": [
-        "Fred VanVleet"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "2026-27 NBA Trade Candidates: Anthony Davis, Domantas Sabonis, Julius Randle, more",
-      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-trade-candidates-133238734.html",
-      "published_at_utc": "2026-12-21T13:32:38+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Domantas Sabonis",
-        "Julius Randle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Dejounte Murray praises Mitch Johnson",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-dejounte-murray-praises-120000801.html",
-      "published_at_utc": "2026-12-21T12:00:00+00:00",
-      "matched_players": [
-        "Dejounte Murray"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Teams calling about Rockets Reed Sheppard",
-      "url": "https://sports.yahoo.com/nba/articles/report-teams-calling-rockets-reed-113203917.html",
-      "published_at_utc": "2026-12-21T11:32:03+00:00",
-      "matched_players": [
-        "Reed Sheppard"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "‘It felt good’: Mitchell Robinson is earning Celtics’ trust — and TD Garden’s MVP chants",
-      "url": "https://sports.yahoo.com/nba/articles/felt-good-mitchell-robinson-earning-110000926.html",
-      "published_at_utc": "2026-12-21T11:00:00+00:00",
-      "matched_players": [
-        "Mitchell Robinson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Top 200 Rankings: Cooper Flagg ends his teenage years with a flourish",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-21T07:48:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Trey Murphy’s best game as a Net comes as chemistry with Julius Randle starts to grow",
-      "url": "https://sports.yahoo.com/nba/articles/trey-murphy-best-game-net-052625321.html",
-      "published_at_utc": "2026-12-21T05:26:25+00:00",
-      "matched_players": [
-        "Julius Randle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joshua Jefferson proving he can impact winning beyond scoring",
-      "url": "https://sports.yahoo.com/nba/articles/joshua-jefferson-proving-impact-winning-051626447.html",
-      "published_at_utc": "2026-12-21T05:16:26+00:00",
-      "matched_players": [
-        "Joshua Jefferson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's just a slippery slope'",
-      "url": "https://sports.yahoo.com/nba/article/nbpa-president-fred-vanvleet-backs-gary-trent-jr-after-bucks-cap-circumvention-punishment-its-just-a-slippery-slope-050237189.html",
-      "published_at_utc": "2026-12-21T05:02:37+00:00",
-      "matched_players": [
-        "Fred VanVleet",
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jayson Tatum’s heroics takes down scrappy Pistons, Celtics win 118-115",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-heroics-takes-down-034118595.html",
-      "published_at_utc": "2026-12-21T03:41:18+00:00",
-      "matched_players": [
-        "Jayson Tatum"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joel Embiid out with ankle injury, could miss 76ers' Christmas game vs. Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-ankle-injury-could-003426980.html",
-      "published_at_utc": "2026-12-21T00:34:26+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joel Embiid to miss time with ankle injury in potential 76ers worry",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-miss-time-ankle-000641060.html",
-      "published_at_utc": "2026-12-21T00:06:41+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets rally by Wizards for rare home win as Trey Murphy III seals it late",
-      "url": "https://sports.yahoo.com/nba/articles/nets-rally-wizards-rare-home-233710349.html",
-      "published_at_utc": "2026-12-20T23:37:10+00:00",
-      "matched_players": [
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jalen Brunson to miss first game this season for Knicks with wrist injury",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-miss-first-game-231437527.html",
-      "published_at_utc": "2026-12-20T23:14:37+00:00",
-      "matched_players": [
-        "Jalen Brunson"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "How to watch New York Knicks vs Cleveland Cavaliers: TV/live stream info for tonight's game",
-      "url": "https://sports.yahoo.com/nba/articles/watch-york-knicks-vs-cleveland-161149581.html",
-      "published_at_utc": "2026-12-21T16:11:49+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs vs. Knicks: Preview, how to watch, odds, and injury report",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-knicks-preview-watch-160000406.html",
-      "published_at_utc": "2026-12-21T16:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg turns 20. Is he the most accomplished teenager in NBA history?",
-      "url": "https://sports.yahoo.com/nba/article/cooper-flagg-turns-20-is-he-the-most-accomplished-teenager-in-nba-history-150036153.html",
-      "published_at_utc": "2026-12-21T15:00:36+00:00",
+      "title": "Kevin Durant loses rare lifetime Nike partnership after joining rival youth basketball venture",
+      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
+      "published_at_utc": "2026-12-22T00:08:44+00:00",
       "matched_players": [
-        "Cooper Flagg"
+        "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "'It was harsher than I thought it would be': What's next for Bucks after punishment for Gary Trent Jr. deal?",
-      "url": "https://sports.yahoo.com/nba/article/it-was-harsher-than-i-thought-it-would-be-whats-next-for-bucks-after-punishment-for-gary-trent-jr-deal-150129073.html",
-      "published_at_utc": "2026-12-21T14:55:37+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBAPA's Fred VanVleet warns of 'slippery slope' on salary cap penalties",
-      "url": "https://sports.yahoo.com/nba/articles/nbapas-fred-vanvleet-warns-slippery-142454031.html",
-      "published_at_utc": "2026-12-21T14:24:54+00:00",
-      "matched_players": [
-        "Fred VanVleet"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "2026-27 NBA Power Rankings Week 10: Celtics, Lakers top rankings with what is on each team's Christmas list",
-      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-135319421.html",
-      "published_at_utc": "2026-12-21T13:53:19+00:00",
+      "title": "Cavs vs. Knicks game thread",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-knicks-game-thread-000000667.html",
+      "published_at_utc": "2026-12-22T00:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "2026-27 NBA Trade Candidates: Anthony Davis, Domantas Sabonis, Julius Randle, more",
-      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-trade-candidates-133238734.html",
-      "published_at_utc": "2026-12-21T13:32:38+00:00",
+      "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 + Monday Knicks at Cavaliers Picks",
+      "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000--monday-knicks-at-cavaliers-picks-000000001.html",
+      "published_at_utc": "2026-12-22T00:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ last road trip proves they’re championship contenders",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-last-road-trip-proves-235948470.html",
+      "published_at_utc": "2026-12-21T23:59:48+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Is Victor Wembanyama choking at the free-throw line in crunch time? Here are the facts",
+      "url": "https://sports.yahoo.com/nba/article/is-victor-wembanyama-choking-at-the-free-throw-line-in-crunch-time-here-are-the-facts-232206818.html",
+      "published_at_utc": "2026-12-21T23:22:06+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike terminates partnership with Kevin Durant",
+      "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-partnership-kevin-durant-225241557.html",
+      "published_at_utc": "2026-12-21T22:52:41+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic’s reasoning behind his $5 million youth sports initiative",
+      "url": "https://sports.yahoo.com/general/articles/luka-doncic-reasoning-behind-5-225230150.html",
+      "published_at_utc": "2026-12-21T22:52:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jalen Brunson gets shot in ailing wrist ahead of first DNP of season",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-shot-ailing-224600307.html",
+      "published_at_utc": "2026-12-21T22:46:00+00:00",
+      "matched_players": [
+        "Jalen Brunson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike dumps Kevin Durant after 19 years in surprising move",
+      "url": "https://sports.yahoo.com/nba/articles/nike-cuts-ties-kevin-durant-222423189.html",
+      "published_at_utc": "2026-12-21T22:24:23+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Devin Booker had a week worthy of Player of the Week",
+      "url": "https://sports.yahoo.com/nba/articles/devin-booker-had-week-worthy-221547864.html",
+      "published_at_utc": "2026-12-21T22:15:47+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "SB Nation Reacts results: Does Kevin Durant need more shot attempts?",
+      "url": "https://sports.yahoo.com/nba/articles/sb-nation-reacts-results-does-221428084.html",
+      "published_at_utc": "2026-12-21T22:14:28+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves does something for first time in NBA career",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-does-something-221402351.html",
+      "published_at_utc": "2026-12-21T22:14:02+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Victor Wembanyama out for Spurs vs. Bucks",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-spurs-vs-bucks-220920705.html",
+      "published_at_utc": "2026-12-21T22:09:20+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Alarming Yaxel Lendeborg stat pours cold water on Warriors breakout",
+      "url": "https://sports.yahoo.com/nba/articles/alarming-yaxel-lendeborg-stat-pours-220834703.html",
+      "published_at_utc": "2026-12-21T22:08:34+00:00",
+      "matched_players": [
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards vs Raptors Preview: Washington faces Toronto in DC",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-raptors-preview-washington-220000412.html",
+      "published_at_utc": "2026-12-21T22:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Walker Kessler is very optimistic about the Lakers after sweeping their road trip",
+      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-very-optimistic-lakers-220000525.html",
+      "published_at_utc": "2026-12-21T22:00:00+00:00",
+      "matched_players": [
+        "Walker Kessler"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nike reportedly ends partnership with Kevin Durant",
+      "url": "https://sports.yahoo.com/nba/article/nike-reportedly-ends-partnership-with-kevin-durant-215352642.html",
+      "published_at_utc": "2026-12-21T21:53:52+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick admitted he needs to improve use of challenges with Austin Reaves, Luka Dončić",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-admitted-needs-improve-213000284.html",
+      "published_at_utc": "2026-12-21T21:30:00+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors 2026-27: Latest on market for Anthony Davis, Naz Reid wants to stay in Charlotte",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+      "published_at_utc": "2026-12-21T21:18:29+00:00",
       "matched_players": [
         "Anthony Davis",
-        "Domantas Sabonis",
-        "Julius Randle"
+        "Naz Reid"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sixers should be able to keep building momentum vs. Hornets",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-able-keep-building-momentum-131651976.html",
-      "published_at_utc": "2026-12-21T13:16:51+00:00",
+      "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 + Monday Patriots at Chiefs Picks",
+      "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000--monday-patriots-at-chiefs-picks-210000520.html",
+      "published_at_utc": "2026-12-21T21:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Bucks vs. Warriors Player Grades: Trent sends a message, Rollins stars against former team (again)",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-vs-warriors-player-grades-130000370.html",
-      "published_at_utc": "2026-12-21T13:00:00+00:00",
+      "title": "Around the West: A little separation begins to form",
+      "url": "https://sports.yahoo.com/nba/articles/around-west-little-separation-begins-204937739.html",
+      "published_at_utc": "2026-12-21T20:49:37+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "2027 NBA mock draft 2.0: Why Coleman, Stokes, Arizona trio are coveted picks",
-      "url": "https://sports.yahoo.com/nba/articles/2027-nba-mock-draft-2-120152457.html",
-      "published_at_utc": "2026-12-21T12:01:52+00:00",
+      "title": "Brutal injury wave, Denver’s ugly debut & the NBA’s newsy weekend with Andrew Sharp",
+      "url": "https://sports.yahoo.com/nba/article/brutal-injury-wave-denvers-ugly-debut--the-nbas-newsy-weekend-with-andrew-sharp-203553206.html",
+      "published_at_utc": "2026-12-21T20:35:53+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Open Thread: Dejounte Murray praises Mitch Johnson",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-dejounte-murray-praises-120000801.html",
-      "published_at_utc": "2026-12-21T12:00:00+00:00",
+      "title": "Boston Celtics Daily Links 12/21/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-203517163.html",
+      "published_at_utc": "2026-12-21T20:35:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio to rest Victor Wembanyama against Bucks on Monday night",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-rest-victor-wembanyama-201835507.html",
+      "published_at_utc": "2026-12-21T20:18:35+00:00",
       "matched_players": [
-        "Dejounte Murray"
+        "Victor Wembanyama"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Endure the Wizards latest defeat with a new #SoWizards podcast",
-      "url": "https://sports.yahoo.com/nba/articles/endure-wizards-latest-defeat-sowizards-120000302.html",
-      "published_at_utc": "2026-12-21T12:00:00+00:00",
+      "title": "Lakers conflict with Spectrum Sportsnet takes another $1 billion twist",
+      "url": "https://sports.yahoo.com/sports-business/articles/lakers-conflict-charter-communications-spectrum-201256121.html",
+      "published_at_utc": "2026-12-21T20:12:56+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Suns went to Memphis and found a little of themselves",
-      "url": "https://sports.yahoo.com/nba/articles/suns-went-memphis-found-little-120000379.html",
-      "published_at_utc": "2026-12-21T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Injury Report: Skeleton crew left for Cleveland game",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-injury-report-skeleton-crew-113627453.html",
-      "published_at_utc": "2026-12-21T11:36:27+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Teams calling about Rockets Reed Sheppard",
-      "url": "https://sports.yahoo.com/nba/articles/report-teams-calling-rockets-reed-113203917.html",
-      "published_at_utc": "2026-12-21T11:32:03+00:00",
-      "matched_players": [
-        "Reed Sheppard"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Scratching Post",
-      "url": "https://sports.yahoo.com/general/articles/scratching-post-110000305.html",
-      "published_at_utc": "2026-12-21T11:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "‘It felt good’: Mitchell Robinson is earning Celtics’ trust — and TD Garden’s MVP chants",
-      "url": "https://sports.yahoo.com/nba/articles/felt-good-mitchell-robinson-earning-110000926.html",
-      "published_at_utc": "2026-12-21T11:00:00+00:00",
-      "matched_players": [
-        "Mitchell Robinson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "YouTube Gold: Another Blocked Skyhook",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/youtube-gold-another-blocked-skyhook-103300736.html",
-      "published_at_utc": "2026-12-21T10:33:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: San Antonio Spurs vs. Milwaukee Bucks",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080100413.html",
-      "published_at_utc": "2026-12-21T08:01:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Top 200 Rankings: Cooper Flagg ends his teenage years with a flourish",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-21T07:48:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "A fired-up Gary Trent was no match for Steph Curry as Warriors top Bucks",
-      "url": "https://sports.yahoo.com/nba/articles/fired-gary-trent-no-match-071129213.html",
-      "published_at_utc": "2026-12-21T07:11:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers vs. Pacers Preview: Keeping the momentum going",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pacers-preview-keeping-061245675.html",
-      "published_at_utc": "2026-12-21T06:12:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Trey Murphy’s best game as a Net comes as chemistry with Julius Randle starts to grow",
-      "url": "https://sports.yahoo.com/nba/articles/trey-murphy-best-game-net-052625321.html",
-      "published_at_utc": "2026-12-21T05:26:25+00:00",
-      "matched_players": [
-        "Julius Randle"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joshua Jefferson proving he can impact winning beyond scoring",
-      "url": "https://sports.yahoo.com/nba/articles/joshua-jefferson-proving-impact-winning-051626447.html",
-      "published_at_utc": "2026-12-21T05:16:26+00:00",
-      "matched_players": [
-        "Joshua Jefferson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBPA president Fred VanVleet backs Gary Trent Jr. after Bucks cap circumvention punishment: 'It's just a slippery slope'",
-      "url": "https://sports.yahoo.com/nba/article/nbpa-president-fred-vanvleet-backs-gary-trent-jr-after-bucks-cap-circumvention-punishment-its-just-a-slippery-slope-050237189.html",
-      "published_at_utc": "2026-12-21T05:02:37+00:00",
-      "matched_players": [
-        "Fred VanVleet",
-        "Gary Trent Jr."
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
