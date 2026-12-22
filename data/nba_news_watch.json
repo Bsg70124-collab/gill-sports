@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-22T10:52:14.791038+00:00",
+  "updated_at_utc": "2026-12-22T19:40:45.718185+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 24,
+  "matched_headline_count": 20,
   "forecast_rows": 6588,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -45,225 +45,134 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Walker Kessler’s dominance on boards leads Lakers to fifth-straight win",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-dominance-boards-leads-072416240.html",
-      "published_at_utc": "2026-12-22T07:24:16+00:00",
+      "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
+      "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
+      "published_at_utc": "2026-12-22T19:32:48+00:00",
       "matched_players": [
-        "Walker Kessler"
+        "Josh Hart"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jake LaRavia gets another Lakers game-sealing defensive stop in win over Pacers",
-      "url": "https://sports.yahoo.com/nba/articles/jake-laravia-gets-another-lakers-055946226.html",
-      "published_at_utc": "2026-12-22T05:59:46+00:00",
+      "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back'",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-on-facing-son-bronny-on-christmas-ill-probably-take-my-christmas-gift-back-183725799.html",
+      "published_at_utc": "2026-12-22T18:37:25+00:00",
       "matched_players": [
-        "Jake LaRavia"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Kevin Durant addresses Nike breakup: ‘Shocked and saddened’",
-      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-addresses-nike-breakup-051855800.html",
-      "published_at_utc": "2026-12-22T05:18:55+00:00",
+      "title": "Josh Hart: If Knicks don't turn things around, 'trades will be made, trades will happen'",
+      "url": "https://sports.yahoo.com/nba/articles/josh-hart-knicks-dont-turn-183015563.html",
+      "published_at_utc": "2026-12-22T18:30:15+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Josh Hart"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jordi Fernandez defends Nets’ Mikel Brown Jr. plan: ‘The right steps’",
-      "url": "https://sports.yahoo.com/nba/articles/jordi-fernandez-defends-nets-mikel-051402749.html",
-      "published_at_utc": "2026-12-22T05:14:02+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ex-Lakers guard takes ‘dumpster fire’ Nike to task after stunning Kevin Durant dismissal",
-      "url": "https://sports.yahoo.com/sports-business/articles/ex-lakers-guard-takes-dumpster-050803761.html",
-      "published_at_utc": "2026-12-22T05:08:03+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Orlando to Barclays in 12 Hours: Inside Joshua Jefferson’s Impossible Monday",
-      "url": "https://sports.yahoo.com/nba/articles/orlando-barclays-12-hours-inside-044637370.html",
-      "published_at_utc": "2026-12-22T04:46:37+00:00",
-      "matched_players": [
-        "Joshua Jefferson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Diving deeper into Cavs 107-100 win over Knicks: Sam Merrill transforms Cleveland’s offense",
-      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-107-100-041109206.html",
-      "published_at_utc": "2026-12-22T04:11:09+00:00",
-      "matched_players": [
-        "Sam Merrill"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers assistant coach gives Austin Reaves new nickname",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-assistant-coach-gives-austin-035511492.html",
-      "published_at_utc": "2026-12-22T03:55:11+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant releases statement in response to Nike terminating lifetime contract: 'Shocked and saddened'",
-      "url": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html",
-      "published_at_utc": "2026-12-22T03:26:39+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bronny James receives bizarre request in front of mother in Beverly Hills",
-      "url": "https://sports.yahoo.com/nba/articles/bronny-james-receives-bizarre-request-032238587.html",
-      "published_at_utc": "2026-12-22T03:22:38+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Klay Thompson hits 3,000th-career 3-pointer while powering Heat past Bulls, joining only Stephen Curry and James Harden",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-hits-3000th-career-3-pointer-while-powering-heat-past-bulls-joining-only-stephen-curry-and-james-harden-031500340.html",
-      "published_at_utc": "2026-12-22T03:15:00+00:00",
-      "matched_players": [
-        "James Harden",
-        "Klay Thompson",
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks burned by Cavs’ deluge of 3s in tough loss without Jalen Brunson",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-burned-cavs-deluge-3s-025015516.html",
-      "published_at_utc": "2026-12-22T02:50:15+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sam Merrill shoots the lights out in 107-100 win over Knicks",
-      "url": "https://sports.yahoo.com/nba/articles/sam-merrill-shoots-lights-107-022918758.html",
-      "published_at_utc": "2026-12-22T02:29:18+00:00",
-      "matched_players": [
-        "Sam Merrill"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The touching reason why Aaron Gordon will wear Blake Griffin's number with Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/touching-reason-why-aaron-gordon-021400736.html",
-      "published_at_utc": "2026-12-22T02:14:00+00:00",
+      "title": "Clippers star Aaron Gordon vows to ‘kill Denver’ after unfiltered admission",
+      "url": "https://sports.yahoo.com/nba/articles/clippers-star-aaron-gordon-vows-165132245.html",
+      "published_at_utc": "2026-12-22T16:51:32+00:00",
       "matched_players": [
         "Aaron Gordon"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks star Jalen Brunson misses loss to Cavaliers after reportedly receiving cortisone shot in injured left wrist",
-      "url": "https://sports.yahoo.com/nba/article/knicks-star-jalen-brunson-misses-loss-to-cavaliers-after-reportedly-receiving-cortisone-shot-in-injured-left-wrist-022934968.html",
-      "published_at_utc": "2026-12-22T01:37:45+00:00",
+      "title": "Should the Lakers include Cameron Carr in trade talks?",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-cameron-carr-trade-talks-162400886.html",
+      "published_at_utc": "2026-12-22T16:24:00+00:00",
       "matched_players": [
-        "Jalen Brunson"
+        "Cameron Carr"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jaylon Tyson being out of Cavs rotation isn’t ‘a long-term thing’",
-      "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-being-cavs-rotation-005900446.html",
-      "published_at_utc": "2026-12-22T00:59:00+00:00",
+      "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘All hell breaking loose’",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-smith-hints-lebron-james-161451664.html",
+      "published_at_utc": "2026-12-22T16:14:51+00:00",
       "matched_players": [
-        "Jaylon Tyson"
+        "Kevin Durant",
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "'Shocked and saddened': Kevin Durant loses lifetime Nike partnership after joining rival youth hoops venture",
-      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-loses-rare-lifetime-000844929.html",
-      "published_at_utc": "2026-12-22T00:08:44+00:00",
+      "title": "Ben Saraf finding balance between aggressiveness and control on Long Island",
+      "url": "https://sports.yahoo.com/nba/articles/ben-saraf-finding-balance-between-132155575.html",
+      "published_at_utc": "2026-12-22T13:21:55+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Ben Saraf"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Is Victor Wembanyama choking at the free-throw line in crunch time? Here are the facts",
-      "url": "https://sports.yahoo.com/nba/article/is-victor-wembanyama-choking-at-the-free-throw-line-in-crunch-time-here-are-the-facts-232206818.html",
-      "published_at_utc": "2026-12-21T23:22:06+00:00",
+      "title": "Aaron Gordon takes Nuggets trade personally, vows to 'kill Denver' after Clippers debut",
+      "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-takes-nuggets-trade-124513734.html",
+      "published_at_utc": "2026-12-22T12:45:13+00:00",
       "matched_players": [
-        "Victor Wembanyama"
+        "Aaron Gordon"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Celtics star Jayson Tatum earns Eastern Conference Player of the Week honors",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-star-jayson-tatum-earns-225344831.html",
-      "published_at_utc": "2026-12-21T22:53:44+00:00",
+      "title": "Austin Reaves ditches Hillbilly Kobe for new moniker; desires LA above all else",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-ditches-hillbilly-kobe-124500306.html",
+      "published_at_utc": "2026-12-22T12:45:00+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nike terminates partnership with Kevin Durant, NBA star 'shocked and saddened'",
-      "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-partnership-kevin-durant-225241557.html",
-      "published_at_utc": "2026-12-21T22:52:41+00:00",
+      "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
+      "url": "https://sports.yahoo.com/nba/articles/trae-young-struggled-clutch-wizards-120000631.html",
+      "published_at_utc": "2026-12-22T12:00:00+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Trae Young"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jalen Brunson gets shot in ailing wrist ahead of first DNP of season",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-shot-ailing-224600307.html",
-      "published_at_utc": "2026-12-21T22:46:00+00:00",
+      "title": "Swanson: Aaron Gordon must cope with falling into middle of Clippers' post-Kawhi hangover",
+      "url": "https://sports.yahoo.com/nba/articles/swanson-aaron-gordon-must-cope-120000058.html",
+      "published_at_utc": "2026-12-22T12:00:00+00:00",
       "matched_players": [
-        "Jalen Brunson"
+        "Aaron Gordon"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nike dumps Kevin Durant after 19 years in surprising move",
-      "url": "https://sports.yahoo.com/nba/articles/nike-cuts-ties-kevin-durant-222423189.html",
-      "published_at_utc": "2026-12-21T22:24:23+00:00",
+      "title": "Why have the Rockets been better without Amen Thompson?",
+      "url": "https://sports.yahoo.com/nba/articles/why-rockets-better-without-amen-115326923.html",
+      "published_at_utc": "2026-12-22T11:53:26+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Amen Thompson"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Devin Booker had a week worthy of Player of the Week",
-      "url": "https://sports.yahoo.com/nba/articles/devin-booker-had-week-worthy-221547864.html",
-      "published_at_utc": "2026-12-21T22:15:47+00:00",
+      "title": "Fantasy Basketball Risers: Cooper Flagg, Devin Booker, Jalen Suggs Heating Up",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-risers-cooper-flagg-093400585.html",
+      "published_at_utc": "2026-12-22T09:34:00+00:00",
       "matched_players": [
-        "Devin Booker"
+        "Cooper Flagg",
+        "Devin Booker",
+        "Jalen Suggs"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "SB Nation Reacts results: Does Kevin Durant need more shot attempts?",
-      "url": "https://sports.yahoo.com/nba/articles/sb-nation-reacts-results-does-221428084.html",
-      "published_at_utc": "2026-12-21T22:14:28+00:00",
+      "title": "Lakers vs. Pacers Player Grades: Luka Dončić, Walker Kessler lead the way",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pacers-player-grades-091135336.html",
+      "published_at_utc": "2026-12-22T09:11:35+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Walker Kessler"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
     {
       "title": "Walker Kessler’s dominance on boards leads Lakers to fifth-straight win",
       "url": "https://sports.yahoo.com/nba/articles/walker-kessler-dominance-boards-leads-072416240.html",
@@ -274,40 +183,12 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Devastating Utah Jazz trade rumor",
-      "url": "https://sports.yahoo.com/nba/articles/devastating-utah-jazz-trade-rumor-062520754.html",
-      "published_at_utc": "2026-12-22T06:25:20+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs use fourth quarter surge to pull away from pesky Bucks at home",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-fourth-quarter-surge-pull-062450202.html",
-      "published_at_utc": "2026-12-22T06:24:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
       "title": "Jake LaRavia gets another Lakers game-sealing defensive stop in win over Pacers",
       "url": "https://sports.yahoo.com/nba/articles/jake-laravia-gets-another-lakers-055946226.html",
       "published_at_utc": "2026-12-22T05:59:46+00:00",
       "matched_players": [
         "Jake LaRavia"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-edge-pacers-055439190.html",
-      "published_at_utc": "2026-12-22T05:54:39+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers defense saves the day again in win over Pacers",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-defense-saves-day-again-053405198.html",
-      "published_at_utc": "2026-12-22T05:34:05+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -329,20 +210,6 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Recap: Suns exact revenge on Minnesota to complete a perfect road trip",
-      "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-exact-revenge-051359659.html",
-      "published_at_utc": "2026-12-22T05:13:59+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Suns 119, Wolves 113: The Shelf-life of Success",
-      "url": "https://sports.yahoo.com/nba/articles/suns-119-wolves-113-shelf-051317041.html",
-      "published_at_utc": "2026-12-22T05:13:17+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
       "title": "Ex-Lakers guard takes ‘dumpster fire’ Nike to task after stunning Kevin Durant dismissal",
       "url": "https://sports.yahoo.com/sports-business/articles/ex-lakers-guard-takes-dumpster-050803761.html",
       "published_at_utc": "2026-12-22T05:08:03+00:00",
@@ -359,108 +226,195 @@
         "Joshua Jefferson"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "Diving deeper into Cavs 107-100 win over Knicks: Sam Merrill transforms Cleveland’s offense",
-      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-107-100-041109206.html",
-      "published_at_utc": "2026-12-22T04:11:09+00:00",
+      "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
+      "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
+      "published_at_utc": "2026-12-22T19:32:48+00:00",
       "matched_players": [
-        "Sam Merrill"
+        "Josh Hart"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "76ers fall to Hornets for fifth loss in 6 games, get doubled up in rebounds in another tepid showing",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-fall-to-hornets-for-fifth-loss-in-6-games-get-doubled-up-in-rebounds-in-another-tepid-showing-041539609.html",
-      "published_at_utc": "2026-12-22T03:58:50+00:00",
+      "title": "Christmas Day preview + Los Angeles Sparks offseason outlook, Aces check-in",
+      "url": "https://sports.yahoo.com/nba/article/christmas-day-preview--los-angeles-sparks-offseason-outlook-aces-check-in-185834546.html",
+      "published_at_utc": "2026-12-22T18:58:34+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Shorthanded Nets sweep first back-to-back in 112-95 win over Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/shorthanded-nets-sweep-first-back-035600961.html",
-      "published_at_utc": "2026-12-22T03:56:00+00:00",
+      "title": "Luka Doncic’s joke after the Lakers’ win was very revealing",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-joke-lakers-win-184618424.html",
+      "published_at_utc": "2026-12-22T18:46:18+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers assistant coach gives Austin Reaves new nickname",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-assistant-coach-gives-austin-035511492.html",
-      "published_at_utc": "2026-12-22T03:55:11+00:00",
+      "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back'",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-on-facing-son-bronny-on-christmas-ill-probably-take-my-christmas-gift-back-183725799.html",
+      "published_at_utc": "2026-12-22T18:37:25+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "JJ Redick on Luka Doncic: ‘He’s got such a great heart’",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-luka-doncic-got-033522425.html",
-      "published_at_utc": "2026-12-22T03:35:22+00:00",
+      "title": "How to watch Dallas Mavericks vs Golden State Warriors: TV/live stream info for tonight's game",
+      "url": "https://sports.yahoo.com/nba/articles/watch-dallas-mavericks-vs-golden-183348396.html",
+      "published_at_utc": "2026-12-22T18:33:48+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Spurs 118, Bucks 103: “Make some 3s and this is a W”",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-118-bucks-103-3s-033020171.html",
-      "published_at_utc": "2026-12-22T03:30:20+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "San Antonio vs. Milwaukee, Final Score: Spurs finish off Bucks with late burst, 118-103",
-      "url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-milwaukee-final-033004346.html",
-      "published_at_utc": "2026-12-22T03:30:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers Bell Ringer: Another uneven Sixers effort punished with another loss",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-another-uneven-033000363.html",
-      "published_at_utc": "2026-12-22T03:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets not slowed by load management in upset win over Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/nets-not-slowed-load-management-032915644.html",
-      "published_at_utc": "2026-12-22T03:29:15+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant releases statement in response to Nike terminating lifetime contract: 'Shocked and saddened'",
-      "url": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html",
-      "published_at_utc": "2026-12-22T03:26:39+00:00",
+      "title": "Josh Hart: If Knicks don't turn things around, 'trades will be made, trades will happen'",
+      "url": "https://sports.yahoo.com/nba/articles/josh-hart-knicks-dont-turn-183015563.html",
+      "published_at_utc": "2026-12-22T18:30:15+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Josh Hart"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Bronny James receives bizarre request in front of mother in Beverly Hills",
-      "url": "https://sports.yahoo.com/nba/articles/bronny-james-receives-bizarre-request-032238587.html",
-      "published_at_utc": "2026-12-22T03:22:38+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 things to consider before the Mavericks take on the Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/3-things-consider-mavericks-warriors-031725200.html",
-      "published_at_utc": "2026-12-22T03:17:25+00:00",
+      "title": "Lakers’ history suggests Larry O’Brien Trophy is coming to LA this season",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-history-suggests-larry-o-175809114.html",
+      "published_at_utc": "2026-12-22T17:58:09+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Klay Thompson hits 3,000th-career 3-pointer while powering Heat past Bulls, joining only Stephen Curry and James Harden",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-hits-3000th-career-3-pointer-while-powering-heat-past-bulls-joining-only-stephen-curry-and-james-harden-031500340.html",
-      "published_at_utc": "2026-12-22T03:15:00+00:00",
+      "title": "How to watch Detroit Pistons vs Oklahoma City Thunder: TV/live stream info for tonight's game",
+      "url": "https://sports.yahoo.com/nba/articles/watch-detroit-pistons-vs-oklahoma-174940593.html",
+      "published_at_utc": "2026-12-22T17:49:40+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Taylor Swift makes controversial appearance on Knicks’ championship SI cover",
+      "url": "https://sports.yahoo.com/nba/articles/taylor-swift-makes-controversial-appearance-172236812.html",
+      "published_at_utc": "2026-12-22T17:22:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic on Lakers’ breakout big man — ‘It’s going to be hard to beat us’",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-breakout-big-171430793.html",
+      "published_at_utc": "2026-12-22T17:14:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Which of the 30 NBA teams have been gifts under the fantasy basketball tree so far?",
+      "url": "https://sports.yahoo.com/fantasy/article/which-of-the-30-nba-teams-have-been-gifts-under-the-fantasy-basketball-tree-so-far-171358132.html",
+      "published_at_utc": "2026-12-22T17:13:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavaliers are past moral victories: Watching the Market Dec. 14 – 21",
+      "url": "https://sports.yahoo.com/nba/articles/cavaliers-past-moral-victories-watching-170000978.html",
+      "published_at_utc": "2026-12-22T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "An absolute last minute Warriors-based holiday gift guide",
+      "url": "https://shopping.yahoo.com/gift-ideas/articles/absolute-last-minute-warriors-based-170000941.html",
+      "published_at_utc": "2026-12-22T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs. Thunder preview: Two teams refuse to let injuries get them down",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-thunder-preview-two-170000147.html",
+      "published_at_utc": "2026-12-22T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Predicting the outcome of the Toronto Raptors’ next six games",
+      "url": "https://sports.yahoo.com/nba/articles/predicting-outcome-toronto-raptors-next-170000433.html",
+      "published_at_utc": "2026-12-22T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Clippers star Aaron Gordon vows to ‘kill Denver’ after unfiltered admission",
+      "url": "https://sports.yahoo.com/nba/articles/clippers-star-aaron-gordon-vows-165132245.html",
+      "published_at_utc": "2026-12-22T16:51:32+00:00",
       "matched_players": [
-        "James Harden",
-        "Klay Thompson",
-        "Stephen Curry"
+        "Aaron Gordon"
       ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How much are Knicks vs. Spurs Finals rematch tickets on Christmas Day?",
+      "url": "https://sports.yahoo.com/nba/articles/much-knicks-vs-spurs-finals-163447467.html",
+      "published_at_utc": "2026-12-22T16:34:47+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sports Illustrated names two championship teams Sportsperson of the Year for 2026",
+      "url": "https://sports.yahoo.com/general/articles/sports-illustrated-names-two-championship-162752488.html",
+      "published_at_utc": "2026-12-22T16:27:52+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Should the Lakers include Cameron Carr in trade talks?",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-cameron-carr-trade-talks-162400886.html",
+      "published_at_utc": "2026-12-22T16:24:00+00:00",
+      "matched_players": [
+        "Cameron Carr"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘All hell breaking loose’",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-smith-hints-lebron-james-161451664.html",
+      "published_at_utc": "2026-12-22T16:14:51+00:00",
+      "matched_players": [
+        "Kevin Durant",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ defensive stopper shows doing homework pays; LA on statistical road to a title",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-defensive-stopper-shows-doing-155542967.html",
+      "published_at_utc": "2026-12-22T15:55:42+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Maine Celtics have a chance to secure the Winter Showcase Championship",
+      "url": "https://sports.yahoo.com/nba/articles/maine-celtics-chance-secure-winter-155504257.html",
+      "published_at_utc": "2026-12-22T15:55:04+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Who would the Sixers protect in an NBA expansion draft?",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-protect-nba-expansion-draft-154757281.html",
+      "published_at_utc": "2026-12-22T15:47:57+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘Changes are going to be made and trades are going to happen’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-changes-going-made-153000810.html",
+      "published_at_utc": "2026-12-22T15:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavaliers 107, Knicks 100: “Ship is sinking.”",
+      "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-ship-134453924.html",
+      "published_at_utc": "2026-12-22T13:44:53+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
