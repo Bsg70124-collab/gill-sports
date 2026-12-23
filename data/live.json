@@ -8927,6 +8927,18 @@
       "home_score": null,
       "away_score": null,
       "completed": false
+    },
+    "nfl-401873140": {
+      "id": "nfl-401873140",
+      "sport": "nfl",
+      "start": "2026-12-25T01:15Z",
+      "home_id": "21",
+      "away_id": "34",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "home_score": null,
+      "away_score": null,
+      "completed": false
     }
   },
   "forecasts": {
@@ -15271,10 +15283,30 @@
       "k": 18,
       "locked_at": "2026-12-22T02:10:13.976898+00:00",
       "result": "pending"
+    },
+    "nfl-401873140": {
+      "id": "nfl-401873140",
+      "sport": "nfl",
+      "start": "2026-12-25T01:15Z",
+      "home_id": "21",
+      "away_id": "34",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "home_score": null,
+      "away_score": null,
+      "completed": false,
+      "home_probability": 0.5313,
+      "away_probability": 0.4687,
+      "pick": "Philadelphia Eagles",
+      "confidence": 0.5313,
+      "model": "elo-v1",
+      "k": 28,
+      "locked_at": "2026-12-23T00:30:41.706268+00:00",
+      "result": "pending"
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-22T19:21:41.088880+00:00",
+  "last_refresh": "2026-12-23T00:30:41.706268+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
