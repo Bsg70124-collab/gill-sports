@@ -1,12 +1,22 @@
 {
-  "captured_at_utc": "2026-12-22T20:50:38.995293+00:00",
+  "captured_at_utc": "2026-12-23T01:21:26.867501+00:00",
   "research_only": true,
   "model_probabilities_validated": false,
   "markets": [
     {
-      "ticker": "KXMVECROSSCATEGORY-S20264OCBW2VCO4WONYPT-PT4Z35GEL",
-      "event_ticker": "KXMVECROSSCATEGORY-S20264OCBW2VCO4WONYPT",
-      "title": "no Cooper Flagg: 4+,no Caleb Martin: 4+,no Santi Aldama: 4+,no Zaccharie Risacher: 4+,no Yaxel Lendeborg: 4+,no Daniss Jenkins: 5+,no Duncan Robinson: 5+,no John Collins: 4+,no Kevin Huerter: 4+,no Paul Reed: 4+,no Ronald Holland II: 3+,no Bennett Stirtz: 5+,no Jared McCain: 5+,no Nikola Topi\u0107: 2+,no Shai Gilgeous-Alexander: 5+,no Immanuel Quickley: 5+,no Anthony Davis: 3+,no AJ Dybantsa: 4+,no Kyshawn George: 4+,no Trae Young: 5+,no Ausar Thompson: 8+,no Daniss Jenkins: 8+,no Aday Mara: 4+,no Shai Gilgeous-Alexander: 8+,yes Cooper Flagg: 20+,no Daniel Gafford: 15+,no Brandin Podziemski: 25+,no Gui Santos: 20+,no Yaxel Lendeborg: 25+,no Ausar Thompson: 15+,no Daniss Jenkins: 20+,no Duncan Robinson: 25+,no Isaiah Joe: 20+,no John Collins: 15+,no Paul Reed: 15+,no Ronald Holland II: 10+,no Aday Mara: 15+,no Isaiah Hartenstein: 15+,no Jared McCain: 25+,no RJ Barrett: 30+,no Anthony Davis: 30+,no Alex Sarr: 15+,no Cooper Flagg: 12+,no Yaxel Lendeborg: 12+,no Ausar Thompson: 12+,no Daniss Jenkins: 6+,no Aday Mara: 12+,no Isaiah Hartenstein: 16+,no Shai Gilgeous-Alexander: 8+,no Anthony Davis: 16+,no AJ Dybantsa: 10+,no Alex Sarr: 10+",
+      "ticker": "KXMVECROSSCATEGORY-S2026HEDV5HOI2JY45W6F-DJ6WWBO5P",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026HEDV5HOI2JY45W6F",
+      "title": "yes Jamison Battle: 4+,yes Alex Sarr: 2+,yes Kyshawn George: 2+,yes Trae Young: 2+,yes Anthony Davis: 2+,yes AJ Dybantsa: 4+,yes Anthony Davis: 3+,yes Jamal Shead: 10+,yes Trae Young: 4+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026QJEGMX5MC32KAA3T-E5RRW4TBA",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026QJEGMX5MC32KAA3T",
+      "title": "no Immanuel Quickley: 12+,yes Dallas,yes Washington,no Santi Aldama: 20+,no Zaccharie Risacher: 20+,no Gui Santos: 20+,no Duncan Robinson: 25+,yes Jared McCain: 10+,yes RJ Barrett: 15+,yes Anthony Davis: 20+,yes Trae Young: 10+,yes Cooper Flagg: 25+,yes Yaxel Lendeborg: 10+,yes Isaiah Hartenstein: 8+,yes Anthony Davis: 8+,no AJ Dybantsa: 12+,no Alex Sarr: 10+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T03:30:00Z",
@@ -14,19 +24,29 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026P2GH4ADW2MJM2ZAG-HTBBY35C4",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026P2GH4ADW2MJM2ZAG",
-      "title": "yes Mansfield,no Target Price: $1,516.75,yes CB San Pablo Burgos,yes BC Roma Spqr,yes Miami (OH),yes Rice,yes Davidson,yes Bradley",
+      "ticker": "KXMVECROSSCATEGORY-S2026EJOPS5IWNRRWAZCG-3RHAAO77D",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026EJOPS5IWNRRWAZCG",
+      "title": "yes Caleb Martin: 10+,yes Duncan Robinson: 10+,yes Shai Gilgeous-Alexander: 25+,yes Anthony Davis: 20+,yes Isaiah Hartenstein: 8+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:00:00Z",
+      "close_time": "2026-12-25T03:30:00Z",
       "result": "",
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026UU4K355UZSGW2CGQ-GGBYJASFQ",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026UU4K355UZSGW2CGQ",
-      "title": "yes Trae Young: 6+,yes Washington,yes Memphis",
+      "ticker": "KXMVECROSSCATEGORY-S20264BHQUYEPAJRHBJKN-YVSBNGNU6",
+      "event_ticker": "KXMVECROSSCATEGORY-S20264BHQUYEPAJRHBJKN",
+      "title": "yes Trae Young: 8+,yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+,yes Anthony Davis: 20+,yes AJ Dybantsa: 15+,yes Alex Sarr: 10+,yes Kyshawn George: 10+,yes Trae Young: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026CBGWSQZ3UEEOE7W3-TDO6GK2AM",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026CBGWSQZ3UEEOE7W3",
+      "title": "yes RJ Barrett: 15+,no Oklahoma City wins by over 5.5 points,yes Toronto over 106.5 points",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T01:00:00Z",
@@ -34,269 +54,9 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026VKTLQKJZNCZ7KZDT-VGWL7V3FP",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026VKTLQKJZNCZ7KZDT",
-      "title": "no Cooper Flagg: 4+,no Morez Johnson Jr.: 2+,no Santi Aldama: 5+,no Yaxel Lendeborg: 5+,no Allen Graves: 3+,no Jamal Shead: 3+,no AJ Dybantsa: 4+,no Will Riley: 3+,yes Duncan Robinson: 1+,no Daniel Gafford: 6+,no Santi Aldama: 6+,no Zaccharie Risacher: 4+,no Ja'Kobe Walter: 6+,no Anthony Davis: 6+,no AJ Dybantsa: 8+,no Alex Sarr: 4+,yes Cooper Flagg: 4+,yes Trae Young: 6+,no Kyshawn George: 2+,no Caleb Martin: 15+,no Morez Johnson Jr.: 20+,no Zaccharie Risacher: 20+,no Gui Santos: 20+,no Ausar Thompson: 20+,no Isaiah Joe: 25+,no John Collins: 25+,no Kevin Huerter: 20+,no Paul Reed: 20+,no Ronald Holland II: 15+,no Aday Mara: 20+,no Bennett Stirtz: 20+,no Isaiah Hartenstein: 15+,no Kenrich Williams: 20+,no Nique Clifford: 15+,no Nikola Topi\u0107: 15+,no Allen Graves: 20+,no Collin Murray-Boyles: 25+,no Jamal Shead: 20+,no Ja'Kobe Walter: 20+,no Alex Sarr: 20+,no Bilal Coulibaly: 15+,yes Cooper Flagg: 20+,yes Brandin Podziemski: 10+,yes Daniss Jenkins: 10+,yes Duncan Robinson: 10+,yes Jared McCain: 10+,yes Shai Gilgeous-Alexander: 25+,yes RJ Barrett: 15+,yes Anthony Davis: 15+,yes AJ Dybantsa: 10+,no Caleb Martin: 8+,no Gui Santos: 8+,no Immanuel Quickley: 8+,no Jamison Battle: 8+,no Jamal Shead: 6+,no Bilal Coulibaly: 6+,yes Cooper Flagg: 4+,yes Yaxel Lendeborg: 4+,yes Ausar Thompson: 4+,yes Aday Mara: 4+,yes Anthony Davis: 6+,yes AJ Dybantsa: 4+,no Dallas wins by over 10.5 points,no Oklahoma City wins by over 12.5 points,no Toronto wins by over 11.5 points,no RJ Barrett: 2+,no Alex Sarr: 2+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026NS44QEYPJSKIWVLA-ZGDUVBG5M",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026NS44QEYPJSKIWVLA",
-      "title": "yes Syracuse wins by over 26.5 points,yes San Diego wins by over 11.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026AEHPFX6DNXWQKTQ2-ZAZZ6NYPH",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026AEHPFX6DNXWQKTQ2",
-      "title": "yes San Antonio wins by over 2.5 points,yes Minnesota",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-29T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S202636A46AZHBKE7VOK2-6AY7PL6A5",
-      "event_ticker": "KXMVECROSSCATEGORY-S202636A46AZHBKE7VOK2",
-      "title": "yes Zaccharie Risacher: 10+,yes Yaxel Lendeborg: 20+,yes Kevin Huerter: 10+,yes Alex Sarr: 10+,yes Ausar Thompson: 6+,yes Jamison Battle: 2+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026RQHY6GWQJCSRFH3A-GKMYHC2W3",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026RQHY6GWQJCSRFH3A",
-      "title": "yes Rhode Island,yes Florida St.,yes Louisiana Tech,yes Portland,yes Texas Southern,yes Davidson",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20264XUOIKXHDUD2ZDQ3-TBWTNXPJE",
-      "event_ticker": "KXMVECROSSCATEGORY-S20264XUOIKXHDUD2ZDQ3",
-      "title": "yes Syracuse,yes George Mason,yes Rhode Island,yes Arkansas,yes Clemson,yes Florida St.,yes James Madison,yes Bowling Green,yes San Diego,yes Eastern Illinois,yes Indiana,yes Cal State Fullerton,yes Kansas,yes Louisiana Tech,yes San Diego St.,yes VCU,yes Cincinnati,yes Ohio St.,yes Charlotte,yes South Carolina,yes California,yes Drexel,yes Montana St.,yes Michigan St.,yes Wake Forest,yes Boston College,yes Stony Brook,yes Rice,yes UCLA,yes UC Santa Barbara,yes LSU,yes Liberty,yes Colorado,yes Ole Miss,yes North Texas,yes Davidson,yes Wyoming,yes Pacific,yes Bradley,yes Dayton,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Missouri St.,yes Northern Iowa,yes Boise St.,yes California,yes Northern Colorado,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026RZABMIGUA35NW6NW-UYM2DZ7J5",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026RZABMIGUA35NW6NW",
-      "title": "yes Cooper Flagg: 6+,yes Brandin Podziemski: 2+,yes Shai Gilgeous-Alexander: 2+,yes RJ Barrett: 2+,yes Trae Young: 4+,yes Cooper Flagg: 20+,yes Yaxel Lendeborg: 10+,yes Daniss Jenkins: 10+,yes Jared McCain: 10+,yes RJ Barrett: 15+,yes Anthony Davis: 15+,yes Kyshawn George: 10+,yes Trae Young: 10+,yes Cooper Flagg: 4+,yes Daniel Gafford: 4+,yes Brandin Podziemski: 2+,yes Yaxel Lendeborg: 4+,yes Ausar Thompson: 6+,yes Isaiah Hartenstein: 8+,yes Anthony Davis: 8+,yes AJ Dybantsa: 4+,no Toronto wins by over 11.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026JH5OEFUZYRHDQRHT-PF7CHI3ZP",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026JH5OEFUZYRHDQRHT",
-      "title": "yes Anthony Davis,yes Brandin Podziemski: 2+,yes Trae Young: 2+,yes Caleb Martin: 2+,yes Kevin Huerter: 2+,yes Ausar Thompson: 10+,yes Cooper Flagg: 6+,yes Isaiah Hartenstein: 8+,yes Alex Sarr: 4+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026GHSKDPSATOR4IWOB-4LYLZX6SD",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026GHSKDPSATOR4IWOB",
-      "title": "yes Target Yield: 5.01487%,yes Target Yield: 4.84615%,yes Target Yield: 5.41129%,yes Target Yield: 4.85680%,no Target Price: $46,698.44,no Target price: 1.07011,no Target price: 1.27917,yes Target Price: $3,597.14,no Target price: $7,312.12,yes Target Price: $3.18499,no Target Price: $41.376,yes Target price: 1.43488,yes Target price: 161.691,yes Target Price: $84.47,no Target Price: $724.7678",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20266C67JFN5QXMDTRUF-SDROHGTMD",
-      "event_ticker": "KXMVECROSSCATEGORY-S20266C67JFN5QXMDTRUF",
-      "title": "yes Tie,yes Hapoel Tel-Aviv,yes Real Madrid,yes Sporting CP,yes Dallas,yes Oklahoma City,yes Toronto,yes Bradley,yes Butler,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Northern Iowa,yes Boise St.,yes Northern Colorado,yes Southern Indiana,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S202676MNPJ7MYJJ3QSDW-KEFESZKYO",
-      "event_ticker": "KXMVECROSSCATEGORY-S202676MNPJ7MYJJ3QSDW",
-      "title": "no John Collins: 4+,no Jared McCain: 4+,yes Caleb Martin: 1+,yes Brandin Podziemski: 2+,no Cooper Flagg: 12+,no Cooper Flagg: 45+,no Daniss Jenkins: 30+,no Aday Mara: 30+,yes Yaxel Lendeborg: 25+,yes Ausar Thompson: 20+,no Alex Sarr: 15+,no Trae Young: 25+,yes Anthony Davis: 20+,yes Kyshawn George: 10+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026KDH6MHQLVKJD2YTP-V33WBNF5G",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026KDH6MHQLVKJD2YTP",
-      "title": "yes Dallas,yes Detroit,yes Toronto,yes Stony Brook,no Rice wins by over 7.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20264FUWDCJLQ72JYCPN-IDKHTI64C",
-      "event_ticker": "KXMVECROSSCATEGORY-S20264FUWDCJLQ72JYCPN",
-      "title": "yes Trae Young: 4+,yes Allen Graves: 5+,yes Immanuel Quickley: 10+,yes Jamison Battle: 5+,yes Jamal Shead: 5+,yes RJ Barrett: 15+,yes Anthony Davis: 15+,yes Kyshawn George: 10+,yes Trae Young: 10+,yes Immanuel Quickley: 2+,yes Ja'Kobe Walter: 2+,yes RJ Barrett: 4+,yes Anthony Davis: 6+,yes AJ Dybantsa: 4+,yes Over 206.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026FZHPMWTGF4UIEJJE-UWD2CBFQH",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026FZHPMWTGF4UIEJJE",
-      "title": "yes Target Price: $1,516.75,yes Duncan Robinson: 1+,yes Shai Gilgeous-Alexander: 2+,yes Shai Gilgeous-Alexander: 25+,yes Washington,yes Miami (OH)",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026OT2XFTHZNBV257L6-DVCLFFIMP",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026OT2XFTHZNBV257L6",
-      "title": "yes Tie,yes Sporting CP,yes Miami (OH),yes Jackson St.,yes Texas Southern,yes Davidson",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:45:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20262Y3JAUHACZE6YLM2-GOKCO6UQC",
-      "event_ticker": "KXMVECROSSCATEGORY-S20262Y3JAUHACZE6YLM2",
-      "title": "yes Rhode Island,yes Portland,yes Villanova,yes Stony Brook,yes Wright St.",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IBYQ7Y6CW2PSYR6O-OC62PTLLH",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IBYQ7Y6CW2PSYR6O",
-      "title": "yes Mansfield,yes Sporting CP,no Over 35.5 points,yes San Diego,yes Rice,yes Northern Colorado,yes Southern Indiana",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20262OBGQV2JY2ITU4ZP-AV6DY5H57",
-      "event_ticker": "KXMVECROSSCATEGORY-S20262OBGQV2JY2ITU4ZP",
-      "title": "yes Washington,yes Miami (OH),yes Georgia Southern,yes Clemson,yes Bowling Green,yes Louisiana Tech,yes Rice,yes Colorado,yes North Texas,yes Davidson,yes Missouri St.,yes California",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026EVIBNWJGNMAR2Y4C-ZLDG72RFM",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026EVIBNWJGNMAR2Y4C",
-      "title": "yes Penn,yes Rhode Island,yes Florida St.,yes San Diego,yes Charlotte,yes California,yes Drexel,yes Long Beach St.,yes Wake Forest,yes Villanova,yes Chattanooga,yes Drake,yes Stony Brook,yes UC Santa Barbara,yes Ole Miss,yes Wofford,yes Miami (OH),yes Wyoming,yes Pacific,yes Butler,yes Dayton,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Northern Iowa,yes Boise St.,yes Northern Colorado,yes Southern Indiana,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026JOYT74T4NXKJZDJF-6NV33Q7VO",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026JOYT74T4NXKJZDJF",
-      "title": "yes Sporting CP,yes Dallas,yes Oklahoma City,yes Washington,yes Boston,yes Buffalo,yes Dallas,yes Minnesota,yes Montreal,yes New Jersey,yes San Jose,yes Tampa Bay,yes Detroit,yes Nashville",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026UPL5K32MYAL2AM34-JQJBGSSUG",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026UPL5K32MYAL2AM34",
-      "title": "yes Oklahoma City,yes Dallas wins by over 2.5 points,yes Miami (OH) wins by over 1.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026BICC77BIHAXYKDTO-MVSBJA2R5",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026BICC77BIHAXYKDTO",
-      "title": "no Tie,yes Cooper Flagg: 6+,yes Daniss Jenkins: 2+,yes Trae Young: 6+,no Daniel Gafford: 20+,yes Cooper Flagg: 20+,yes Brandin Podziemski: 10+,yes Yaxel Lendeborg: 10+,yes Daniss Jenkins: 10+,yes Duncan Robinson: 10+,yes Shai Gilgeous-Alexander: 25+,yes RJ Barrett: 15+,yes Anthony Davis: 20+,yes AJ Dybantsa: 10+,yes Trae Young: 10+,yes Cooper Flagg: 4+,yes Yaxel Lendeborg: 4+,yes Ausar Thompson: 6+,yes Isaiah Hartenstein: 8+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026XH5CCAOGVRXOQTS4-ACVQLWZNL",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026XH5CCAOGVRXOQTS4",
-      "title": "yes Dallas,yes Orlando,yes Cleveland,yes Miami (OH),yes Louisiana",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-26T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026QEW5ASZBKABNIZZ2-UWDFM7Q26",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026QEW5ASZBKABNIZZ2",
-      "title": "no Over 23.5 points,no Over 128.5 points,no Over 149.5 points,no Over 178.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T19:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026JC3L4BYXDCWCF6KT-GCLUV2BKC",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026JC3L4BYXDCWCF6KT",
-      "title": "yes Brighton,yes Liverpool,yes Manchester City,yes Tottenham,yes Chelsea,yes Arsenal,yes Tottenham",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-31T19:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20267Y7AYOEV3PKZU5Q3-Z6BKMITIL",
-      "event_ticker": "KXMVECROSSCATEGORY-S20267Y7AYOEV3PKZU5Q3",
-      "title": "yes Over 128.5 points,yes Over 147.5 points,yes Over 170.5 points,yes Over 174.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T19:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026624U2RU4OVEPYPGY-OTESYUGYW",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026624U2RU4OVEPYPGY",
-      "title": "yes Syracuse wins by over 11.5 points,yes Indiana wins by over 11.5 points,yes Kansas wins by over 17.5 points,yes Michigan St. wins by over 9.5 points,yes UCLA wins by over 13.5 points,yes LSU wins by over 11.5 points,yes Ole Miss wins by over 12.5 points,yes USC wins by over 10.5 points",
+      "ticker": "KXMVECROSSCATEGORY-S20264LGMTIEZ7LJQ2FOA-QR4OLHG3S",
+      "event_ticker": "KXMVECROSSCATEGORY-S20264LGMTIEZ7LJQ2FOA",
+      "title": "yes Georgia Southern,yes George Mason,yes Rhode Island,yes Florida St.,yes Elon,yes Valparaiso,yes Furman,yes Saint Mary's,yes TCU,yes VCU,yes Cincinnati,yes SMU,yes Pacific,yes Villanova,yes Samford,yes Boston College,yes Utah,yes Temple,yes Memphis,yes UC Santa Barbara,yes San Jose St.,yes Charleston,yes USC,yes Wright St.,yes Butler,yes Dayton,yes Green Bay,yes Northern Iowa",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T03:00:00Z",
@@ -304,629 +64,9 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026FAQSNULNM3PI7NTA-UB2PNMVZO",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026FAQSNULNM3PI7NTA",
-      "title": "yes Target Price: $46,698.44,no Target Price: $1,516.75,no Target Price: $3,597.14,yes Target Price: $41.376,no Target Price: $59.4567,no Target Price: $84.47",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026234NQZAT3L45D2QP-ECNYYUEUK",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026234NQZAT3L45D2QP",
-      "title": "no Target Price: $46,698.44,yes Target Price: $0.0498245,yes Target Price: $1,516.75,no Target Price: $67.1835,yes Target Price: $2.1860,yes Target Price: $59.4567,yes Target Price: $0.7644,no Target Price: $724.7678",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IHTGMIE32ZVQKYPP-BM3NMNC7H",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IHTGMIE32ZVQKYPP",
-      "title": "yes Daniss Jenkins: 1+,yes Duncan Robinson: 2+,yes Bennett Stirtz: 1+,yes Jared McCain: 2+,yes Jamison Battle: 1+,yes Cooper Flagg: 20+,yes Yaxel Lendeborg: 10+,yes Daniss Jenkins: 10+,yes Bennett Stirtz: 5+,yes Isaiah Hartenstein: 5+,yes Jared McCain: 10+,yes Kenrich Williams: 5+,yes Anthony Davis: 15+,yes AJ Dybantsa: 10+,yes Alex Sarr: 5+,yes Trae Young: 10+,yes Ausar Thompson: 4+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026TBTM6AJBVGC6YTD7-ELTBO2F5G",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026TBTM6AJBVGC6YTD7",
-      "title": "no Leyton Orient,yes Sporting CP,yes Dallas,yes Washington,yes Miami (OH),yes Georgia Southern",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SDMSU3JPBEUM5X4E-PUIZ435KW",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SDMSU3JPBEUM5X4E",
-      "title": "yes Rhode Island,yes California,yes Drexel,yes Pacific,yes Butler,yes Dayton,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Northern Iowa,yes Boise St.,yes Northern Colorado,yes Denver,yes UConn,yes Colorado St.,yes SMU,yes High Point,yes Georgetown,yes Seton Hall",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026QLKXRGXCBS5V7ZYP-PYBE3GNE6",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026QLKXRGXCBS5V7ZYP",
-      "title": "yes Cooper Flagg: 4+,yes Shai Gilgeous-Alexander: 2+,yes Trae Young: 4+,yes Trae Young: 10+,yes Cooper Flagg: 4+,yes Anthony Davis: 6+,yes AJ Dybantsa: 4+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026FQJVA22FGQFXGE2S-CCAY7CUB3",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026FQJVA22FGQFXGE2S",
-      "title": "no Tie,yes Miami (OH),yes Georgia Southern,yes Florida St.,yes San Diego,yes Louisiana Tech,yes California,yes Wake Forest,yes Stony Brook,yes Ole Miss,yes Davidson",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026KKQKWYBN3FNRLVRT-I6TFUXSPW",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026KKQKWYBN3FNRLVRT",
-      "title": "yes Cooper Flagg: 4+,no Caleb Martin: 2+,yes Brandin Podziemski: 2+,yes Yaxel Lendeborg: 2+,yes Cooper Flagg: 25+,yes Yaxel Lendeborg: 10+,no Dallas wins by over 24.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026OY2VEO5TW75NA6NP-D3H5U3ELI",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026OY2VEO5TW75NA6NP",
-      "title": "yes Dallas,yes Los Angeles L,yes Phoenix,yes Oklahoma City",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-26T03:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026ATIPTTCTUE2JBADC-B4TXCT2UD",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026ATIPTTCTUE2JBADC",
-      "title": "yes Over 128.5 points,yes UConn,no Fresno St. wins by over 18.5 points,no SMU wins by over 19.5 points,no Georgetown wins by over 18.5 points,yes Over 137.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SV53LJP4VXDYBKZS-Y2QIVMKWQ",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SV53LJP4VXDYBKZS",
-      "title": "yes Dallas,yes Toronto,no Oklahoma City wins by over 6.5 points,yes Penn,yes Rhode Island,yes San Diego,yes Saint Joseph's,yes Drexel,yes SMU,yes Villanova,yes Stony Brook,yes UC Santa Barbara,yes Stanford,yes Miami (OH),yes Wyoming",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026VNV5MQ6GPJOK3QAW-NMQQTZLPS",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026VNV5MQ6GPJOK3QAW",
-      "title": "yes Bennett Stirtz: 2+,yes Oklahoma City,yes Kevin Huerter: 20+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026QPTR3ZRWP5AVTOPA-AUY4V4Z2L",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026QPTR3ZRWP5AVTOPA",
-      "title": "yes Mansfield,yes Sporting CP,yes Clemson,yes James Madison,yes San Diego,yes Louisiana Tech,yes Wake Forest,yes Stony Brook,yes Rice,yes Davidson,yes Pacific,yes Butler,yes Dayton,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Northern Iowa,yes Boise St.,yes Northern Colorado,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026Q3XUOKF6KNNPD7HF-WTFJMW7VS",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026Q3XUOKF6KNNPD7HF",
-      "title": "yes Daniss Jenkins: 10+,yes Duncan Robinson: 10+,yes Jared McCain: 10+,yes Shai Gilgeous-Alexander: 25+,yes Immanuel Quickley: 10+,yes Jamison Battle: 5+,yes Jamal Shead: 5+,yes Ja'Kobe Walter: 10+,yes RJ Barrett: 15+,yes Anthony Davis: 15+,yes AJ Dybantsa: 10+,yes Alex Sarr: 5+,yes Kyshawn George: 10+,yes Trae Young: 10+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026W2RJ7GYBFUD6I2QQ-55ZWT63DK",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026W2RJ7GYBFUD6I2QQ",
-      "title": "yes Target Price: $46,698.44,yes Target Price: $0.0498245,yes Target Price: $1,516.75,no Target Price: $0.7644,no Target Price: $724.7678",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20264GADF6RNIZO4LJE3-IYRGJE4QP",
-      "event_ticker": "KXMVECROSSCATEGORY-S20264GADF6RNIZO4LJE3",
-      "title": "no Miami (OH) wins by over 5.5 points,yes Davidson,no Jackson St. wins by over 1.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026XSIIJF7U7LAR3IRG-46AAQRC4S",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026XSIIJF7U7LAR3IRG",
-      "title": "yes Cooper Flagg: 20+,yes Brandin Podziemski: 15+,yes Yaxel Lendeborg: 15+,yes Daniss Jenkins: 10+,yes Duncan Robinson: 10+,yes Shai Gilgeous-Alexander: 25+,yes Immanuel Quickley: 15+,yes RJ Barrett: 15+,yes Anthony Davis: 20+,yes AJ Dybantsa: 10+,yes Kyshawn George: 10+,yes Trae Young: 10+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026WE66HXPBH554FMTN-2WJBXLZOU",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026WE66HXPBH554FMTN",
-      "title": "yes Penn,yes Rhode Island,yes Florida St.,yes San Diego,yes Louisiana Tech,yes Drexel,yes Portland,yes Wake Forest,yes Stony Brook,yes Rice,yes Ole Miss,yes Davidson,yes Wofford,yes Wyoming",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026C37LFUT3SVPFEVG6-K4VOP53ST",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026C37LFUT3SVPFEVG6",
-      "title": "yes Syracuse,yes George Mason,yes Rhode Island,yes Missouri,yes Arkansas,yes Clemson,yes Florida St.,yes James Madison,yes Bowling Green,yes San Diego,yes Eastern Illinois,yes Indiana,yes Cal State Fullerton,yes TCU,yes Kansas,yes Louisiana Tech,yes San Diego St.,yes Georgia Tech,yes Tennessee Tech,yes VCU,yes Cincinnati,yes Ohio St.,yes Charlotte,yes South Carolina,yes California,yes Drexel,yes Montana St.,yes Michigan St.,yes Wake Forest,yes Boston College,yes Stony Brook,yes Rice,yes Memphis,yes UCLA,yes San Jose St.,yes LSU,yes Grand Canyon,yes Liberty,yes Colorado,yes Ole Miss,yes Stanford,yes North Texas,yes Davidson,yes Wyoming,no UCLA wins by over 30.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026HVHFXT5GEJZB6ROV-T2U22RTZN",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026HVHFXT5GEJZB6ROV",
-      "title": "yes Mansfield,yes Miami (OH),yes Toledo,yes Rice,yes New Jersey",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026E2K2HJORVSPD5MJW-QNTUETIN2",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026E2K2HJORVSPD5MJW",
-      "title": "yes Kansas wins by over 32.5 points,no Ohio St. wins by over 30.5 points,yes Michigan St. wins by over 26.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026PODE3IUMFEC23PST-VEGD5BULY",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026PODE3IUMFEC23PST",
-      "title": "yes Penn,yes Rhode Island,yes Florida St.,yes San Diego,yes Charlotte,yes California,yes Drexel,yes Portland,yes Wake Forest,yes Villanova,yes Stony Brook,yes Ole Miss,yes Wofford,yes Miami (OH),yes Wyoming",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY0-S2026UGGVGCK67HKITPLE-34LZBO2XC",
-      "event_ticker": "KXMVECROSSCATEGORY0-S2026UGGVGCK67HKITPLE",
-      "title": "yes Houston,yes Carolina,yes New England,yes Cincinnati wins by over 2.5 points,yes Minnesota wins by over 2.5 points,yes Over 40.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-29T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20264RKMFH3MKZO7ZVBL-JCZZTG7BM",
-      "event_ticker": "KXMVECROSSCATEGORY-S20264RKMFH3MKZO7ZVBL",
-      "title": "yes Bennett Stirtz: 2+,yes Oklahoma City,no Kenrich Williams: 6+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S20267MG3NQWZAZNLB2SA-AE73ESSSC",
-      "event_ticker": "KXMVECROSSCATEGORY-S20267MG3NQWZAZNLB2SA",
-      "title": "yes Anthony Davis,no RJ Barrett: 25+,yes Trae Young: 15+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026HVDIUCCR6IGB2T6M-A5RBEWUHV",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026HVDIUCCR6IGB2T6M",
-      "title": "no Anthony Mantha: 1+,no Connor Brown: 1+,no Pavel Dorofeyev: 1+,no James Hagens: 1+,no Logan Stanley: 1+,no Tage Thompson: 2+,no Quinn Hughes: 2+,no Noah Dobson: 1+,no Cody Glass: 1+,no Evan Rodrigues: 1+,no Jack Hughes: 2+,no Justin Faulk: 1+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SRQLW4K7HQLKLJAN-KSEUIVLX5",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SRQLW4K7HQLKLJAN",
-      "title": "yes Mansfield,yes Sporting CP,yes Golden State,yes Oklahoma City,yes Toronto,yes Boston,yes Buffalo,yes New Jersey,yes Tampa Bay",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026G2DBLPKFF763KHNV-D2M6ZYXOM",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026G2DBLPKFF763KHNV",
-      "title": "no Allen Graves: 20+,no Jamal Shead: 20+,no Bilal Coulibaly: 15+,no Will Riley: 15+,no Jamison Battle: 8+,no Jamal Shead: 6+,no Trae Young: 6+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026TZO3D2G5LPCQXEWH-KHOOD5GXY",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026TZO3D2G5LPCQXEWH",
-      "title": "yes Brandin Podziemski: 6+,yes Trae Young: 8+,yes Anthony Davis: 35+,yes Cooper Flagg: 30+,yes Yaxel Lendeborg: 10+,yes Shai Gilgeous-Alexander: 25+,yes Ausar Thompson: 8+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026DPWA32F6HGCQILGL-56VZCWZT6",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026DPWA32F6HGCQILGL",
-      "title": "yes Dallas,yes Oklahoma City,yes Washington,yes Washington,yes Miami (OH),yes Georgia Southern,yes UNLV,yes San Diego,yes Valparaiso,yes Louisiana Tech,yes Georgia Tech,yes Stanford,yes Davidson,yes Green Bay,yes Fresno St.,yes Loyola Marymount,yes Missouri St.",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026E3J5AIZFGIQ4KFCQ-EPWM3EH74",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026E3J5AIZFGIQ4KFCQ",
-      "title": "yes Dallas,yes Detroit,yes Toronto,yes Jared McCain: 15+,yes Washington,yes Toledo",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026XZZSXJDC3TJWOL6T-4IELB57W4",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026XZZSXJDC3TJWOL6T",
-      "title": "yes Golden State,yes Toronto,yes Washington,yes Miami (OH),yes Toledo,yes Houston,yes Green Bay,yes New Jersey",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-27T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026JG5N2RCXE3JOHYID-R3GKDJOES",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026JG5N2RCXE3JOHYID",
-      "title": "no Target Price: $454.13,no Target Price: $46,698.44,no Target Price: $67.1835,no Target Price: $2.1860,no Target Price: $59.4567",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IIJHRM6VK2QYAA7Z-2BSN2OGQK",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IIJHRM6VK2QYAA7Z",
-      "title": "no Dallas wins by over 16.5 points,no Oklahoma City wins by over 14.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026T24LIMU4SD4ROYFH-DOW3UVH55",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026T24LIMU4SD4ROYFH",
-      "title": "yes Clemson,yes James Madison,yes Cal State Fullerton,yes Louisiana Tech,yes Montana St.,yes Colorado,yes North Texas,yes Davidson,yes Bradley,yes Missouri St.",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026NPMUEKL2SEMD4E4X-7XPZFNBWS",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026NPMUEKL2SEMD4E4X",
-      "title": "yes Ole Miss,yes Louisiana Tech,yes Rice,yes Davidson,yes Syracuse wins by over 20.5 points,no Cal State Bakersfield wins by over 8.5 points,yes Ohio St. wins by over 23.5 points,yes South Carolina wins by over 16.5 points,yes Wake Forest wins by over 6.5 points,yes UCLA wins by over 18.5 points,yes Liberty wins by over 16.5 points,yes Ole Miss wins by over 12.5 points,yes Over 120.5 points,yes Over 128.5 points,yes Over 141.5 points,yes Over 127.5 points,yes Over 126.5 points,yes Over 133.5 points,yes Over 119.5 points,yes Over 124.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026233W2XSZ2TYT45XS-HCC4Y4QBY",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026233W2XSZ2TYT45XS",
-      "title": "yes CB San Pablo Burgos,yes BC Roma Spqr,yes Hapoel Tel-Aviv,yes FC Barcelona,yes Virtus Bologna,yes Dallas,yes Detroit,yes Toronto,yes Pacific,yes Belmont,yes Butler,yes Dayton,yes Green Bay,yes Fresno St.,yes Kansas City,yes Loyola Marymount,yes Missouri St.,yes Northern Iowa,yes Boise St.,yes California,yes Northern Colorado,yes Southern Indiana,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026RMTDG65F44LZIS6T-7FJYORQHL",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026RMTDG65F44LZIS6T",
-      "title": "yes CB San Pablo Burgos,yes BC Roma Spqr,yes FC Barcelona,yes Real Madrid,yes Miami (OH),yes Davidson,yes Bradley,yes Northern Colorado,yes Denver",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026BVPK45BN3324Y7VW-E3E3XB3HL",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026BVPK45BN3324Y7VW",
-      "title": "yes Miami (OH),yes Georgia Southern,yes Penn,yes George Mason,yes Rhode Island,yes Florida St.,yes TCU,yes Georgia Tech,yes Tennessee Tech,yes Charlotte,yes California,yes Wake Forest,yes Boston College,yes Stony Brook,yes Memphis,yes UC Santa Barbara,yes South Florida,yes Ole Miss,yes Miami (OH),yes Wyoming,yes Pacific,yes Butler,yes Dayton,yes Green Bay,yes Fresno St.,yes Loyola Marymount,yes Boise St.",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026EPXHIB7HSJLK5CET-MTBODP4EE",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026EPXHIB7HSJLK5CET",
-      "title": "yes Cooper Flagg: 8+,yes Yaxel Lendeborg: 4+,yes Dallas,yes Cooper Flagg: 30+,yes Daniel Gafford: 10+,yes Yaxel Lendeborg: 15+,yes Cooper Flagg: 8+,yes Over 199.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IRWXUGA3WTZXQPCL-BPASGKHTN",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IRWXUGA3WTZXQPCL",
-      "title": "yes Hapoel Tel-Aviv,yes FC Barcelona,yes Washington,yes Miami (OH),yes Georgia Southern,yes Clemson,yes Penn St.,yes Wisconsin,yes Rice,yes UCLA,yes Ole Miss,yes North Texas,yes USC,yes Pacific,yes Bradley,yes Fresno St.,yes Missouri St.,yes Boise St.,yes California,yes Northern Colorado,yes Denver,yes UConn",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IYX2VXWDNOQFR3CQ-FOZSRKFMF",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IYX2VXWDNOQFR3CQ",
-      "title": "yes Over 30.5 points,no Over 47.5 points,yes Over 33.5 points,yes Over 39.5 points,no Over 78.5 points,yes Over 30.5 points,no Over 75.5 points,yes Over 49.5 points,no Over 28.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-27T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SWCZVCCDWSF662CS-JXWUDW42K",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SWCZVCCDWSF662CS",
-      "title": "no Over 107.5 points,no Over 219.5 points,no Over 220.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026W6LHOWIJIBOLBO6W-YIICBDDDH",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026W6LHOWIJIBOLBO6W",
-      "title": "yes Dallas,yes Oklahoma City,yes Washington,yes Buffalo,yes Dallas,yes Minnesota,yes Montreal,yes New Jersey,yes Tampa Bay,yes Detroit",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026KKYJG2LAG5JQVDO5-DR2W2MIEE",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026KKYJG2LAG5JQVDO5",
-      "title": "yes Clemson wins by over 12.5 points,yes James Madison wins by over 23.5 points,yes Louisiana Tech wins by over 12.5 points,yes Montana St. wins by over 55.5 points,yes Rice wins by over 7.5 points,yes Colorado wins by over 35.5 points,yes Davidson wins by over 8.5 points,yes Over 108.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T20:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026WNV5WNZ5RP7AKCYD-YTJ5IV7MP",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026WNV5WNZ5RP7AKCYD",
-      "title": "yes Penn,yes Rhode Island,yes San Diego,yes Ole Miss wins by over 17.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026SXWHZGQLMECUBA2J-76US7BXT3",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SXWHZGQLMECUBA2J",
-      "title": "yes Washington,yes Georgia Southern,yes Houston,yes Chicago,yes Caleb Williams: 175+,yes Jordan Love: 175+,yes Marvin Harrison Jr.: 2+,yes Buffalo wins by over 5.5 points,no Chicago wins by over 14.5 points,yes Over 32.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-27T21:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026AGYYYREPNVOTHZMK-AF7L55KQ3",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026AGYYYREPNVOTHZMK",
-      "title": "no Bennett Stirtz: 5+,no Jared McCain: 5+,no Kenrich Williams: 5+,no Shai Gilgeous-Alexander: 5+,no Immanuel Quickley: 5+,no Jamal Shead: 4+,no Anthony Davis: 3+,no AJ Dybantsa: 5+,no Bilal Coulibaly: 4+,no Kyshawn George: 5+,no Trae Young: 5+,yes Cooper Flagg: 1+,yes Brandin Podziemski: 1+,yes Daniss Jenkins: 1+,yes Duncan Robinson: 1+,yes Isaiah Joe: 1+,yes John Collins: 1+,yes Kevin Huerter: 1+,yes RJ Barrett: 1+,no Daniss Jenkins: 8+,no Isaiah Joe: 6+,no Kevin Huerter: 8+,no Aday Mara: 6+,no Bennett Stirtz: 6+,no Isaiah Hartenstein: 8+,no Jared McCain: 6+,no Kenrich Williams: 6+,no Shai Gilgeous-Alexander: 8+,no Kyshawn George: 8+,no Trae Young: 12+,yes Cooper Flagg: 4+,yes Caleb Martin: 2+,yes Brandin Podziemski: 2+,yes Immanuel Quickley: 4+,yes Jamal Shead: 4+,yes RJ Barrett: 2+,no Gui Santos: 25+,no Aday Mara: 30+,no Kenrich Williams: 25+,no Shai Gilgeous-Alexander: 50+,no Anthony Davis: 45+,no Trae Young: 35+,yes Caleb Martin: 10+,yes Zaccharie Risacher: 10+,yes John Collins: 15+,yes Kevin Huerter: 10+,yes Paul Reed: 10+,no Aday Mara: 20+,no Bennett Stirtz: 20+,no Isaiah Hartenstein: 20+,no Jared McCain: 25+,no Kenrich Williams: 20+,no Shai Gilgeous-Alexander: 40+,no Anthony Davis: 35+,no Alex Sarr: 20+,no Bilal Coulibaly: 15+,no Kyshawn George: 25+,no Trae Young: 25+,yes Cooper Flagg: 20+,yes Brandin Podziemski: 10+,yes Daniss Jenkins: 10+,yes Kevin Huerter: 5+,yes Paul Reed: 5+,yes Allen Graves: 5+,yes Immanuel Quickley: 10+,yes Jamison Battle: 5+,yes Jamal Shead: 5+,yes RJ Barrett: 15+,no Gui Santos: 8+,no Yaxel Lendeborg: 12+,no Anthony Davis: 16+,no Bilal Coulibaly: 6+,no Kyshawn George: 8+,no Trae Young: 6+,yes Brandin Podziemski: 2+,yes Ausar Thompson: 4+,yes Daniss Jenkins: 2+,yes John Collins: 4+,yes Paul Reed: 2+,yes Aday Mara: 4+,yes Isaiah Hartenstein: 8+,yes Allen Graves: 2+,yes Collin Murray-Boyles: 4+,yes Immanuel Quickley: 2+,yes Jamison Battle: 2+,yes Ja'Kobe Walter: 2+,yes RJ Barrett: 4+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026TFNZJJ2VD53KNQSY-TWLVXOCVM",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026TFNZJJ2VD53KNQSY",
-      "title": "yes Shai Gilgeous-Alexander: 1+,yes Immanuel Quickley: 1+,yes Kyshawn George: 1+,yes Immanuel Quickley: 4+,yes Daniss Jenkins: 20+,yes Alex Sarr: 10+,yes Anthony Davis: 10+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026IIJHRM6VK2QYAA7Z-M7PTPFUSE",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026IIJHRM6VK2QYAA7Z",
-      "title": "yes Dallas wins by over 3.5 points,yes Detroit wins by over 1.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026MDOK32H3572AXJJM-L5KVGQ45Z",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026MDOK32H3572AXJJM",
-      "title": "yes Penn wins by over 3.5 points,yes Long Beach St. wins by over 1.5 points,no Ole Miss wins by over 29.5 points,yes Over 128.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026CGATTUYPHRFCBTHA-IXDQ4U77Y",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026CGATTUYPHRFCBTHA",
-      "title": "yes Buffalo,yes Seattle,yes Cincinnati,yes Nico Collins: 1+,yes D'Andre Swift: 1+,yes Kyle Monangai: 1+,yes Christian Watson: 1+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-28T21:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026XB5FKNCBIXMM5QS6-UYUXI6UG3",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026XB5FKNCBIXMM5QS6",
-      "title": "no Ja'Kobe Walter: 4+,yes Trae Young: 4+,yes Cooper Flagg: 40+,yes Ausar Thompson: 20+,yes Anthony Davis: 30+,yes Daniss Jenkins: 10+,yes John Collins: 10+,yes Jared McCain: 10+,yes Shai Gilgeous-Alexander: 25+,yes RJ Barrett: 15+,yes AJ Dybantsa: 10+,yes Alex Sarr: 5+",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026US6JDEXL6F6TMBEL-5BSMVVMTW",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026US6JDEXL6F6TMBEL",
-      "title": "yes Mansfield,yes Real Madrid,yes Sporting CP,yes Dallas,yes Oklahoma City,yes Toronto,yes Washington,yes Georgia Southern,yes Davidson,yes Bradley",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T03:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026E6GLEFJ5YREJB4P2-YHQEF3LNL",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026E6GLEFJ5YREJB4P2",
-      "title": "no Target Price: $454.13,no Target Price: $67.1835,yes Clemson,yes Davidson,no Target Price: $2.1860,no Target Price: $59.4567,no Target Price: $0.7644,no Target Price: $724.7678",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T19:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026767XBCEL5HEMUMEN-4T3XBVQZY",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026767XBCEL5HEMUMEN",
-      "title": "no Leyton Orient,yes Sporting CP,yes Brandin Podziemski: 1+,yes Duncan Robinson: 1+,yes Isaiah Joe: 1+,yes Jared McCain: 1+,yes Immanuel Quickley: 1+,yes Cooper Flagg: 4+,yes Yaxel Lendeborg: 2+,yes Immanuel Quickley: 4+,yes Trae Young: 4+,yes Cooper Flagg: 20+,yes Anthony Davis: 15+,yes Ausar Thompson: 4+,yes Isaiah Hartenstein: 8+,yes Anthony Davis: 6+,no Golden State wins by over 15.5 points,no Miami (OH) wins by over 16.5 points,no Over 32.5 points,yes Syracuse wins by over 6.5 points,yes Clemson wins by over 7.5 points,yes Florida St. wins by over 1.5 points,yes James Madison wins by over 6.5 points,yes Bowling Green wins by over 40.5 points,yes Eastern Illinois wins by over 40.5 points,yes Cal State Fullerton wins by over 40.5 points,yes Kansas wins by over 13.5 points,no Jackson St. wins by over 6.5 points,yes San Diego St. wins by over 6.5 points,yes Ohio St. wins by over 11.5 points,yes South Carolina wins by over 11.5 points,yes Montana St. wins by over 40.5 points,yes Michigan St. wins by over 9.5 points,no Presbyterian wins by over 3.5 points,yes UCLA wins by over 8.5 points,yes LSU wins by over 5.5 points,yes Liberty wins by over 6.5 points,yes Colorado wins by over 16.5 points,yes Ole Miss wins by over 5.5 points,yes North Texas wins by over 45.5 points,no Tennessee-Martin wins by over 6.5 points,yes New Zealand",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T06:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026MFUZOIRMR4M7TNI4-JM2EXGI5V",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026MFUZOIRMR4M7TNI4",
-      "title": "no Over 165.5 points,no Over 169.5 points,no Over 165.5 points,no Over 158.5 points,no Over 161.5 points,no Over 159.5 points,no Over 178.5 points,no Over 154.5 points,no Over 170.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T22:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026QLLHAWZMOYQ4JFXB-BVTW76F37",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026QLLHAWZMOYQ4JFXB",
-      "title": "yes UTSA,yes Houston,yes Miami (FL),yes Houston,yes Buffalo,yes Chicago,yes Seattle,yes Cincinnati,yes Minnesota,yes Cleveland,yes San Francisco",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2027-01-02T00:30:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026VLZISKWC3TKH25ZU-2MTMCD34T",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026VLZISKWC3TKH25ZU",
-      "title": "yes Penn,yes Rhode Island,yes Drexel,yes Villanova,yes UC Santa Barbara,yes Wyoming,yes Over 135.5 points",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T00:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026LDG4HWPT276VSBVR-WS7CNZIN5",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026LDG4HWPT276VSBVR",
-      "title": "yes Target Price: $46,698.44,yes Target Price: $0.0498245,no Target Price: $67.1835,yes Target Price: $724.7678",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026ES56QMXRD6GBXA3U-H22BBYTMI",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026ES56QMXRD6GBXA3U",
-      "title": "yes Indiana,yes Kansas,yes Michigan St.,yes Rice,yes UCLA,yes LSU,yes Ole Miss,yes Davidson,yes USC,yes Clemson wins by over 7.5 points,yes North Texas wins by over 45.5 points,yes Over 161.5 points,yes Bradley,yes Missouri St.,yes California,yes Denver,yes UConn",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T18:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026LIEX5RGJNORT6WFL-M22W3VPEZ",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026LIEX5RGJNORT6WFL",
-      "title": "yes Penn,yes George Mason,yes Rhode Island,yes Clemson,yes Florida St.,yes James Madison,yes San Diego,yes TCU,yes Louisiana Tech,yes Tennessee Tech,yes Charlotte,yes California,yes Drexel,yes Wake Forest,yes Drake,yes Boston College,yes Stony Brook,yes Rice,yes Memphis,yes UC Santa Barbara,yes Colorado,yes Ole Miss,yes Davidson,yes Miami (OH),yes Wyoming",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-25T01:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026RMXK66HNCILJ5OVJ-WC3WEWU3U",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026RMXK66HNCILJ5OVJ",
-      "title": "yes Washington,yes Delaware,no Georgia Southern wins by over 13.5 points,yes James Madison,yes San Diego,yes Louisiana Tech,yes Wake Forest,yes Davidson",
+      "ticker": "KXMVECROSSCATEGORY-S2026NUUIC7U4AJ5Z2UOZ-2NXLAB5LJ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026NUUIC7U4AJ5Z2UOZ",
+      "title": "yes Washington,yes Indiana,yes Villanova",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T01:30:00Z",
@@ -934,9 +74,79 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026AXXS6HVJKSX3QF53-5IMYONFA7",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026AXXS6HVJKSX3QF53",
-      "title": "yes CB San Pablo Burgos,yes BC Roma Spqr,yes Virtus Bologna,yes Southern Illinois",
+      "ticker": "KXMVECROSSCATEGORY-S2026BCDJ4ZSEZBHMOLIO-YXYB3FFWJ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026BCDJ4ZSEZBHMOLIO",
+      "title": "yes Washington,yes Georgia Southern,yes Liberty,yes Oregon St.,yes Louisiana,yes Air Force,yes UNLV,yes Tulane,yes James Madison,yes UCF,yes Marshall,yes Virginia,yes Virginia Tech,yes Arizona",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-30T22:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026PV24KPQ7ZOR5QWXW-D34XBJKSX",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026PV24KPQ7ZOR5QWXW",
+      "title": "yes Dallas,yes Detroit,yes Toronto,yes Marist,yes Southern Illinois",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026CJUXS3ZGJ4APVLIA-GBR4MLGRB",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026CJUXS3ZGJ4APVLIA",
+      "title": "yes Cooper Flagg: 25+,yes Isaiah Hartenstein: 10+,yes Immanuel Quickley: 25+,yes Anthony Davis: 25+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026M67S27MVKMRT5V7A-LXDGOMGNG",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026M67S27MVKMRT5V7A",
+      "title": "yes Golden State,yes Over 198.5 points,yes George Mason,yes TCU,yes Georgia Tech,yes Tennessee Tech,yes SMU,yes Villanova,yes Samford,yes Boston College,yes Temple,yes Fresno St.,yes San Jose St.,yes Stanford",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026F5UF2CABF5BWZDAS-RW2VP2KDO",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026F5UF2CABF5BWZDAS",
+      "title": "yes Florida St.,yes Elon,yes Furman,yes Penn St.,yes Longwood,yes Tennessee Tech,yes Villanova,yes Samford,yes Southern Illinois,yes Boston College,yes Temple,yes Fresno St.,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026OBSSV3JKM3EJQ4ZU-5B7CLZOHP",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026OBSSV3JKM3EJQ4ZU",
+      "title": "yes Cooper Flagg: 4+,yes Dallas,yes Oklahoma City,yes Toronto,yes Cooper Flagg: 20+,yes Brandin Podziemski: 10+,yes Yaxel Lendeborg: 10+,yes Isaiah Joe: 10+,yes Isaiah Hartenstein: 5+,yes Kenrich Williams: 5+,yes Shai Gilgeous-Alexander: 30+,yes Collin Murray-Boyles: 15+,yes Immanuel Quickley: 20+,yes Anthony Davis: 15+,yes AJ Dybantsa: 15+,yes Cooper Flagg: 4+,yes Yaxel Lendeborg: 4+,yes Kenrich Williams: 2+,yes RJ Barrett: 4+,yes AJ Dybantsa: 4+,yes Over 212.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VSHXHQU3S7ZLWXYW-W4H54SHT5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026VSHXHQU3S7ZLWXYW",
+      "title": "yes Ausar Thompson: 10+,yes Duncan Robinson: 10+,yes Isaiah Joe: 10+,yes John Collins: 10+,yes Kevin Huerter: 5+,yes Paul Reed: 5+,yes Isaiah Hartenstein: 5+,yes AJ Dybantsa: 15+,yes Zaccharie Risacher: 10+,yes Brandin Podziemski: 10+,no Daniss Jenkins: 4+,yes Aday Mara: 4+,no Bennett Stirtz: 4+,yes AJ Dybantsa: 4+,yes Cooper Flagg: 4+,yes UNLV,yes Tennessee Tech,yes Stanford,yes Detroit",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026SURMH4NSZ5FCEGVB-OYFQCB2TD",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026SURMH4NSZ5FCEGVB",
+      "title": "yes Temple,no UC Santa Barbara wins by over 3.5 points",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T00:00:00Z",
@@ -944,39 +154,29 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026P5DQK7424D32HBSG-T6ZK6D36E",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026P5DQK7424D32HBSG",
-      "title": "yes Rhode Island,yes Florida St.,yes San Diego,yes Louisiana Tech,yes California,yes Drexel,yes Wake Forest,yes Stony Brook,yes Rice,yes Ole Miss,yes Davidson,yes Pacific,yes Bradley,yes Fresno St.,yes Loyola Marymount,yes Boise St.,yes Northern Colorado,yes Denver",
+      "ticker": "KXMVECROSSCATEGORY-S2026TLSE3UPFZZZTFJSE-KTUZECTGB",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026TLSE3UPFZZZTFJSE",
+      "title": "no Alex Sarr: 6+,yes Immanuel Quickley: 1+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-24T23:00:00Z",
+      "close_time": "2026-12-25T00:00:00Z",
       "result": "",
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026SA4PZ2FLGWSAMTO4-BUEY26RMU",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SA4PZ2FLGWSAMTO4",
-      "title": "no Game goes to overtime,yes C.J. Stroud: 29+,yes Tanner McKee: 27+,yes C.J. Stroud: 17+,yes Tanner McKee: 14+,yes C.J. Stroud: 1+,yes Tanner McKee: 1+,yes C.J. Stroud: 1+,yes Tanner McKee: 1+,yes C.J. Stroud: 200+,yes Tanner McKee: 150+,yes Over 35.5 points",
+      "ticker": "KXMVECROSSCATEGORY-S2026UQETELSMUYMRJTZB-32SA54CTN",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UQETELSMUYMRJTZB",
+      "title": "yes Jamison Battle: 4+,yes Immanuel Quickley: 6+,yes AJ Dybantsa: 4+,yes Trae Young: 10+,yes Anthony Davis: 3+,yes Oklahoma City,yes Washington,yes Shai Gilgeous-Alexander: 30+,yes Collin Murray-Boyles: 15+,yes Immanuel Quickley: 20+,yes Jamison Battle: 15+,yes AJ Dybantsa: 20+,yes Alex Sarr: 10+,yes Anthony Davis: 14+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-27T01:15:00Z",
+      "close_time": "2026-12-25T01:00:00Z",
       "result": "",
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026X7XYCPNYW4CFPFQ2-MFJAXCWTN",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026X7XYCPNYW4CFPFQ2",
-      "title": "no Target Price: $454.13,no Target Price: $1,516.75,no Target Price: $67.1835",
-      "yes_ask_dollars": "0.0000",
-      "no_ask_dollars": "1.0000",
-      "close_time": "2026-12-22T21:00:00Z",
-      "result": "",
-      "status": "active"
-    },
-    {
-      "ticker": "KXMVECROSSCATEGORY-S2026TE2MHGVPNQGZQ5KC-LA4GGLL24",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026TE2MHGVPNQGZQ5KC",
-      "title": "yes Detroit,yes Toronto,no Over 231.5 points,no Over 231.5 points,no Over 230.5 points",
+      "ticker": "KXMVECROSSCATEGORY-S2026DMXMD7VSUIFU7DKV-JDAAJ5TP7",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026DMXMD7VSUIFU7DKV",
+      "title": "yes Brandin Podziemski: 3+,yes Daniss Jenkins: 3+,yes Bennett Stirtz: 2+,yes Jared McCain: 3+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T03:30:00Z",
@@ -984,9 +184,19 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026SG5L4BA7JFA5KUV5-GE2AW46SI",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026SG5L4BA7JFA5KUV5",
-      "title": "yes Dallas,yes Oklahoma City,yes Washington,yes UCLA,yes Ole Miss,yes San Diego",
+      "ticker": "KXMVECROSSCATEGORY-S2026W3GDJ2EH524HXV6R-VPYG7SIJ6",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026W3GDJ2EH524HXV6R",
+      "title": "no Over 230.5 points,yes UNLV,yes Valparaiso,no Xavier wins by over 8.5 points,no Eastern Washington wins by over 6.5 points,no North Dakota St. wins by over 8.5 points,no Oklahoma wins by over 6.5 points,no Sacramento St. wins by over 5.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026JH55QCGBTLLRPVF4-H7Z4AH7B5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026JH55QCGBTLLRPVF4",
+      "title": "yes Jared McCain: 4+,yes Cooper Flagg: 40+,yes Immanuel Quickley: 20+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T03:30:00Z",
@@ -994,9 +204,799 @@
       "status": "active"
     },
     {
-      "ticker": "KXMVECROSSCATEGORY-S2026F557XCIXIWKPEIQG-BHWHCEJDX",
-      "event_ticker": "KXMVECROSSCATEGORY-S2026F557XCIXIWKPEIQG",
-      "title": "yes Trae Young: 1+,yes Shai Gilgeous-Alexander: 2+,yes Cooper Flagg: 20+,yes Daniss Jenkins: 10+,yes Jared McCain: 10+,yes Anthony Davis: 15+,yes Trae Young: 10+,yes RJ Barrett: 4+,yes Anthony Davis: 8+,yes Miami (OH),yes Georgia Southern,yes Over 39.5 points,yes Davidson,yes USC,no Cal State Northridge wins by over 14.5 points,no Providence wins by over 7.5 points,no Chattanooga wins by over 16.5 points,no UCLA wins by over 37.5 points,no South Florida wins by over 14.5 points,yes Ole Miss wins by over 7.5 points,yes Bradley",
+      "ticker": "KXMVECROSSCATEGORY-S2026ICHEPDYT7ODYCHCX-FXUP5BSDK",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ICHEPDYT7ODYCHCX",
+      "title": "yes Isaiah Joe: 5+,yes Shai Gilgeous-Alexander: 3+,yes Ausar Thompson: 6+,yes Isaiah Joe: 20+,yes Isaiah Hartenstein: 5+,yes Kenrich Williams: 5+,yes Shai Gilgeous-Alexander: 35+,yes Isaiah Hartenstein: 8+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026D7APVHB2PIP6KMIA-SKHQFOPDV",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026D7APVHB2PIP6KMIA",
+      "title": "yes Ausar Thompson: 6+,yes Ausar Thompson: 6+,yes Isaiah Hartenstein: 10+,no Jared McCain: 4+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20265XLHQAKFZ3ZRKNNW-C62DUC54J",
+      "event_ticker": "KXMVECROSSCATEGORY-S20265XLHQAKFZ3ZRKNNW",
+      "title": "yes Dallas,yes Detroit,yes Toronto,yes Orlando,yes Miami,yes Los Angeles L,yes Houston,yes Phoenix,yes Minnesota,yes Boston,yes San Antonio,yes New York,yes Denver,yes Boston,yes Minnesota,yes Los Angeles L,yes San Antonio,yes Florida St.,yes UNLV,yes Xavier,yes Elon,yes Valparaiso,yes Washington St.,yes Furman,yes Saint Mary's,yes Saint Joseph's,yes BYU,yes Tennessee Tech,yes Cincinnati,yes Cal State Northridge,yes SMU,yes Villanova,yes Samford,yes Southern Illinois,yes Boston College,yes Utah,yes Temple,yes Memphis,yes Seattle,yes San Jose St.,yes Charleston,yes Stanford,yes USC,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-28T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026XLFKUZYI7AYXENMX-3WH7MQXWF",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026XLFKUZYI7AYXENMX",
+      "title": "yes Collin Murray-Boyles: 20+,yes Jamison Battle: 15+,yes AJ Dybantsa: 20+,yes Kyshawn George: 15+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LN2YBBR7VVYKKDMY-2EQUBJA4T",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026LN2YBBR7VVYKKDMY",
+      "title": "yes Ausar Thompson: 4+,yes Isaiah Hartenstein: 2+,yes Shai Gilgeous-Alexander: 2+,yes Immanuel Quickley: 6+,yes Jamal Shead: 4+,yes Trae Young: 6+,yes Isaiah Joe: 10+,yes Kevin Huerter: 5+,yes Paul Reed: 5+,yes Isaiah Hartenstein: 5+,yes Collin Murray-Boyles: 15+,yes Immanuel Quickley: 15+,yes Anthony Davis: 15+,yes Cooper Flagg: 20+,yes Yaxel Lendeborg: 10+,yes Duncan Robinson: 2+,yes Paul Reed: 2+,yes Kenrich Williams: 2+,no Allen Graves: 10+,yes Collin Murray-Boyles: 6+,no Jamison Battle: 8+,no Ja'Kobe Walter: 8+,yes Anthony Davis: 10+,yes AJ Dybantsa: 4+,no Alex Sarr: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026KYLW2FJATGP5UX73-2F4SEM3G3",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026KYLW2FJATGP5UX73",
+      "title": "yes Collin Murray-Boyles: 30+,yes Immanuel Quickley: 35+,yes Kyshawn George: 20+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LDHSA4UDMVXK3Q5A-7BHFW5NQQ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026LDHSA4UDMVXK3Q5A",
+      "title": "no Oklahoma City wins by over 7.5 points,no Arizona St. wins by over 3.5 points,no Georgia Southern wins by over 9.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026R6DECMHD4T4S3TH5-46ZOSMRU5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026R6DECMHD4T4S3TH5",
+      "title": "yes Rhode Island,yes Arkansas,yes Florida St.,yes Elon,yes Furman,yes Saint Joseph's,yes Longwood,yes Tennessee Tech,yes Cincinnati,yes Wisconsin,yes Villanova,yes Samford,yes Southern Illinois,yes Boston College,yes Temple,yes Memphis,yes Fresno St.,yes San Jose St.,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20263A4AK35ZE47FJ62F-WIJZ2KXEE",
+      "event_ticker": "KXMVECROSSCATEGORY-S20263A4AK35ZE47FJ62F",
+      "title": "yes Cooper Flagg: 10+,yes Washington wins by over 6.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026FYSHFDOE4KA6JP3W-IDTUPJC27",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026FYSHFDOE4KA6JP3W",
+      "title": "yes Sam Ryan Ziegann,yes Manas Dhamne,yes Karl Kazuma Lee,yes Calvin Mueller,yes Aaron Funk,yes Ryotaro Taguchi,yes Riku Takahata,yes Thijs Boogaard,yes Pierre Delage",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-30T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026M5LEHECGXDKAKWTG-2CZFWFDM5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026M5LEHECGXDKAKWTG",
+      "title": "yes Dallas,yes Detroit,yes Toronto,yes Rhode Island,yes Arkansas,yes Indiana,yes Saint Joseph's,yes VCU,yes Cincinnati,yes Villanova,yes Boston College,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026ENNUT7CTEJUKUGVG-NSTBTDP5E",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ENNUT7CTEJUKUGVG",
+      "title": "no Minnesota wins by over 2.5 goals,no Over 7.5 goals scored,no Over 6.5 goals scored",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026KMTARUWN4WTPD7NL-4WKNBSJ7R",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026KMTARUWN4WTPD7NL",
+      "title": "yes Florida St.,yes UNLV,yes Xavier,yes Elon,yes Valparaiso,yes Furman,yes Saint Joseph's,yes Longwood,yes SMU,yes Pacific,yes Samford,yes Southern Illinois,yes Temple,yes UC Santa Barbara,yes Charleston,yes Stanford,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UH5PIUQ6NFIQLHXK-7OIW6HOGF",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UH5PIUQ6NFIQLHXK",
+      "title": "yes Washington,yes Georgia Southern,yes Liberty,yes Louisiana,yes Air Force,yes Illinois,yes Minnesota,yes Arizona,yes Oregon,yes Auburn,yes Miami (FL),yes Florida,yes UCLA,yes Georgia,yes Notre Dame,yes Over 51.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2027-01-03T21:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026OACKUPSO4VIBVS3T-PY375R2MD",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026OACKUPSO4VIBVS3T",
+      "title": "no Over 125.5 points,yes Trae Young: 8+,no Kenrich Williams: 15+,yes Shai Gilgeous-Alexander: 30+,yes Toronto over 100.5 points,yes Washington over 104.5 points,yes Over 216.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UIABPV347NZBPMLF-X5IDHXLEM",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UIABPV347NZBPMLF",
+      "title": "yes Trae Young: 8+,yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+,yes Anthony Davis: 15+,yes Kyshawn George: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026ODPPIYELHEDB6B5K-V4CEOEXGS",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ODPPIYELHEDB6B5K",
+      "title": "yes Immanuel Quickley: 6+,yes Jamal Shead: 4+,yes Trae Young: 8+,yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+,yes Jamison Battle: 10+,yes Jamal Shead: 5+,yes Anthony Davis: 20+,yes AJ Dybantsa: 15+,yes Alex Sarr: 5+,yes Kyshawn George: 10+,yes Trae Young: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026DICT3QWKG3LBFXBS-Z357IMH2Y",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026DICT3QWKG3LBFXBS",
+      "title": "yes Over 111.5 points,yes Anthony Davis: 35+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026ZGSZOYXKG3UQQLH4-WLZXTIV7B",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ZGSZOYXKG3UQQLH4",
+      "title": "yes Target Price: $455.51,yes Target Price: $91.13,yes Target Price: $0.0500010,no Target Price: $67.2611,yes Target Price: $3.14363,no Target Price: $1,320.524,no Target Price: $41.484,no Target price: 19.96022,no Target Price: $84.22,no Target Price: $753.2953",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-23T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026T7AEJ2PCA5UXQOYU-TEDTXPL7O",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026T7AEJ2PCA5UXQOYU",
+      "title": "yes Jared McCain: 1+,yes Brandin Podziemski: 2+,yes Jared McCain: 2+,yes Shai Gilgeous-Alexander: 2+,yes John Collins: 10+,yes Isaiah Hartenstein: 5+,yes Jared McCain: 10+,yes Shai Gilgeous-Alexander: 30+,yes Cooper Flagg: 20+,yes Oklahoma City,yes Isaiah Hartenstein: 8+,yes Cooper Flagg: 4+,yes Houston,yes Cincinnati,yes Minnesota",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-29T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026RVXWOXTS6RWF7KP4-2IKFFWEPU",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026RVXWOXTS6RWF7KP4",
+      "title": "no Allen Graves: 4+,no Collin Murray-Boyles: 6+,no Immanuel Quickley: 12+,no Jamal Shead: 10+,no Ja'Kobe Walter: 6+,no RJ Barrett: 8+,no Anthony Davis: 6+,no AJ Dybantsa: 8+,no Alex Sarr: 6+,no Kyshawn George: 8+,no Trae Young: 14+,no Allen Graves: 15+,yes Collin Murray-Boyles: 15+,no Immanuel Quickley: 30+,no Jamison Battle: 25+,yes Jamal Shead: 5+,no Ja'Kobe Walter: 15+,no RJ Barrett: 30+,yes Anthony Davis: 15+,yes AJ Dybantsa: 10+,no Alex Sarr: 20+,yes Bilal Coulibaly: 5+,yes Kyshawn George: 10+,no Trae Young: 25+,no Jamison Battle: 8+,no Anthony Davis: 18+,no Bilal Coulibaly: 6+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026HZZHT2VYDV5ICN27-EKVDYDJQ4",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026HZZHT2VYDV5ICN27",
+      "title": "no Madura United,yes Persib Bandung,yes Georgia Southern,yes Furman,yes Villanova,yes Samford,yes Boston College,yes Temple,yes Fresno St.,yes Northern Iowa,yes New York I,yes Minnesota,yes Montreal",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T12:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20264TEIU3TXFJIFJLM2-7TIZJGRA4",
+      "event_ticker": "KXMVECROSSCATEGORY-S20264TEIU3TXFJIFJLM2",
+      "title": "yes Dallas,yes Cooper Flagg: 6+,yes Cooper Flagg: 1+,yes Dallas,yes Cooper Flagg: 20+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026ZLGQH4DQBDT7R7IK-C674BWKCQ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ZLGQH4DQBDT7R7IK",
+      "title": "yes Georgia Southern,yes Over 4.5 goals scored,no Over 10.5 goals scored,no Over 8.5 goals scored,no Over 6.5 goals scored,no Over 8.5 goals scored,yes Over 2.5 goals scored,no Over 7.5 goals scored,no Over 6.5 goals scored,no Over 6.5 goals scored",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026565GOQKGZHRRP74D-RCZ2FKILH",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026565GOQKGZHRRP74D",
+      "title": "no Caleb Martin: 15+,no Daniel Gafford: 20+,no Morez Johnson Jr.: 15+,no Santi Aldama: 15+,no Zaccharie Risacher: 20+,no Brandin Podziemski: 25+,no Brandon Williams: 20+,no Gui Santos: 20+,no Yaxel Lendeborg: 30+,no Cooper Flagg: 12+,no Daniel Gafford: 10+,no Yaxel Lendeborg: 12+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026U363XDZ6Z3JMDEPT-7UMAKZC5Y",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026U363XDZ6Z3JMDEPT",
+      "title": "yes Golden State,yes Oklahoma City,yes Washington,yes Furman,yes Saint Joseph's,no Wright St. wins by over 7.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20265BWMVPYULTK4G5NK-TCN5VRUQ6",
+      "event_ticker": "KXMVECROSSCATEGORY-S20265BWMVPYULTK4G5NK",
+      "title": "yes Dallas,yes Dallas,yes Cooper Flagg: 40+,yes Cooper Flagg: 20+,yes Daniel Gafford: 10+,yes Jared McCain: 10+,yes New York I,yes Detroit,yes Vegas",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026P7DZIBZIHXGKIK2S-HXUYHJSVU",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026P7DZIBZIHXGKIK2S",
+      "title": "yes Dallas,yes Toronto,yes Washington,yes Georgia Southern,yes New York I,yes Montreal,yes New York R,yes Detroit",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UIABPV347NZBPMLF-XMBYSJ2D5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UIABPV347NZBPMLF",
+      "title": "yes Immanuel Quickley: 6+,yes Immanuel Quickley: 20+,yes Anthony Davis: 20+,yes AJ Dybantsa: 15+,yes Kyshawn George: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VHHEFXATNLFUWYBV-F3LKHYDXY",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026VHHEFXATNLFUWYBV",
+      "title": "yes Target Price: $455.51,yes Target Price: $47,348.61,yes Target Price: $0.0500010,yes Target Price: $1,522.96,no Target Price: $67.2611,yes Target Price: $3.14363,yes Target Price: $2.1804,yes Target Price: $59.0797,yes Target Price: $0.7689,yes Target Price: $753.2953",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-23T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026JDV3BGYBSUK23CK7-FH4AFCPUN",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026JDV3BGYBSUK23CK7",
+      "title": "yes Florida St.,yes Indiana,yes Penn St.,yes Tennessee Tech,yes Cincinnati,yes Villanova,yes Boston College,yes Temple,yes Fresno St.,yes South Florida,yes Miami (OH)",
+      "yes_ask_dollars": "1.0000",
+      "no_ask_dollars": "0.9914",
+      "close_time": "2026-12-25T00:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VML5JY342ZHHV6KN-JXJW354ZK",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026VML5JY342ZHHV6KN",
+      "title": "yes Alex Sarr: 2+,yes Toronto,yes Jamison Battle: 15+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20264TKTYICFO6UIHZMJ-VOKBCSZ3X",
+      "event_ticker": "KXMVECROSSCATEGORY-S20264TKTYICFO6UIHZMJ",
+      "title": "yes George Mason,yes Rhode Island,yes Florida St.,yes UNLV,yes Xavier,yes Elon,yes Valparaiso,yes Washington St.,yes Indiana,yes Furman,yes Saint Mary's,yes Saint Joseph's,yes BYU,yes Georgia Tech,yes Tennessee Tech,yes VCU,yes Cincinnati,yes Cal State Northridge,yes SMU,yes Pacific,yes Villanova,yes Samford,yes Drake,yes Boston College,yes Utah,yes Temple,yes Seattle,yes Fresno St.,yes Charleston,yes Stanford,yes USC,yes Wright St.,yes Hawai'i,yes UConn",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T20:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026OZNIXNMP4LBYO2E5-I3W7MYLWN",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026OZNIXNMP4LBYO2E5",
+      "title": "yes Ausar Thompson: 10+,yes Daniss Jenkins: 15+,yes Duncan Robinson: 10+,yes Isaiah Joe: 15+,yes Isaiah Hartenstein: 10+,yes Jared McCain: 15+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026BAM5ZSW4PRMP6BO2-IA3LENMEA",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026BAM5ZSW4PRMP6BO2",
+      "title": "no Allen Graves: 6+,no Collin Murray-Boyles: 6+,no Immanuel Quickley: 12+,no Jamal Shead: 10+,no Ja'Kobe Walter: 6+,no RJ Barrett: 8+,no Anthony Davis: 6+,no AJ Dybantsa: 8+,no Alex Sarr: 6+,no Kyshawn George: 8+,no Trae Young: 14+,no Allen Graves: 20+,no Jamison Battle: 25+,no Jamal Shead: 20+,no Ja'Kobe Walter: 15+,no RJ Barrett: 30+,no Anthony Davis: 35+,no AJ Dybantsa: 25+,no Alex Sarr: 20+,no Bilal Coulibaly: 15+,no Kyshawn George: 25+,no Trae Young: 25+,no Will Riley: 15+,no Collin Murray-Boyles: 12+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026WN5N6XNOETH4PFCK-PVGJRYLPW",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026WN5N6XNOETH4PFCK",
+      "title": "yes Caleb Martin: 5+,yes Daniel Gafford: 10+,yes Santi Aldama: 10+,yes Brandin Podziemski: 15+,yes Brandon Williams: 10+,yes Daniel Gafford: 6+,yes Santi Aldama: 4+,yes Brandin Podziemski: 4+,yes Yaxel Lendeborg: 6+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026XQ6ETUQX2BFCAA7N-NKGWPUKOM",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026XQ6ETUQX2BFCAA7N",
+      "title": "yes Bo Nix: 275+,yes James Cook III: 80+,no Buffalo wins by over 7.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-27T21:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026FVM5TREKUB6ZOURS-6L7BGSQKJ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026FVM5TREKUB6ZOURS",
+      "title": "yes Detroit,yes Toronto,yes Rhode Island,yes Arkansas,yes Florida St.,yes Indiana,yes Furman,yes Longwood,yes VCU,yes Villanova,yes Samford,yes Temple,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026BXPDN2GUP75YEYL3-BPBKB7ELE",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026BXPDN2GUP75YEYL3",
+      "title": "yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Both Teams To Score,yes Liverpool,yes Over 1.5 goals scored,yes Over 1.5 goals scored",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-29T19:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S202677A5S5BB7A7GA6ID-NNX7NTEUE",
+      "event_ticker": "KXMVECROSSCATEGORY-S202677A5S5BB7A7GA6ID",
+      "title": "yes Miami,yes Minnesota,yes San Antonio,yes New York,yes Buffalo,no Cade Stover: 1+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-27T21:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026SLJNZJEE5XPMG7PN-P6PQJ5PED",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026SLJNZJEE5XPMG7PN",
+      "title": "yes Dallas,yes Detroit,yes Washington,yes New York I,yes Buffalo,yes Dallas,yes Montreal,yes New York R,yes St. Louis,yes Detroit,yes Winnipeg",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026FS7XFUNILJ4GPW4Q-6U3QVEGGP",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026FS7XFUNILJ4GPW4Q",
+      "title": "yes Saint Joseph's,yes Cincinnati,no Saint Joseph's wins by over 13.5 points,no Cincinnati wins by over 17.5 points,no Over 135.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026WXR4TDL4OKTFPQZQ-KNRNQV5WT",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026WXR4TDL4OKTFPQZQ",
+      "title": "yes Penn St.,yes Villanova,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026ENFXDZYLX3Y5K36Z-6RGT3WSMY",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026ENFXDZYLX3Y5K36Z",
+      "title": "yes Georgia Southern,yes George Mason,yes Rhode Island,yes Missouri,yes Arkansas,yes Elon,yes Indiana,yes Furman,yes TCU,yes Saint Joseph's,yes Longwood,yes Tennessee Tech,yes VCU,yes Villanova,yes Samford,yes Boston College,yes Temple,yes Memphis,yes Fresno St.,yes San Jose St.,yes Grand Canyon,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20267HSOVBZXFLGV2FNF-AADB7HNLF",
+      "event_ticker": "KXMVECROSSCATEGORY-S20267HSOVBZXFLGV2FNF",
+      "title": "yes Dallas,yes Cooper Flagg: 45+,yes Brandin Podziemski: 20+,yes Yaxel Lendeborg: 30+,yes Anthony Davis: 35+,no Over 227.5 points,yes Buffalo,yes Chicago,yes Carolina,yes Las Vegas,yes Detroit,yes Las Vegas,yes San Jose,yes Vegas,yes Over 6.5 goals scored,yes Over 5.5 goals scored,yes Over 6.5 goals scored,no Over 6.5 goals scored,no Over 6.5 goals scored,no Over 7.5 goals scored",
+      "yes_ask_dollars": "0.0009",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2027-01-05T21:05:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20267JPJANC35XDOVITD-LNMB7TIVL",
+      "event_ticker": "KXMVECROSSCATEGORY-S20267JPJANC35XDOVITD",
+      "title": "yes DePaul,yes Missouri,yes Saint Mary's,yes TCU,yes Wisconsin,yes Memphis,yes Seattle,yes San Jose St.,yes Grand Canyon,yes USC,yes Hawai'i,yes Arizona St.,yes Dayton",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-26T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026J3ZOR2LRDJTJE4JJ-A7V7EVGI6",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026J3ZOR2LRDJTJE4JJ",
+      "title": "yes Over 221.5 points,yes Washington,yes Georgia Southern,yes Over 48.5 points,yes Over 39.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UXLAR52LYXW3I7BS-JA6QGCG3I",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UXLAR52LYXW3I7BS",
+      "title": "yes Cooper Flagg: 6+,yes Caleb Martin: 2+,yes Ausar Thompson: 2+,yes Daniss Jenkins: 2+,yes Dallas,yes Oklahoma City,yes Shai Gilgeous-Alexander: 35+,yes Cooper Flagg: 25+,yes Caleb Martin: 5+,yes Shai Gilgeous-Alexander: 25+,yes Anthony Davis: 15+,yes Jaylen Brown: 15+,yes Cooper Flagg: 4+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-26T00:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-1MISS-S20265DW7CMNJEC47R7VJ-OE5NJ75JM",
+      "event_ticker": "KXMVECROSSCATEGORY-1MISS-S20265DW7CMNJEC47R7VJ",
+      "title": "yes Cooper Flagg: 8+,yes Shai Gilgeous-Alexander: 30+,yes Anthony Davis: 20+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20262MYTKTPMQRN2UXHK-EVKVMDWTB",
+      "event_ticker": "KXMVECROSSCATEGORY-S20262MYTKTPMQRN2UXHK",
+      "title": "yes Anthony Davis,yes Duncan Robinson: 10+,yes Jared McCain: 10+,yes Shai Gilgeous-Alexander: 25+,yes Immanuel Quickley: 20+,yes Anthony Davis: 20+,yes Ausar Thompson: 4+,yes Isaiah Hartenstein: 8+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S202627RFQ4CWQBQMDWRQ-TDMVOBA6Z",
+      "event_ticker": "KXMVECROSSCATEGORY-S202627RFQ4CWQBQMDWRQ",
+      "title": "yes Ausar Thompson: 4+,yes Immanuel Quickley: 6+,yes Jamal Shead: 4+,yes Shai Gilgeous-Alexander: 30+,yes Collin Murray-Boyles: 15+,yes Immanuel Quickley: 20+,yes Jamison Battle: 10+,yes RJ Barrett: 15+,yes Anthony Davis: 25+,yes AJ Dybantsa: 15+,yes Alex Sarr: 10+,yes Kyshawn George: 15+,yes Trae Young: 15+,yes Isaiah Hartenstein: 8+,yes Anthony Davis: 12+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20263SO5VBZCDK23VXXG-NRKBMGWRH",
+      "event_ticker": "KXMVECROSSCATEGORY-S20263SO5VBZCDK23VXXG",
+      "title": "yes Florent Bax,yes Manas Dhamne,yes Oleg Prihodko,yes M Rifqi Fitriadi,yes Pawit Sornlaksup,yes Ryotaro Taguchi,yes Riku Takahata,yes Thijs Boogaard,yes Arthur Weber,yes Duncan Robinson: 15+,yes John Collins: 10+,yes Shai Gilgeous-Alexander: 30+,yes RJ Barrett: 15+,yes Anthony Davis: 15+,yes Dallas wins by over 3.5 points,yes Washington,yes Georgia Southern,yes Rhode Island,yes Florida St.,yes USC,yes Green Bay",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-30T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026CVRB3K5KKBV4JDP2-BI5BCCWFA",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026CVRB3K5KKBV4JDP2",
+      "title": "yes AJ Dybantsa: 2+,yes Alex Sarr: 2+,yes Kyshawn George: 2+,yes Trae Young: 2+,yes Will Riley: 1+,yes Alex Sarr: 10+,yes Trae Young: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026LFJ5L4ZTT6QA3UTO-SVFUOFIRP",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026LFJ5L4ZTT6QA3UTO",
+      "title": "no Collin Murray-Boyles: 6+,no Immanuel Quickley: 12+,no Jamal Shead: 10+,no Anthony Davis: 6+,no Kyshawn George: 8+,no Trae Young: 14+,no Allen Graves: 20+,yes Collin Murray-Boyles: 15+,no Jamal Shead: 20+,no Ja'Kobe Walter: 20+,no RJ Barrett: 30+,yes Anthony Davis: 15+,yes AJ Dybantsa: 15+,yes Kyshawn George: 10+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026FUVIEBPLVOKOYYD7-5T7AXRAS3",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026FUVIEBPLVOKOYYD7",
+      "title": "yes Dallas,yes Oklahoma City,no Toronto wins by over 13.5 points,yes New York I,yes New York R,yes St. Louis,yes Detroit,no Pittsburgh wins by over 2.5 goals,no Dallas wins by over 2.5 goals,no Minnesota wins by over 2.5 goals,no Montreal wins by over 2.5 goals,no Nashville wins by over 1.5 goals",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S202643UZNBIGHFZS5KZP-X547J655K",
+      "event_ticker": "KXMVECROSSCATEGORY-S202643UZNBIGHFZS5KZP",
+      "title": "yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+,yes Washington wins by over 2.5 points,yes Over 30.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20265UP4YD7X2SMTD2MS-6MPS66EKG",
+      "event_ticker": "KXMVECROSSCATEGORY-S20265UP4YD7X2SMTD2MS",
+      "title": "yes UNLV,yes Valparaiso,yes Washington St.,yes Cal State Northridge,yes Utah,yes Seattle,yes USC wins by over 15.5 points",
+      "yes_ask_dollars": "1.0000",
+      "no_ask_dollars": "0.8100",
+      "close_time": "2026-12-25T03:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026PVMYHSB3WLC4VCNS-TXNASV476",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026PVMYHSB3WLC4VCNS",
+      "title": "no Daniss Jenkins: 20+,no Duncan Robinson: 20+,no Isaiah Joe: 20+,yes Shai Gilgeous-Alexander: 25+,yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026QIAXHBMTNAIM5K6F-4EC6J3VSQ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026QIAXHBMTNAIM5K6F",
+      "title": "yes Xavier,yes BYU,yes Auburn,yes Cincinnati,yes SMU,yes Villanova,yes Boston College,yes Stanford",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T02:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026CYCZTLEW4X7Q5LXE-QXVIAR6P5",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026CYCZTLEW4X7Q5LXE",
+      "title": "yes Oklahoma City,yes Washington,yes Saint Joseph's,yes Georgia Tech,yes South Florida,yes Wright St.,yes Minnesota,yes Tampa Bay",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026STUQSQZSFUFYGM32-LE546R3AY",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026STUQSQZSFUFYGM32",
+      "title": "yes Shai Gilgeous-Alexander: 25+,yes Collin Murray-Boyles: 20+,yes Immanuel Quickley: 20+,yes Cooper Flagg: 25+,yes Brandin Podziemski: 15+,yes Yaxel Lendeborg: 15+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026JXWOZ4MZZDZQYPTI-QTI4DPLZT",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026JXWOZ4MZZDZQYPTI",
+      "title": "yes Trae Young: 8+,yes Washington,yes Anthony Davis: 20+,yes Anthony Davis: 12+,yes AJ Dybantsa: 4+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026NT3BFKN6JUX45RTI-25CMJQ4EN",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026NT3BFKN6JUX45RTI",
+      "title": "yes Georgia Southern,yes Florida St.,yes Longwood,yes Villanova,yes Samford,yes Temple,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026HPCK3AH3LFRBI7CE-PBDLDSDEQ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026HPCK3AH3LFRBI7CE",
+      "title": "yes Oklahoma City,yes Toronto,yes Miami,yes Los Angeles L,yes Minnesota,yes Boston,yes San Antonio,yes New York,yes Yaxel Lendeborg: 15+,yes Shai Gilgeous-Alexander: 25+,yes Washington,yes Georgia Southern,yes Chicago,yes Seattle,yes Cincinnati",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-28T21:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY0-S2026A5AZX5C7SBJMANGJ-ZJWMOMYOI",
+      "event_ticker": "KXMVECROSSCATEGORY0-S2026A5AZX5C7SBJMANGJ",
+      "title": "yes Houston,yes Chicago wins by over 2.5 points,yes Seattle wins by over 5.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-28T01:15:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026BX3APAVLA5DFZJAX-WWKEBOBYY",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026BX3APAVLA5DFZJAX",
+      "title": "no Bilal Coulibaly: 15+,yes Collin Murray-Boyles: 3+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026T2G4OGZD6DGERQLG-NBBMFOJXR",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026T2G4OGZD6DGERQLG",
+      "title": "yes Trae Young: 10+,yes Collin Murray-Boyles: 25+,yes Immanuel Quickley: 25+,yes Jamison Battle: 15+,yes Alex Sarr: 10+,yes Will Riley: 5+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VMHL42TISWYQQWBZ-5LVBJP4OH",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026VMHL42TISWYQQWBZ",
+      "title": "yes Rhode Island,yes Arkansas,yes Florida St.,yes Indiana,yes Saint Joseph's,yes VCU,yes Cincinnati,yes Villanova,yes Boston College,yes Charleston,yes Wright St.",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026YLVXGE6LL37SW2FK-QJL3GU52B",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026YLVXGE6LL37SW2FK",
+      "title": "yes Detroit,yes Washington,yes Washington,yes Florida St.,yes Furman,yes Villanova,yes Samford,yes Boston College,yes Temple,yes Fresno St.,yes Charleston,yes Stanford,yes St. Louis,yes Winnipeg,no New York I wins by over 1.5 goals,no Over 6.5 goals scored",
+      "yes_ask_dollars": "0.0016",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20264QWF4EK2ALF5DVB2-4JIOQXU5D",
+      "event_ticker": "KXMVECROSSCATEGORY-S20264QWF4EK2ALF5DVB2",
+      "title": "yes Bethune-Cookman,yes Saint Joseph's,yes Cincinnati,yes Villanova,yes Boston College,yes Charleston",
+      "yes_ask_dollars": "1.0000",
+      "no_ask_dollars": "0.9992",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026UZEKCK3GGSBHFXTM-66Y6Y6AC4",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026UZEKCK3GGSBHFXTM",
+      "title": "yes Cooper Flagg: 2+,yes Brandin Podziemski: 3+,no Yaxel Lendeborg: 3+,yes Cooper Flagg: 45+,yes Brandin Podziemski: 30+,yes Yaxel Lendeborg: 30+,yes Shai Gilgeous-Alexander: 40+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026VXLLTTQR4BADT75P-QYBGZ63SP",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026VXLLTTQR4BADT75P",
+      "title": "no Over 144.5 points,no Over 149.5 points,no Over 154.5 points,no Over 168.5 points,no Over 154.5 points,no Over 161.5 points,no Over 161.5 points,no Over 157.5 points,no Over 178.5 points,no Over 195.5 points,no Over 145.5 points,no Over 155.5 points,no Over 153.5 points,no Over 170.5 points,no Over 162.5 points,no Over 147.5 points,no Over 161.5 points,no Over 176.5 points,no Over 159.5 points,no Over 163.5 points,no Over 183.5 points,no Over 155.5 points,no Over 173.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20265IYU443R4VMQNWG6-UL53EZVZ3",
+      "event_ticker": "KXMVECROSSCATEGORY-S20265IYU443R4VMQNWG6",
+      "title": "yes Cooper Flagg: 20+,yes Brandin Podziemski: 10+,yes Yaxel Lendeborg: 10+,yes Daniss Jenkins: 10+,yes Isaiah Joe: 10+,no John Collins: 25+,yes Kevin Huerter: 5+,no Aday Mara: 20+,yes Isaiah Hartenstein: 5+,no Nique Clifford: 15+,no Nikola Topi\u0107: 15+,yes Anthony Davis: 25+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026O56KVAI5GPZVUT2W-AUPKBV3LP",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026O56KVAI5GPZVUT2W",
+      "title": "yes Immanuel Quickley: 6+,yes Trae Young: 8+,yes Immanuel Quickley: 20+,yes Anthony Davis: 20+,yes AJ Dybantsa: 15+,yes Kyshawn George: 10+,yes Trae Young: 10+,yes Collin Murray-Boyles: 6+,yes Anthony Davis: 12+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T00:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026OZAXKTJEY2BO7ORZ-CQXJHCGRR",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026OZAXKTJEY2BO7ORZ",
+      "title": "yes Daniss Jenkins: 2+,yes Isaiah Joe: 3+",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T01:00:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026W7HESN3ETGKOKCKG-PI3YO2PUZ",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026W7HESN3ETGKOKCKG",
+      "title": "yes Dallas,yes Detroit,yes Anthony Davis: 20+,yes Isaiah Hartenstein: 8+,yes Washington,yes New York I",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY0-S2026ESKWPJK36WAS4M3R-STML74W4E",
+      "event_ticker": "KXMVECROSSCATEGORY0-S2026ESKWPJK36WAS4M3R",
+      "title": "no Houston wins by over 13.5 points,no Buffalo wins by over 3.5 points,no Chicago wins by over 10.5 points,no Seattle wins by over 3.5 points",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-28T01:15:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026WFHMDBBGSE7LIFOL-5TNQXM6NS",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026WFHMDBBGSE7LIFOL",
+      "title": "no Over 62.5 points,yes Miami,yes San Antonio",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-26T00:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S20262HYQWLT7NRLRVJYX-GPOPH22C5",
+      "event_ticker": "KXMVECROSSCATEGORY-S20262HYQWLT7NRLRVJYX",
+      "title": "yes Oklahoma City,yes Dallas,yes Washington,no Washington wins by over 10.5 points,no Georgia Southern wins by over 13.5 points,yes Penn St.,yes UC Santa Barbara",
+      "yes_ask_dollars": "0.0000",
+      "no_ask_dollars": "1.0000",
+      "close_time": "2026-12-25T03:30:00Z",
+      "result": "",
+      "status": "active"
+    },
+    {
+      "ticker": "KXMVECROSSCATEGORY-S2026E3RHUT4SIZSPZ5W4-GLBEMJGOC",
+      "event_ticker": "KXMVECROSSCATEGORY-S2026E3RHUT4SIZSPZ5W4",
+      "title": "yes Duncan Robinson: 1+,yes Shai Gilgeous-Alexander: 1+,yes Immanuel Quickley: 1+,no Jamal Shead: 4+,yes Kyshawn George: 1+,yes Trae Young: 1+,yes Cooper Flagg: 1+,yes Brandin Podziemski: 1+,no Collin Murray-Boyles: 6+,no RJ Barrett: 8+,no Collin Murray-Boyles: 25+,no Immanuel Quickley: 30+,no Allen Graves: 10+,no Immanuel Quickley: 8+,no Jamison Battle: 8+,no Ja'Kobe Walter: 8+,no Trae Young: 6+",
       "yes_ask_dollars": "0.0000",
       "no_ask_dollars": "1.0000",
       "close_time": "2026-12-25T03:30:00Z",
