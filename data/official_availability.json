@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
-  "issued_at_utc": "2026-12-23T06:15:00+00:00",
-  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_15AM.pdf",
+  "issued_at_utc": "2026-12-23T19:30:00+00:00",
+  "source_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_30PM.pdf",
   "scope": "PARTIAL_MATCHED_ONLY",
   "rows": [
+    {
+      "game_id": "401910172",
+      "player_id": "1627752",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Taurean Prince",
+      "status": "Out"
+    },
     {
       "game_id": "401910172",
       "player_id": "1630552",
@@ -13,9 +20,30 @@
     },
     {
       "game_id": "401910172",
+      "player_id": "1630595",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Cade Cunningham",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910172",
       "player_id": "1630598",
       "tipoff_utc": "2026-12-24T00:00:00+00:00",
       "player_name": "Aaron Wiggins",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910172",
+      "player_id": "1631105",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Jalen Duren",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910172",
+      "player_id": "1642403",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Isaac Jones",
       "status": "Out"
     },
     {
@@ -47,6 +75,13 @@
       "status": "Out"
     },
     {
+      "game_id": "401910173",
+      "player_id": "1642859",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Jase Richardson",
+      "status": "Out"
+    },
+    {
       "game_id": "401910174",
       "player_id": "1631212",
       "tipoff_utc": "2026-12-24T00:00:00+00:00",
@@ -58,6 +93,13 @@
       "player_id": "1631215",
       "tipoff_utc": "2026-12-24T00:00:00+00:00",
       "player_name": "Khalifa Diop",
+      "status": "Available"
+    },
+    {
+      "game_id": "401910174",
+      "player_id": "1641807",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Norchad Omier",
       "status": "Out"
     },
     {
@@ -65,7 +107,7 @@
       "player_id": "1642281",
       "tipoff_utc": "2026-12-24T00:00:00+00:00",
       "player_name": "Jaylon Tyson",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910174",
@@ -73,6 +115,13 @@
       "tipoff_utc": "2026-12-24T00:00:00+00:00",
       "player_name": "Ernest Udeh, Jr.",
       "status": "Out"
+    },
+    {
+      "game_id": "401910174",
+      "player_id": "203076",
+      "tipoff_utc": "2026-12-24T00:00:00+00:00",
+      "player_name": "Anthony Davis",
+      "status": "Questionable"
     },
     {
       "game_id": "401910175",
@@ -86,7 +135,7 @@
       "player_id": "1629630",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Ja Morant",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910175",
@@ -114,7 +163,7 @@
       "player_id": "1642873",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Amari Williams",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910175",
@@ -149,7 +198,7 @@
       "player_id": "1630549",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Day'Ron Sharpe",
-      "status": "Questionable"
+      "status": "Available"
     },
     {
       "game_id": "401910176",
@@ -157,6 +206,13 @@
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Nolan Traore",
       "status": "Out"
+    },
+    {
+      "game_id": "401910177",
+      "player_id": "1630172",
+      "tipoff_utc": "2026-12-24T00:30:00+00:00",
+      "player_name": "Patrick Williams",
+      "status": "Questionable"
     },
     {
       "game_id": "401910177",
@@ -170,28 +226,28 @@
       "player_id": "1642352",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Keshad Johnson",
-      "status": "Questionable"
+      "status": "Available"
     },
     {
       "game_id": "401910177",
       "player_id": "1642855",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Noa Essengue",
-      "status": "Questionable"
+      "status": "Doubtful"
     },
     {
       "game_id": "401910177",
       "player_id": "1643410",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Caleb Wilson",
-      "status": "Doubtful"
+      "status": "Out"
     },
     {
       "game_id": "401910177",
       "player_id": "1643621",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Tre Donaldson",
-      "status": "Questionable"
+      "status": "Available"
     },
     {
       "game_id": "401910177",
@@ -282,7 +338,7 @@
       "player_id": "1641712",
       "tipoff_utc": "2026-12-24T00:30:00+00:00",
       "player_name": "Rayan Rupert",
-      "status": "Doubtful"
+      "status": "Probable"
     },
     {
       "game_id": "401910179",
@@ -307,9 +363,30 @@
     },
     {
       "game_id": "401910180",
+      "player_id": "1627751",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Jakob Poeltl",
+      "status": "Questionable"
+    },
+    {
+      "game_id": "401910180",
       "player_id": "1629660",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Ty Jerome",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910180",
+      "player_id": "1630567",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Scottie Barnes",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910180",
+      "player_id": "1631218",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Trayce Jackson-Davis",
       "status": "Out"
     },
     {
@@ -331,7 +408,14 @@
       "player_id": "1642377",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Jaylen Wells",
-      "status": "Doubtful"
+      "status": "Questionable"
+    },
+    {
+      "game_id": "401910180",
+      "player_id": "1642419",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Jamison Battle",
+      "status": "Questionable"
     },
     {
       "game_id": "401910180",
@@ -345,6 +429,13 @@
       "player_id": "1643510",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Karim López",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910180",
+      "player_id": "1643558",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Jaden Bradley",
       "status": "Out"
     },
     {
@@ -366,7 +457,7 @@
       "player_id": "1629639",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Tyler Herro",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910181",
@@ -380,7 +471,7 @@
       "player_id": "1630545",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Terrence Shannon Jr",
-      "status": "Questionable"
+      "status": "Out"
     },
     {
       "game_id": "401910181",
@@ -401,7 +492,7 @@
       "player_id": "1642912",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Isaiah Evans",
-      "status": "Out"
+      "status": "Available"
     },
     {
       "game_id": "401910181",
@@ -412,6 +503,20 @@
     },
     {
       "game_id": "401910182",
+      "player_id": "1627936",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Alex Caruso",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910182",
+      "player_id": "1629627",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Zion Williamson",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910182",
       "player_id": "1631097",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Bennedict Mathurin",
@@ -419,10 +524,24 @@
     },
     {
       "game_id": "401910182",
+      "player_id": "1631119",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Jaylin Williams",
+      "status": "Out"
+    },
+    {
+      "game_id": "401910182",
       "player_id": "1631255",
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Karlo Matković",
-      "status": "Questionable"
+      "status": "Out"
+    },
+    {
+      "game_id": "401910182",
+      "player_id": "1642349",
+      "tipoff_utc": "2026-12-24T01:00:00+00:00",
+      "player_name": "Ajay Mitchell",
+      "status": "Out"
     },
     {
       "game_id": "401910182",
@@ -451,6 +570,13 @@
       "tipoff_utc": "2026-12-24T01:00:00+00:00",
       "player_name": "Malik Dia",
       "status": "Out"
+    },
+    {
+      "game_id": "401910183",
+      "player_id": "1626162",
+      "tipoff_utc": "2026-12-24T02:00:00+00:00",
+      "player_name": "Kelly Oubre Jr.",
+      "status": "Questionable"
     },
     {
       "game_id": "401910183",
