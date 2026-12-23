@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-22T19:40:45.718185+00:00",
+  "updated_at_utc": "2026-12-23T01:49:26.843293+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
   "matched_headline_count": 20,
-  "forecast_rows": 6588,
+  "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
     "2026-11-23",
@@ -35,7 +35,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "warnings": [
     "Headlines are not official injury or starting-lineup confirmations.",
@@ -45,11 +46,158 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Yahoo Perfect 5: Luka Dončić and Jaylen Brown lead my Wednesday lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-luka-doncic-and-jaylen-brown-lead-my-wednesday-lineup-003802853.html",
+      "published_at_utc": "2026-12-23T00:38:02+00:00",
+      "matched_players": [
+        "Jaylen Brown"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks fire GM Jon Horst in wake of Gary Trent Jr. cap circumvention penalties",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-fire-gm-jon-horst-231549694.html",
+      "published_at_utc": "2026-12-22T23:15:49+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ladies and gentlemen, Devin Booker, shooting guard",
+      "url": "https://sports.yahoo.com/nba/articles/ladies-gentlemen-devin-booker-shooting-230000441.html",
+      "published_at_utc": "2026-12-22T23:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James Harden showed how the Cavs defense can turn things around",
+      "url": "https://sports.yahoo.com/nba/articles/james-harden-showed-cavs-defense-230000585.html",
+      "published_at_utc": "2026-12-22T23:00:00+00:00",
+      "matched_players": [
+        "James Harden"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Walker Kessler feels the Lakers’ ‘fun basketball’ is bringing out the best in the team",
+      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-feels-lakers-fun-225314680.html",
+      "published_at_utc": "2026-12-22T22:53:14+00:00",
+      "matched_players": [
+        "Walker Kessler"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks firing longtime GM Jon Horst after suspension, Gary Trent Jr. salary cap circumvention scandal",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-firing-longtime-gm-jon-horst-after-suspension-gary-trent-jr-salary-cap-circumvention-scandal-225929971.html",
+      "published_at_utc": "2026-12-22T22:51:22+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid, LeBron James ruled out vs. Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-lebron-james-ruled-223744033.html",
+      "published_at_utc": "2026-12-22T22:37:44+00:00",
+      "matched_players": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-rule-out-stephen-curry-for-tuesdays-game-vs-cooper-flagg-mavericks-due-to-injury-management-221713486.html",
+      "published_at_utc": "2026-12-22T22:16:16+00:00",
+      "matched_players": [
+        "Cooper Flagg",
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks Reacts Survey: Was the Gary Trent Jr. cap circumvention punishment fair?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-gary-trent-220110149.html",
+      "published_at_utc": "2026-12-22T22:01:10+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Justice for Kevin Durant?",
+      "url": "https://sports.yahoo.com/nba/articles/justice-kevin-durant-220000530.html",
+      "published_at_utc": "2026-12-22T22:00:00+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kevin Durant’s breakup with Nike gets ugly as grim reality revealed",
+      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-breakup-nike-gets-212745694.html",
+      "published_at_utc": "2026-12-22T21:27:45+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Aaron Gordon took trade to Clippers personally: 'I will be looking to kill Denver every time'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/aaron-gordon-took-trade-to-clippers-personally-i-will-be-looking-to-kill-denver-every-time-204200953.html",
+      "published_at_utc": "2026-12-22T20:42:00+00:00",
+      "matched_players": [
+        "Aaron Gordon"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Aaron Gordon on trade to Clippers: 'This is something that you take personally'",
+      "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-clippers-something-203937326.html",
+      "published_at_utc": "2026-12-22T20:39:37+00:00",
+      "matched_players": [
+        "Aaron Gordon"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Are the Mavericks really ‘expected to make a run at’ Zach LaVine?",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-really-expected-run-zach-195919920.html",
+      "published_at_utc": "2026-12-22T19:59:19+00:00",
+      "matched_players": [
+        "Zach LaVine"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James compares Luka Doncic to Celtics legend ahead of Christmas showdown",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-compares-luka-doncic-195355832.html",
+      "published_at_utc": "2026-12-22T19:53:55+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
       "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
       "published_at_utc": "2026-12-22T19:32:48+00:00",
       "matched_players": [
         "Josh Hart"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick credited Jake LaRavia, Ziaire Williams for final defensive stop against Pacers",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-credited-jake-laravia-192347910.html",
+      "published_at_utc": "2026-12-22T19:23:47+00:00",
+      "matched_players": [
+        "Jake LaRavia",
+        "Ziaire Williams"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -72,349 +220,212 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Clippers star Aaron Gordon vows to ‘kill Denver’ after unfiltered admission",
-      "url": "https://sports.yahoo.com/nba/articles/clippers-star-aaron-gordon-vows-165132245.html",
-      "published_at_utc": "2026-12-22T16:51:32+00:00",
+      "title": "No, Jalen Brunson and Gary Trent Jr.’s contract situations aren’t the same",
+      "url": "https://sports.yahoo.com/nba/articles/no-jalen-brunson-gary-trent-180000793.html",
+      "published_at_utc": "2026-12-22T18:00:00+00:00",
       "matched_players": [
-        "Aaron Gordon"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Should the Lakers include Cameron Carr in trade talks?",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-cameron-carr-trade-talks-162400886.html",
-      "published_at_utc": "2026-12-22T16:24:00+00:00",
-      "matched_players": [
-        "Cameron Carr"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘All hell breaking loose’",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-smith-hints-lebron-james-161451664.html",
-      "published_at_utc": "2026-12-22T16:14:51+00:00",
-      "matched_players": [
-        "Kevin Durant",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ben Saraf finding balance between aggressiveness and control on Long Island",
-      "url": "https://sports.yahoo.com/nba/articles/ben-saraf-finding-balance-between-132155575.html",
-      "published_at_utc": "2026-12-22T13:21:55+00:00",
-      "matched_players": [
-        "Ben Saraf"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Aaron Gordon takes Nuggets trade personally, vows to 'kill Denver' after Clippers debut",
-      "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-takes-nuggets-trade-124513734.html",
-      "published_at_utc": "2026-12-22T12:45:13+00:00",
-      "matched_players": [
-        "Aaron Gordon"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves ditches Hillbilly Kobe for new moniker; desires LA above all else",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-ditches-hillbilly-kobe-124500306.html",
-      "published_at_utc": "2026-12-22T12:45:00+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
-      "url": "https://sports.yahoo.com/nba/articles/trae-young-struggled-clutch-wizards-120000631.html",
-      "published_at_utc": "2026-12-22T12:00:00+00:00",
-      "matched_players": [
-        "Trae Young"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Swanson: Aaron Gordon must cope with falling into middle of Clippers' post-Kawhi hangover",
-      "url": "https://sports.yahoo.com/nba/articles/swanson-aaron-gordon-must-cope-120000058.html",
-      "published_at_utc": "2026-12-22T12:00:00+00:00",
-      "matched_players": [
-        "Aaron Gordon"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why have the Rockets been better without Amen Thompson?",
-      "url": "https://sports.yahoo.com/nba/articles/why-rockets-better-without-amen-115326923.html",
-      "published_at_utc": "2026-12-22T11:53:26+00:00",
-      "matched_players": [
-        "Amen Thompson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Risers: Cooper Flagg, Devin Booker, Jalen Suggs Heating Up",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-risers-cooper-flagg-093400585.html",
-      "published_at_utc": "2026-12-22T09:34:00+00:00",
-      "matched_players": [
-        "Cooper Flagg",
-        "Devin Booker",
-        "Jalen Suggs"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers vs. Pacers Player Grades: Luka Dončić, Walker Kessler lead the way",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-pacers-player-grades-091135336.html",
-      "published_at_utc": "2026-12-22T09:11:35+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Walker Kessler’s dominance on boards leads Lakers to fifth-straight win",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-dominance-boards-leads-072416240.html",
-      "published_at_utc": "2026-12-22T07:24:16+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jake LaRavia gets another Lakers game-sealing defensive stop in win over Pacers",
-      "url": "https://sports.yahoo.com/nba/articles/jake-laravia-gets-another-lakers-055946226.html",
-      "published_at_utc": "2026-12-22T05:59:46+00:00",
-      "matched_players": [
-        "Jake LaRavia"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant addresses Nike breakup: ‘Shocked and saddened’",
-      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-addresses-nike-breakup-051855800.html",
-      "published_at_utc": "2026-12-22T05:18:55+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jordi Fernandez defends Nets’ Mikel Brown Jr. plan: ‘The right steps’",
-      "url": "https://sports.yahoo.com/nba/articles/jordi-fernandez-defends-nets-mikel-051402749.html",
-      "published_at_utc": "2026-12-22T05:14:02+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ex-Lakers guard takes ‘dumpster fire’ Nike to task after stunning Kevin Durant dismissal",
-      "url": "https://sports.yahoo.com/sports-business/articles/ex-lakers-guard-takes-dumpster-050803761.html",
-      "published_at_utc": "2026-12-22T05:08:03+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Orlando to Barclays in 12 Hours: Inside Joshua Jefferson’s Impossible Monday",
-      "url": "https://sports.yahoo.com/nba/articles/orlando-barclays-12-hours-inside-044637370.html",
-      "published_at_utc": "2026-12-22T04:46:37+00:00",
-      "matched_players": [
-        "Joshua Jefferson"
+        "Gary Trent Jr.",
+        "Jalen Brunson"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
-      "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
-      "published_at_utc": "2026-12-22T19:32:48+00:00",
+      "title": "Yahoo Perfect 5: Luka Dončić and Jaylen Brown lead my Wednesday lineup",
+      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-luka-doncic-and-jaylen-brown-lead-my-wednesday-lineup-003802853.html",
+      "published_at_utc": "2026-12-23T00:38:02+00:00",
       "matched_players": [
-        "Josh Hart"
+        "Jaylen Brown"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Christmas Day preview + Los Angeles Sparks offseason outlook, Aces check-in",
-      "url": "https://sports.yahoo.com/nba/article/christmas-day-preview--los-angeles-sparks-offseason-outlook-aces-check-in-185834546.html",
-      "published_at_utc": "2026-12-22T18:58:34+00:00",
+      "title": "Nancy and Bill Laurie win NBA's Las Vegas expansion team with a $13-billion bid",
+      "url": "https://sports.yahoo.com/nba/articles/nancy-bill-laurie-win-nbas-001225771.html",
+      "published_at_utc": "2026-12-23T00:12:25+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic’s joke after the Lakers’ win was very revealing",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-joke-lakers-win-184618424.html",
-      "published_at_utc": "2026-12-22T18:46:18+00:00",
+      "title": "Betr Promo Code YAHOOBONUS: Get Up To $100 Back Plus A Mystery Free Entry For Tuesday's Thunder-Pistons",
+      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-get-up-to-100-back-plus-a-mystery-free-entry-for-tuesdays-thunder-pistons-000000453.html",
+      "published_at_utc": "2026-12-23T00:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back'",
-      "url": "https://sports.yahoo.com/nba/article/lebron-james-on-facing-son-bronny-on-christmas-ill-probably-take-my-christmas-gift-back-183725799.html",
-      "published_at_utc": "2026-12-22T18:37:25+00:00",
+      "title": "NBA approves new franchise in Las Vegas",
+      "url": "https://sports.yahoo.com/nba/articles/nba-approves-franchise-las-vegas-235225797.html",
+      "published_at_utc": "2026-12-22T23:52:25+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How to watch Warriors vs. Mavericks",
+      "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-mavericks-233000044.html",
+      "published_at_utc": "2026-12-22T23:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jon Horst fired as Bucks general manager",
+      "url": "https://sports.yahoo.com/nba/articles/jon-horst-fired-bucks-general-232645595.html",
+      "published_at_utc": "2026-12-22T23:26:45+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-fire-gm-jon-horst-231958902.html",
+      "published_at_utc": "2026-12-22T23:19:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks fire GM Jon Horst in wake of Gary Trent Jr. cap circumvention penalties",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-fire-gm-jon-horst-231549694.html",
+      "published_at_utc": "2026-12-22T23:15:49+00:00",
       "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors rule out $160 million worth of salary, including Steph Curry, for Mavs game",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rule-160-million-worth-230033337.html",
+      "published_at_utc": "2026-12-22T23:00:33+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ladies and gentlemen, Devin Booker, shooting guard",
+      "url": "https://sports.yahoo.com/nba/articles/ladies-gentlemen-devin-booker-shooting-230000441.html",
+      "published_at_utc": "2026-12-22T23:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wizards vs Raptors Discussion",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-raptors-discussion-230000744.html",
+      "published_at_utc": "2026-12-22T23:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James Harden showed how the Cavs defense can turn things around",
+      "url": "https://sports.yahoo.com/nba/articles/james-harden-showed-cavs-defense-230000585.html",
+      "published_at_utc": "2026-12-22T23:00:00+00:00",
+      "matched_players": [
+        "James Harden"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "New youth basketball league comes front and center amid NBA stars' Nike contracts",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/youth-basketball-league-comes-front-225810211.html",
+      "published_at_utc": "2026-12-22T22:58:10+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks fire suspended GM Jon Horst in midst of ugly start to season",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-fire-suspended-gm-jon-225551082.html",
+      "published_at_utc": "2026-12-22T22:55:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Walker Kessler feels the Lakers’ ‘fun basketball’ is bringing out the best in the team",
+      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-feels-lakers-fun-225314680.html",
+      "published_at_utc": "2026-12-22T22:53:14+00:00",
+      "matched_players": [
+        "Walker Kessler"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks firing longtime GM Jon Horst after suspension, Gary Trent Jr. salary cap circumvention scandal",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-firing-longtime-gm-jon-horst-after-suspension-gary-trent-jr-salary-cap-circumvention-scandal-225929971.html",
+      "published_at_utc": "2026-12-22T22:51:22+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+      "url": "https://sports.yahoo.com/nba/articles/nba-awards-expansion-franchise-las-224559249.html",
+      "published_at_utc": "2026-12-22T22:45:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Joel Embiid, LeBron James ruled out vs. Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-lebron-james-ruled-223744033.html",
+      "published_at_utc": "2026-12-22T22:37:44+00:00",
+      "matched_players": [
+        "Joel Embiid",
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How to watch Dallas Mavericks vs Golden State Warriors: TV/live stream info for tonight's game",
-      "url": "https://sports.yahoo.com/nba/articles/watch-dallas-mavericks-vs-golden-183348396.html",
-      "published_at_utc": "2026-12-22T18:33:48+00:00",
+      "title": "How does the NBA expansion draft work? Rules, protected players and what to know",
+      "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-draft-rules-223717112.html",
+      "published_at_utc": "2026-12-22T22:37:17+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Josh Hart: If Knicks don't turn things around, 'trades will be made, trades will happen'",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-knicks-dont-turn-183015563.html",
-      "published_at_utc": "2026-12-22T18:30:15+00:00",
+      "title": "The NBA is officially headed to Las Vegas after unanimous expansion vote",
+      "url": "https://sports.yahoo.com/nba/articles/nba-officially-headed-las-vegas-223715609.html",
+      "published_at_utc": "2026-12-22T22:37:15+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management'",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-rule-out-stephen-curry-for-tuesdays-game-vs-cooper-flagg-mavericks-due-to-injury-management-221713486.html",
+      "published_at_utc": "2026-12-22T22:16:16+00:00",
       "matched_players": [
-        "Josh Hart"
+        "Cooper Flagg",
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers’ history suggests Larry O’Brien Trophy is coming to LA this season",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-history-suggests-larry-o-175809114.html",
-      "published_at_utc": "2026-12-22T17:58:09+00:00",
+      "title": "NBA governors unanimously approve Las Vegas expansion team, led by Nancy and Bill Laurie ownership group",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-governors-unanimously-approve-las-vegas-expansion-team-led-by-nancy-and-bill-laurie-ownership-group-220956613.html",
+      "published_at_utc": "2026-12-22T22:09:56+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How to watch Detroit Pistons vs Oklahoma City Thunder: TV/live stream info for tonight's game",
-      "url": "https://sports.yahoo.com/nba/articles/watch-detroit-pistons-vs-oklahoma-174940593.html",
-      "published_at_utc": "2026-12-22T17:49:40+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Taylor Swift makes controversial appearance on Knicks’ championship SI cover",
-      "url": "https://sports.yahoo.com/nba/articles/taylor-swift-makes-controversial-appearance-172236812.html",
-      "published_at_utc": "2026-12-22T17:22:36+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic on Lakers’ breakout big man — ‘It’s going to be hard to beat us’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-breakout-big-171430793.html",
-      "published_at_utc": "2026-12-22T17:14:30+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Which of the 30 NBA teams have been gifts under the fantasy basketball tree so far?",
-      "url": "https://sports.yahoo.com/fantasy/article/which-of-the-30-nba-teams-have-been-gifts-under-the-fantasy-basketball-tree-so-far-171358132.html",
-      "published_at_utc": "2026-12-22T17:13:58+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavaliers are past moral victories: Watching the Market Dec. 14 – 21",
-      "url": "https://sports.yahoo.com/nba/articles/cavaliers-past-moral-victories-watching-170000978.html",
-      "published_at_utc": "2026-12-22T17:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "An absolute last minute Warriors-based holiday gift guide",
-      "url": "https://shopping.yahoo.com/gift-ideas/articles/absolute-last-minute-warriors-based-170000941.html",
-      "published_at_utc": "2026-12-22T17:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pistons vs. Thunder preview: Two teams refuse to let injuries get them down",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-thunder-preview-two-170000147.html",
-      "published_at_utc": "2026-12-22T17:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Predicting the outcome of the Toronto Raptors’ next six games",
-      "url": "https://sports.yahoo.com/nba/articles/predicting-outcome-toronto-raptors-next-170000433.html",
-      "published_at_utc": "2026-12-22T17:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Clippers star Aaron Gordon vows to ‘kill Denver’ after unfiltered admission",
-      "url": "https://sports.yahoo.com/nba/articles/clippers-star-aaron-gordon-vows-165132245.html",
-      "published_at_utc": "2026-12-22T16:51:32+00:00",
+      "title": "Bucks Reacts Survey: Was the Gary Trent Jr. cap circumvention punishment fair?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-gary-trent-220110149.html",
+      "published_at_utc": "2026-12-22T22:01:10+00:00",
       "matched_players": [
-        "Aaron Gordon"
+        "Gary Trent Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How much are Knicks vs. Spurs Finals rematch tickets on Christmas Day?",
-      "url": "https://sports.yahoo.com/nba/articles/much-knicks-vs-spurs-finals-163447467.html",
-      "published_at_utc": "2026-12-22T16:34:47+00:00",
+      "title": "Five takeaways from the Knicks’ loss against the Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/five-takeaways-knicks-loss-against-220000580.html",
+      "published_at_utc": "2026-12-22T22:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sports Illustrated names two championship teams Sportsperson of the Year for 2026",
-      "url": "https://sports.yahoo.com/general/articles/sports-illustrated-names-two-championship-162752488.html",
-      "published_at_utc": "2026-12-22T16:27:52+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Should the Lakers include Cameron Carr in trade talks?",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-cameron-carr-trade-talks-162400886.html",
-      "published_at_utc": "2026-12-22T16:24:00+00:00",
+      "title": "Justice for Kevin Durant?",
+      "url": "https://sports.yahoo.com/nba/articles/justice-kevin-durant-220000530.html",
+      "published_at_utc": "2026-12-22T22:00:00+00:00",
       "matched_players": [
-        "Cameron Carr"
+        "Kevin Durant"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen A. Smith hints at LeBron James drama after Kevin Durant’s shocking Nike exit: ‘All hell breaking loose’",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-smith-hints-lebron-james-161451664.html",
-      "published_at_utc": "2026-12-22T16:14:51+00:00",
-      "matched_players": [
-        "Kevin Durant",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ defensive stopper shows doing homework pays; LA on statistical road to a title",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-defensive-stopper-shows-doing-155542967.html",
-      "published_at_utc": "2026-12-22T15:55:42+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Maine Celtics have a chance to secure the Winter Showcase Championship",
-      "url": "https://sports.yahoo.com/nba/articles/maine-celtics-chance-secure-winter-155504257.html",
-      "published_at_utc": "2026-12-22T15:55:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Who would the Sixers protect in an NBA expansion draft?",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-protect-nba-expansion-draft-154757281.html",
-      "published_at_utc": "2026-12-22T15:47:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks Bulletin: ‘Changes are going to be made and trades are going to happen’",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-changes-going-made-153000810.html",
-      "published_at_utc": "2026-12-22T15:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavaliers 107, Knicks 100: “Ship is sinking.”",
-      "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-ship-134453924.html",
-      "published_at_utc": "2026-12-22T13:44:53+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
