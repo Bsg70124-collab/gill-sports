@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-23T10:59:12.997304+00:00",
+  "updated_at_utc": "2026-12-23T19:22:09.693272+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
-  "headline_count": 50,
-  "matched_headline_count": 18,
+  "headline_count": 49,
+  "matched_headline_count": 11,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,6 +46,60 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "NBA Week 10 Injury Report: Joel Embiid to miss time with ankle sprain, bone bruise",
+      "url": "https://sports.yahoo.com/fantasy/articles/nba-week-10-injury-report-190321554.html",
+      "published_at_utc": "2026-12-23T19:03:21+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs Jaylon Tyson to miss time with ankle injury",
+      "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
+      "published_at_utc": "2026-12-23T17:43:00+00:00",
+      "matched_players": [
+        "Jaylon Tyson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors’ desperate plan to stop Cooper Flagg blows up in their faces",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-desperate-plan-stop-cooper-164220256.html",
+      "published_at_utc": "2026-12-23T16:42:20+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers are thriving without LeBron James ahead of his Christmas return",
+      "url": "https://sports.yahoo.com/nba/article/lakers-are-thriving-without-lebron-james-ahead-of-his-christmas-return-154036781.html",
+      "published_at_utc": "2026-12-23T15:40:36+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rookie Report Card Dec. 23: Yaxel Landeborg gets an 'A' while AJ Dybantsa is a B+",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/rookie-report-card-dec-23-130000418.html",
+      "published_at_utc": "2026-12-23T13:00:00+00:00",
+      "matched_players": [
+        "AJ Dybantsa"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jayson Tatum is heating up",
+      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-heating-110000109.html",
+      "published_at_utc": "2026-12-23T11:00:00+00:00",
+      "matched_players": [
+        "Jayson Tatum"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Cooper Flagg scores 29 in first game as 20-year-old as Mavs down Warriors",
       "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-scores-29-first-075502690.html",
       "published_at_utc": "2026-12-23T07:55:02+00:00",
@@ -82,325 +136,198 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers interested in trading for Brook Lopez, but Clippers asking price may be too steep",
+      "title": "The challenge Lakers face in Brook Lopez trade pursuit",
       "url": "https://sports.yahoo.com/nba/articles/lakers-interested-trading-brook-lopez-040120040.html",
       "published_at_utc": "2026-12-23T04:01:20+00:00",
       "matched_players": [
         "Brook Lopez"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Mavericks injury report: Steph Curry, Draymond Green, Kyrie Irving out",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-mavericks-injury-report-024136031.html",
-      "published_at_utc": "2026-12-23T02:41:36+00:00",
-      "matched_players": [
-        "Draymond Green",
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jalen Brunson’s Knicks injury absence might not be a long one",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-injury-absence-021638019.html",
-      "published_at_utc": "2026-12-23T02:16:38+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yahoo Perfect 5: Luka Dončić and Jaylen Brown lead my Wednesday lineup",
-      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-luka-doncic-and-jaylen-brown-lead-my-wednesday-lineup-003802853.html",
-      "published_at_utc": "2026-12-23T00:38:02+00:00",
-      "matched_players": [
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks “likely to move on from Ryan Rollins”",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-likely-move-ryan-rollins-002718252.html",
-      "published_at_utc": "2026-12-23T00:27:18+00:00",
-      "matched_players": [
-        "Ryan Rollins"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors get a glimpse of daunting future in loss to Cooper Flagg's Mavericks",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-glimpse-daunting-future-loss-235059065.html",
-      "published_at_utc": "2026-12-22T23:50:59+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks fire GM Jon Horst in wake of Gary Trent Jr. cap circumvention penalties",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-fire-gm-jon-horst-231549694.html",
-      "published_at_utc": "2026-12-22T23:15:49+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ladies and gentlemen, Devin Booker, shooting guard",
-      "url": "https://sports.yahoo.com/nba/articles/ladies-gentlemen-devin-booker-shooting-230000441.html",
-      "published_at_utc": "2026-12-22T23:00:00+00:00",
-      "matched_players": [
-        "Devin Booker"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "James Harden showed how the Cavs defense can turn things around",
-      "url": "https://sports.yahoo.com/nba/articles/james-harden-showed-cavs-defense-230000585.html",
-      "published_at_utc": "2026-12-22T23:00:00+00:00",
-      "matched_players": [
-        "James Harden"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Walker Kessler feels the Lakers’ ‘fun basketball’ is bringing out the best in the team",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-feels-lakers-fun-225314680.html",
-      "published_at_utc": "2026-12-22T22:53:14+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks firing longtime GM Jon Horst after suspension, Gary Trent Jr. salary cap circumvention scandal",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-firing-longtime-gm-jon-horst-after-suspension-gary-trent-jr-salary-cap-circumvention-scandal-225929971.html",
-      "published_at_utc": "2026-12-22T22:51:22+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Joel Embiid, LeBron James ruled out vs. Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-lebron-james-ruled-223744033.html",
-      "published_at_utc": "2026-12-22T22:37:44+00:00",
-      "matched_players": [
-        "Joel Embiid",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management'",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-rule-out-stephen-curry-for-tuesdays-game-vs-cooper-flagg-mavericks-due-to-injury-management-221713486.html",
-      "published_at_utc": "2026-12-22T22:16:16+00:00",
-      "matched_players": [
-        "Cooper Flagg",
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks Reacts Survey: Was the Gary Trent Jr. cap circumvention punishment fair?",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-gary-trent-220110149.html",
-      "published_at_utc": "2026-12-22T22:01:10+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Game Preview: San Antonio Spurs vs. Brooklyn Nets",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000177.html",
-      "published_at_utc": "2026-12-23T08:00:00+00:00",
+      "title": "NBA Week 10 Injury Report: Joel Embiid to miss time with ankle sprain, bone bruise",
+      "url": "https://sports.yahoo.com/fantasy/articles/nba-week-10-injury-report-190321554.html",
+      "published_at_utc": "2026-12-23T19:03:21+00:00",
+      "matched_players": [
+        "Joel Embiid"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A Kevin O’Christmas Carol: 30 NBA teams, 3 ghosts & 1 naughty list",
+      "url": "https://sports.yahoo.com/nba/article/a-kevin-ochristmas-carol-30-nba-teams-3-ghosts--1-naughty-list-180626728.html",
+      "published_at_utc": "2026-12-23T18:06:26+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg scores 29 in first game as 20-year-old as Mavs down Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-scores-29-first-075502690.html",
-      "published_at_utc": "2026-12-23T07:55:02+00:00",
+      "title": "Cavs Jaylon Tyson to miss time with ankle injury",
+      "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
+      "published_at_utc": "2026-12-23T17:43:00+00:00",
+      "matched_players": [
+        "Jaylon Tyson"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Former Lakers guard Shannon Brown's rant leads Monica to reveal his schizophrenia diagnosis",
+      "url": "https://sports.yahoo.com/nba/articles/former-lakers-guard-shannon-browns-173654486.html",
+      "published_at_utc": "2026-12-23T17:36:54+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How long can Mike Gansey wait to acquire a big man?",
+      "url": "https://sports.yahoo.com/nba/articles/long-mike-gansey-wait-acquire-171147645.html",
+      "published_at_utc": "2026-12-23T17:11:47+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pro Blue Hoops: Michigan rookies making big impacts to begin NBA careers",
+      "url": "https://sports.yahoo.com/nba/articles/pro-blue-hoops-michigan-rookies-170000815.html",
+      "published_at_utc": "2026-12-23T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors’ desperate plan to stop Cooper Flagg blows up in their faces",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-desperate-plan-stop-cooper-164220256.html",
+      "published_at_utc": "2026-12-23T16:42:20+00:00",
       "matched_players": [
         "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "New trade rumor might reveal Utah’s plan",
-      "url": "https://sports.yahoo.com/nba/articles/trade-rumor-might-reveal-utah-072818895.html",
-      "published_at_utc": "2026-12-23T07:28:18+00:00",
+      "title": "The Suns’ identity is being rebuilt in real time",
+      "url": "https://sports.yahoo.com/nba/articles/suns-identity-being-rebuilt-real-160000621.html",
+      "published_at_utc": "2026-12-23T16:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors vs. Mavericks player grades: Brandin Podziemski has career game in loss",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-mavericks-player-grades-070732138.html",
-      "published_at_utc": "2026-12-23T07:07:32+00:00",
-      "matched_players": [
-        "Brandin Podziemski"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: Knicks vs. Jazz, December 23, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-jazz-070000875.html",
-      "published_at_utc": "2026-12-23T07:00:00+00:00",
+      "title": "Cavs at Wizards: Preview, how to watch, odds, and injury report",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-wizards-preview-watch-odds-160000120.html",
+      "published_at_utc": "2026-12-23T16:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Keaton Wagler ties Clippers shooting low in rough first start",
-      "url": "https://sports.yahoo.com/nba/articles/keaton-wagler-ties-clippers-shooting-061423465.html",
-      "published_at_utc": "2026-12-23T06:14:23+00:00",
-      "matched_players": [
-        "Keaton Wagler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 thoughts as the Mavericks pull out a 128-118 win over the Golden State Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-pull-128-060908312.html",
-      "published_at_utc": "2026-12-23T06:09:08+00:00",
+      "title": "Tar Heels in the NBA: Christmas week update",
+      "url": "https://sports.yahoo.com/nba/articles/tar-heels-nba-christmas-week-160000966.html",
+      "published_at_utc": "2026-12-23T16:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Maine Celtics win winter showcase championship",
-      "url": "https://sports.yahoo.com/nba/articles/maine-celtics-win-winter-showcase-051357044.html",
-      "published_at_utc": "2026-12-23T05:13:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Houston Rockets vs. Philadelphia 76ers game preview",
-      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-philadelphia-76ers-050000733.html",
-      "published_at_utc": "2026-12-23T05:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James to miss game vs. Rockets with back injury amid 76ers' losing skid",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-to-miss-game-vs-rockets-with-back-injury-amid-76ers-losing-skid-051605042.html",
-      "published_at_utc": "2026-12-23T04:02:31+00:00",
+      "title": "Lakers are thriving without LeBron James ahead of his Christmas return",
+      "url": "https://sports.yahoo.com/nba/article/lakers-are-thriving-without-lebron-james-ahead-of-his-christmas-return-154036781.html",
+      "published_at_utc": "2026-12-23T15:40:36+00:00",
       "matched_players": [
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers interested in trading for Brook Lopez, but Clippers asking price may be too steep",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-interested-trading-brook-lopez-040120040.html",
-      "published_at_utc": "2026-12-23T04:01:20+00:00",
+      "title": "Milwaukee Bucks vs. Minnesota Timberwolves Preview & Game Thread: Let’s play Ball",
+      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-minnesota-timberwolves-150000476.html",
+      "published_at_utc": "2026-12-23T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets vs. Spurs preview: A tall task before Christmas",
+      "url": "https://sports.yahoo.com/nba/articles/nets-vs-spurs-preview-tall-145017237.html",
+      "published_at_utc": "2026-12-23T14:50:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bobby Jones: An Appreciation",
+      "url": "https://sports.yahoo.com/nba/articles/bobby-jones-appreciation-144427009.html",
+      "published_at_utc": "2026-12-23T14:44:27+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "5 young NBA players who are completely flying under the radar",
+      "url": "https://sports.yahoo.com/nba/articles/5-young-nba-players-completely-140018664.html",
+      "published_at_utc": "2026-12-23T14:00:18+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘You’d have to ask him that’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-d-ask-him-140000225.html",
+      "published_at_utc": "2026-12-23T14:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Winners & Sinners, Week 9: A franchise-altering affair",
+      "url": "https://sports.yahoo.com/nba/articles/winners-sinners-week-9-franchise-140000295.html",
+      "published_at_utc": "2026-12-23T14:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘They were ready’ | Young Wizards lead late surge in win over Raptors",
+      "url": "https://sports.yahoo.com/nba/articles/were-ready-young-wizards-lead-133000726.html",
+      "published_at_utc": "2026-12-23T13:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Bucks are GMing by committee. Should fans be worried?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-gming-committee-fans-worried-133000227.html",
+      "published_at_utc": "2026-12-23T13:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rookie Report Card Dec. 23: Yaxel Landeborg gets an 'A' while AJ Dybantsa is a B+",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/rookie-report-card-dec-23-130000418.html",
+      "published_at_utc": "2026-12-23T13:00:00+00:00",
       "matched_players": [
-        "Brook Lopez"
+        "AJ Dybantsa"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Pistons at Thunder final score: No Cade, No Duren, No Problem",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-thunder-final-score-no-035924872.html",
-      "published_at_utc": "2026-12-23T03:59:24+00:00",
+      "title": "NBA power rankings: Are the Knicks descending into a mini-rebuild?",
+      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-descending-121354051.html",
+      "published_at_utc": "2026-12-23T12:13:54+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors rookie’s college coach admits to misleading him about NBA experience",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-college-coach-admits-031417799.html",
-      "published_at_utc": "2026-12-23T03:14:17+00:00",
+      "title": "The Celtics’ synergy sets them apart",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-synergy-sets-them-apart-120000966.html",
+      "published_at_utc": "2026-12-23T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Toronto starts road trip with loss amid injury woes",
-      "url": "https://sports.yahoo.com/nba/articles/toronto-starts-road-trip-loss-030934670.html",
-      "published_at_utc": "2026-12-23T03:09:34+00:00",
+      "title": "History-making Hawks? Comparing recent starts",
+      "url": "https://sports.yahoo.com/nba/articles/history-making-hawks-comparing-recent-120000669.html",
+      "published_at_utc": "2026-12-23T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Derrick Rose, Diana Taurasi, Shawn Kemp highlight 2027 Hall of Fame candidates",
-      "url": "https://sports.yahoo.com/nba/articles/derrick-rose-diana-taurasi-shawn-030107644.html",
-      "published_at_utc": "2026-12-23T03:01:07+00:00",
+      "title": "NBA expansion introduces another variable to Suns roster construction",
+      "url": "https://sports.yahoo.com/nba/articles/nba-expansion-introduces-another-variable-120000629.html",
+      "published_at_utc": "2026-12-23T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Recap: Wizards finish off the Raptors, 109-102",
-      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-finish-off-raptors-025707470.html",
-      "published_at_utc": "2026-12-23T02:57:07+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mavericks vs Warriors Preview and Injury Update: Sergio is back?",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-warriors-preview-injury-025422393.html",
-      "published_at_utc": "2026-12-23T02:54:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA officially announces Las Vegas expansion team",
-      "url": "https://sports.yahoo.com/nba/articles/nba-officially-announces-las-vegas-024841916.html",
-      "published_at_utc": "2026-12-23T02:48:41+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Mavericks injury report: Steph Curry, Draymond Green, Kyrie Irving out",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-mavericks-injury-report-024136031.html",
-      "published_at_utc": "2026-12-23T02:41:36+00:00",
-      "matched_players": [
-        "Draymond Green",
-        "Kyrie Irving"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jalen Brunson’s Knicks injury absence might not be a long one",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-injury-absence-021638019.html",
-      "published_at_utc": "2026-12-23T02:16:38+00:00",
-      "matched_players": [
-        "Jalen Brunson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "P&T Comments Of The Week (Dec 15-21)",
-      "url": "https://sports.yahoo.com/nba/articles/p-t-comments-week-dec-020545122.html",
-      "published_at_utc": "2026-12-23T02:05:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Derrick Rose, Blake Griffin, Diana Taurasi headline 2027 Basketball Hall of Fame candidates",
-      "url": "https://sports.yahoo.com/mens-college-basketball/articles/derrick-rose-blake-griffin-diana-013933541.html",
-      "published_at_utc": "2026-12-23T01:39:33+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Game Preview #31: Wolves at Bucks Discussion Thread",
-      "url": "https://sports.yahoo.com/nba/articles/nba-game-preview-31-wolves-010000316.html",
-      "published_at_utc": "2026-12-23T01:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yahoo Perfect 5: Luka Dončić and Jaylen Brown lead my Wednesday lineup",
-      "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-luka-doncic-and-jaylen-brown-lead-my-wednesday-lineup-003802853.html",
-      "published_at_utc": "2026-12-23T00:38:02+00:00",
-      "matched_players": [
-        "Jaylen Brown"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics get good injury news ahead of Blazers game",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-good-injury-news-ahead-003708265.html",
-      "published_at_utc": "2026-12-23T00:37:08+00:00",
+      "title": "Open Thread: The Spurs have two of the NBA’s best finishers at the rim",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-spurs-two-nba-120000427.html",
+      "published_at_utc": "2026-12-23T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
