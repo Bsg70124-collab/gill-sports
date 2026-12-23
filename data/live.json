@@ -8720,9 +8720,9 @@
       "away_id": "28",
       "home": "Washington Wizards",
       "away": "Toronto Raptors",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 109.0,
+      "away_score": 102.0,
+      "completed": true
     },
     "nba-401910170": {
       "id": "nba-401910170",
@@ -8732,9 +8732,9 @@
       "away_id": "8",
       "home": "Oklahoma City Thunder",
       "away": "Detroit Pistons",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 117.0,
+      "away_score": 127.0,
+      "completed": true
     },
     "nba-401910171": {
       "id": "nba-401910171",
@@ -8744,9 +8744,9 @@
       "away_id": "6",
       "home": "Golden State Warriors",
       "away": "Dallas Mavericks",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 118.0,
+      "away_score": 128.0,
+      "completed": true
     },
     "nba-401910172": {
       "id": "nba-401910172",
@@ -14942,7 +14942,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-21T05:43:33.031692+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-23T11:30:16.975663+00:00",
+      "final_score": "Toronto Raptors 102 – Washington Wizards 109"
     },
     "nba-401910170": {
       "id": "nba-401910170",
@@ -14962,7 +14964,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-21T05:43:33.031692+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-23T11:30:16.975663+00:00",
+      "final_score": "Detroit Pistons 127 – Oklahoma City Thunder 117"
     },
     "nba-401910171": {
       "id": "nba-401910171",
@@ -14982,7 +14986,9 @@
       "model": "elo-v1",
       "k": 18,
       "locked_at": "2026-12-21T05:43:33.031692+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-23T11:30:16.975663+00:00",
+      "final_score": "Dallas Mavericks 128 – Golden State Warriors 118"
     },
     "nba-401910172": {
       "id": "nba-401910172",
@@ -15306,7 +15312,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-23T00:30:41.706268+00:00",
+  "last_refresh": "2026-12-23T11:30:16.975663+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -15912,14 +15918,41 @@
           "team": "Golden State Warriors",
           "opponent": "Dallas Mavericks",
           "win_probability": 0.5892,
-          "start": "2026-12-23T03:30:00+00:00"
+          "start": "2026-12-23T03:30:00+00:00",
+          "result": "loss",
+          "final_score": "Dallas Mavericks 128 – Golden State Warriors 118"
         },
         {
           "game_id": "nba-401910169",
           "team": "Washington Wizards",
           "opponent": "Toronto Raptors",
           "win_probability": 0.5617,
-          "start": "2026-12-23T00:00:00+00:00"
+          "start": "2026-12-23T00:00:00+00:00",
+          "result": "win",
+          "final_score": "Toronto Raptors 102 – Washington Wizards 109"
+        }
+      ],
+      "result": "loss",
+      "settled_at": "2026-12-23T11:30:36.251588+00:00"
+    },
+    "2026-12-23-nba-team-winners": {
+      "date": "2026-12-23",
+      "sport": "nba",
+      "locked_at": "2026-12-23T11:30:36.251588+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910173",
+          "team": "Orlando Magic",
+          "opponent": "Charlotte Hornets",
+          "win_probability": 0.726,
+          "start": "2026-12-24T00:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910184",
+          "team": "Los Angeles Lakers",
+          "opponent": "Denver Nuggets",
+          "win_probability": 0.7032,
+          "start": "2026-12-24T03:00:00+00:00"
         }
       ],
       "result": "pending"
