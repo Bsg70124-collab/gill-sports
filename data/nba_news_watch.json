@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-24T01:59:38.119343+00:00",
+  "updated_at_utc": "2026-12-24T10:58:47.319522+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
-  "headline_count": 49,
-  "matched_headline_count": 16,
+  "headline_count": 50,
+  "matched_headline_count": 10,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,346 +46,282 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Kevin Durant wears his Nike shoes despite split with brand",
-      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-wears-nike-shoes-014005682.html",
-      "published_at_utc": "2026-12-24T01:40:05+00:00",
+      "title": "LeBron James vs. Lakers: How to watch Christmas Day game, start time, TV",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-vs-lakers-watch-104515672.html",
+      "published_at_utc": "2026-12-24T10:45:15+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bronny James opens up on Christmas Day matchup against LeBron James",
+      "url": "https://sports.yahoo.com/nba/articles/bronny-james-opens-christmas-day-090217877.html",
+      "published_at_utc": "2026-12-24T09:02:17+00:00",
+      "matched_players": [
+        "Bronny James",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry’s elbow injury isn’t going away, putting Warriors’ season in jeopardy",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-elbow-injury-isn-083617677.html",
+      "published_at_utc": "2026-12-24T08:36:17+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-clippers-player-grades-072253961.html",
+      "published_at_utc": "2026-12-24T07:22:53+00:00",
+      "matched_players": [
+        "Brandin Podziemski"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
+      "published_at_utc": "2026-12-24T05:17:53+00:00",
       "matched_players": [
         "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Josh Hart looking to regain form as Knicks trade talk swirls",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-looking-regain-form-012636883.html",
-      "published_at_utc": "2026-12-24T01:26:36+00:00",
+      "title": "Player Grades: Cavs at Wizards – James Harden makes history",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-wizards-james-043903389.html",
+      "published_at_utc": "2026-12-24T04:39:03+00:00",
       "matched_players": [
-        "Josh Hart"
+        "James Harden"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "James Harden passes Isiah Thomas, joins LeBron James as only other player in top 10 all-time in NBA points and assists",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/james-harden-passes-isiah-thomas-joins-lebron-james-as-only-other-player-in-top-10-all-time-in-nba-points-and-assists-010544768.html",
-      "published_at_utc": "2026-12-24T00:38:43+00:00",
+      "title": "Lakers looking to get Bronny James reps after guard’s bout with flu",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-looking-bronny-james-reps-034206306.html",
+      "published_at_utc": "2026-12-24T03:42:06+00:00",
       "matched_players": [
-        "James Harden",
-        "LeBron James"
+        "Bronny James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Klay Thompson takes shot at Bay Area when asked about life in Miami",
-      "url": "https://sports.yahoo.com/nba/articles/klay-thompson-takes-shot-bay-233925897.html",
-      "published_at_utc": "2026-12-23T23:39:25+00:00",
+      "title": "JJ Redick on Austin Reaves: ‘I don’t think he’s at his ceiling’",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-austin-reaves-don-033402727.html",
+      "published_at_utc": "2026-12-24T03:34:02+00:00",
       "matched_players": [
-        "Klay Thompson"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg’s GF, Duke basketball star, teases with cheeky pool video",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/cooper-flagg-gf-duke-basketball-231357304.html",
-      "published_at_utc": "2026-12-23T23:13:57+00:00",
+      "title": "Jayson Tatum’s clutch heroics extend Boston’s win streak in 107-104 OT win over Trail Blazers",
+      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-clutch-heroics-extend-032547156.html",
+      "published_at_utc": "2026-12-24T03:25:47+00:00",
       "matched_players": [
-        "Cooper Flagg"
+        "Jayson Tatum"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "All-Star Vote Case: Scottie Barnes leads the Eastern Conference in scoring",
-      "url": "https://sports.yahoo.com/nba/articles/star-vote-case-scottie-barnes-230000475.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
+      "title": "Steph Curry, Draymond Green WILL play for Warriors against Clippers",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-draymond-green-play-031931678.html",
+      "published_at_utc": "2026-12-24T03:19:31+00:00",
       "matched_players": [
-        "Scottie Barnes"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick has been impressed with Walker Kessler’s improved mindset this season",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-impressed-walker-kessler-211341966.html",
-      "published_at_utc": "2026-12-23T21:13:41+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The case for benching RJ Barrett",
-      "url": "https://sports.yahoo.com/nba/articles/case-benching-rj-barrett-210000675.html",
-      "published_at_utc": "2026-12-23T21:00:00+00:00",
-      "matched_players": [
-        "RJ Barrett"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers fans better show appreciation for LeBron James: Anything else would be pathetic",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-fans-better-show-appreciation-204907353.html",
-      "published_at_utc": "2026-12-23T20:49:07+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Week 10 Injury Report: Joel Embiid to miss time with ankle sprain, bone bruise",
-      "url": "https://sports.yahoo.com/fantasy/articles/nba-week-10-injury-report-190321554.html",
-      "published_at_utc": "2026-12-23T19:03:21+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs Jaylon Tyson to miss time with ankle injury",
-      "url": "https://sports.yahoo.com/nba/articles/jaylon-tyson-miss-time-ankle-174300608.html",
-      "published_at_utc": "2026-12-23T17:43:00+00:00",
-      "matched_players": [
-        "Jaylon Tyson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The unsung star of Mavs vs. Warriors: Max Christie",
-      "url": "https://sports.yahoo.com/nba/articles/unsung-star-mavs-vs-warriors-173000572.html",
-      "published_at_utc": "2026-12-23T17:30:00+00:00",
-      "matched_players": [
-        "Max Christie"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "You’ll seriously never guess why Amari Williams was added to the Celtics’ injury report",
-      "url": "https://sports.yahoo.com/nba/articles/ll-seriously-never-guess-why-172719664.html",
-      "published_at_utc": "2026-12-23T17:27:19+00:00",
-      "matched_players": [
-        "Amari Williams"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors’ desperate plan to stop Cooper Flagg blows up in their faces",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-desperate-plan-stop-cooper-164220256.html",
-      "published_at_utc": "2026-12-23T16:42:20+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers are thriving without LeBron James ahead of his Christmas return",
-      "url": "https://sports.yahoo.com/nba/article/lakers-are-thriving-without-lebron-james-ahead-of-his-christmas-return-154036781.html",
-      "published_at_utc": "2026-12-23T15:40:36+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry shares advices he has given ‘curious' rookie Yaxel Lendeborg",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-shares-advices-given-134118797.html",
-      "published_at_utc": "2026-12-23T13:41:18+00:00",
-      "matched_players": [
-        "Yaxel Lendeborg"
+        "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Kevin Durant wears his Nike shoes despite split with brand",
-      "url": "https://sports.yahoo.com/sports-business/articles/kevin-durant-wears-nike-shoes-014005682.html",
-      "published_at_utc": "2026-12-24T01:40:05+00:00",
+      "title": "LeBron James vs. Lakers: How to watch Christmas Day game, start time, TV",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-vs-lakers-watch-104515672.html",
+      "published_at_utc": "2026-12-24T10:45:15+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+      "url": "https://sports.yahoo.com/nba/articles/injury-plague-laid-low-oklahoma-100006176.html",
+      "published_at_utc": "2026-12-24T10:00:06+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs Trade Rumors: Rival teams expect the Cavs to stay idle",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-trade-rumors-rival-teams-100000823.html",
+      "published_at_utc": "2026-12-24T10:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bronny James opens up on Christmas Day matchup against LeBron James",
+      "url": "https://sports.yahoo.com/nba/articles/bronny-james-opens-christmas-day-090217877.html",
+      "published_at_utc": "2026-12-24T09:02:17+00:00",
+      "matched_players": [
+        "Bronny James",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers crumble after Luka Doncic’s injury: ‘The energy just died’",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-crumble-luka-doncic-injury-084656839.html",
+      "published_at_utc": "2026-12-24T08:46:56+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stephen Curry’s elbow injury isn’t going away, putting Warriors’ season in jeopardy",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-elbow-injury-isn-083617677.html",
+      "published_at_utc": "2026-12-24T08:36:17+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "JJ Redick on Lakers’ biggest loss of season: ‘We broke tonight’",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-lakers-biggest-loss-081503541.html",
+      "published_at_utc": "2026-12-24T08:15:03+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Luka Doncic not expected to need imaging for leg injury",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-not-expected-074419789.html",
+      "published_at_utc": "2026-12-24T07:44:19+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-clippers-player-grades-072253961.html",
+      "published_at_utc": "2026-12-24T07:22:53+00:00",
+      "matched_players": [
+        "Brandin Podziemski"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets lament free-throw disparity in close loss to Spurs",
+      "url": "https://sports.yahoo.com/nba/articles/nets-lament-free-throw-disparity-065602975.html",
+      "published_at_utc": "2026-12-24T06:56:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stats Rundown: 6 numbers to know from the Mavericks’ gutty 117-111 win at the Sacramento Kings",
+      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-6-numbers-know-064700287.html",
+      "published_at_utc": "2026-12-24T06:47:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic exits Lakers game due to quad contusion, does not return",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-exits-lakers-game-063817772.html",
+      "published_at_utc": "2026-12-24T06:38:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Nuggets Player Grades: The mighty fall sometimes",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-nuggets-player-grades-062840663.html",
+      "published_at_utc": "2026-12-24T06:28:40+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors fail Steph Curry in 114-109 loss to Clippers",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-fail-steph-curry-114-062740367.html",
+      "published_at_utc": "2026-12-24T06:27:40+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks give away Timothee Chalamet ‘Dune’ bobbleheads — with an NBA twist",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-away-timothee-chalamet-dune-061918332.html",
+      "published_at_utc": "2026-12-24T06:19:18+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić exits vs. Nuggets with quad contusion, no imaging needed",
+      "url": "https://sports.yahoo.com/nba/articles/luka-don-exits-vs-nuggets-060138641.html",
+      "published_at_utc": "2026-12-24T06:01:38+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mavericks vs Kings Final Score: Dallas wins in Sacramento, 117-111",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-final-score-055345597.html",
+      "published_at_utc": "2026-12-24T05:53:45+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers suffer worst loss of season as Luka Doncic suffers leg injury",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-suffer-worst-loss-season-054903345.html",
+      "published_at_utc": "2026-12-24T05:49:03+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Greg Brittenham, longtime Knicks strength and conditioning coach, dies after cancer battle",
+      "url": "https://sports.yahoo.com/nba/articles/greg-brittenham-longtime-knicks-strength-054032461.html",
+      "published_at_utc": "2026-12-24T05:40:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers blown out by Nuggets as Luka Dončić exits with injury",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-blown-nuggets-luka-don-053753847.html",
+      "published_at_utc": "2026-12-24T05:37:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić exits with quad injury as Lakers take worst loss of season to Nuggets",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html",
+      "published_at_utc": "2026-12-24T05:32:49+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
+      "published_at_utc": "2026-12-24T05:17:53+00:00",
       "matched_players": [
         "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Josh Hart looking to regain form as Knicks trade talk swirls",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-looking-regain-form-012636883.html",
-      "published_at_utc": "2026-12-24T01:26:36+00:00",
-      "matched_players": [
-        "Josh Hart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ranking the NBA Christmas Day slate by watchability: Heat vs. Celtics or LeBron vs. Lakers?",
-      "url": "https://sports.yahoo.com/nba/articles/ranking-nba-christmas-day-slate-010607460.html",
-      "published_at_utc": "2026-12-24T01:06:07+00:00",
+      "title": "Wolves 104, Bucks 96: Nothing Is Free in This Economy!",
+      "url": "https://sports.yahoo.com/nba/articles/wolves-104-bucks-96-nothing-050821286.html",
+      "published_at_utc": "2026-12-24T05:08:21+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "James Harden passes Isiah Thomas, joins LeBron James as only other player in top 10 all-time in NBA points and assists",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/james-harden-passes-isiah-thomas-joins-lebron-james-as-only-other-player-in-top-10-all-time-in-nba-points-and-assists-010544768.html",
-      "published_at_utc": "2026-12-24T00:38:43+00:00",
-      "matched_players": [
-        "James Harden",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ road success may be encouraging sign for NBA title aspirations",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-road-success-may-encouraging-003506467.html",
-      "published_at_utc": "2026-12-24T00:35:06+00:00",
+      "title": "Luka Doncic leaves game early with injury vs Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-leaves-game-early-050714724.html",
+      "published_at_utc": "2026-12-24T05:07:14+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs vs. Wizards game thread",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-wizards-game-thread-000000755.html",
-      "published_at_utc": "2026-12-24T00:00:00+00:00",
+      "title": "Luka Doncic suffers thigh injury during Lakers' blowout loss to Nuggets",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-suffers-thigh-injury-045842052.html",
+      "published_at_utc": "2026-12-24T04:58:42+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Klay Thompson takes shot at Bay Area when asked about life in Miami",
-      "url": "https://sports.yahoo.com/nba/articles/klay-thompson-takes-shot-bay-233925897.html",
-      "published_at_utc": "2026-12-23T23:39:25+00:00",
-      "matched_players": [
-        "Klay Thompson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steve Kerr gets honest about playing on Christmas: ‘It sucks’ — with one exception",
-      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-playing-232850132.html",
-      "published_at_utc": "2026-12-23T23:28:50+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic MVP debate settled by former NBA All-Star: ‘BS starts to creep in’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-mvp-debate-settled-232024557.html",
-      "published_at_utc": "2026-12-23T23:20:24+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg’s GF, Duke basketball star, teases with cheeky pool video",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/cooper-flagg-gf-duke-basketball-231357304.html",
-      "published_at_utc": "2026-12-23T23:13:57+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "All-Star Vote Case: Scottie Barnes leads the Eastern Conference in scoring",
-      "url": "https://sports.yahoo.com/nba/articles/star-vote-case-scottie-barnes-230000475.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
-      "matched_players": [
-        "Scottie Barnes"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Betr Promo Code YAHOOBONUS: Up To $100 Back + A Free Entry for Wednesday NBA",
-      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-100-back--a-free-entry-for-wednesday-nba-230000848.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Rockets have pre-holiday matchup with 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-pre-holiday-matchup-76ers-230000515.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pistons at Hawks: start time, TV, streaming, radio, game thread",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-hawks-start-time-tv-230000843.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards vs. Cleveland Cavaliers discussion",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-cleveland-cavaliers-discussion-230000280.html",
-      "published_at_utc": "2026-12-23T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ex-Lakers center gets one glaring fact wrong while trashing 2020 championship",
-      "url": "https://sports.yahoo.com/nba/articles/ex-lakers-center-gets-one-221711161.html",
-      "published_at_utc": "2026-12-23T22:17:11+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: Rebounding remains a priority as Phoenix hosts Indiana",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-rebounding-remains-priority-220000637.html",
-      "published_at_utc": "2026-12-23T22:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 12/23/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-214827587.html",
-      "published_at_utc": "2026-12-23T21:48:27+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Portland Trail Blazers (17-11) at Boston Celtics (21-8) Game #30 12/23/26",
-      "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-17-11-213000253.html",
-      "published_at_utc": "2026-12-23T21:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick has been impressed with Walker Kessler’s improved mindset this season",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-impressed-walker-kessler-211341966.html",
-      "published_at_utc": "2026-12-23T21:13:41+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The case for benching RJ Barrett",
-      "url": "https://sports.yahoo.com/nba/articles/case-benching-rj-barrett-210000675.html",
-      "published_at_utc": "2026-12-23T21:00:00+00:00",
-      "matched_players": [
-        "RJ Barrett"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers fans better show appreciation for LeBron James: Anything else would be pathetic",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-fans-better-show-appreciation-204907353.html",
-      "published_at_utc": "2026-12-23T20:49:07+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "MMBets: Picks for Mavs at Kings and every game on the NBA slate",
-      "url": "https://sports.yahoo.com/betting/articles/mmbets-picks-mavs-kings-every-193000127.html",
-      "published_at_utc": "2026-12-23T19:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić calls playing for the Lakers ‘the best job in the world’",
-      "url": "https://sports.yahoo.com/nba/articles/luka-don-calls-playing-lakers-193000140.html",
-      "published_at_utc": "2026-12-23T19:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Week 10 Injury Report: Joel Embiid to miss time with ankle sprain, bone bruise",
-      "url": "https://sports.yahoo.com/fantasy/articles/nba-week-10-injury-report-190321554.html",
-      "published_at_utc": "2026-12-23T19:03:21+00:00",
-      "matched_players": [
-        "Joel Embiid"
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
