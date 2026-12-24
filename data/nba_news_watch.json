@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-24T10:58:47.319522+00:00",
+  "updated_at_utc": "2026-12-24T19:17:07.251790+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 10,
+  "matched_headline_count": 16,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,98 +46,115 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "LeBron James vs. Lakers: How to watch Christmas Day game, start time, TV",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-vs-lakers-watch-104515672.html",
-      "published_at_utc": "2026-12-24T10:45:15+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bronny James opens up on Christmas Day matchup against LeBron James",
-      "url": "https://sports.yahoo.com/nba/articles/bronny-james-opens-christmas-day-090217877.html",
-      "published_at_utc": "2026-12-24T09:02:17+00:00",
-      "matched_players": [
-        "Bronny James",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry’s elbow injury isn’t going away, putting Warriors’ season in jeopardy",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-elbow-injury-isn-083617677.html",
-      "published_at_utc": "2026-12-24T08:36:17+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-vs-clippers-player-grades-072253961.html",
-      "published_at_utc": "2026-12-24T07:22:53+00:00",
-      "matched_players": [
-        "Brandin Podziemski"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
-      "published_at_utc": "2026-12-24T05:17:53+00:00",
+      "title": "Kevin Durant trolls J.R. Smith, Kevin Love in response to discussion revisiting Cavs-Warriors rivalry: 'My life's mission was to piss on their parade'",
+      "url": "https://sports.yahoo.com/nba/article/kevin-durant-trolls-jr-smith-kevin-love-in-response-to-discussion-revisiting-cavs-warriors-rivalry-my-lifes-mission-was-to-piss-on-their-parade-184431974.html",
+      "published_at_utc": "2026-12-24T18:44:31+00:00",
       "matched_players": [
         "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Player Grades: Cavs at Wizards – James Harden makes history",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-wizards-james-043903389.html",
-      "published_at_utc": "2026-12-24T04:39:03+00:00",
+      "title": "Report: DeMar DeRozan's future with Nuggets in doubt after he removes himself from game",
+      "url": "https://sports.yahoo.com/nba/articles/report-demar-derozans-future-nuggets-174253195.html",
+      "published_at_utc": "2026-12-24T17:42:53+00:00",
       "matched_players": [
-        "James Harden"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers looking to get Bronny James reps after guard’s bout with flu",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-looking-bronny-james-reps-034206306.html",
-      "published_at_utc": "2026-12-24T03:42:06+00:00",
+      "title": "AJ Dybantsa continues to rank among the rookie leaders",
+      "url": "https://sports.yahoo.com/nba/articles/aj-dybantsa-continues-rank-among-170000107.html",
+      "published_at_utc": "2026-12-24T17:00:00+00:00",
+      "matched_players": [
+        "AJ Dybantsa"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green’s profanity-laced tirade at Clippers fan caught on hot mic",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-profanity-laced-tirade-161302721.html",
+      "published_at_utc": "2026-12-24T16:13:02+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "DeMar DeRozan reportedly removed himself from blowout win over Lakers, future with team now in doubt",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/demar-derozan-reportedly-removed-himself-from-blowout-win-over-lakers-future-with-team-now-in-doubt-161517679.html",
+      "published_at_utc": "2026-12-24T16:09:44+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves will snap NBA’s longest streak against LeBron James, 76ers",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-snap-nba-155329276.html",
+      "published_at_utc": "2026-12-24T15:53:29+00:00",
+      "matched_players": [
+        "Austin Reaves",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bronny James Jr. looks at Christmas reunion with LeBron as 'another game' amid struggles",
+      "url": "https://sports.yahoo.com/nba/articles/bronny-james-jr-looks-christmas-152951459.html",
+      "published_at_utc": "2026-12-24T15:29:51+00:00",
       "matched_players": [
         "Bronny James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "JJ Redick on Austin Reaves: ‘I don’t think he’s at his ceiling’",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-austin-reaves-don-033402727.html",
-      "published_at_utc": "2026-12-24T03:34:02+00:00",
+      "title": "NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch",
+      "url": "https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html",
+      "published_at_utc": "2026-12-24T15:02:11+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Jayson Tatum’s clutch heroics extend Boston’s win streak in 107-104 OT win over Trail Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-clutch-heroics-extend-032547156.html",
-      "published_at_utc": "2026-12-24T03:25:47+00:00",
+      "title": "Ryan Rollins has returned to form, and there’s no reason to think it won’t continue",
+      "url": "https://sports.yahoo.com/nba/articles/ryan-rollins-returned-form-no-150000310.html",
+      "published_at_utc": "2026-12-24T15:00:00+00:00",
       "matched_players": [
-        "Jayson Tatum"
+        "Ryan Rollins"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Steph Curry, Draymond Green WILL play for Warriors against Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-draymond-green-play-031931678.html",
-      "published_at_utc": "2026-12-24T03:19:31+00:00",
+      "title": "Why Austin Reaves doesn't want to guard LeBron James in Christmas Day reunion",
+      "url": "https://sports.yahoo.com/nba/articles/why-austin-reaves-doesnt-want-145749523.html",
+      "published_at_utc": "2026-12-24T14:57:49+00:00",
       "matched_players": [
-        "Draymond Green"
+        "Austin Reaves",
+        "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
+    {
+      "title": "Donte DiVincenzo to return from Achilles injury on Christmas vs. Thunder, marking one of the quickest comebacks in NBA history",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/donte-divincenzo-to-return-from-achilles-injury-on-christmas-vs-thunder-marking-one-of-the-quickest-comebacks-in-nba-history-134032156.html",
+      "published_at_utc": "2026-12-24T13:40:32+00:00",
+      "matched_players": [
+        "Donte DiVincenzo"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sporticast: What’s Happening With Nike and Kevin Durant?",
+      "url": "https://sports.yahoo.com/sports-business/articles/sporticast-happening-nike-kevin-durant-105500386.html",
+      "published_at_utc": "2026-12-24T10:55:00+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "LeBron James vs. Lakers: How to watch Christmas Day game, start time, TV",
       "url": "https://sports.yahoo.com/nba/articles/lebron-james-vs-lakers-watch-104515672.html",
@@ -148,34 +165,13 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
-      "url": "https://sports.yahoo.com/nba/articles/injury-plague-laid-low-oklahoma-100006176.html",
-      "published_at_utc": "2026-12-24T10:00:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs Trade Rumors: Rival teams expect the Cavs to stay idle",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-trade-rumors-rival-teams-100000823.html",
-      "published_at_utc": "2026-12-24T10:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bronny James opens up on Christmas Day matchup against LeBron James",
+      "title": "Bronny James’ frustration boils as Christmas Day matchup against LeBron James nears",
       "url": "https://sports.yahoo.com/nba/articles/bronny-james-opens-christmas-day-090217877.html",
       "published_at_utc": "2026-12-24T09:02:17+00:00",
       "matched_players": [
         "Bronny James",
         "LeBron James"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers crumble after Luka Doncic’s injury: ‘The energy just died’",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-crumble-luka-doncic-injury-084656839.html",
-      "published_at_utc": "2026-12-24T08:46:56+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -188,20 +184,6 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "JJ Redick on Lakers’ biggest loss of season: ‘We broke tonight’",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-lakers-biggest-loss-081503541.html",
-      "published_at_utc": "2026-12-24T08:15:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Luka Doncic not expected to need imaging for leg injury",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-not-expected-074419789.html",
-      "published_at_utc": "2026-12-24T07:44:19+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
       "title": "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
       "url": "https://sports.yahoo.com/nba/articles/warriors-vs-clippers-player-grades-072253961.html",
       "published_at_utc": "2026-12-24T07:22:53+00:00",
@@ -209,118 +191,203 @@
         "Brandin Podziemski"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
+    }
+  ],
+  "recent_headlines": [
     {
-      "title": "Nets lament free-throw disparity in close loss to Spurs",
-      "url": "https://sports.yahoo.com/nba/articles/nets-lament-free-throw-disparity-065602975.html",
-      "published_at_utc": "2026-12-24T06:56:02+00:00",
+      "title": "NBA Christmas wish list 2026: What every team needs this holiday season",
+      "url": "https://sports.yahoo.com/nba/article/nba-christmas-wish-list-2026-what-every-team-needs-this-holiday-season-190120242.html",
+      "published_at_utc": "2026-12-24T19:01:20+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stats Rundown: 6 numbers to know from the Mavericks’ gutty 117-111 win at the Sacramento Kings",
-      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-6-numbers-know-064700287.html",
-      "published_at_utc": "2026-12-24T06:47:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic exits Lakers game due to quad contusion, does not return",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-exits-lakers-game-063817772.html",
-      "published_at_utc": "2026-12-24T06:38:17+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers vs. Nuggets Player Grades: The mighty fall sometimes",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-nuggets-player-grades-062840663.html",
-      "published_at_utc": "2026-12-24T06:28:40+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors fail Steph Curry in 114-109 loss to Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-fail-steph-curry-114-062740367.html",
-      "published_at_utc": "2026-12-24T06:27:40+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks give away Timothee Chalamet ‘Dune’ bobbleheads — with an NBA twist",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-away-timothee-chalamet-dune-061918332.html",
-      "published_at_utc": "2026-12-24T06:19:18+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić exits vs. Nuggets with quad contusion, no imaging needed",
-      "url": "https://sports.yahoo.com/nba/articles/luka-don-exits-vs-nuggets-060138641.html",
-      "published_at_utc": "2026-12-24T06:01:38+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mavericks vs Kings Final Score: Dallas wins in Sacramento, 117-111",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-final-score-055345597.html",
-      "published_at_utc": "2026-12-24T05:53:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers suffer worst loss of season as Luka Doncic suffers leg injury",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-suffer-worst-loss-season-054903345.html",
-      "published_at_utc": "2026-12-24T05:49:03+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Greg Brittenham, longtime Knicks strength and conditioning coach, dies after cancer battle",
-      "url": "https://sports.yahoo.com/nba/articles/greg-brittenham-longtime-knicks-strength-054032461.html",
-      "published_at_utc": "2026-12-24T05:40:32+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers blown out by Nuggets as Luka Dončić exits with injury",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-blown-nuggets-luka-don-053753847.html",
-      "published_at_utc": "2026-12-24T05:37:53+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Dončić exits with quad injury as Lakers take worst loss of season to Nuggets",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html",
-      "published_at_utc": "2026-12-24T05:32:49+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant says he wants to continue relationship with Nike after termination of lifetime contract",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/kevin-durant-says-he-wants-to-continue-relationship-with-nike-after-termination-of-lifetime-contract-051753413.html",
-      "published_at_utc": "2026-12-24T05:17:53+00:00",
+      "title": "Kevin Durant trolls J.R. Smith, Kevin Love in response to discussion revisiting Cavs-Warriors rivalry: 'My life's mission was to piss on their parade'",
+      "url": "https://sports.yahoo.com/nba/article/kevin-durant-trolls-jr-smith-kevin-love-in-response-to-discussion-revisiting-cavs-warriors-rivalry-my-lifes-mission-was-to-piss-on-their-parade-184431974.html",
+      "published_at_utc": "2026-12-24T18:44:31+00:00",
       "matched_players": [
         "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Wolves 104, Bucks 96: Nothing Is Free in This Economy!",
-      "url": "https://sports.yahoo.com/nba/articles/wolves-104-bucks-96-nothing-050821286.html",
-      "published_at_utc": "2026-12-24T05:08:21+00:00",
+      "title": "What’s a $3 Billion TV Sports Deal Worth if Nobody Has to Pay?",
+      "url": "https://sports.yahoo.com/sports-business/articles/3-billion-tv-sports-deal-180351346.html",
+      "published_at_utc": "2026-12-24T18:03:51+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic leaves game early with injury vs Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-leaves-game-early-050714724.html",
-      "published_at_utc": "2026-12-24T05:07:14+00:00",
+      "title": "Report: DeMar DeRozan's future with Nuggets in doubt after he removes himself from game",
+      "url": "https://sports.yahoo.com/nba/articles/report-demar-derozans-future-nuggets-174253195.html",
+      "published_at_utc": "2026-12-24T17:42:53+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets must shop one asset at this year’s NBA Trade Deadline",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-must-shop-one-asset-170549815.html",
+      "published_at_utc": "2026-12-24T17:05:49+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic suffers thigh injury during Lakers' blowout loss to Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-suffers-thigh-injury-045842052.html",
-      "published_at_utc": "2026-12-24T04:58:42+00:00",
+      "title": "NBA fan pleads with Steph Curry, Warriors stars to impregnate sister: ‘Tryin to make it out the hood’",
+      "url": "https://sports.yahoo.com/nba/articles/nba-fan-pleads-steph-curry-170539898.html",
+      "published_at_utc": "2026-12-24T17:05:39+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What we learned from the Spurs win over the Nets",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-nets-170000907.html",
+      "published_at_utc": "2026-12-24T17:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "AJ Dybantsa continues to rank among the rookie leaders",
+      "url": "https://sports.yahoo.com/nba/articles/aj-dybantsa-continues-rank-among-170000107.html",
+      "published_at_utc": "2026-12-24T17:00:00+00:00",
+      "matched_players": [
+        "AJ Dybantsa"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green’s profanity-laced tirade at Clippers fan caught on hot mic",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-profanity-laced-tirade-161302721.html",
+      "published_at_utc": "2026-12-24T16:13:02+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "DeMar DeRozan reportedly removed himself from blowout win over Lakers, future with team now in doubt",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/demar-derozan-reportedly-removed-himself-from-blowout-win-over-lakers-future-with-team-now-in-doubt-161517679.html",
+      "published_at_utc": "2026-12-24T16:09:44+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Highlights: Spurs slug out victory over Nets behind 46 combined points from Harper and Wemby",
+      "url": "https://sports.yahoo.com/nba/articles/highlights-spurs-slug-victory-over-155416311.html",
+      "published_at_utc": "2026-12-24T15:54:16+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers’ Austin Reaves will snap NBA’s longest streak against LeBron James, 76ers",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-snap-nba-155329276.html",
+      "published_at_utc": "2026-12-24T15:53:29+00:00",
+      "matched_players": [
+        "Austin Reaves",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steve Kerr gives trade deadline update Warriors fans don’t want to hear",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gives-trade-deadline-154738554.html",
+      "published_at_utc": "2026-12-24T15:47:38+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Bulletin: ‘It has more to do with… a lot of other things’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-more-lot-other-153000208.html",
+      "published_at_utc": "2026-12-24T15:30:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bronny James Jr. looks at Christmas reunion with LeBron as 'another game' amid struggles",
+      "url": "https://sports.yahoo.com/nba/articles/bronny-james-jr-looks-christmas-152951459.html",
+      "published_at_utc": "2026-12-24T15:29:51+00:00",
+      "matched_players": [
+        "Bronny James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "From Wilt to Wemby: How NBA Christmas Day became a holiday tradition",
+      "url": "https://sports.yahoo.com/nba/articles/wilt-wemby-nba-christmas-day-151017281.html",
+      "published_at_utc": "2026-12-24T15:10:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch",
+      "url": "https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html",
+      "published_at_utc": "2026-12-24T15:02:11+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Hawks tear away in win vs. Pistons behind season-best half",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-tear-away-win-vs-150000896.html",
+      "published_at_utc": "2026-12-24T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ryan Rollins has returned to form, and there’s no reason to think it won’t continue",
+      "url": "https://sports.yahoo.com/nba/articles/ryan-rollins-returned-form-no-150000310.html",
+      "published_at_utc": "2026-12-24T15:00:00+00:00",
+      "matched_players": [
+        "Ryan Rollins"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A very Celtics Christmas Carol",
+      "url": "https://sports.yahoo.com/nba/articles/very-celtics-christmas-carol-150000881.html",
+      "published_at_utc": "2026-12-24T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Why Austin Reaves doesn't want to guard LeBron James in Christmas Day reunion",
+      "url": "https://sports.yahoo.com/nba/articles/why-austin-reaves-doesnt-want-145749523.html",
+      "published_at_utc": "2026-12-24T14:57:49+00:00",
+      "matched_players": [
+        "Austin Reaves",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries",
+      "url": "https://sports.yahoo.com/nba/article/2026-nba-christmas-day-games-ranked-lebron-vs-lakers-spurs-knicks-finals-rematch-and-renewed-rivalries-145107130.html",
+      "published_at_utc": "2026-12-24T14:51:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A Fantasy Basketball Christmas: 9 NBA players reimagined as holiday classics",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-christmas-9-nba-142050106.html",
+      "published_at_utc": "2026-12-24T14:20:50+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What NBA games are on Christmas Day? Full schedule, teams and TV information",
+      "url": "https://sports.yahoo.com/nba/articles/nba-games-christmas-day-full-140920359.html",
+      "published_at_utc": "2026-12-24T14:09:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Heat dancer ‘awake and alert’ after collapsing mid-routine in scary ‘medical emergency’",
+      "url": "https://sports.yahoo.com/nba/articles/heat-dancer-awake-alert-collapsing-135826240.html",
+      "published_at_utc": "2026-12-24T13:58:26+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
