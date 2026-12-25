@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-25T01:56:23.953307+00:00",
+  "updated_at_utc": "2026-12-25T11:09:59.316869+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 24,
+  "matched_headline_count": 23,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -45,6 +45,43 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Knicks, Karl-Anthony Towns reportedly agree to four-year, $220 million extension",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-reportedly-045926015.html",
+      "published_at_utc": "2026-12-25T04:59:26+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Will Stephen Curry play on Christmas? Why Warriors guard could have setback",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-play-christmas-why-041442322.html",
+      "published_at_utc": "2026-12-25T04:14:42+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs 76ers on Christmas: Will Luka Dončić, LeBron James, Joel Embiid play?",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-76ers-christmas-luka-031123428.html",
+      "published_at_utc": "2026-12-25T03:11:23+00:00",
+      "matched_players": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Sixers Preview: Welcome home, LeBron James",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-sixers-preview-welcome-015630908.html",
+      "published_at_utc": "2026-12-25T01:56:30+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "DeMar DeRozan, Nuggets expected to part ways after NBA vet ditches team",
       "url": "https://sports.yahoo.com/nba/articles/demar-derozan-nuggets-expected-part-013507133.html",
@@ -120,6 +157,15 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
+      "url": "https://sports.yahoo.com/nba/articles/breaking-karl-anthony-towns-gets-000913545.html",
+      "published_at_utc": "2026-12-25T00:09:13+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Karl-Anthony Towns signing four-year, $220 million extension in massive Knicks move",
       "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-signing-four-234712982.html",
       "published_at_utc": "2026-12-24T23:47:12+00:00",
@@ -152,6 +198,15 @@
       "published_at_utc": "2026-12-24T19:57:38+00:00",
       "matched_players": [
         "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Aaron Gordon's ‘arguably the GOAT' comment ‘means the world' to Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/aaron-gordons-arguably-goat-means-194928566.html",
+      "published_at_utc": "2026-12-24T19:49:28+00:00",
+      "matched_players": [
+        "Aaron Gordon"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -199,74 +254,88 @@
         "AJ Dybantsa"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green’s profanity-laced tirade at Clippers fan caught on hot mic",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-profanity-laced-tirade-161302721.html",
-      "published_at_utc": "2026-12-24T16:13:02+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "DeMar DeRozan reportedly removed himself from Nuggets' win over Lakers, future with team now in doubt",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/demar-derozan-reportedly-removed-himself-from-nuggets-win-over-lakers-future-with-team-now-in-doubt-232626164.html",
-      "published_at_utc": "2026-12-24T16:09:44+00:00",
-      "matched_players": [
-        "DeMar DeRozan"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Austin Reaves will snap NBA’s longest streak against LeBron James, 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-snap-nba-155329276.html",
-      "published_at_utc": "2026-12-24T15:53:29+00:00",
-      "matched_players": [
-        "Austin Reaves",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bronny James Jr. looks at Christmas reunion with LeBron as 'another game' amid struggles",
-      "url": "https://sports.yahoo.com/nba/articles/bronny-james-jr-looks-christmas-152951459.html",
-      "published_at_utc": "2026-12-24T15:29:51+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch",
-      "url": "https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html",
-      "published_at_utc": "2026-12-24T15:02:11+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ryan Rollins has returned to form, and there’s no reason to think it won’t continue",
-      "url": "https://sports.yahoo.com/nba/articles/ryan-rollins-returned-form-no-150000310.html",
-      "published_at_utc": "2026-12-24T15:00:00+00:00",
-      "matched_players": [
-        "Ryan Rollins"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Austin Reaves doesn't want to guard LeBron James in Christmas Day reunion",
-      "url": "https://sports.yahoo.com/nba/articles/why-austin-reaves-doesnt-want-145749523.html",
-      "published_at_utc": "2026-12-24T14:57:49+00:00",
-      "matched_players": [
-        "Austin Reaves",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "How to watch 2026 NBA Christmas Day games: Full schedule, start times and TV channels",
+      "url": "https://sports.yahoo.com/nba/articles/watch-2026-nba-christmas-day-110000892.html",
+      "published_at_utc": "2026-12-25T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What is it like to play sport on Christmas Day?",
+      "url": "https://sports.yahoo.com/nba/articles/play-sport-christmas-day-081354023.html",
+      "published_at_utc": "2026-12-25T08:13:54+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: San Antonio Spurs vs. New York Knicks",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000970.html",
+      "published_at_utc": "2026-12-25T08:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks, Karl-Anthony Towns reportedly agree to four-year, $220 million extension",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-reportedly-045926015.html",
+      "published_at_utc": "2026-12-25T04:59:26+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Will Stephen Curry play on Christmas? Why Warriors guard could have setback",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-play-christmas-why-041442322.html",
+      "published_at_utc": "2026-12-25T04:14:42+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mike Brown trying to find the right tone during ‘challenging’ Knicks stretch",
+      "url": "https://sports.yahoo.com/nba/articles/mike-brown-trying-tone-during-031939083.html",
+      "published_at_utc": "2026-12-25T03:19:39+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs 76ers on Christmas: Will Luka Dončić, LeBron James, Joel Embiid play?",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-76ers-christmas-luka-031123428.html",
+      "published_at_utc": "2026-12-25T03:11:23+00:00",
+      "matched_players": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers take unexpected shot at NASCAR in newly revealed TV contract",
+      "url": "https://sports.yahoo.com/sports-business/articles/lakers-unexpected-shot-nascar-newly-024343874.html",
+      "published_at_utc": "2026-12-25T02:43:43+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks-Spurs rematch is still a must-watch — for different reasons now",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-spurs-rematch-still-must-022009102.html",
+      "published_at_utc": "2026-12-25T02:20:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Sixers Preview: Welcome home, LeBron James",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-sixers-preview-welcome-015630908.html",
+      "published_at_utc": "2026-12-25T01:56:30+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "DeMar DeRozan, Nuggets expected to part ways after NBA vet ditches team",
       "url": "https://sports.yahoo.com/nba/articles/demar-derozan-nuggets-expected-part-013507133.html",
@@ -274,6 +343,20 @@
       "matched_players": [
         "DeMar DeRozan"
       ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Trade season is here, but don’t expect the Spurs to be very active",
+      "url": "https://sports.yahoo.com/nba/articles/trade-season-don-t-expect-013431827.html",
+      "published_at_utc": "2026-12-25T01:34:31+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Dončić out for Christmas Day showdown with Sixers",
+      "url": "https://sports.yahoo.com/nba/articles/luka-don-christmas-day-showdown-013054959.html",
+      "published_at_utc": "2026-12-25T01:30:54+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -321,6 +404,13 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "Game Preview #32: Wolves vs Thunder Discussion Thread",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-32-wolves-vs-010000856.html",
+      "published_at_utc": "2026-12-25T01:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Austin Reaves reveals how LeBron James changed everything — ‘I owe him a lot’",
       "url": "https://sports.yahoo.com/nba/articles/austin-reaves-reveals-lebron-james-004321937.html",
       "published_at_utc": "2026-12-25T00:43:21+00:00",
@@ -349,6 +439,15 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "BREAKING: Karl-Anthony Towns gets an extension for Christmas",
+      "url": "https://sports.yahoo.com/nba/articles/breaking-karl-anthony-towns-gets-000913545.html",
+      "published_at_utc": "2026-12-25T00:09:13+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Karl-Anthony Towns signing four-year, $220 million extension in massive Knicks move",
       "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-signing-four-234712982.html",
       "published_at_utc": "2026-12-24T23:47:12+00:00",
@@ -364,112 +463,6 @@
       "matched_players": [
         "Karl-Anthony Towns"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "San Antonio Spurs vs. New York Knicks: How to watch the NBA Christmas Day game: TV channel, where to stream, schedule and more",
-      "url": "https://sports.yahoo.com/nba/article/san-antonio-spurs-vs-new-york-knicks-how-to-watch-the-nba-christmas-day-game-tv-channel-where-to-stream-schedule-and-more-233000155.html",
-      "published_at_utc": "2026-12-24T23:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry is outshooting his MVP self on a .500 team",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-outshooting-mvp-self-230242270.html",
-      "published_at_utc": "2026-12-24T23:02:42+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "My perception of the Suns 30 games into the season",
-      "url": "https://sports.yahoo.com/nba/articles/perception-suns-30-games-season-230000180.html",
-      "published_at_utc": "2026-12-24T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 12/24/26",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-220522198.html",
-      "published_at_utc": "2026-12-24T22:05:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers’ Luka Doncic status unclear for 76ers game after quad injury",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-status-unclear-212645701.html",
-      "published_at_utc": "2026-12-24T21:26:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Knicks’ lack of depth is destroying them",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-lack-depth-destroying-them-211831843.html",
-      "published_at_utc": "2026-12-24T21:18:31+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "James listed as probable, Doncic out for Sixers-Lakers on Christmas",
-      "url": "https://sports.yahoo.com/nba/articles/james-listed-probable-doncic-sixers-203547818.html",
-      "published_at_utc": "2026-12-24T20:35:47+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers fire back after Spectrum SportsNet files stunning lawsuit",
-      "url": "https://sports.yahoo.com/sports-business/articles/lakers-fire-back-spectrum-sportsnet-203537519.html",
-      "published_at_utc": "2026-12-24T20:35:37+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lamar Odom Las Vegas DUI arrest bodycam video released: ‘Do you know who I am?’",
-      "url": "https://sports.yahoo.com/nba/articles/lamar-odom-las-vegas-dui-202921007.html",
-      "published_at_utc": "2026-12-24T20:29:21+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant, ex-NBA All-Star trade barbs in viral Twitter war after Nike controversy",
-      "url": "https://sports.yahoo.com/nba/articles/kevin-durant-ex-nba-star-202256125.html",
-      "published_at_utc": "2026-12-24T20:22:56+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kevin Durant says his life mission was to 'piss on (Cavs) parade'",
-      "url": "https://sports.yahoo.com/nba/articles/kevin-durant-says-life-mission-195738518.html",
-      "published_at_utc": "2026-12-24T19:57:38+00:00",
-      "matched_players": [
-        "Kevin Durant"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "DeMar DeRozan pulled himself midgame and his Nuggets future now a massive question mark",
-      "url": "https://sports.yahoo.com/nba/articles/demar-derozan-pulled-himself-midgame-192855886.html",
-      "published_at_utc": "2026-12-24T19:28:55+00:00",
-      "matched_players": [
-        "DeMar DeRozan"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ex-Celtics big man trashes LeBron James amid Nike fallout: ‘corporate puppet’",
-      "url": "https://sports.yahoo.com/nba/articles/ex-celtics-big-man-trashes-190655469.html",
-      "published_at_utc": "2026-12-24T19:06:55+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Christmas wish list 2026: What every team needs this holiday season",
-      "url": "https://sports.yahoo.com/nba/article/nba-christmas-wish-list-2026-what-every-team-needs-this-holiday-season-190120242.html",
-      "published_at_utc": "2026-12-24T19:01:20+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
