@@ -8936,9 +8936,9 @@
       "away_id": "34",
       "home": "Philadelphia Eagles",
       "away": "Houston Texans",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 13.0,
+      "away_score": 17.0,
+      "completed": true
     },
     "nba-401909097": {
       "id": "nba-401909097",
@@ -15554,7 +15554,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-23T00:30:41.706268+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-25T06:26:54.621993+00:00",
+      "final_score": "Houston Texans 17 – Philadelphia Eagles 13"
     },
     "nba-401909097": {
       "id": "nba-401909097",
@@ -15918,7 +15920,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-25T00:16:40.575255+00:00",
+  "last_refresh": "2026-12-25T06:26:54.621993+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
