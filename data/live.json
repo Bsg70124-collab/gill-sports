@@ -8948,9 +8948,9 @@
       "away_id": "24",
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 91.0,
+      "away_score": 93.0,
+      "completed": true
     },
     "nba-401909098": {
       "id": "nba-401909098",
@@ -9008,9 +9008,9 @@
       "away_id": "9",
       "home": "Chicago Bears",
       "away": "Green Bay Packers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 21.0,
+      "away_score": 19.0,
+      "completed": true
     },
     "nfl-401873142": {
       "id": "nfl-401873142",
@@ -15576,7 +15576,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-24T00:24:28.747765+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-25T21:20:17.595610+00:00",
+      "final_score": "San Antonio Spurs 93 – New York Knicks 91"
     },
     "nba-401909098": {
       "id": "nba-401909098",
@@ -15676,7 +15678,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-24T00:24:28.747765+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-25T21:20:17.595610+00:00",
+      "final_score": "Green Bay Packers 19 – Chicago Bears 21"
     },
     "nfl-401873142": {
       "id": "nfl-401873142",
@@ -15920,7 +15924,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-25T15:45:01.906732+00:00",
+  "last_refresh": "2026-12-25T21:20:17.595610+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -16602,7 +16606,9 @@
           "team": "Chicago Bears",
           "opponent": "Green Bay Packers",
           "win_probability": 0.6763,
-          "start": "2026-12-25T18:00:00+00:00"
+          "start": "2026-12-25T18:00:00+00:00",
+          "result": "win",
+          "final_score": "Green Bay Packers 19 – Chicago Bears 21"
         },
         {
           "game_id": "nfl-401873143",
