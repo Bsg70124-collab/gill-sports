@@ -1,53 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T20:09:51.259466+00:00",
+  "generated_at_utc": "2026-12-26T22:28:04.195752+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-26T20:08:59.713334+00:00",
-      "age_minutes": 0.9,
+      "age_minutes": 139.1,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-23T01:07:59.596000+00:00",
-      "age_minutes": 5461.9,
+      "age_minutes": 5600.1,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-20T22:35:16.024264+00:00",
-      "age_minutes": 8494.6,
+      "age_minutes": 8632.8,
       "max_age_minutes": 30
     },
     "injuries": {
       "state": "FRESH",
       "source_path": "data/injury_watch.json",
-      "observed_at_utc": "2026-12-26T17:51:14.744806+00:00",
-      "age_minutes": 138.6,
+      "observed_at_utc": "2026-12-26T22:27:45.775658+00:00",
+      "age_minutes": 0.3,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-26T17:49:11.563607+00:00",
-      "age_minutes": 140.7,
+      "age_minutes": 278.9,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "STALE",
+      "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
-      "observed_at_utc": "2026-12-26T14:27:00.767563+00:00",
-      "age_minutes": 342.8,
+      "observed_at_utc": "2026-12-26T22:23:44.091283+00:00",
+      "age_minutes": 4.3,
       "max_age_minutes": 240
     }
   },
   "alerts": {
     "critical": [
+      {
+        "key": "games",
+        "reason": "STALE"
+      },
       {
         "key": "player_projections",
         "reason": "STALE"
@@ -56,10 +60,6 @@
     "warning": [
       {
         "key": "odds",
-        "reason": "STALE"
-      },
-      {
-        "key": "parlay_intelligence",
         "reason": "STALE"
       }
     ],
