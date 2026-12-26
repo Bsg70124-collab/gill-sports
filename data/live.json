@@ -8996,9 +8996,9 @@
       "away_id": "7",
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 108.0,
+      "away_score": 116.0,
+      "completed": true
     },
     "nfl-401873141": {
       "id": "nfl-401873141",
@@ -15916,7 +15916,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-24T00:24:28.747765+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-26T14:55:16.118903+00:00",
+      "final_score": "Denver Nuggets 116 – Golden State Warriors 108"
     },
     "nfl-401873141": {
       "id": "nfl-401873141",
@@ -16606,7 +16608,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-26T05:56:25.168353+00:00",
+  "last_refresh": "2026-12-26T14:55:16.118903+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -17309,6 +17311,50 @@
       ],
       "result": "win",
       "settled_at": "2026-12-26T05:56:43.304809+00:00"
+    },
+    "2026-12-26-nba-team-winners": {
+      "date": "2026-12-26",
+      "sport": "nba",
+      "locked_at": "2026-12-26T14:55:34.840700+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910188",
+          "team": "Atlanta Hawks",
+          "opponent": "Charlotte Hornets",
+          "win_probability": 0.7499,
+          "start": "2026-12-26T20:30:00+00:00"
+        },
+        {
+          "game_id": "nba-401910190",
+          "team": "Brooklyn Nets",
+          "opponent": "New Orleans Pelicans",
+          "win_probability": 0.709,
+          "start": "2026-12-26T23:00:00+00:00"
+        }
+      ],
+      "result": "pending"
+    },
+    "2026-12-26-nfl-team-winners": {
+      "date": "2026-12-26",
+      "sport": "nfl",
+      "locked_at": "2026-12-26T14:55:34.840700+00:00",
+      "legs": [
+        {
+          "game_id": "nfl-401873147",
+          "team": "Minnesota Vikings",
+          "opponent": "Washington Commanders",
+          "win_probability": 0.6845,
+          "start": "2026-12-27T01:00:00+00:00"
+        },
+        {
+          "game_id": "nfl-401873145",
+          "team": "Cincinnati Bengals",
+          "opponent": "Indianapolis Colts",
+          "win_probability": 0.5822,
+          "start": "2026-12-26T21:30:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
