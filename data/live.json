@@ -9044,9 +9044,9 @@
       "away_id": "22",
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 123.0,
+      "away_score": 113.0,
+      "completed": true
     },
     "nba-401910188": {
       "id": "nba-401910188",
@@ -9056,9 +9056,9 @@
       "away_id": "30",
       "home": "Atlanta Hawks",
       "away": "Charlotte Hornets",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 107.0,
+      "away_score": 111.0,
+      "completed": true
     },
     "nba-401910189": {
       "id": "nba-401910189",
@@ -16004,7 +16004,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-25T00:16:40.575255+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-26T23:41:22.027978+00:00",
+      "final_score": "Portland Trail Blazers 113 – Washington Wizards 123"
     },
     "nba-401910188": {
       "id": "nba-401910188",
@@ -16024,7 +16026,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-25T00:16:40.575255+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-26T23:41:22.027978+00:00",
+      "final_score": "Charlotte Hornets 111 – Atlanta Hawks 107"
     },
     "nba-401910189": {
       "id": "nba-401910189",
@@ -16608,7 +16612,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-26T20:08:59.713334+00:00",
+  "last_refresh": "2026-12-26T23:41:22.027978+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -17322,7 +17326,9 @@
           "team": "Atlanta Hawks",
           "opponent": "Charlotte Hornets",
           "win_probability": 0.7499,
-          "start": "2026-12-26T20:30:00+00:00"
+          "start": "2026-12-26T20:30:00+00:00",
+          "result": "loss",
+          "final_score": "Charlotte Hornets 111 – Atlanta Hawks 107"
         },
         {
           "game_id": "nba-401910190",
