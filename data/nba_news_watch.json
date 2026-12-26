@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-26T10:39:51.986670+00:00",
+  "updated_at_utc": "2026-12-26T17:51:58.922940+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 20,
+  "matched_headline_count": 21,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -45,6 +45,78 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "LeBron James defends Lakers’ bubble championship: ‘People forget how great we were’",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-defends-lakers-bubble-164621950.html",
+      "published_at_utc": "2026-12-26T16:46:21+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Bucks Reacts Survey Results: Gary Trent Jr. Punishment Deemed Fair",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-results-gary-150000049.html",
+      "published_at_utc": "2026-12-26T15:00:00+00:00",
+      "matched_players": [
+        "Gary Trent Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nikola Jokić notches 7th triple-double of the season, Jamal Murray scores 27 in Nuggets' Christmas Day win over Warriors",
+      "url": "https://sports.yahoo.com/nba/article/nikola-jokic-notches-7th-triple-double-of-the-season-jamal-murray-scores-27-in-nuggets-christmas-day-win-over-warriors-145108004.html",
+      "published_at_utc": "2026-12-26T14:51:08+00:00",
+      "matched_players": [
+        "Jamal Murray"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html",
+      "published_at_utc": "2026-12-26T14:47:08+00:00",
+      "matched_players": [
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jared McCain Erupts For OKC On Christmas Day",
+      "url": "https://sports.yahoo.com/nba/articles/jared-mccain-erupts-okc-christmas-132800045.html",
+      "published_at_utc": "2026-12-26T13:28:00+00:00",
+      "matched_players": [
+        "Jared McCain"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg Is Turning His Filter Down To Low",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-turning-filter-down-123300372.html",
+      "published_at_utc": "2026-12-26T12:33:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "You can appreciate Devin Booker without drinking the Kool-Aid",
+      "url": "https://sports.yahoo.com/nba/articles/appreciate-devin-booker-without-drinking-120000822.html",
+      "published_at_utc": "2026-12-26T12:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Mavericks are at a crossroads with Kyrie Irving",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-crossroads-kyrie-irving-113400104.html",
+      "published_at_utc": "2026-12-26T11:34:00+00:00",
+      "matched_players": [
+        "Kyrie Irving"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
       "url": "https://sports.yahoo.com/nba/articles/winners-losers-nba-christmas-day-074813737.html",
@@ -164,72 +236,158 @@
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
+    }
+  ],
+  "recent_headlines": [
+    {
+      "title": "Steve Kerr gets ‘honest’ about stunning Steph Curry stat that explains Warriors’ struggles",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-stunning-165030884.html",
+      "published_at_utc": "2026-12-26T16:50:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LeBron James fuels fans’ passion in first game back against Lakers",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-fuels-fans-passion-000142174.html",
-      "published_at_utc": "2026-12-26T00:01:42+00:00",
+      "title": "LeBron James defends Lakers’ bubble championship: ‘People forget how great we were’",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-defends-lakers-bubble-164621950.html",
+      "published_at_utc": "2026-12-26T16:46:21+00:00",
       "matched_players": [
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers pay homage to LeBron James with tribute video in return to LA",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-pay-homage-lebron-james-234841768.html",
-      "published_at_utc": "2026-12-25T23:48:41+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension",
-      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-explains-motivation-233555928.html",
-      "published_at_utc": "2026-12-25T23:35:55+00:00",
-      "matched_players": [
-        "Karl-Anthony Towns"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "JJ Redick opens up about LeBron James’ exit: ‘Nothing acrimonious about it’",
-      "url": "https://sports.yahoo.com/nba/articles/jj-redick-opens-lebron-james-223055014.html",
-      "published_at_utc": "2026-12-25T22:30:55+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks release Gary Trent Jr., who will sign with Trail Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-release-gary-trent-jr-222523230.html",
-      "published_at_utc": "2026-12-25T22:25:23+00:00",
+      "title": "Bucks Reacts Survey Results: Gary Trent Jr. Punishment Deemed Fair",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-results-gary-150000049.html",
+      "published_at_utc": "2026-12-26T15:00:00+00:00",
       "matched_players": [
         "Gary Trent Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LeBron James' LA homecoming gets complicated Christmas reception",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-la-homecoming-gets-222458764.html",
-      "published_at_utc": "2026-12-25T22:24:58+00:00",
+      "title": "Nikola Jokić notches 7th triple-double of the season, Jamal Murray scores 27 in Nuggets' Christmas Day win over Warriors",
+      "url": "https://sports.yahoo.com/nba/article/nikola-jokic-notches-7th-triple-double-of-the-season-jamal-murray-scores-27-in-nuggets-christmas-day-win-over-warriors-145108004.html",
+      "published_at_utc": "2026-12-26T14:51:08+00:00",
       "matched_players": [
-        "LeBron James"
+        "Jamal Murray"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LeBron James shares court with son Bronny in history-making moment in Lakers-76ers",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-shares-christmas-moment-221526064.html",
-      "published_at_utc": "2026-12-25T22:15:26+00:00",
+      "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html",
+      "published_at_utc": "2026-12-26T14:47:08+00:00",
       "matched_players": [
-        "LeBron James"
+        "Karl-Anthony Towns"
       ],
       "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
+    },
+    {
+      "title": "What we learned from the Spurs win over the Knicks",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-knicks-140000104.html",
+      "published_at_utc": "2026-12-26T14:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jared McCain Erupts For OKC On Christmas Day",
+      "url": "https://sports.yahoo.com/nba/articles/jared-mccain-erupts-okc-christmas-132800045.html",
+      "published_at_utc": "2026-12-26T13:28:00+00:00",
+      "matched_players": [
+        "Jared McCain"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rockets still sitting pretty in Xmas NBA Power Rankings",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-still-sitting-pretty-xmas-130320116.html",
+      "published_at_utc": "2026-12-26T13:03:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Celtics turned Giannis into a halfcourt player",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-turned-giannis-halfcourt-player-130000991.html",
+      "published_at_utc": "2026-12-26T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Roundtable: Misery loves company (Part II)",
+      "url": "https://sports.yahoo.com/nba/articles/roundtable-misery-loves-company-part-130000917.html",
+      "published_at_utc": "2026-12-26T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: The Utah Jazz return home to take on the Pacers",
+      "url": "https://sports.yahoo.com/nba/articles/preview-utah-jazz-return-home-123853135.html",
+      "published_at_utc": "2026-12-26T12:38:53+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg Is Turning His Filter Down To Low",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-turning-filter-down-123300372.html",
+      "published_at_utc": "2026-12-26T12:33:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Spurs have the best three-man lineups in the NBA",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-spurs-best-three-120000798.html",
+      "published_at_utc": "2026-12-26T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "10 Takeaways from Celtics Christmas Day Massacre of the Heat",
+      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-christmas-day-120000930.html",
+      "published_at_utc": "2026-12-26T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "You can appreciate Devin Booker without drinking the Kool-Aid",
+      "url": "https://sports.yahoo.com/nba/articles/appreciate-devin-booker-without-drinking-120000822.html",
+      "published_at_utc": "2026-12-26T12:00:00+00:00",
+      "matched_players": [
+        "Devin Booker"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Mavericks are at a crossroads with Kyrie Irving",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-crossroads-kyrie-irving-113400104.html",
+      "published_at_utc": "2026-12-26T11:34:00+00:00",
+      "matched_players": [
+        "Kyrie Irving"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Maxey, Sixers get ‘our swag back' in Christmas victory over Lakers",
+      "url": "https://sports.yahoo.com/nba/articles/maxey-sixers-swag-back-christmas-110414835.html",
+      "published_at_utc": "2026-12-26T11:04:14+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Celtics validated 11-game win streak in sleighing of Heat on Christmas Day",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-validated-11-game-win-110000810.html",
+      "published_at_utc": "2026-12-26T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nikola Jokic ruined Golden State’s Christmas with a 22-point triple-double",
+      "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-ruined-golden-state-102710355.html",
+      "published_at_utc": "2026-12-26T10:27:10+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
       "url": "https://sports.yahoo.com/nba/articles/felt-backyard-lebron-bronny-father-085320694.html",
@@ -275,161 +433,6 @@
       "url": "https://sports.yahoo.com/nba/articles/warriors-star-rookie-takes-time-052113711.html",
       "published_at_utc": "2026-12-26T05:21:13+00:00",
       "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder 114, Wolves 107: Giving The Game Away to the Grinch",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-114-wolves-107-giving-051208234.html",
-      "published_at_utc": "2026-12-26T05:12:08+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers coach alludes to potential changes after first losing streak",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-coach-alludes-potential-changes-050527218.html",
-      "published_at_utc": "2026-12-26T05:05:27+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Walker Kessler says Lakers were ‘punk’d’ in Christmas Day loss to 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-were-040355392.html",
-      "published_at_utc": "2026-12-26T04:03:55+00:00",
-      "matched_players": [
-        "Walker Kessler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-beat-timberwolves-114-107-035731747.html",
-      "published_at_utc": "2026-12-26T03:57:31+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steve Kerr praises ‘hell of a trade’ that Warriors should have made",
-      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-praises-hell-trade-035146588.html",
-      "published_at_utc": "2026-12-26T03:51:46+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bronny James Jr. gets historic one-on-one win over LeBron in Lakers' loss to 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/bronny-james-jr-gets-historic-034925888.html",
-      "published_at_utc": "2026-12-26T03:49:25+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers coach takes blame for ‘embarrassing’ part of loss to 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-coach-takes-blame-embarrassing-034204430.html",
-      "published_at_utc": "2026-12-26T03:42:04+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James reflects on Lakers legacy after emotional return to LA",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-reflects-lakers-legacy-034132207.html",
-      "published_at_utc": "2026-12-26T03:41:32+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why LeBron James’ historic moment on Christmas Day with Bronny almost didn’t happen",
-      "url": "https://sports.yahoo.com/nba/articles/why-lebron-james-historic-moment-033004797.html",
-      "published_at_utc": "2026-12-26T03:30:04+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Swanson: LeBron wanted to be more appreciated in L.A. Luka Doncic is showing how you earn it",
-      "url": "https://sports.yahoo.com/nba/articles/swanson-lebron-wanted-more-appreciated-031459613.html",
-      "published_at_utc": "2026-12-26T03:14:59+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bucks terminate Gary Trent Jr. contract. Is a return to Portland next?",
-      "url": "https://sports.yahoo.com/nba/articles/bucks-terminate-gary-trent-jr-031230136.html",
-      "published_at_utc": "2026-12-26T03:12:30+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James gifts Austin Reaves special Christmas present after Lakers loss to 76ers",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-gifts-austin-reaves-030415467.html",
-      "published_at_utc": "2026-12-26T03:04:15+00:00",
-      "matched_players": [
-        "Austin Reaves",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Shame on Lakers fans: LeBron James deserved more love in his return to LA",
-      "url": "https://sports.yahoo.com/nba/articles/shame-lakers-fans-lebron-james-023713633.html",
-      "published_at_utc": "2026-12-26T02:37:13+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How to watch Warriors vs. Nuggets",
-      "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-nuggets-023000647.html",
-      "published_at_utc": "2026-12-26T02:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-playing-today-status-022922383.html",
-      "published_at_utc": "2026-12-26T02:29:22+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James, Bronny James make NBA history as first father-son duo to face off in a game: 'It was pretty special'",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-bronny-james-make-nba-history-as-first-father-son-duo-to-face-off-in-a-game-it-was-pretty-special-021921565.html",
-      "published_at_utc": "2026-12-26T02:19:21+00:00",
-      "matched_players": [
-        "Bronny James",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Highlights: Victor Wembanyama explodes for 41 points to lead the Spurs past the Knicks",
-      "url": "https://sports.yahoo.com/nba/articles/highlights-victor-wembanyama-explodes-41-015405396.html",
-      "published_at_utc": "2026-12-26T01:54:05+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Sixers Bell Ringer: LeSanta gifts Philly a much-needed win, makes NBA history with Bronny",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-lesanta-gifts-014630280.html",
-      "published_at_utc": "2026-12-26T01:46:30+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron, Bronny James make history — again — in Christmas Day spectacle",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-bronny-james-history-again-014122901.html",
-      "published_at_utc": "2026-12-26T01:41:22+00:00",
-      "matched_players": [
-        "Bronny James"
-      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
