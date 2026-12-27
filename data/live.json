@@ -9128,9 +9128,9 @@
       "away_id": "29",
       "home": "LA Clippers",
       "away": "Memphis Grizzlies",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 100.0,
+      "away_score": 122.0,
+      "completed": true
     },
     "nfl-401873145": {
       "id": "nfl-401873145",
@@ -16218,7 +16218,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-25T00:16:40.575255+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-27T15:22:54.808445+00:00",
+      "final_score": "Memphis Grizzlies 122 – LA Clippers 100"
     },
     "nfl-401873145": {
       "id": "nfl-401873145",
@@ -16786,7 +16788,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-27T05:49:32.907922+00:00",
+  "last_refresh": "2026-12-27T15:22:54.808445+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -17543,6 +17545,50 @@
       ],
       "result": "loss",
       "settled_at": "2026-12-27T05:50:10.638551+00:00"
+    },
+    "2026-12-27-nba-team-winners": {
+      "date": "2026-12-27",
+      "sport": "nba",
+      "locked_at": "2026-12-27T15:23:26.509600+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910199",
+          "team": "Orlando Magic",
+          "opponent": "Milwaukee Bucks",
+          "win_probability": 0.802,
+          "start": "2026-12-27T23:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910197",
+          "team": "Miami Heat",
+          "opponent": "Charlotte Hornets",
+          "win_probability": 0.7447,
+          "start": "2026-12-27T23:00:00+00:00"
+        }
+      ],
+      "result": "pending"
+    },
+    "2026-12-27-nfl-team-winners": {
+      "date": "2026-12-27",
+      "sport": "nfl",
+      "locked_at": "2026-12-27T15:23:26.509600+00:00",
+      "legs": [
+        {
+          "game_id": "nfl-401873152",
+          "team": "Las Vegas Raiders",
+          "opponent": "Tennessee Titans",
+          "win_probability": 0.6161,
+          "start": "2026-12-27T21:05:00+00:00"
+        },
+        {
+          "game_id": "nfl-401873148",
+          "team": "New Orleans Saints",
+          "opponent": "Arizona Cardinals",
+          "win_probability": 0.5936,
+          "start": "2026-12-27T18:00:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
