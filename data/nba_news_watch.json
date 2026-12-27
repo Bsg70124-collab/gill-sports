@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-27T06:40:43.955157+00:00",
+  "updated_at_utc": "2026-12-27T14:03:13.809381+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 24,
+  "matched_headline_count": 21,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,12 +46,30 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Cooper Flagg Is Now In The Discussion For NBA MVP",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-now-discussion-nba-132900209.html",
+      "published_at_utc": "2026-12-27T13:29:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Nets’ Trey Murphy III has big night as chemistry with Julius Randle grows",
       "url": "https://sports.yahoo.com/nba/articles/nets-trey-murphy-iii-big-061356527.html",
       "published_at_utc": "2026-12-27T06:13:56+00:00",
       "matched_players": [
         "Julius Randle",
         "Trey Murphy III"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs. Bulls final score: Isaiah Joe leads Detroit to win",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-bulls-final-score-044448752.html",
+      "published_at_utc": "2026-12-27T04:44:48+00:00",
+      "matched_players": [
+        "Isaiah Joe"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -216,55 +234,32 @@
         "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Gary Trent Jr. goes scoreless in debut with Trail Blazers vs. Wizards after being waived by Bucks",
-      "url": "https://sports.yahoo.com/nba/article/gary-trent-jr-goes-scoreless-in-debut-with-trail-blazers-vs-wizards-after-being-waived-by-bucks-204347244.html",
-      "published_at_utc": "2026-12-26T18:31:48+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Milwaukee Bucks waive Gary Trent Jr., he signs with Portland",
-      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-waive-gary-trent-175821557.html",
-      "published_at_utc": "2026-12-26T17:58:21+00:00",
-      "matched_players": [
-        "Gary Trent Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green admits he has been ‘f–king awful' amid Warriors' ongoing slump",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-admits-f-king-174143851.html",
-      "published_at_utc": "2026-12-26T17:41:43+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets vs. Pelicans: Trey Murphy III, Jordan Poole face former team for first time",
-      "url": "https://sports.yahoo.com/nba/articles/nets-vs-pelicans-trey-murphy-170537982.html",
-      "published_at_utc": "2026-12-26T17:05:37+00:00",
-      "matched_players": [
-        "Jordan Poole",
-        "Trey Murphy III"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James defends Lakers’ bubble championship: ‘People forget how great we were’",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-defends-lakers-bubble-164621950.html",
-      "published_at_utc": "2026-12-26T16:46:21+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "Cooper Flagg Is Now In The Discussion For NBA MVP",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-now-discussion-nba-132900209.html",
+      "published_at_utc": "2026-12-27T13:29:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Celtics are the Best Team in the Eastern Conference",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-best-team-eastern-conference-110000124.html",
+      "published_at_utc": "2026-12-27T11:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: San Antonio Spurs vs Atlanta Hawks",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-081500042.html",
+      "published_at_utc": "2026-12-27T08:15:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Nets’ Trey Murphy III has big night as chemistry with Julius Randle grows",
       "url": "https://sports.yahoo.com/nba/articles/nets-trey-murphy-iii-big-061356527.html",
@@ -273,6 +268,43 @@
         "Julius Randle",
         "Trey Murphy III"
       ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Grizzlies Preview: Shaking off the bad juju",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-grizzlies-preview-shaking-055740708.html",
+      "published_at_utc": "2026-12-27T05:57:40+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Mavericks continue their winning ways in 117-109 win against Suns",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-mavericks-continue-winning-050000993.html",
+      "published_at_utc": "2026-12-27T05:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Houston Rockets vs. Oklahoma City Thunder game preview",
+      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-oklahoma-city-050000453.html",
+      "published_at_utc": "2026-12-27T05:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs. Bulls final score: Isaiah Joe leads Detroit to win",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-bulls-final-score-044448752.html",
+      "published_at_utc": "2026-12-27T04:44:48+00:00",
+      "matched_players": [
+        "Isaiah Joe"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stats Rundown: 3 numbers to know from Mavericks 117-109 win against Suns",
+      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-043000917.html",
+      "published_at_utc": "2026-12-27T04:30:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -400,68 +432,6 @@
       "title": "Pistons vs. Bulls Discussion: Game Time, TV, Odds, and More",
       "url": "https://sports.yahoo.com/nba/articles/pistons-vs-bulls-discussion-game-000000479.html",
       "published_at_utc": "2026-12-27T00:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Preview: Wizards play Cavaliers on Sunday",
-      "url": "https://sports.yahoo.com/nba/articles/preview-wizards-play-cavaliers-sunday-000000964.html",
-      "published_at_utc": "2026-12-27T00:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Mavericks vs Suns Preview and Injury Update: Western Conference Clash",
-      "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-suns-preview-injury-000000916.html",
-      "published_at_utc": "2026-12-27T00:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cade Cunningham ramping up, but will be out 2 more weeks",
-      "url": "https://sports.yahoo.com/nba/articles/cade-cunningham-ramping-2-more-234321599.html",
-      "published_at_utc": "2026-12-26T23:43:21+00:00",
-      "matched_players": [
-        "Cade Cunningham"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James torched by NBA fans for newest ad",
-      "url": "https://sports.yahoo.com/betting/articles/lebron-james-torched-nba-fans-234221357.html",
-      "published_at_utc": "2026-12-26T23:42:21+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards youth shines in victory over Portland Trail Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-youth-shines-victory-over-234125789.html",
-      "published_at_utc": "2026-12-26T23:41:25+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Christmas loss exposes familiar problems for Stephen Curry, Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/christmas-loss-exposes-familiar-problems-231727385.html",
-      "published_at_utc": "2026-12-26T23:17:27+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks struggle in the clutch, lose 111-107 to Hornets",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-struggle-clutch-lose-111-231639112.html",
-      "published_at_utc": "2026-12-26T23:16:39+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "With Knicks still sputtering, they’re preaching patience as big questions loom",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-still-sputtering-preaching-patience-230348622.html",
-      "published_at_utc": "2026-12-26T23:03:48+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
