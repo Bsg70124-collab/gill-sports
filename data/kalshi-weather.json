@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2026-12-26T23:07:31.470110Z",
+  "at": "2026-12-27T02:40:34.314056Z",
   "payload": {
     "markets": [
       {
@@ -22,8 +22,8 @@
         "strike_type": "less",
         "floor_strike": null,
         "cap_strike": 46,
-        "yes_bid_dollars": "0.0500",
-        "yes_ask_dollars": "0.0600",
+        "yes_bid_dollars": "0.0600",
+        "yes_ask_dollars": "0.0700",
         "close_time": "2026-12-28T04:59:00Z",
         "status": "active"
       },
@@ -46,8 +46,8 @@
         "strike_type": "between",
         "floor_strike": 50,
         "cap_strike": 51,
-        "yes_bid_dollars": "0.0500",
-        "yes_ask_dollars": "0.0600",
+        "yes_bid_dollars": "0.0400",
+        "yes_ask_dollars": "0.0500",
         "close_time": "2026-12-28T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +58,8 @@
         "strike_type": "between",
         "floor_strike": 48,
         "cap_strike": 49,
-        "yes_bid_dollars": "0.4000",
-        "yes_ask_dollars": "0.4100",
+        "yes_bid_dollars": "0.3100",
+        "yes_ask_dollars": "0.3400",
         "close_time": "2026-12-28T04:59:00Z",
         "status": "active"
       },
@@ -70,8 +70,8 @@
         "strike_type": "between",
         "floor_strike": 46,
         "cap_strike": 47,
-        "yes_bid_dollars": "0.4800",
-        "yes_ask_dollars": "0.4900",
+        "yes_bid_dollars": "0.5400",
+        "yes_ask_dollars": "0.5700",
         "close_time": "2026-12-28T04:59:00Z",
         "status": "active"
       },
@@ -152,7 +152,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.0909566879272461,
+    "generationtime_ms": 0.11420249938964844,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -168,7 +168,7 @@
       ],
       "temperature_2m_max": [
         45.8,
-        46.3
+        46.4
       ]
     }
   },
