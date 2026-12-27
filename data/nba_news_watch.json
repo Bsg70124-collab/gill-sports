@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-27T14:03:13.809381+00:00",
+  "updated_at_utc": "2026-12-27T20:13:31.570828+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 21,
+  "matched_headline_count": 17,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -51,6 +51,15 @@
       "published_at_utc": "2026-12-27T13:29:00+00:00",
       "matched_players": [
         "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘Technical, tactical … knowledge to help me improve’ — What Zaccharie Risacher is getting in Dallas",
+      "url": "https://sports.yahoo.com/nba/articles/technical-tactical-knowledge-help-improve-120200896.html",
+      "published_at_utc": "2026-12-27T12:02:00+00:00",
+      "matched_players": [
+        "Zaccharie Risacher"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
@@ -137,8 +146,8 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Spurs' Victor Wembanyama doubtful against Hawks with left ankle sprain after Christmas performance",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-doubtful-against-hawks-with-left-ankle-sprain-after-christmas-performance-002331549.html",
+      "title": "Spurs' Victor Wembanyama ruled out vs. Hawks with left ankle sprain after Christmas performance",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-ruled-out-vs-hawks-with-left-ankle-sprain-after-christmas-performance-181714616.html",
       "published_at_utc": "2026-12-27T00:23:31+00:00",
       "matched_players": [
         "Victor Wembanyama"
@@ -189,54 +198,58 @@
         "Landry Shamet"
       ],
       "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Michael Olise hanging with Real Madrid star Eduardo Camavinga, NBA sensation Victor Wembanyama",
-      "url": "https://sports.yahoo.com/soccer/articles/michael-olise-hanging-real-madrid-213000614.html",
-      "published_at_utc": "2026-12-26T21:30:00+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James’ dig at Lakers fans goes viral as 76ers dominate on Christmas",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-dig-lakers-fans-192255208.html",
-      "published_at_utc": "2026-12-26T19:22:55+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bulls rookie Caleb Wilson makes long-awaited return during loss to the Pistons",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/bulls-rookie-caleb-wilson-makes-long-awaited-return-during-loss-to-the-pistons-042438449.html",
-      "published_at_utc": "2026-12-26T19:01:40+00:00",
-      "matched_players": [
-        "Caleb Wilson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks make it official, sign Karl-Anthony Towns to a big extension",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-official-sign-karl-anthony-185858719.html",
-      "published_at_utc": "2026-12-26T18:58:58+00:00",
-      "matched_players": [
-        "Karl-Anthony Towns"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
-      "url": "https://sports.yahoo.com/nba/articles/demar-derozan-not-nuggets-sides-184453665.html",
-      "published_at_utc": "2026-12-26T18:44:53+00:00",
-      "matched_players": [
-        "DeMar DeRozan"
-      ],
-      "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
+    {
+      "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-don-t-care-174500761.html",
+      "published_at_utc": "2026-12-27T17:45:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Comparing this young Spurs team to a random team from the past",
+      "url": "https://sports.yahoo.com/nba/articles/comparing-young-spurs-team-random-173120494.html",
+      "published_at_utc": "2026-12-27T17:31:20+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs Trail Blazers preview: Detroit’s depth will be tested again",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-trail-blazers-preview-170337957.html",
+      "published_at_utc": "2026-12-27T17:03:37+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: Nets look to close gap on Knicks",
+      "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-close-gap-164509534.html",
+      "published_at_utc": "2026-12-27T16:45:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Utah Jazz at Sacramento Kings: Preview, start time, how to watch",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-sacramento-kings-preview-163143956.html",
+      "published_at_utc": "2026-12-27T16:31:43+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers with golden opportunity to stay in win column facing Clippers",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-golden-opportunity-stay-win-153523998.html",
+      "published_at_utc": "2026-12-27T15:35:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-nets-133003212.html",
+      "published_at_utc": "2026-12-27T13:30:03+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Cooper Flagg Is Now In The Discussion For NBA MVP",
       "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-now-discussion-nba-132900209.html",
@@ -244,6 +257,29 @@
       "matched_players": [
         "Cooper Flagg"
       ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Milwaukee Bucks vs. Orlando Magic Preview & Game Thread: Snapping the streak",
+      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-orlando-magic-130000828.html",
+      "published_at_utc": "2026-12-27T13:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘Technical, tactical … knowledge to help me improve’ — What Zaccharie Risacher is getting in Dallas",
+      "url": "https://sports.yahoo.com/nba/articles/technical-tactical-knowledge-help-improve-120200896.html",
+      "published_at_utc": "2026-12-27T12:02:00+00:00",
+      "matched_players": [
+        "Zaccharie Risacher"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Three quarters of quality basketball and another Dallas disaster",
+      "url": "https://sports.yahoo.com/nba/articles/three-quarters-quality-basketball-another-120000335.html",
+      "published_at_utc": "2026-12-27T12:00:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
@@ -351,88 +387,6 @@
       "matched_players": [
         "Michael Porter Jr."
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James’ influencer friend shuts down affair rumors after post goes viral",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/lebron-james-influencer-friend-shuts-013401217.html",
-      "published_at_utc": "2026-12-27T01:34:01+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Game Preview #33: Wolves at Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/nba-game-preview-33-wolves-013000715.html",
-      "published_at_utc": "2026-12-27T01:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Michael Porter Jr.'s biggest adjustment since Pelicans trade? Finding food in New Orleans",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/michael-porter-jrs-biggest-adjustment-since-pelicans-trade-finding-food-in-new-orleans-012658129.html",
-      "published_at_utc": "2026-12-27T01:26:58+00:00",
-      "matched_players": [
-        "Michael Porter Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cade Cunningham injury update: Pistons share status of leading scorer",
-      "url": "https://sports.yahoo.com/nba/articles/cade-cunningham-injury-pistons-share-011644050.html",
-      "published_at_utc": "2026-12-27T01:16:44+00:00",
-      "matched_players": [
-        "Cade Cunningham"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green drops truth bomb after Warriors loss to Nuggets on Christmas",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-drops-truth-bomb-010648347.html",
-      "published_at_utc": "2026-12-27T01:06:48+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Michael Porter Jr. not holding ‘any grudges’ against Nets despite being ‘blindsided’ by trade timeline",
-      "url": "https://sports.yahoo.com/nba/articles/michael-porter-jr-not-holding-005211001.html",
-      "published_at_utc": "2026-12-27T00:52:11+00:00",
-      "matched_players": [
-        "Michael Porter Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "L.A.B. Golf x NBA putters are now available for pre-order!",
-      "url": "https://shopping.yahoo.com/style/accessories/articles/l-b-golf-x-nba-004749798.html",
-      "published_at_utc": "2026-12-27T00:47:49+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Indiana Pacers vs Utah Jazz: Recap and Final Score",
-      "url": "https://sports.yahoo.com/nba/articles/indiana-pacers-vs-utah-jazz-003909316.html",
-      "published_at_utc": "2026-12-27T00:39:09+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs' Victor Wembanyama doubtful against Hawks with left ankle sprain after Christmas performance",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-doubtful-against-hawks-with-left-ankle-sprain-after-christmas-performance-002331549.html",
-      "published_at_utc": "2026-12-27T00:23:31+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pistons vs. Bulls Discussion: Game Time, TV, Odds, and More",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-bulls-discussion-game-000000479.html",
-      "published_at_utc": "2026-12-27T00:00:00+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
