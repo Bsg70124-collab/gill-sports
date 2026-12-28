@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T23:44:04.093869+00:00",
+  "generated_at_utc": "2026-12-28T01:02:28.289166+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
       "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-27T20:41:07.533683+00:00",
-      "age_minutes": 182.9,
+      "age_minutes": 261.3,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-23T01:07:59.596000+00:00",
-      "age_minutes": 7116.1,
+      "age_minutes": 7194.5,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-20T22:35:16.024264+00:00",
-      "age_minutes": 10148.8,
+      "age_minutes": 10227.2,
       "max_age_minutes": 30
     },
     "injuries": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-27T20:05:07.439899+00:00",
-      "age_minutes": 218.9,
+      "age_minutes": 297.3,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-27T18:13:11.399811+00:00",
-      "age_minutes": 330.9,
+      "age_minutes": 409.3,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
       "state": "FRESH",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-27T22:38:06.971077+00:00",
-      "age_minutes": 66.0,
+      "age_minutes": 144.4,
       "max_age_minutes": 240
     }
   },
@@ -61,6 +61,10 @@
       {
         "key": "odds",
         "reason": "STALE"
+      },
+      {
+        "key": "injuries",
+        "reason": "STALE"
       }
     ],
     "notifiable": true
@@ -68,7 +72,7 @@
   "injury_research_overlay": {
     "player_rows": [],
     "counts": {},
-    "source_fresh": true,
+    "source_fresh": false,
     "availability_verified": false,
     "policy": "Never change original pregame model values. Block risky research; do not assume not-listed players are healthy. Minutes sensitivity is a hypothetical proportional illustration, not a model prediction."
   },
