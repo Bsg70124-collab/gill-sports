@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-28T12:34:07.228199+00:00",
+  "updated_at_utc": "2026-12-28T23:03:40.369467+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 22,
+  "matched_headline_count": 28,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,405 +46,464 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Heard ‘em Say: Updates on Gary Trent Jr. waiver, GM search, & Ryan Rollins trade talk",
-      "url": "https://sports.yahoo.com/nba/articles/heard-em-updates-gary-trent-070502873.html",
-      "published_at_utc": "2026-12-28T07:05:02+00:00",
-      "matched_players": [
-        "Gary Trent Jr.",
-        "Ryan Rollins"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-drops-40-reminiscent-065529016.html",
-      "published_at_utc": "2026-12-28T06:55:29+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LA Clippers rookie Keaton Wagler shows growth as an NBA starter",
-      "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
-      "published_at_utc": "2026-12-28T06:55:16+00:00",
-      "matched_players": [
-        "Keaton Wagler"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-powers-illness-40-062508261.html",
-      "published_at_utc": "2026-12-28T06:25:08+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-flips-off-camera-062431124.html",
-      "published_at_utc": "2026-12-28T06:24:31+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ailing Austin Reaves scores 40 as Lakers surge to defeat Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/ailing-austin-reaves-scores-40-045641939.html",
-      "published_at_utc": "2026-12-28T04:56:41+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yaxel Lendeborg carries Warriors to 105-104 victory over Timberwolves",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-carries-warriors-105-045048206.html",
-      "published_at_utc": "2026-12-28T04:50:48+00:00",
-      "matched_players": [
-        "Yaxel Lendeborg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry hyperextends knee vs. Timberwolves, plays through wild Warriors rally sparked by Yaxel Lendeborg",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wild-warriors-rally-sparked-by-yaxel-lendeborg-044853526.html",
-      "published_at_utc": "2026-12-28T04:35:20+00:00",
-      "matched_players": [
-        "Stephen Curry",
-        "Yaxel Lendeborg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves’ flu game leads Lakers past Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-flu-game-leads-043326508.html",
-      "published_at_utc": "2026-12-28T04:33:26+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs react to Jarrett Allen playing in Chucks: “Never do that again”",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-react-jarrett-allen-playing-043104154.html",
-      "published_at_utc": "2026-12-28T04:31:04+00:00",
-      "matched_players": [
-        "Jarrett Allen"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks get huge boost with Landry Shamet return in win over Nets",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-huge-boost-landry-shamet-041202751.html",
-      "published_at_utc": "2026-12-28T04:12:02+00:00",
-      "matched_players": [
-        "Landry Shamet"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Timberwolves' Jonathan Kuminga injured vs. Warriors in return to Golden State",
-      "url": "https://sports.yahoo.com/nba/articles/timberwolves-jonathan-kuminga-injured-vs-033621084.html",
-      "published_at_utc": "2026-12-28T03:36:21+00:00",
+      "title": "Timberwolves' Jonathan Kuminga likely to miss a month with shoulder injury",
+      "url": "https://sports.yahoo.com/nba/articles/timberwolves-jonathan-kuminga-likely-miss-223420847.html",
+      "published_at_utc": "2026-12-28T22:34:20+00:00",
       "matched_players": [
         "Jonathan Kuminga"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Timberwolves' Jonathan Kuminga exits game vs. Warriors, later ruled out with shoulder injury",
-      "url": "https://sports.yahoo.com/nba/article/timberwolves-jonathan-kuminga-exits-game-vs-warriors-later-ruled-out-with-shoulder-injury-032506602.html",
-      "published_at_utc": "2026-12-28T03:25:06+00:00",
+      "title": "DeMar DeRozan landing spots: Where might six-time All-Star end up?",
+      "url": "https://sports.yahoo.com/nba/articles/demar-derozan-landing-spots-where-214139185.html",
+      "published_at_utc": "2026-12-28T21:41:39+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nuggets' Jamal Murray faces existential question from reporter about body and soul following 38-point game",
+      "url": "https://sports.yahoo.com/nba/article/nuggets-jamal-murray-faces-existential-question-from-reporter-about-body-and-soul-following-38-point-game-213654789.html",
+      "published_at_utc": "2026-12-28T21:29:07+00:00",
+      "matched_players": [
+        "Jamal Murray"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Timberwolves' Jonathan Kuminga reportedly out 3-4 weeks with shoulder injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-jonathan-kuminga-reportedly-out-3-4-weeks-with-shoulder-injury-211519103.html",
+      "published_at_utc": "2026-12-28T21:15:19+00:00",
       "matched_players": [
         "Jonathan Kuminga"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Spurs legend goes off on Karl-Anthony Towns’ ‘incredibly reckless’ Victor Wembanyama closeouts",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-legend-goes-off-karl-025458610.html",
-      "published_at_utc": "2026-12-28T02:54:58+00:00",
+      "title": "Nuggets waiving DeMar DeRozan days after he pulled himself from game",
+      "url": "https://sports.yahoo.com/nba/articles/nuggets-waiving-demar-derozan-days-205809040.html",
+      "published_at_utc": "2026-12-28T20:58:09+00:00",
       "matched_players": [
-        "Karl-Anthony Towns",
-        "Victor Wembanyama"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Ben Saraf working on ‘getting back to the team’",
-      "url": "https://sports.yahoo.com/nba/articles/ben-saraf-working-getting-back-023136041.html",
-      "published_at_utc": "2026-12-28T02:31:36+00:00",
+      "title": "Stephen Curry reportedly avoids major knee injury, but will not play Monday vs. Suns",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-reportedly-avoids-major-knee-injury-but-will-not-play-monday-vs-suns-203650616.html",
+      "published_at_utc": "2026-12-28T20:36:50+00:00",
       "matched_players": [
-        "Ben Saraf"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Drake Powell expands his offensive repertoire in Long Island",
-      "url": "https://sports.yahoo.com/nba/articles/drake-powell-expands-offensive-repertoire-023034832.html",
-      "published_at_utc": "2026-12-28T02:30:34+00:00",
+      "title": "Josh Hart extension? What the Knicks do next after Karl-Anthony Towns' deal",
+      "url": "https://sports.yahoo.com/nba/article/josh-hart-extension-what-the-knicks-do-next-after-karl-anthony-towns-deal-203626632.html",
+      "published_at_utc": "2026-12-28T20:36:26+00:00",
       "matched_players": [
-        "Drake Powell"
+        "Josh Hart",
+        "Karl-Anthony Towns"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Joel Embiid returned from three-game absence, had 16 points, 10 rebounds in win against Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/joel-embiid-returns-three-game-020232727.html",
-      "published_at_utc": "2026-12-28T02:02:32+00:00",
+      "title": "Nuggets, DeMar DeRozan reportedly agree to part ways, he will be a free agent",
+      "url": "https://sports.yahoo.com/nba/articles/nuggets-demar-derozan-reportedly-agree-200756942.html",
+      "published_at_utc": "2026-12-28T20:07:56+00:00",
       "matched_players": [
-        "Joel Embiid"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Player Grades: Cavs vs Wizards – Donovan Mitchell pours in 34 points",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-wizards-014014370.html",
-      "published_at_utc": "2026-12-28T01:40:14+00:00",
+      "title": "Fantasy Basketball Top 200 Rankings: Is it Collin Murray-Boyles time in Toronto?",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-12-28T20:05:00+00:00",
       "matched_players": [
-        "Donovan Mitchell"
+        "Collin Murray-Boyles"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs center Jarrett Allen takes to the court in Chuck Taylors, records double-double in win over Wizards",
-      "url": "https://sports.yahoo.com/nba/article/cavs-center-jarrett-allen-takes-to-the-court-in-chuck-taylors-records-double-double-in-win-over-wizards-014525529.html",
-      "published_at_utc": "2026-12-28T01:40:03+00:00",
+      "title": "Austin Reaves has six-word response to MVP chants after 40-point masterpiece",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-six-word-response-192311216.html",
+      "published_at_utc": "2026-12-28T19:23:11+00:00",
       "matched_players": [
-        "Jarrett Allen"
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors head coach gets honest about Draymond Green’s role with team this season",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-head-coach-gets-honest-005822442.html",
-      "published_at_utc": "2026-12-28T00:58:22+00:00",
+      "title": "Nuggets to reportedly waive DeMar DeRozan after mutual decision to part ways",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-reportedly-waive-demar-derozan-after-mutual-decision-to-part-ways-193341864.html",
+      "published_at_utc": "2026-12-28T19:17:00+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scottie Barnes resumes on-court activities, out at least one more week",
+      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-resumes-court-activities-191303388.html",
+      "published_at_utc": "2026-12-28T19:13:03+00:00",
+      "matched_players": [
+        "Scottie Barnes"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves was sick in bed for two days before scoring 40 points vs. Grizzlies",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-sick-bed-two-190423635.html",
+      "published_at_utc": "2026-12-28T19:04:23+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors' Stephen Curry to undergo MRI after hyperextending knee Sunday vs. Suns",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-undergo-mri-182452417.html",
+      "published_at_utc": "2026-12-28T18:24:52+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA Stock Up, Stock Down Dec. 28: Cooper Flagg has Mavericks flying",
+      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-173519131.html",
+      "published_at_utc": "2026-12-28T17:35:19+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors rookie ruthlessly mocks Jonathan Kuminga in his return to Golden State",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-ruthlessly-mocks-jonathan-171239021.html",
+      "published_at_utc": "2026-12-28T17:12:39+00:00",
+      "matched_players": [
+        "Jonathan Kuminga"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-high-score-perfect-lineup-cooper-flagg-leads-the-way-for-second-straight-week-165445901.html",
+      "published_at_utc": "2026-12-28T16:54:45+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves explains obscene gesture caught on camera during Lakers win",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-explains-obscene-gesture-164702958.html",
+      "published_at_utc": "2026-12-28T16:47:02+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green makes stunning admission — the haters were right",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-makes-stunning-admission-162943402.html",
+      "published_at_utc": "2026-12-28T16:29:43+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Josh Hart has faith in his Knicks future despite contract uncertainty",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-faith-knicks-future-004245545.html",
-      "published_at_utc": "2026-12-28T00:42:45+00:00",
+      "title": "As Tyrese Maxey goes, so go the Sixers",
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-goes-sixers-162503051.html",
+      "published_at_utc": "2026-12-28T16:25:03+00:00",
       "matched_players": [
-        "Josh Hart"
+        "Tyrese Maxey"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks star Jalen Brunson returns from injury scare to lead Knicks past Nets, breaking 4-game skid",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-star-jalen-brunson-returns-from-injury-scare-to-lead-knicks-past-nets-breaking-4-game-skid-013920883.html",
-      "published_at_utc": "2026-12-28T00:22:55+00:00",
+      "title": "It’s time for JJ Redick to give Arthur Kaluma, Chris Mañon a chance",
+      "url": "https://sports.yahoo.com/nba/articles/time-jj-redick-arthur-kaluma-162400766.html",
+      "published_at_utc": "2026-12-28T16:24:00+00:00",
       "matched_players": [
-        "Jalen Brunson"
+        "Arthur Kaluma"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LaMelo Ball has quickly become a liability for the Timberwolves",
+      "url": "https://sports.yahoo.com/nba/articles/lamelo-ball-quickly-become-liability-162215835.html",
+      "published_at_utc": "2026-12-28T16:22:15+00:00",
+      "matched_players": [
+        "LaMelo Ball"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The unsung star of Mavs vs. Suns: Caleb Martin",
+      "url": "https://sports.yahoo.com/nba/articles/unsung-star-mavs-vs-suns-162012575.html",
+      "published_at_utc": "2026-12-28T16:20:12+00:00",
+      "matched_players": [
+        "Caleb Martin"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves matches Magic Johnson with stunning Lakers scoring feat",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-matches-magic-johnson-161241597.html",
+      "published_at_utc": "2026-12-28T16:12:41+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jamal Murray was asked if his body or soul is stronger, and it prompted a hilarious response",
+      "url": "https://sports.yahoo.com/nba/articles/jamal-murray-asked-body-soul-155904121.html",
+      "published_at_utc": "2026-12-28T15:59:04+00:00",
+      "matched_players": [
+        "Jamal Murray"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Which Wizards player is most likely to be traded besides Anthony Davis?",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-player-most-likely-traded-150000929.html",
+      "published_at_utc": "2026-12-28T15:00:00+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James shouldn’t have to carry the Sixers … but it’s great when he does",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-shouldn-t-carry-145242130.html",
+      "published_at_utc": "2026-12-28T14:52:42+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Austin Reaves overcomes illness to drop 40 points in Lakers win over Grizzlies",
+      "url": "https://sports.yahoo.com/nba/article/austin-reaves-overcomes-illness-to-drop-40-points-in-lakers-win-over-grizzlies-142219489.html",
+      "published_at_utc": "2026-12-28T14:22:19+00:00",
+      "matched_players": [
+        "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "YouTube Gold: Walt Bellamy",
-      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-walt-bellamy-115200600.html",
-      "published_at_utc": "2026-12-28T11:52:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Scratching Post",
-      "url": "https://sports.yahoo.com/general/articles/scratching-post-105700977.html",
-      "published_at_utc": "2026-12-28T10:57:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics still see greater potential as win streak continues",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-still-see-greater-potential-095700922.html",
-      "published_at_utc": "2026-12-28T09:57:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Heard ‘em Say: Updates on Gary Trent Jr. waiver, GM search, & Ryan Rollins trade talk",
-      "url": "https://sports.yahoo.com/nba/articles/heard-em-updates-gary-trent-070502873.html",
-      "published_at_utc": "2026-12-28T07:05:02+00:00",
+      "title": "Timberwolves' Jonathan Kuminga likely to miss a month with shoulder injury",
+      "url": "https://sports.yahoo.com/nba/articles/timberwolves-jonathan-kuminga-likely-miss-223420847.html",
+      "published_at_utc": "2026-12-28T22:34:20+00:00",
       "matched_players": [
-        "Gary Trent Jr.",
-        "Ryan Rollins"
+        "Jonathan Kuminga"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Austin Reaves drops 40 reminiscent of Michael Jordan’s finest moment",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-drops-40-reminiscent-065529016.html",
-      "published_at_utc": "2026-12-28T06:55:29+00:00",
+      "title": "DeMar DeRozan landing spots: Where might six-time All-Star end up?",
+      "url": "https://sports.yahoo.com/nba/articles/demar-derozan-landing-spots-where-214139185.html",
+      "published_at_utc": "2026-12-28T21:41:39+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "LA Clippers rookie Keaton Wagler shows growth as an NBA starter",
-      "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
-      "published_at_utc": "2026-12-28T06:55:16+00:00",
+      "title": "JJ Redick laid into Lakers: Their response showed their character",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-laid-lakers-response-213718685.html",
+      "published_at_utc": "2026-12-28T21:37:18+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nuggets' Jamal Murray faces existential question from reporter about body and soul following 38-point game",
+      "url": "https://sports.yahoo.com/nba/article/nuggets-jamal-murray-faces-existential-question-from-reporter-about-body-and-soul-following-38-point-game-213654789.html",
+      "published_at_utc": "2026-12-28T21:29:07+00:00",
       "matched_players": [
-        "Keaton Wagler"
+        "Jamal Murray"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Another slow start costs Sacramento Kings in loss to Utah Jazz as Acuff scores 37",
-      "url": "https://sports.yahoo.com/nba/articles/another-slow-start-costs-sacramento-064336368.html",
-      "published_at_utc": "2026-12-28T06:43:36+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-powers-illness-40-062508261.html",
-      "published_at_utc": "2026-12-28T06:25:08+00:00",
+      "title": "Timberwolves' Jonathan Kuminga reportedly out 3-4 weeks with shoulder injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-jonathan-kuminga-reportedly-out-3-4-weeks-with-shoulder-injury-211519103.html",
+      "published_at_utc": "2026-12-28T21:15:19+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "Jonathan Kuminga"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-flips-off-camera-062431124.html",
-      "published_at_utc": "2026-12-28T06:24:31+00:00",
+      "title": "Nuggets waiving DeMar DeRozan days after he pulled himself from game",
+      "url": "https://sports.yahoo.com/nba/articles/nuggets-waiving-demar-derozan-days-205809040.html",
+      "published_at_utc": "2026-12-28T20:58:09+00:00",
       "matched_players": [
-        "Austin Reaves"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Steph Curry hyperextends knee, won’t travel with Warriors in potential injury nightmare",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-hyperextends-knee-won-061741316.html",
-      "published_at_utc": "2026-12-28T06:17:41+00:00",
+      "title": "Stephen Curry reportedly avoids major knee injury, but will not play Monday vs. Suns",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-reportedly-avoids-major-knee-injury-but-will-not-play-monday-vs-suns-203650616.html",
+      "published_at_utc": "2026-12-28T20:36:50+00:00",
+      "matched_players": [
+        "Stephen Curry"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Josh Hart extension? What the Knicks do next after Karl-Anthony Towns' deal",
+      "url": "https://sports.yahoo.com/nba/article/josh-hart-extension-what-the-knicks-do-next-after-karl-anthony-towns-deal-203626632.html",
+      "published_at_utc": "2026-12-28T20:36:26+00:00",
+      "matched_players": [
+        "Josh Hart",
+        "Karl-Anthony Towns"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Knicks Book Review: Sweat Equity—From Ball Boy to Builder",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-book-review-sweat-equity-202937293.html",
+      "published_at_utc": "2026-12-28T20:29:37+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Young Nets desperately wanted to end Knicks’ depressing hold on rivalry ‘very badly’",
-      "url": "https://sports.yahoo.com/nba/articles/young-nets-desperately-wanted-end-054453402.html",
-      "published_at_utc": "2026-12-28T05:44:53+00:00",
+      "title": "Nuggets, DeMar DeRozan reportedly agree to part ways, he will be a free agent",
+      "url": "https://sports.yahoo.com/nba/articles/nuggets-demar-derozan-reportedly-agree-200756942.html",
+      "published_at_utc": "2026-12-28T20:07:56+00:00",
+      "matched_players": [
+        "DeMar DeRozan"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics Daily Links 8/28/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-8-200637968.html",
+      "published_at_utc": "2026-12-28T20:06:37+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers vs. Grizzlies Player Grades: A hillbilly flu game",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-grizzlies-player-grades-053421410.html",
-      "published_at_utc": "2026-12-28T05:34:21+00:00",
+      "title": "Fantasy Basketball Top 200 Rankings: Is it Collin Murray-Boyles time in Toronto?",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-12-28T20:05:00+00:00",
+      "matched_players": [
+        "Collin Murray-Boyles"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Suns must seize their advantage against Golden State",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-must-seize-200000289.html",
+      "published_at_utc": "2026-12-28T20:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Rockets lose to Thunder reserves 119-102",
-      "url": "https://sports.yahoo.com/nba/articles/rockets-lose-thunder-reserves-119-052834490.html",
-      "published_at_utc": "2026-12-28T05:28:34+00:00",
+      "title": "NBA Trade Rumors: The Jazz are at it again",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-jazz-again-194531623.html",
+      "published_at_utc": "2026-12-28T19:45:31+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Sixers Bell Ringer: Guards galore as Maxey, Edgecombe, Simons lead Sixers over Clippers",
-      "url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-guards-galore-051500186.html",
-      "published_at_utc": "2026-12-28T05:15:00+00:00",
+      "title": "JJ Redick called the Lakers’ Christmas performance ‘deplorable,’ says he was embarrassed",
+      "url": "https://sports.yahoo.com/nba/articles/jj-redick-called-lakers-christmas-194500143.html",
+      "published_at_utc": "2026-12-28T19:45:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors guard Steph Curry suffers knee hyperextension vs. Timberwolves",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-guard-steph-curry-suffers-051327406.html",
-      "published_at_utc": "2026-12-28T05:13:27+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs’ young guards take charge in blowout win over Hawks without Wembanyama",
-      "url": "https://sports.yahoo.com/nba/articles/spurs-young-guards-charge-blowout-050354788.html",
-      "published_at_utc": "2026-12-28T05:03:54+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors Steph Curry OUT Monday against Suns with hyperextended right knee",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-monday-against-050129536.html",
-      "published_at_utc": "2026-12-28T05:01:29+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ailing Austin Reaves scores 40 as Lakers surge to defeat Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/ailing-austin-reaves-scores-40-045641939.html",
-      "published_at_utc": "2026-12-28T04:56:41+00:00",
+      "title": "Austin Reaves has six-word response to MVP chants after 40-point masterpiece",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-six-word-response-192311216.html",
+      "published_at_utc": "2026-12-28T19:23:11+00:00",
       "matched_players": [
         "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Yaxel Lendeborg carries Warriors to 105-104 victory over Timberwolves",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-carries-warriors-105-045048206.html",
-      "published_at_utc": "2026-12-28T04:50:48+00:00",
+      "title": "Nuggets to reportedly waive DeMar DeRozan after mutual decision to part ways",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-reportedly-waive-demar-derozan-after-mutual-decision-to-part-ways-193341864.html",
+      "published_at_utc": "2026-12-28T19:17:00+00:00",
       "matched_players": [
-        "Yaxel Lendeborg"
+        "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry hyperextends knee vs. Timberwolves, plays through wild Warriors rally sparked by Yaxel Lendeborg",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wild-warriors-rally-sparked-by-yaxel-lendeborg-044853526.html",
-      "published_at_utc": "2026-12-28T04:35:20+00:00",
+      "title": "Week in Review: Spurs sweep busy holiday week, including an ounce of revenge",
+      "url": "https://sports.yahoo.com/nba/articles/week-review-spurs-sweep-busy-191530357.html",
+      "published_at_utc": "2026-12-28T19:15:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors call out Timberwolves’ bizarre defensive tactic: ‘What is this?’",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-call-timberwolves-bizarre-defensive-191446583.html",
+      "published_at_utc": "2026-12-28T19:14:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Scottie Barnes resumes on-court activities, out at least one more week",
+      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-resumes-court-activities-191303388.html",
+      "published_at_utc": "2026-12-28T19:13:03+00:00",
       "matched_players": [
-        "Stephen Curry",
-        "Yaxel Lendeborg"
+        "Scottie Barnes"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Austin Reaves’ flu game leads Lakers past Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-flu-game-leads-043326508.html",
-      "published_at_utc": "2026-12-28T04:33:26+00:00",
+      "title": "Austin Reaves was sick in bed for two days before scoring 40 points vs. Grizzlies",
+      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-sick-bed-two-190423635.html",
+      "published_at_utc": "2026-12-28T19:04:23+00:00",
       "matched_players": [
         "Austin Reaves"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cavs react to Jarrett Allen playing in Chucks: “Never do that again”",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-react-jarrett-allen-playing-043104154.html",
-      "published_at_utc": "2026-12-28T04:31:04+00:00",
-      "matched_players": [
-        "Jarrett Allen"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Maxey drops season-high 39 as Sixers hang on to beat Clippers, win 15th clutch game",
-      "url": "https://sports.yahoo.com/nba/articles/maxey-drops-season-high-39-042726048.html",
-      "published_at_utc": "2026-12-28T04:27:26+00:00",
+      "title": "Cavs at Celtics: Preview, how to watch, odds, and injury report",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-celtics-preview-watch-odds-183430411.html",
+      "published_at_utc": "2026-12-28T18:34:30+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks get huge boost with Landry Shamet return in win over Nets",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-huge-boost-landry-shamet-041202751.html",
-      "published_at_utc": "2026-12-28T04:12:02+00:00",
+      "title": "Sacramento Kings botch SpongeBob giveaway with embarrassing mistake",
+      "url": "https://sports.yahoo.com/nba/articles/sacramento-kings-botch-spongebob-giveaway-182616807.html",
+      "published_at_utc": "2026-12-28T18:26:16+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors' Stephen Curry to undergo MRI after hyperextending knee Sunday vs. Suns",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-undergo-mri-182452417.html",
+      "published_at_utc": "2026-12-28T18:24:52+00:00",
       "matched_players": [
-        "Landry Shamet"
+        "Stephen Curry"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Utah Jazz vs Sacramento Kings Recap and Final Score",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-sacramento-kings-035050247.html",
-      "published_at_utc": "2026-12-28T03:50:50+00:00",
-      "matched_players": [],
+      "title": "NBA Stock Up, Stock Down Dec. 28: Cooper Flagg has Mavericks flying",
+      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-173519131.html",
+      "published_at_utc": "2026-12-28T17:35:19+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
