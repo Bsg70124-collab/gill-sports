@@ -17118,7 +17118,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-28T06:41:29.904735+00:00",
+  "last_refresh": "2026-12-28T19:04:33.903472+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -17929,6 +17929,28 @@
       ],
       "result": "win",
       "settled_at": "2026-12-28T06:41:47.321997+00:00"
+    },
+    "2026-12-28-nba-team-winners": {
+      "date": "2026-12-28",
+      "sport": "nba",
+      "locked_at": "2026-12-28T19:05:03.528262+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910208",
+          "team": "Boston Celtics",
+          "opponent": "Cleveland Cavaliers",
+          "win_probability": 0.7958,
+          "start": "2026-12-29T01:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910207",
+          "team": "Toronto Raptors",
+          "opponent": "New Orleans Pelicans",
+          "win_probability": 0.6878,
+          "start": "2026-12-29T00:30:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
