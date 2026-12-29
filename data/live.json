@@ -9416,9 +9416,9 @@
       "away_id": "3",
       "home": "Toronto Raptors",
       "away": "New Orleans Pelicans",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 108.0,
+      "away_score": 95.0,
+      "completed": true
     },
     "nba-401910208": {
       "id": "nba-401910208",
@@ -9428,9 +9428,9 @@
       "away_id": "5",
       "home": "Boston Celtics",
       "away": "Cleveland Cavaliers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 134.0,
+      "away_score": 120.0,
+      "completed": true
     },
     "nba-401910209": {
       "id": "nba-401910209",
@@ -9440,9 +9440,9 @@
       "away_id": "9",
       "home": "Phoenix Suns",
       "away": "Golden State Warriors",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 110.0,
+      "away_score": 107.0,
+      "completed": true
     },
     "nba-401910210": {
       "id": "nba-401910210",
@@ -9452,9 +9452,9 @@
       "away_id": "16",
       "home": "Denver Nuggets",
       "away": "Minnesota Timberwolves",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 101.0,
+      "away_score": 113.0,
+      "completed": true
     },
     "nfl-401873155": {
       "id": "nfl-401873155",
@@ -9464,9 +9464,9 @@
       "away_id": "19",
       "home": "Detroit Lions",
       "away": "New York Giants",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 17.0,
+      "away_score": 10.0,
+      "completed": true
     },
     "nba-401910211": {
       "id": "nba-401910211",
@@ -16926,7 +16926,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-27T05:49:32.907922+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-29T12:36:31.064840+00:00",
+      "final_score": "New Orleans Pelicans 95 – Toronto Raptors 108"
     },
     "nba-401910208": {
       "id": "nba-401910208",
@@ -16946,7 +16948,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-27T05:49:32.907922+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-29T12:36:31.064840+00:00",
+      "final_score": "Cleveland Cavaliers 120 – Boston Celtics 134"
     },
     "nba-401910209": {
       "id": "nba-401910209",
@@ -16966,7 +16970,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-27T05:49:32.907922+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-29T12:36:31.064840+00:00",
+      "final_score": "Golden State Warriors 107 – Phoenix Suns 110"
     },
     "nba-401910210": {
       "id": "nba-401910210",
@@ -16986,7 +16992,9 @@
       "model": "elo-v1",
       "k": 22,
       "locked_at": "2026-12-27T05:49:32.907922+00:00",
-      "result": "pending"
+      "result": "loss",
+      "settled_at": "2026-12-29T12:36:31.064840+00:00",
+      "final_score": "Minnesota Timberwolves 113 – Denver Nuggets 101"
     },
     "nfl-401873155": {
       "id": "nfl-401873155",
@@ -17006,7 +17014,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-27T05:49:32.907922+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2026-12-29T12:36:31.064840+00:00",
+      "final_score": "New York Giants 10 – Detroit Lions 17"
     },
     "nba-401910211": {
       "id": "nba-401910211",
@@ -17310,7 +17320,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-29T02:58:50.333902+00:00",
+  "last_refresh": "2026-12-29T12:36:31.064840+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -18132,14 +18142,41 @@
           "team": "Boston Celtics",
           "opponent": "Cleveland Cavaliers",
           "win_probability": 0.7958,
-          "start": "2026-12-29T01:00:00+00:00"
+          "start": "2026-12-29T01:00:00+00:00",
+          "result": "win",
+          "final_score": "Cleveland Cavaliers 120 – Boston Celtics 134"
         },
         {
           "game_id": "nba-401910207",
           "team": "Toronto Raptors",
           "opponent": "New Orleans Pelicans",
           "win_probability": 0.6878,
-          "start": "2026-12-29T00:30:00+00:00"
+          "start": "2026-12-29T00:30:00+00:00",
+          "result": "win",
+          "final_score": "New Orleans Pelicans 95 – Toronto Raptors 108"
+        }
+      ],
+      "result": "win",
+      "settled_at": "2026-12-29T12:37:26.281406+00:00"
+    },
+    "2026-12-29-nba-team-winners": {
+      "date": "2026-12-29",
+      "sport": "nba",
+      "locked_at": "2026-12-29T12:37:26.281406+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910216",
+          "team": "Oklahoma City Thunder",
+          "opponent": "Milwaukee Bucks",
+          "win_probability": 0.7998,
+          "start": "2026-12-30T01:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910213",
+          "team": "Indiana Pacers",
+          "opponent": "LA Clippers",
+          "win_probability": 0.7473,
+          "start": "2026-12-30T00:00:00+00:00"
         }
       ],
       "result": "pending"
