@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-29T07:45:42.076117+00:00",
+  "updated_at_utc": "2026-12-29T17:35:53.286216+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 22,
+  "matched_headline_count": 17,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -45,6 +45,87 @@
   ],
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
+    {
+      "title": "Iman Shumpert eviscerates Kevin Durant in four-minute, profanity-laced tirade",
+      "url": "https://sports.yahoo.com/nba/articles/iman-shumpert-eviscerates-kevin-durant-160746088.html",
+      "published_at_utc": "2026-12-29T16:07:46+00:00",
+      "matched_players": [
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cam Spencer went from 0-star recruit to one of the NBA’s best offensive players",
+      "url": "https://sports.yahoo.com/nba/articles/cam-spencer-went-0-star-153311299.html",
+      "published_at_utc": "2026-12-29T15:33:11+00:00",
+      "matched_players": [
+        "Cam Spencer"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Timberwolves' Rudy Gobert narrowly misses first NBA 3-pointer",
+      "url": "https://sports.yahoo.com/nba/articles/timberwolves-rudy-gobert-narrowly-misses-151517705.html",
+      "published_at_utc": "2026-12-29T15:15:17+00:00",
+      "matched_players": [
+        "Rudy Gobert"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Victor Wembanyama passes Ron Harper, Sr. in all-time blocks",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-victor-wembanyama-passes-120000679.html",
+      "published_at_utc": "2026-12-29T12:00:00+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg gets his first Western Conference Player of the Week award",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-gets-first-western-115800904.html",
+      "published_at_utc": "2026-12-29T11:58:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘You’re Paul George’: How Joe Mazzulla empowered PG-13 with a simple message",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-joe-mazzulla-empowered-110000282.html",
+      "published_at_utc": "2026-12-29T11:00:00+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Neemias Queta shines in Celtics win over Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/neemias-queta-shines-celtics-win-100000882.html",
+      "published_at_utc": "2026-12-29T10:00:00+00:00",
+      "matched_players": [
+        "Neemias Queta"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brandon Williams' career night, Warriors' effort can't mask bigger-picture flaws",
+      "url": "https://sports.yahoo.com/nba/articles/brandon-williams-career-night-warriors-081636418.html",
+      "published_at_utc": "2026-12-29T08:16:36+00:00",
+      "matched_players": [
+        "Brandon Williams"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brandon Williams' career night, Warriors' effort can't mask bigger-picture flaws",
+      "url": "https://sports.yahoo.com/nba/articles/brandon-williams-big-night-warriors-081636758.html",
+      "published_at_utc": "2026-12-29T08:16:36+00:00",
+      "matched_players": [
+        "Brandon Williams"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
     {
       "title": "Michael Olise hanging with Real Madrid star Eduardo Camavinga, NBA sensation Victor Wembanyama",
       "url": "https://sports.yahoo.com/soccer/articles/michael-olise-hanging-real-madrid-213000614.html",
@@ -117,136 +198,188 @@
         "DeMar DeRozan"
       ],
       "source": "Yahoo Sports NBA RSS"
+    }
+  ],
+  "recent_headlines": [
+    {
+      "title": "How to watch Houston Rockets vs Los Angeles Lakers: TV/live stream info for tonight's game",
+      "url": "https://sports.yahoo.com/nba/articles/watch-houston-rockets-vs-los-170442677.html",
+      "published_at_utc": "2026-12-29T17:04:42+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nuggets' Jamal Murray faces existential question from reporter about body and soul following 38-point game",
-      "url": "https://sports.yahoo.com/nba/article/nuggets-jamal-murray-faces-existential-question-from-reporter-about-body-and-soul-following-38-point-game-213654789.html",
-      "published_at_utc": "2026-12-28T21:29:07+00:00",
+      "title": "Iman Shumpert eviscerates Kevin Durant in four-minute, profanity-laced tirade",
+      "url": "https://sports.yahoo.com/nba/articles/iman-shumpert-eviscerates-kevin-durant-160746088.html",
+      "published_at_utc": "2026-12-29T16:07:46+00:00",
       "matched_players": [
-        "Jamal Murray"
+        "Kevin Durant"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Timberwolves' Jonathan Kuminga reportedly out 3-4 weeks with shoulder injury",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-jonathan-kuminga-reportedly-out-3-4-weeks-with-shoulder-injury-211519103.html",
-      "published_at_utc": "2026-12-28T21:15:19+00:00",
+      "title": "How to watch Miami Heat vs Dallas Mavericks: TV/live stream info for tonight's game",
+      "url": "https://sports.yahoo.com/nba/articles/watch-miami-heat-vs-dallas-155218035.html",
+      "published_at_utc": "2026-12-29T15:52:18+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cam Spencer went from 0-star recruit to one of the NBA’s best offensive players",
+      "url": "https://sports.yahoo.com/nba/articles/cam-spencer-went-0-star-153311299.html",
+      "published_at_utc": "2026-12-29T15:33:11+00:00",
       "matched_players": [
-        "Jonathan Kuminga"
+        "Cam Spencer"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nuggets waiving DeMar DeRozan days after he pulled himself from game",
-      "url": "https://sports.yahoo.com/nba/articles/nuggets-waiving-demar-derozan-days-205809040.html",
-      "published_at_utc": "2026-12-28T20:58:09+00:00",
+      "title": "Timberwolves' Rudy Gobert narrowly misses first NBA 3-pointer",
+      "url": "https://sports.yahoo.com/nba/articles/timberwolves-rudy-gobert-narrowly-misses-151517705.html",
+      "published_at_utc": "2026-12-29T15:15:17+00:00",
       "matched_players": [
-        "DeMar DeRozan"
+        "Rudy Gobert"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "What we learned as Brandon Williams' career-high 34 not enough in Warriors' loss",
-      "url": "https://sports.yahoo.com/nba/articles/learned-brandon-williams-career-high-205401392.html",
-      "published_at_utc": "2026-12-28T20:54:01+00:00",
+      "title": "Cavs’ win streak snapped at four with 134-120 loss to Celtics",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-win-streak-snapped-four-150702067.html",
+      "published_at_utc": "2026-12-29T15:07:02+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Bucks try to snap their 10 game losing a streak on the road in Oklahoma City",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-try-snap-10-game-150000085.html",
+      "published_at_utc": "2026-12-29T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Mavericks’ fast break has gone quiet — they’re winning anyway",
+      "url": "https://sports.yahoo.com/nba/articles/mavericks-fast-break-gone-quiet-130600557.html",
+      "published_at_utc": "2026-12-29T13:06:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "YouTube Gold: Jeff Ruland",
+      "url": "https://sports.yahoo.com/mens-college-basketball/articles/youtube-gold-jeff-ruland-124609092.html",
+      "published_at_utc": "2026-12-29T12:46:09+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Sixers well positioned to extend winning streak against league-worst Kings",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-well-positioned-extend-winning-120000252.html",
+      "published_at_utc": "2026-12-29T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Suns are good at building leads and terrible at keeping them",
+      "url": "https://sports.yahoo.com/nba/articles/suns-good-building-leads-terrible-120000684.html",
+      "published_at_utc": "2026-12-29T12:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Open Thread: Victor Wembanyama passes Ron Harper, Sr. in all-time blocks",
+      "url": "https://sports.yahoo.com/nba/articles/open-thread-victor-wembanyama-passes-120000679.html",
+      "published_at_utc": "2026-12-29T12:00:00+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg gets his first Western Conference Player of the Week award",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-gets-first-western-115800904.html",
+      "published_at_utc": "2026-12-29T11:58:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Is Luka Dončić playing vs. Rockets? Latest Lakers injury update",
+      "url": "https://sports.yahoo.com/nba/articles/luka-don-playing-vs-rockets-111558893.html",
+      "published_at_utc": "2026-12-29T11:15:58+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pat Croce chased a ring with the 76ers. Peace came through another path",
+      "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/pat-croce-chased-ring-76ers-110446238.html",
+      "published_at_utc": "2026-12-29T11:04:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "‘You’re Paul George’: How Joe Mazzulla empowered PG-13 with a simple message",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-joe-mazzulla-empowered-110000282.html",
+      "published_at_utc": "2026-12-29T11:00:00+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Neemias Queta shines in Celtics win over Cavaliers",
+      "url": "https://sports.yahoo.com/nba/articles/neemias-queta-shines-celtics-win-100000882.html",
+      "published_at_utc": "2026-12-29T10:00:00+00:00",
+      "matched_players": [
+        "Neemias Queta"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Wolves 113, Nuggets 101: The Pendulum Swings Back",
+      "url": "https://sports.yahoo.com/nba/articles/wolves-113-nuggets-101-pendulum-083536279.html",
+      "published_at_utc": "2026-12-29T08:35:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brandon Williams' career night, Warriors' effort can't mask bigger-picture flaws",
+      "url": "https://sports.yahoo.com/nba/articles/brandon-williams-career-night-warriors-081636418.html",
+      "published_at_utc": "2026-12-29T08:16:36+00:00",
       "matched_players": [
         "Brandon Williams"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stephen Curry reportedly avoids major knee injury, listed as day-to-day",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-reportedly-avoids-major-knee-injury-listed-as-day-to-day-004309097.html",
-      "published_at_utc": "2026-12-28T20:36:50+00:00",
+      "title": "Brandon Williams' career night, Warriors' effort can't mask bigger-picture flaws",
+      "url": "https://sports.yahoo.com/nba/articles/brandon-williams-big-night-warriors-081636758.html",
+      "published_at_utc": "2026-12-29T08:16:36+00:00",
       "matched_players": [
-        "Stephen Curry"
+        "Brandon Williams"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Josh Hart extension? What the Knicks do next after Karl-Anthony Towns' deal",
-      "url": "https://sports.yahoo.com/nba/article/josh-hart-extension-what-the-knicks-do-next-after-karl-anthony-towns-deal-203626632.html",
-      "published_at_utc": "2026-12-28T20:36:26+00:00",
-      "matched_players": [
-        "Josh Hart",
-        "Karl-Anthony Towns"
-      ],
+      "title": "Game Preview: San Antonio Spurs at Memphis Grizzlies",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080500603.html",
+      "published_at_utc": "2026-12-29T08:05:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nuggets, DeMar DeRozan reportedly agree to part ways, he will be a free agent",
-      "url": "https://sports.yahoo.com/nba/articles/nuggets-demar-derozan-reportedly-agree-200756942.html",
-      "published_at_utc": "2026-12-28T20:07:56+00:00",
-      "matched_players": [
-        "DeMar DeRozan"
-      ],
+      "title": "Lakers vs. Rockets Preview: Battle for the second seed",
+      "url": "https://sports.yahoo.com/general/articles/lakers-vs-rockets-preview-battle-064637226.html",
+      "published_at_utc": "2026-12-29T06:46:37+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fantasy Basketball Top 200 Rankings: Is it Collin Murray-Boyles time in Toronto?",
-      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
-      "published_at_utc": "2026-12-28T20:05:00+00:00",
-      "matched_players": [
-        "Collin Murray-Boyles"
-      ],
+      "title": "Bucks Reacts Survey: Does Milwaukee already have the next great Buck?",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-reacts-survey-does-milwaukee-063139488.html",
+      "published_at_utc": "2026-12-29T06:31:39+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
-    {
-      "title": "Austin Reaves has six-word response to MVP chants after 40-point masterpiece",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-six-word-response-192311216.html",
-      "published_at_utc": "2026-12-28T19:23:11+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nuggets to reportedly waive DeMar DeRozan after mutual decision to part ways",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-reportedly-waive-demar-derozan-after-mutual-decision-to-part-ways-193341864.html",
-      "published_at_utc": "2026-12-28T19:17:00+00:00",
-      "matched_players": [
-        "DeMar DeRozan"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Scottie Barnes resumes on-court activities, out at least one more week",
-      "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-resumes-court-activities-191303388.html",
-      "published_at_utc": "2026-12-28T19:13:03+00:00",
-      "matched_players": [
-        "Scottie Barnes"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Austin Reaves was sick in bed for two days before scoring 40 points vs. Grizzlies",
-      "url": "https://sports.yahoo.com/nba/articles/austin-reaves-sick-bed-two-190423635.html",
-      "published_at_utc": "2026-12-28T19:04:23+00:00",
-      "matched_players": [
-        "Austin Reaves"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors' Stephen Curry to undergo MRI after hyperextending knee Sunday vs. Suns",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-undergo-mri-182452417.html",
-      "published_at_utc": "2026-12-28T18:24:52+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Stock Up, Stock Down Dec. 28: Cooper Flagg has Mavericks flying",
-      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-173519131.html",
-      "published_at_utc": "2026-12-28T17:35:19+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    }
-  ],
-  "recent_headlines": [
     {
       "title": "Game Recap: Suns avoid another collapse, eek out 110-107 win vs Warriors",
       "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-avoid-another-051556485.html",
@@ -258,182 +391,6 @@
       "title": "Houston Rockets vs. Los Angeles Lakers game preview",
       "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-los-angeles-050000403.html",
       "published_at_utc": "2026-12-29T05:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Zaire Wade claims he’s getting death threats in evidence battle during attempted murder case",
-      "url": "https://sports.yahoo.com/general/articles/zaire-wade-claims-getting-death-043353823.html",
-      "published_at_utc": "2026-12-29T04:33:53+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Michael Olise hanging with Real Madrid star Eduardo Camavinga, NBA sensation Victor Wembanyama",
-      "url": "https://sports.yahoo.com/soccer/articles/michael-olise-hanging-real-madrid-213000614.html",
-      "published_at_utc": "2026-12-29T04:15:00+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "RJ Barrett: I was definitely pressing a little bit",
-      "url": "https://sports.yahoo.com/nba/articles/rj-barrett-definitely-pressing-little-034900621.html",
-      "published_at_utc": "2026-12-29T03:49:00+00:00",
-      "matched_players": [
-        "RJ Barrett"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pritchard’s 28 points lead Celtics over Cavaliers, 134-120",
-      "url": "https://sports.yahoo.com/nba/articles/pritchard-28-points-lead-celtics-034808778.html",
-      "published_at_utc": "2026-12-29T03:48:08+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "We the Others: A look at role players in Raptors 108-95 win over Pelicans",
-      "url": "https://sports.yahoo.com/nba/articles/others-look-role-players-raptors-033834167.html",
-      "published_at_utc": "2026-12-29T03:38:34+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks upcoming road trip could spark long-awaited season breakthrough",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-upcoming-road-trip-could-020623112.html",
-      "published_at_utc": "2026-12-29T02:06:23+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry receives ‘good news’ after MRI in latest injury scare",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-receives-good-news-014654978.html",
-      "published_at_utc": "2026-12-29T01:46:54+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "'He's back to himself,' 76ers Tyrese Maxey breaks out of slump in spectacular fashion",
-      "url": "https://sports.yahoo.com/nba/articles/hes-back-himself-76ers-tyrese-012406592.html",
-      "published_at_utc": "2026-12-29T01:24:06+00:00",
-      "matched_players": [
-        "Tyrese Maxey"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James, Joel Embiid both listed questionable for Sixers-Kings",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-both-012029971.html",
-      "published_at_utc": "2026-12-29T01:20:29+00:00",
-      "matched_players": [
-        "Joel Embiid",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers receive positive Luka Doncic injury update",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-receive-positive-luka-doncic-012008805.html",
-      "published_at_utc": "2026-12-29T01:20:08+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "3 thoughts ahead of the Mavericks’ spicy home matchup against the Miami Heat",
-      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-ahead-mavericks-spicy-010300739.html",
-      "published_at_utc": "2026-12-29T01:03:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Thread: Phoenix Suns host Golden State Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/game-thread-phoenix-suns-host-010000843.html",
-      "published_at_utc": "2026-12-29T01:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cavs at Celtics game thread",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-celtics-game-thread-010000972.html",
-      "published_at_utc": "2026-12-29T01:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry has a right knee bone bruise",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-knee-bone-bruise-005319165.html",
-      "published_at_utc": "2026-12-29T00:53:19+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Stephen Curry injury status revealed: How long will Warriors star be out?",
-      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-injury-status-revealed-004503067.html",
-      "published_at_utc": "2026-12-29T00:45:03+00:00",
-      "matched_players": [
-        "Stephen Curry"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Injury News: Jonathan Kuminga to miss 3-4 weeks",
-      "url": "https://sports.yahoo.com/nba/articles/injury-news-jonathan-kuminga-miss-231640624.html",
-      "published_at_utc": "2026-12-28T23:16:40+00:00",
-      "matched_players": [
-        "Jonathan Kuminga"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Around the West: A week of rising and falling",
-      "url": "https://sports.yahoo.com/nba/articles/around-west-week-rising-falling-225815938.html",
-      "published_at_utc": "2026-12-28T22:58:15+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Injured Kuminga can’t catch a break with Warriors, even as opponent",
-      "url": "https://sports.yahoo.com/nba/articles/injured-kuminga-t-catch-break-223844810.html",
-      "published_at_utc": "2026-12-28T22:38:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Timberwolves' Jonathan Kuminga likely to miss a month with shoulder injury",
-      "url": "https://sports.yahoo.com/nba/articles/timberwolves-jonathan-kuminga-likely-miss-223420847.html",
-      "published_at_utc": "2026-12-28T22:34:20+00:00",
-      "matched_players": [
-        "Jonathan Kuminga"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How to watch Warriors vs. Suns",
-      "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-suns-220000855.html",
-      "published_at_utc": "2026-12-28T22:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32 12/28/26",
-      "url": "https://sports.yahoo.com/nba/articles/cleveland-cavaliers-14-17-boston-220000830.html",
-      "published_at_utc": "2026-12-28T22:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Preview: Warriors battle Suns in Phoenix without Curry",
-      "url": "https://sports.yahoo.com/nba/articles/preview-warriors-battle-suns-phoenix-215638620.html",
-      "published_at_utc": "2026-12-28T21:56:38+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "To OG Or Not To OG, That Is The Question",
-      "url": "https://sports.yahoo.com/nba/articles/og-not-og-215059883.html",
-      "published_at_utc": "2026-12-28T21:50:59+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
