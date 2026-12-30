@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-30T07:25:03.309701+00:00",
+  "updated_at_utc": "2026-12-30T17:20:59.567403+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
-  "headline_count": 50,
-  "matched_headline_count": 26,
+  "headline_count": 49,
+  "matched_headline_count": 18,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,7 +46,109 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Could Draymond Green join the Sixers? What LeBron James said about possible trade",
+      "title": "LeBron James turns 42 and still makes the game easier for everyone else",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-turns-42-and-still-makes-the-game-easier-for-everyone-else-155439995.html",
+      "published_at_utc": "2026-12-30T15:54:39+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Top 200 Rankings: Is it Collin Murray-Boyles time in Toronto?",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-12-30T15:54:00+00:00",
+      "matched_players": [
+        "Collin Murray-Boyles"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic has cheeky response to Austin Reaves’ viral middle finger",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-cheeky-response-austin-154225162.html",
+      "published_at_utc": "2026-12-30T15:42:25+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James asked the Draymond Green question everyone is wondering about",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-asked-draymond-green-153946698.html",
+      "published_at_utc": "2026-12-30T15:39:46+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James praises Draymond Green amid rumors he could get moved again after Wizards trade: 'Unbelievable competitor'",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-praises-draymond-green-amid-rumors-he-could-get-moved-again-after-wizards-trade-unbelievable-competitor-134339332.html",
+      "published_at_utc": "2026-12-30T13:43:39+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "What are the next steps in the Anthony Davis trade?",
+      "url": "https://sports.yahoo.com/nba/articles/next-steps-anthony-davis-trade-130000797.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers must acquire Draymond Green",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-must-acquire-draymond-green-130000247.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg Is Staking A Claim To Greatness Almost Every Night",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-staking-claim-greatness-123500736.html",
+      "published_at_utc": "2026-12-30T12:35:00+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jake LaRavia's emphatic dunk vs. Rockets shocked even him: 'It definitely felt good'",
+      "url": "https://sports.yahoo.com/nba/articles/jake-laravias-emphatic-dunk-vs-121500248.html",
+      "published_at_utc": "2026-12-30T12:15:00+00:00",
+      "matched_players": [
+        "Jake LaRavia"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Do the Suns have an Oso Ighodaro problem or a lineup problem?",
+      "url": "https://sports.yahoo.com/nba/articles/suns-oso-ighodaro-problem-lineup-120000479.html",
+      "published_at_utc": "2026-12-30T12:00:00+00:00",
+      "matched_players": [
+        "Oso Ighodaro"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kevin Durant has mum two-word reaction to Warriors trading Draymond Green",
+      "url": "https://sports.yahoo.com/nba/articles/kevin-durant-mum-two-word-082936047.html",
+      "published_at_utc": "2026-12-30T08:29:36+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Kevin Durant"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Could Draymond Green join the 76ers? LeBron James comments on trade rumors",
       "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-join-sixers-065459989.html",
       "published_at_utc": "2026-12-30T06:54:59+00:00",
       "matched_players": [
@@ -106,191 +208,70 @@
       "published_at_utc": "2026-12-30T03:49:19+00:00",
       "matched_players": [
         "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trade to Warriors had different timeline in surprise twist",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-warriors-had-034539927.html",
-      "published_at_utc": "2026-12-30T03:45:39+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA trade rumors heat up after blockbuster Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-heat-blockbuster-033803239.html",
-      "published_at_utc": "2026-12-30T03:38:03+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Winners, losers from blockbuster Anthony Davis trade to Golden State for Draymond Green",
-      "url": "https://sports.yahoo.com/nba/articles/winners-losers-blockbuster-anthony-davis-032731435.html",
-      "published_at_utc": "2026-12-30T03:27:31+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "#SoWizards Podcast | Anthony Davis trade reaction and analysis with Harrison Hamm and Ben Becker",
-      "url": "https://sports.yahoo.com/nba/articles/sowizards-podcast-anthony-davis-trade-032120888.html",
-      "published_at_utc": "2026-12-30T03:21:20+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The more Dejounte Murray attacks, the better the Suns can become",
-      "url": "https://sports.yahoo.com/nba/articles/more-dejounte-murray-attacks-better-030000867.html",
-      "published_at_utc": "2026-12-30T03:00:00+00:00",
-      "matched_players": [
-        "Dejounte Murray"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
-      "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html",
-      "published_at_utc": "2026-12-30T02:59:38+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown OUT, LeBron James and Joel Embiid available for Sixers-Kings",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-both-012029971.html",
-      "published_at_utc": "2026-12-30T02:31:12+00:00",
-      "matched_players": [
-        "Jaylen Brown",
-        "Joel Embiid",
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "LeBron James defends family, puts marriage rumors to rest with NSFW statement",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/lebron-james-defends-family-puts-022824762.html",
-      "published_at_utc": "2026-12-30T02:28:24+00:00",
-      "matched_players": [
-        "LeBron James"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Rich Paul, agent for both Anthony Davis and Draymond Green, says Warriors trade nearly happened last season",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/rich-paul-agent-for-both-anthony-davis-and-draymond-green-says-warriors-trade-nearly-happened-last-season-022805388.html",
-      "published_at_utc": "2026-12-30T02:27:30+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "No, Draymond Green isn’t coming back to the Warriors (this year)",
-      "url": "https://sports.yahoo.com/nba/articles/no-draymond-green-isn-t-014939754.html",
-      "published_at_utc": "2026-12-30T01:49:39+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "No Anthony Davis vs. Rockets tomorrow, deal waiting to be completed",
-      "url": "https://sports.yahoo.com/nba/articles/no-anthony-davis-vs-rockets-014214866.html",
-      "published_at_utc": "2026-12-30T01:42:14+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green respects Warriors’ decision to trade him",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-respects-warriors-decision-013553639.html",
-      "published_at_utc": "2026-12-30T01:35:53+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green not ruling out playing for Wizards",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-not-ruling-playing-013049553.html",
-      "published_at_utc": "2026-12-30T01:30:49+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers star’s reaction to Warriors trade for Anthony Davis says it all",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-star-reaction-warriors-trade-012943552.html",
-      "published_at_utc": "2026-12-30T01:29:43+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green trade destinations: Who should make a deal for the former Warrior?",
-      "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-destinations-who-should-make-a-deal-for-the-former-warrior-012556015.html",
-      "published_at_utc": "2026-12-30T01:25:56+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Dynasty Basketball Stock Watch: Baba Miller rises, Michael Porter Jr. falls",
-      "url": "https://sports.yahoo.com/fantasy/articles/dynasty-basketball-stock-watch-baba-003809764.html",
-      "published_at_utc": "2026-12-30T00:38:09+00:00",
-      "matched_players": [
-        "Baba Miller",
-        "Michael Porter Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Spurs' Victor Wembanyama scores 29 points with 9 rebounds, 7 blocks in return from injury",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-scores-29-points-with-9-rebounds-7-blocks-in-return-from-injury-033843879.html",
-      "published_at_utc": "2026-12-30T00:19:50+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Could Draymond Green find his way to the Celtics?",
-      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-way-celtics-235756071.html",
-      "published_at_utc": "2026-12-29T23:57:56+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Ex-Net Terance Mann named in reports surrounding death of scamster who bilked NFL players",
-      "url": "https://sports.yahoo.com/nba/articles/ex-net-terance-mann-named-234947837.html",
-      "published_at_utc": "2026-12-29T23:49:47+00:00",
-      "matched_players": [
-        "Terance Mann"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Could Draymond Green join the Sixers? What LeBron James said about possible trade",
-      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-join-sixers-065459989.html",
-      "published_at_utc": "2026-12-30T06:54:59+00:00",
+      "title": "The Pelicans' 5 worst moves of the Joe Dumars era — and what might be their greatest sin",
+      "url": "https://sports.yahoo.com/nba/article/the-pelicans-5-worst-moves-of-the-joe-dumars-era--and-what-might-be-their-greatest-sin-170627129.html",
+      "published_at_utc": "2026-12-30T17:05:45+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Will Steph Curry play vs Rockets tonight? Latest injury news",
+      "url": "https://sports.yahoo.com/nba/articles/steph-curry-play-vs-rockets-163659302.html",
+      "published_at_utc": "2026-12-30T16:36:59+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic opens up about ‘very sad’ Christmas after missing 76ers showdown",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-opens-very-sad-161508363.html",
+      "published_at_utc": "2026-12-30T16:15:08+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Checking in on the Tar Heels in the NBA, New Year’s Week edition",
+      "url": "https://sports.yahoo.com/nba/articles/checking-tar-heels-nba-week-160000187.html",
+      "published_at_utc": "2026-12-30T16:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James turns 42 and still makes the game easier for everyone else",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-turns-42-and-still-makes-the-game-easier-for-everyone-else-155439995.html",
+      "published_at_utc": "2026-12-30T15:54:39+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Fantasy Basketball Top 200 Rankings: Is it Collin Murray-Boyles time in Toronto?",
+      "url": "https://sports.yahoo.com/articles/fantasy-basketball-top-200-rankings-190631266.html",
+      "published_at_utc": "2026-12-30T15:54:00+00:00",
+      "matched_players": [
+        "Collin Murray-Boyles"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic has cheeky response to Austin Reaves’ viral middle finger",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-cheeky-response-austin-154225162.html",
+      "published_at_utc": "2026-12-30T15:42:25+00:00",
+      "matched_players": [
+        "Austin Reaves"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James asked the Draymond Green question everyone is wondering about",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-asked-draymond-green-153946698.html",
+      "published_at_utc": "2026-12-30T15:39:46+00:00",
       "matched_players": [
         "Draymond Green",
         "LeBron James"
@@ -298,196 +279,135 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Luka Doncic scores 40 for 11th time this season in Lakers' victory over Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-scores-40-11th-062648835.html",
-      "published_at_utc": "2026-12-30T06:26:48+00:00",
+      "title": "Raptors eye second straight home victory against Wizards",
+      "url": "https://sports.yahoo.com/nba/articles/raptors-eye-second-straight-home-150000818.html",
+      "published_at_utc": "2026-12-30T15:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/clock-strikes-midnight-for-lebron-james-as-fastest-career-triple-double-lands-on-his-birthday-eve-060505795.html",
-      "published_at_utc": "2026-12-30T06:05:05+00:00",
+      "title": "Winners & Sinners, Week 10: Happy Xmas (losing streak is not over)",
+      "url": "https://sports.yahoo.com/nba/articles/winners-sinners-week-10-happy-150000939.html",
+      "published_at_utc": "2026-12-30T15:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Damon Jones sought to replace Chauncey Billups as 'face' of alleged rigged poker games",
+      "url": "https://sports.yahoo.com/betting/articles/damon-jones-sought-replace-chauncey-145417398.html",
+      "published_at_utc": "2026-12-30T14:54:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Houston Rockets vs. Golden State Warriors game preview",
+      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-golden-state-140000111.html",
+      "published_at_utc": "2026-12-30T14:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The Celtics are a quiet team. Joe Mazzulla is asking them to speak up.",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-quiet-team-joe-mazzulla-134536847.html",
+      "published_at_utc": "2026-12-30T13:45:36+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James praises Draymond Green amid rumors he could get moved again after Wizards trade: 'Unbelievable competitor'",
+      "url": "https://sports.yahoo.com/nba/article/lebron-james-praises-draymond-green-amid-rumors-he-could-get-moved-again-after-wizards-trade-unbelievable-competitor-134339332.html",
+      "published_at_utc": "2026-12-30T13:43:39+00:00",
       "matched_players": [
+        "Draymond Green",
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Tyler Bilodeau becomes latest piece of Jordi Fernandez’s Nets bench puzzle",
-      "url": "https://sports.yahoo.com/nba/articles/tyler-bilodeau-becomes-latest-piece-055242236.html",
-      "published_at_utc": "2026-12-30T05:52:42+00:00",
+      "title": "What are the next steps in the Anthony Davis trade?",
+      "url": "https://sports.yahoo.com/nba/articles/next-steps-anthony-davis-trade-130000797.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
       "matched_players": [
-        "Tyler Bilodeau"
+        "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Nets’ interior woes doom them in tough road loss to Trail Blazers",
-      "url": "https://sports.yahoo.com/nba/articles/nets-interior-woes-doom-them-055057187.html",
-      "published_at_utc": "2026-12-30T05:50:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers among leaders for Draymond Green if bought out",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-among-leaders-draymond-green-050323468.html",
-      "published_at_utc": "2026-12-30T05:03:23+00:00",
+      "title": "Lakers must acquire Draymond Green",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-must-acquire-draymond-green-130000247.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Game Preview: Knicks at Jazz, December 30, 2026",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-jazz-december-050000490.html",
-      "published_at_utc": "2026-12-30T05:00:00+00:00",
+      "title": "15 Mid-Quarter Obser-Overreactions",
+      "url": "https://sports.yahoo.com/nba/articles/15-mid-quarter-obser-overreactions-130000461.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Stats Rundown: 3 numbers to know from the Mavericks’ 115-99 rout of the Miami Heat",
-      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-045100636.html",
-      "published_at_utc": "2026-12-30T04:51:00+00:00",
+      "title": "Bucks vs. Thunder Player Grades: Encouraging performances across the board not enough to overcome SGA onslaught",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-vs-thunder-player-grades-130000043.html",
+      "published_at_utc": "2026-12-30T13:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "San Antonio puts on a clinic in win over Memphis",
-      "url": "https://sports.yahoo.com/nba/articles/san-antonio-puts-clinic-win-044500106.html",
-      "published_at_utc": "2026-12-30T04:45:00+00:00",
+      "title": "NBA power rankings: Celtics can't lose, Warriors loading up and Spurs stay No. 1",
+      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-celtics-cant-124950346.html",
+      "published_at_utc": "2026-12-30T12:49:50+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "3 thoughts after Mavericks run win streak to five, 115-99 over Heat, Flagg leaves with late injury",
-      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-run-win-040557181.html",
-      "published_at_utc": "2026-12-30T04:05:57+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors become legitimate title contender after landing Anthony Davis in trade",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-become-legitimate-title-contender-035343538.html",
-      "published_at_utc": "2026-12-30T03:53:43+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg injured late in Dallas Mavericks' win over Miami Heat",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-injured-dallas-mavericks-035148005.html",
-      "published_at_utc": "2026-12-30T03:51:48+00:00",
+      "title": "Cooper Flagg Is Staking A Claim To Greatness Almost Every Night",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-staking-claim-greatness-123500736.html",
+      "published_at_utc": "2026-12-30T12:35:00+00:00",
       "matched_players": [
         "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-breakout-continues-with-historic-39-point-triple-double-but-sustains-late-arm-injury-044226564.html",
-      "published_at_utc": "2026-12-30T03:49:19+00:00",
+      "title": "Jake LaRavia's emphatic dunk vs. Rockets shocked even him: 'It definitely felt good'",
+      "url": "https://sports.yahoo.com/nba/articles/jake-laravias-emphatic-dunk-vs-121500248.html",
+      "published_at_utc": "2026-12-30T12:15:00+00:00",
       "matched_players": [
-        "Cooper Flagg"
+        "Jake LaRavia"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Thunder 116, Bucks 104: “Actually one of Milwaukee’s better showings this season”",
-      "url": "https://sports.yahoo.com/nba/articles/thunder-116-bucks-104-actually-034730667.html",
-      "published_at_utc": "2026-12-30T03:47:30+00:00",
+      "title": "Open Thread: Spurs add Nate Ryan to their broadcasting team",
+      "url": "https://sports.yahoo.com/general/articles/open-thread-spurs-add-nate-120000238.html",
+      "published_at_utc": "2026-12-30T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Anthony Davis trade to Warriors had different timeline in surprise twist",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-warriors-had-034539927.html",
-      "published_at_utc": "2026-12-30T03:45:39+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA trade rumors heat up after blockbuster Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-heat-blockbuster-033803239.html",
-      "published_at_utc": "2026-12-30T03:38:03+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Clippers make NBA history with 23-point meltdown against Pacers",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/clippers-make-nba-history-with-23-point-meltdown-against-pacers-033638929.html",
-      "published_at_utc": "2026-12-30T03:36:38+00:00",
+      "title": "Swanson: Lakers must fix the one glaring flaw that threatens to derail their season",
+      "url": "https://sports.yahoo.com/nba/articles/swanson-lakers-must-fix-one-120000278.html",
+      "published_at_utc": "2026-12-30T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "San Antonio at Memphis, Final Score: Spurs dominate first half to put away Grizzlies, 123-104",
-      "url": "https://sports.yahoo.com/nba/articles/san-antonio-memphis-final-score-033208081.html",
-      "published_at_utc": "2026-12-30T03:32:08+00:00",
+      "title": "Sixers have shot to extend win streak to four against Suns",
+      "url": "https://sports.yahoo.com/nba/articles/sixers-shot-extend-win-streak-120000253.html",
+      "published_at_utc": "2026-12-30T12:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Hawks snap two-game skid with thrilling 112-111 victory over Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-snap-two-game-skid-033117560.html",
-      "published_at_utc": "2026-12-30T03:31:17+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Winners, losers from blockbuster Anthony Davis trade to Golden State for Draymond Green",
-      "url": "https://sports.yahoo.com/nba/articles/winners-losers-blockbuster-anthony-davis-032731435.html",
-      "published_at_utc": "2026-12-30T03:27:31+00:00",
+      "title": "Do the Suns have an Oso Ighodaro problem or a lineup problem?",
+      "url": "https://sports.yahoo.com/nba/articles/suns-oso-ighodaro-problem-lineup-120000479.html",
+      "published_at_utc": "2026-12-30T12:00:00+00:00",
       "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
+        "Oso Ighodaro"
       ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "#SoWizards Podcast | Anthony Davis trade reaction and analysis with Harrison Hamm and Ben Becker",
-      "url": "https://sports.yahoo.com/nba/articles/sowizards-podcast-anthony-davis-trade-032120888.html",
-      "published_at_utc": "2026-12-30T03:21:20+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The more Dejounte Murray attacks, the better the Suns can become",
-      "url": "https://sports.yahoo.com/nba/articles/more-dejounte-murray-attacks-better-030000867.html",
-      "published_at_utc": "2026-12-30T03:00:00+00:00",
-      "matched_players": [
-        "Dejounte Murray"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
-      "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html",
-      "published_at_utc": "2026-12-30T02:59:38+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets know they have to mitigate the self-created implosions",
-      "url": "https://sports.yahoo.com/nba/articles/nets-know-mitigate-self-created-025643880.html",
-      "published_at_utc": "2026-12-30T02:56:43+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic gets great news for Lakers-Rockets matchup",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-gets-great-news-023240513.html",
-      "published_at_utc": "2026-12-30T02:32:40+00:00",
-      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
