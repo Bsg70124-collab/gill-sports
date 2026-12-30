@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-29T23:57:28.690427+00:00",
+  "updated_at_utc": "2026-12-30T07:25:03.309701+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 45,
+  "matched_headline_count": 26,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,9 +46,91 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
-      "title": "Lakers legend reveals why Warriors ‘will miss’ Draymond Green after Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-legend-reveals-why-warriors-225111527.html",
-      "published_at_utc": "2026-12-29T22:51:11+00:00",
+      "title": "Could Draymond Green join the Sixers? What LeBron James said about possible trade",
+      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-join-sixers-065459989.html",
+      "published_at_utc": "2026-12-30T06:54:59+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/clock-strikes-midnight-for-lebron-james-as-fastest-career-triple-double-lands-on-his-birthday-eve-060505795.html",
+      "published_at_utc": "2026-12-30T06:05:05+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Tyler Bilodeau becomes latest piece of Jordi Fernandez’s Nets bench puzzle",
+      "url": "https://sports.yahoo.com/nba/articles/tyler-bilodeau-becomes-latest-piece-055242236.html",
+      "published_at_utc": "2026-12-30T05:52:42+00:00",
+      "matched_players": [
+        "Tyler Bilodeau"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers among leaders for Draymond Green if bought out",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-among-leaders-draymond-green-050323468.html",
+      "published_at_utc": "2026-12-30T05:03:23+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors become legitimate title contender after landing Anthony Davis in trade",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-become-legitimate-title-contender-035343538.html",
+      "published_at_utc": "2026-12-30T03:53:43+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg injured late in Dallas Mavericks' win over Miami Heat",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-injured-dallas-mavericks-035148005.html",
+      "published_at_utc": "2026-12-30T03:51:48+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-breakout-continues-with-historic-39-point-triple-double-but-sustains-late-arm-injury-044226564.html",
+      "published_at_utc": "2026-12-30T03:49:19+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Davis trade to Warriors had different timeline in surprise twist",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-warriors-had-034539927.html",
+      "published_at_utc": "2026-12-30T03:45:39+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA trade rumors heat up after blockbuster Anthony Davis trade",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-heat-blockbuster-033803239.html",
+      "published_at_utc": "2026-12-30T03:38:03+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Winners, losers from blockbuster Anthony Davis trade to Golden State for Draymond Green",
+      "url": "https://sports.yahoo.com/nba/articles/winners-losers-blockbuster-anthony-davis-032731435.html",
+      "published_at_utc": "2026-12-30T03:27:31+00:00",
       "matched_players": [
         "Anthony Davis",
         "Draymond Green"
@@ -56,110 +138,36 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Victor Wembanyama, Giannis Antetokounmpo top first round of fan All-Star voting",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-giannis-antetokounmpo-top-222059134.html",
-      "published_at_utc": "2026-12-29T22:20:59+00:00",
-      "matched_players": [
-        "Giannis Antetokounmpo",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-steph-curry-warriors-215932558.html",
-      "published_at_utc": "2026-12-29T21:59:32+00:00",
+      "title": "#SoWizards Podcast | Anthony Davis trade reaction and analysis with Harrison Hamm and Ben Becker",
+      "url": "https://sports.yahoo.com/nba/articles/sowizards-podcast-anthony-davis-trade-032120888.html",
+      "published_at_utc": "2026-12-30T03:21:20+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Victor Wembanyama leads NBA All-Star fan voting for first time",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-nba-star-215159444.html",
-      "published_at_utc": "2026-12-29T21:51:59+00:00",
+      "title": "The more Dejounte Murray attacks, the better the Suns can become",
+      "url": "https://sports.yahoo.com/nba/articles/more-dejounte-murray-attacks-better-030000867.html",
+      "published_at_utc": "2026-12-30T03:00:00+00:00",
       "matched_players": [
-        "Victor Wembanyama"
+        "Dejounte Murray"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Draymond Green’s wife shares heartfelt family throwback hours before Warriors trade",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-wife-shares-heartfelt-214324090.html",
-      "published_at_utc": "2026-12-29T21:43:24+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "In trading Draymond Green,  Warriors lost their soul",
-      "url": "https://sports.yahoo.com/nba/articles/trading-draymond-green-warriors-lost-213224248.html",
-      "published_at_utc": "2026-12-29T21:32:24+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grade the Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/grade-anthony-davis-trade-212707324.html",
-      "published_at_utc": "2026-12-29T21:27:07+00:00",
+      "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
+      "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html",
+      "published_at_utc": "2026-12-30T02:59:38+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-212651236.html",
-      "published_at_utc": "2026-12-29T21:26:51+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors-Wizards trade grades: Breaking down the Anthony Davis-Draymond Green deal",
-      "url": "https://sports.yahoo.com/nba/article/warriors-wizards-trade-grades-breaking-down-the-anthony-davis-draymond-green-deal-214621751.html",
-      "published_at_utc": "2026-12-29T21:24:27+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Could Draymond Green be a buyout option for the Lakers?",
-      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-buyout-option-211229997.html",
-      "published_at_utc": "2026-12-29T21:12:29+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Josh Hart makes damning admission about his Knicks effort: ‘The truth hurts’",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-makes-damning-admission-211105477.html",
-      "published_at_utc": "2026-12-29T21:11:05+00:00",
-      "matched_players": [
-        "Josh Hart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Pistons should sign Draymond Green if he’s bought out",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-sign-draymond-green-bought-210527144.html",
-      "published_at_utc": "2026-12-29T21:05:27+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown OUT, LeBron James and Joel Embiid questionable for Sixers-Kings",
+      "title": "Jaylen Brown OUT, LeBron James and Joel Embiid available for Sixers-Kings",
       "url": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-both-012029971.html",
-      "published_at_utc": "2026-12-29T21:02:56+00:00",
+      "published_at_utc": "2026-12-30T02:31:12+00:00",
       "matched_players": [
         "Jaylen Brown",
         "Joel Embiid",
@@ -168,522 +176,273 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors could reunite with Draymond Green down road but not this season",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-could-reunite-draymond-green-210135352.html",
-      "published_at_utc": "2026-12-29T21:01:35+00:00",
+      "title": "LeBron James defends family, puts marriage rumors to rest with NSFW statement",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/lebron-james-defends-family-puts-022824762.html",
+      "published_at_utc": "2026-12-30T02:28:24+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Rich Paul, agent for both Anthony Davis and Draymond Green, says Warriors trade nearly happened last season",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/rich-paul-agent-for-both-anthony-davis-and-draymond-green-says-warriors-trade-nearly-happened-last-season-022805388.html",
+      "published_at_utc": "2026-12-30T02:27:30+00:00",
+      "matched_players": [
+        "Anthony Davis",
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "No, Draymond Green isn’t coming back to the Warriors (this year)",
+      "url": "https://sports.yahoo.com/nba/articles/no-draymond-green-isn-t-014939754.html",
+      "published_at_utc": "2026-12-30T01:49:39+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "5 potential landing spots for Draymond Green after stunning trade shakeup",
-      "url": "https://sports.yahoo.com/nba/articles/5-potential-landing-spots-draymond-205205460.html",
-      "published_at_utc": "2026-12-29T20:52:05+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green trade ends fantastic 15-year run with Warriors. Will he stay with Wizards?",
-      "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-ends-fantastic-15-year-run-with-warriors-will-he-stay-with-wizards-210329764.html",
-      "published_at_utc": "2026-12-29T20:46:17+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis traded, Play-In check-in + Seattle Storm offseason outlook",
-      "url": "https://sports.yahoo.com/nba/article/anthony-davis-traded-play-in-check-in--seattle-storm-offseason-outlook-204345496.html",
-      "published_at_utc": "2026-12-29T20:43:45+00:00",
+      "title": "No Anthony Davis vs. Rockets tomorrow, deal waiting to be completed",
+      "url": "https://sports.yahoo.com/nba/articles/no-anthony-davis-vs-rockets-014214866.html",
+      "published_at_utc": "2026-12-30T01:42:14+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors already have big plans for Anthony Davis after blockbuster trade: reports",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-already-big-plans-anthony-202656471.html",
-      "published_at_utc": "2026-12-29T20:26:56+00:00",
+      "title": "Draymond Green respects Warriors’ decision to trade him",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-respects-warriors-decision-013553639.html",
+      "published_at_utc": "2026-12-30T01:35:53+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green not ruling out playing for Wizards",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-not-ruling-playing-013049553.html",
+      "published_at_utc": "2026-12-30T01:30:49+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers star’s reaction to Warriors trade for Anthony Davis says it all",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-star-reaction-warriors-trade-012943552.html",
+      "published_at_utc": "2026-12-30T01:29:43+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "The two timelines finally paid off: the cost was Moses Moody",
-      "url": "https://sports.yahoo.com/nba/articles/two-timelines-finally-paid-off-202434559.html",
-      "published_at_utc": "2026-12-29T20:24:34+00:00",
-      "matched_players": [
-        "Moses Moody"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg sits 4th in opening batch of NBA All-Star Fan Vote",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-sits-4th-opening-202254572.html",
-      "published_at_utc": "2026-12-29T20:22:54+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Why Warriors should absolutely pay Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/why-warriors-absolutely-pay-anthony-201728165.html",
-      "published_at_utc": "2026-12-29T20:17:28+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors trade for Anthony Davis, send Draymond Green to Wizards: Reacting to the blockbuster deal",
-      "url": "https://sports.yahoo.com/nba/article/warriors-trade-for-anthony-davis-send-draymond-green-to-wizards-reacting-to-the-blockbuster-deal-201634251.html",
-      "published_at_utc": "2026-12-29T20:16:34+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green landing spots: Best fits after huge Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-landing-spots-best-201354805.html",
-      "published_at_utc": "2026-12-29T20:13:54+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Does Draymond Green make sense as a buyout candidate?",
-      "url": "https://sports.yahoo.com/nba/articles/does-draymond-green-sense-buyout-201006004.html",
-      "published_at_utc": "2026-12-29T20:10:06+00:00",
+      "title": "Draymond Green trade destinations: Who should make a deal for the former Warrior?",
+      "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-destinations-who-should-make-a-deal-for-the-former-warrior-012556015.html",
+      "published_at_utc": "2026-12-30T01:25:56+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Anthony Davis-Draymond Green trade grades: Who won Warriors-Wizards deal?",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-draymond-green-trade-200748526.html",
-      "published_at_utc": "2026-12-29T20:07:48+00:00",
+      "title": "Dynasty Basketball Stock Watch: Baba Miller rises, Michael Porter Jr. falls",
+      "url": "https://sports.yahoo.com/fantasy/articles/dynasty-basketball-stock-watch-baba-003809764.html",
+      "published_at_utc": "2026-12-30T00:38:09+00:00",
       "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
+        "Baba Miller",
+        "Michael Porter Jr."
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fantasy Basketball Fallout: Anthony Davis traded to Warriors for Green, Porziņǵis and Moody",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-fallout-anthony-davis-200555521.html",
-      "published_at_utc": "2026-12-29T20:05:55+00:00",
+      "title": "Spurs' Victor Wembanyama scores 29 points with 9 rebounds, 7 blocks in return from injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-scores-29-points-with-9-rebounds-7-blocks-in-return-from-injury-033843879.html",
+      "published_at_utc": "2026-12-30T00:19:50+00:00",
       "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How Warriors' starting lineup could look after Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-starting-lineup-could-look-200041018.html",
-      "published_at_utc": "2026-12-29T20:00:41+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors star admits ‘heartbreak’ after Draymond Green traded to Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-admits-heartbreak-warriors-195304006.html",
-      "published_at_utc": "2026-12-29T19:53:04+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis traded to Warriors for Draymond Green, Moses Moody",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-traded-warriors-draymond-195206948.html",
-      "published_at_utc": "2026-12-29T19:52:06+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green",
-        "Moses Moody"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA world reacts to Warriors-Wizards deal involving Anthony Davis, Draymond Green",
-      "url": "https://sports.yahoo.com/nba/articles/nba-world-reacts-warriors-wizards-193933457.html",
-      "published_at_utc": "2026-12-29T19:39:33+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green’s defiant trade stance backfires after Warriors blockbuster",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-defiant-trade-stance-192755723.html",
-      "published_at_utc": "2026-12-29T19:27:55+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Blockbuster: Washington to trade Anthony Davis to Golden State for Draymond Green, first-round pick",
-      "url": "https://sports.yahoo.com/nba/articles/blockbuster-washington-trade-anthony-davis-192742675.html",
-      "published_at_utc": "2026-12-29T19:27:42+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Report: Warriors acquire Anthony Davis with ‘expectation’ of an extension",
-      "url": "https://sports.yahoo.com/nba/articles/report-warriors-acquire-anthony-davis-192044716.html",
-      "published_at_utc": "2026-12-29T19:20:44+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Warriors made the Anthony Davis gamble so the Suns didn’t have to",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-made-anthony-davis-gamble-191821687.html",
-      "published_at_utc": "2026-12-29T19:18:21+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis Traded to Warriors: Fantasy Basketball Fallout",
-      "url": "https://sports.yahoo.com/fantasy/article/anthony-davis-traded-to-warriors-fantasy-basketball-fallout-190419117.html",
-      "published_at_utc": "2026-12-29T19:04:19+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis trade grades for Warriors and Wizards after blockbuster deal for Draymond Green",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-grades-warriors-190255772.html",
-      "published_at_utc": "2026-12-29T19:02:55+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Cavs have a James Harden problem, but it’s not what you think",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-james-harden-problem-not-190000875.html",
-      "published_at_utc": "2026-12-29T19:00:00+00:00",
-      "matched_players": [
-        "James Harden"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors acquire Anthony Davis in blockbuster trade for Draymond Green, more",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-acquire-anthony-davis-blockbuster-185335369.html",
-      "published_at_utc": "2026-12-29T18:53:35+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards Trade Anthony Davis to Warriors",
-      "url": "https://sports.yahoo.com/nba/articles/breaking-wizards-trade-anthony-davis-185057632.html",
-      "published_at_utc": "2026-12-29T18:50:57+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA Trade News: Wizards ship Anthony Davis to Golden State",
-      "url": "https://sports.yahoo.com/nba/articles/nba-trade-news-wizards-ship-184503544.html",
-      "published_at_utc": "2026-12-29T18:45:03+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-reportedly-agree-trade-draymond-184051277.html",
-      "published_at_utc": "2026-12-29T18:40:51+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors get Anthony Davis, dump Draymond Green in blockbuster NBA trade",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-anthony-davis-dump-draymond-183706536.html",
-      "published_at_utc": "2026-12-29T18:37:06+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors trade Draymond Green, Moses Moody, and Kristaps Porziņģis to Wizards for Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-trade-draymond-green-moses-183340862.html",
-      "published_at_utc": "2026-12-29T18:33:40+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green",
-        "Moses Moody"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors reportedly trade for Anthony Davis, send Draymond Green, Kristaps Porziņģis to Wizards in blockbuster swap",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-reportedly-trade-for-anthony-davis-send-draymond-green-kristaps-porzingis-to-wizards-in-blockbuster-swap-182956161.html",
-      "published_at_utc": "2026-12-29T18:26:47+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA All-Star Game: Victor Wembanyama, Giannis Antetokounmpo lead the way in first round of fan voting",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-all-star-game-victor-wembanyama-giannis-antetokounmpo-lead-the-way-in-first-round-of-fan-voting-181258860.html",
-      "published_at_utc": "2026-12-29T18:12:58+00:00",
-      "matched_players": [
-        "Giannis Antetokounmpo",
         "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Could Draymond Green find his way to the Celtics?",
+      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-way-celtics-235756071.html",
+      "published_at_utc": "2026-12-29T23:57:56+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Ex-Net Terance Mann named in reports surrounding death of scamster who bilked NFL players",
+      "url": "https://sports.yahoo.com/nba/articles/ex-net-terance-mann-named-234947837.html",
+      "published_at_utc": "2026-12-29T23:49:47+00:00",
+      "matched_players": [
+        "Terance Mann"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Warriors give Steph Curry one more shot at a fifth NBA title",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-one-more-233242312.html",
-      "published_at_utc": "2026-12-29T23:32:42+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Pro Blue Hoops: Big week for Wolverine rookies",
-      "url": "https://sports.yahoo.com/nba/articles/pro-blue-hoops-big-week-230000900.html",
-      "published_at_utc": "2026-12-29T23:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers legend reveals why Warriors ‘will miss’ Draymond Green after Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-legend-reveals-why-warriors-225111527.html",
-      "published_at_utc": "2026-12-29T22:51:11+00:00",
+      "title": "Could Draymond Green join the Sixers? What LeBron James said about possible trade",
+      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-join-sixers-065459989.html",
+      "published_at_utc": "2026-12-30T06:54:59+00:00",
       "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama, Giannis Antetokounmpo top first round of fan All-Star voting",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-giannis-antetokounmpo-top-222059134.html",
-      "published_at_utc": "2026-12-29T22:20:59+00:00",
-      "matched_players": [
-        "Giannis Antetokounmpo",
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-steph-curry-warriors-215932558.html",
-      "published_at_utc": "2026-12-29T21:59:32+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Victor Wembanyama leads NBA All-Star fan voting for first time",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-nba-star-215159444.html",
-      "published_at_utc": "2026-12-29T21:51:59+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Draymond Green’s wife shares heartfelt family throwback hours before Warriors trade",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-wife-shares-heartfelt-214324090.html",
-      "published_at_utc": "2026-12-29T21:43:24+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "In trading Draymond Green,  Warriors lost their soul",
-      "url": "https://sports.yahoo.com/nba/articles/trading-draymond-green-warriors-lost-213224248.html",
-      "published_at_utc": "2026-12-29T21:32:24+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Grade the Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/grade-anthony-davis-trade-212707324.html",
-      "published_at_utc": "2026-12-29T21:27:07+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-212651236.html",
-      "published_at_utc": "2026-12-29T21:26:51+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors-Wizards trade grades: Breaking down the Anthony Davis-Draymond Green deal",
-      "url": "https://sports.yahoo.com/nba/article/warriors-wizards-trade-grades-breaking-down-the-anthony-davis-draymond-green-deal-214621751.html",
-      "published_at_utc": "2026-12-29T21:24:27+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Could Draymond Green be a buyout option for the Lakers?",
-      "url": "https://sports.yahoo.com/nba/articles/could-draymond-green-buyout-option-211229997.html",
-      "published_at_utc": "2026-12-29T21:12:29+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Josh Hart makes damning admission about his Knicks effort: ‘The truth hurts’",
-      "url": "https://sports.yahoo.com/nba/articles/josh-hart-makes-damning-admission-211105477.html",
-      "published_at_utc": "2026-12-29T21:11:05+00:00",
-      "matched_players": [
-        "Josh Hart"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Pistons should sign Draymond Green if he’s bought out",
-      "url": "https://sports.yahoo.com/nba/articles/pistons-sign-draymond-green-bought-210527144.html",
-      "published_at_utc": "2026-12-29T21:05:27+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown OUT, LeBron James and Joel Embiid questionable for Sixers-Kings",
-      "url": "https://sports.yahoo.com/nba/articles/lebron-james-joel-embiid-both-012029971.html",
-      "published_at_utc": "2026-12-29T21:02:56+00:00",
-      "matched_players": [
-        "Jaylen Brown",
-        "Joel Embiid",
+        "Draymond Green",
         "LeBron James"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors could reunite with Draymond Green down road but not this season",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-could-reunite-draymond-green-210135352.html",
-      "published_at_utc": "2026-12-29T21:01:35+00:00",
+      "title": "Luka Doncic scores 40 for 11th time this season in Lakers' victory over Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-scores-40-11th-062648835.html",
+      "published_at_utc": "2026-12-30T06:26:48+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/clock-strikes-midnight-for-lebron-james-as-fastest-career-triple-double-lands-on-his-birthday-eve-060505795.html",
+      "published_at_utc": "2026-12-30T06:05:05+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Tyler Bilodeau becomes latest piece of Jordi Fernandez’s Nets bench puzzle",
+      "url": "https://sports.yahoo.com/nba/articles/tyler-bilodeau-becomes-latest-piece-055242236.html",
+      "published_at_utc": "2026-12-30T05:52:42+00:00",
+      "matched_players": [
+        "Tyler Bilodeau"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets’ interior woes doom them in tough road loss to Trail Blazers",
+      "url": "https://sports.yahoo.com/nba/articles/nets-interior-woes-doom-them-055057187.html",
+      "published_at_utc": "2026-12-30T05:50:57+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers among leaders for Draymond Green if bought out",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-among-leaders-draymond-green-050323468.html",
+      "published_at_utc": "2026-12-30T05:03:23+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "5 potential landing spots for Draymond Green after stunning trade shakeup",
-      "url": "https://sports.yahoo.com/nba/articles/5-potential-landing-spots-draymond-205205460.html",
-      "published_at_utc": "2026-12-29T20:52:05+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
+      "title": "Game Preview: Knicks at Jazz, December 30, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-jazz-december-050000490.html",
+      "published_at_utc": "2026-12-30T05:00:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Draymond Green trade ends fantastic 15-year run with Warriors. Will he stay with Wizards?",
-      "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-ends-fantastic-15-year-run-with-warriors-will-he-stay-with-wizards-210329764.html",
-      "published_at_utc": "2026-12-29T20:46:17+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
+      "title": "Stats Rundown: 3 numbers to know from the Mavericks’ 115-99 rout of the Miami Heat",
+      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-045100636.html",
+      "published_at_utc": "2026-12-30T04:51:00+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Anthony Davis traded, Play-In check-in + Seattle Storm offseason outlook",
-      "url": "https://sports.yahoo.com/nba/article/anthony-davis-traded-play-in-check-in--seattle-storm-offseason-outlook-204345496.html",
-      "published_at_utc": "2026-12-29T20:43:45+00:00",
+      "title": "San Antonio puts on a clinic in win over Memphis",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-puts-clinic-win-044500106.html",
+      "published_at_utc": "2026-12-30T04:45:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "3 thoughts after Mavericks run win streak to five, 115-99 over Heat, Flagg leaves with late injury",
+      "url": "https://sports.yahoo.com/nba/articles/3-thoughts-mavericks-run-win-040557181.html",
+      "published_at_utc": "2026-12-30T04:05:57+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors become legitimate title contender after landing Anthony Davis in trade",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-become-legitimate-title-contender-035343538.html",
+      "published_at_utc": "2026-12-30T03:53:43+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors already have big plans for Anthony Davis after blockbuster trade: reports",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-already-big-plans-anthony-202656471.html",
-      "published_at_utc": "2026-12-29T20:26:56+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The two timelines finally paid off: the cost was Moses Moody",
-      "url": "https://sports.yahoo.com/nba/articles/two-timelines-finally-paid-off-202434559.html",
-      "published_at_utc": "2026-12-29T20:24:34+00:00",
-      "matched_players": [
-        "Moses Moody"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg sits 4th in opening batch of NBA All-Star Fan Vote",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-sits-4th-opening-202254572.html",
-      "published_at_utc": "2026-12-29T20:22:54+00:00",
+      "title": "Cooper Flagg injured late in Dallas Mavericks' win over Miami Heat",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-injured-dallas-mavericks-035148005.html",
+      "published_at_utc": "2026-12-30T03:51:48+00:00",
       "matched_players": [
         "Cooper Flagg"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Why Warriors should absolutely pay Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/why-warriors-absolutely-pay-anthony-201728165.html",
-      "published_at_utc": "2026-12-29T20:17:28+00:00",
+      "title": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-breakout-continues-with-historic-39-point-triple-double-but-sustains-late-arm-injury-044226564.html",
+      "published_at_utc": "2026-12-30T03:49:19+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Thunder 116, Bucks 104: “Actually one of Milwaukee’s better showings this season”",
+      "url": "https://sports.yahoo.com/nba/articles/thunder-116-bucks-104-actually-034730667.html",
+      "published_at_utc": "2026-12-30T03:47:30+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Davis trade to Warriors had different timeline in surprise twist",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-trade-warriors-had-034539927.html",
+      "published_at_utc": "2026-12-30T03:45:39+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors trade for Anthony Davis, send Draymond Green to Wizards: Reacting to the blockbuster deal",
-      "url": "https://sports.yahoo.com/nba/article/warriors-trade-for-anthony-davis-send-draymond-green-to-wizards-reacting-to-the-blockbuster-deal-201634251.html",
-      "published_at_utc": "2026-12-29T20:16:34+00:00",
+      "title": "NBA trade rumors heat up after blockbuster Anthony Davis trade",
+      "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-heat-blockbuster-033803239.html",
+      "published_at_utc": "2026-12-30T03:38:03+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Clippers make NBA history with 23-point meltdown against Pacers",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/clippers-make-nba-history-with-23-point-meltdown-against-pacers-033638929.html",
+      "published_at_utc": "2026-12-30T03:36:38+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio at Memphis, Final Score: Spurs dominate first half to put away Grizzlies, 123-104",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-memphis-final-score-033208081.html",
+      "published_at_utc": "2026-12-30T03:32:08+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Hawks snap two-game skid with thrilling 112-111 victory over Bulls",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-snap-two-game-skid-033117560.html",
+      "published_at_utc": "2026-12-30T03:31:17+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Winners, losers from blockbuster Anthony Davis trade to Golden State for Draymond Green",
+      "url": "https://sports.yahoo.com/nba/articles/winners-losers-blockbuster-anthony-davis-032731435.html",
+      "published_at_utc": "2026-12-30T03:27:31+00:00",
       "matched_players": [
         "Anthony Davis",
         "Draymond Green"
@@ -691,13 +450,44 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Draymond Green landing spots: Best fits after huge Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-landing-spots-best-201354805.html",
-      "published_at_utc": "2026-12-29T20:13:54+00:00",
+      "title": "#SoWizards Podcast | Anthony Davis trade reaction and analysis with Harrison Hamm and Ben Becker",
+      "url": "https://sports.yahoo.com/nba/articles/sowizards-podcast-anthony-davis-trade-032120888.html",
+      "published_at_utc": "2026-12-30T03:21:20+00:00",
       "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
+        "Anthony Davis"
       ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "The more Dejounte Murray attacks, the better the Suns can become",
+      "url": "https://sports.yahoo.com/nba/articles/more-dejounte-murray-attacks-better-030000867.html",
+      "published_at_utc": "2026-12-30T03:00:00+00:00",
+      "matched_players": [
+        "Dejounte Murray"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
+      "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html",
+      "published_at_utc": "2026-12-30T02:59:38+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nets know they have to mitigate the self-created implosions",
+      "url": "https://sports.yahoo.com/nba/articles/nets-know-mitigate-self-created-025643880.html",
+      "published_at_utc": "2026-12-30T02:56:43+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Luka Doncic gets great news for Lakers-Rockets matchup",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-gets-great-news-023240513.html",
+      "published_at_utc": "2026-12-30T02:32:40+00:00",
+      "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
