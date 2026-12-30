@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2026-12-30T00:49:44.075518Z",
+  "at": "2026-12-30T07:25:26.395009Z",
   "payload": {
     "markets": [
       {
@@ -46,8 +46,8 @@
         "strike_type": "between",
         "floor_strike": 44,
         "cap_strike": 45,
-        "yes_bid_dollars": "0.3100",
-        "yes_ask_dollars": "0.3200",
+        "yes_bid_dollars": "0.3300",
+        "yes_ask_dollars": "0.3500",
         "close_time": "2026-12-31T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +58,8 @@
         "strike_type": "between",
         "floor_strike": 42,
         "cap_strike": 43,
-        "yes_bid_dollars": "0.6500",
-        "yes_ask_dollars": "0.6600",
+        "yes_bid_dollars": "0.5900",
+        "yes_ask_dollars": "0.6000",
         "close_time": "2026-12-31T04:59:00Z",
         "status": "active"
       },
@@ -70,81 +70,9 @@
         "strike_type": "between",
         "floor_strike": 40,
         "cap_strike": 41,
-        "yes_bid_dollars": "0.0200",
-        "yes_ask_dollars": "0.0300",
+        "yes_bid_dollars": "0.0300",
+        "yes_ask_dollars": "0.0400",
         "close_time": "2026-12-31T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-T53",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is greater than 53\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "greater",
-        "floor_strike": 53,
-        "cap_strike": null,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2026-12-30T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-T46",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is less than 46\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "less",
-        "floor_strike": null,
-        "cap_strike": 46,
-        "yes_bid_dollars": "0.9900",
-        "yes_ask_dollars": "1.0000",
-        "close_time": "2026-12-30T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-B52.5",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is between 52-53\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 52,
-        "cap_strike": 53,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2026-12-30T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-B50.5",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is between 50-51\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 50,
-        "cap_strike": 51,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2026-12-30T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-B48.5",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is between 48-49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 48,
-        "cap_strike": 49,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2026-12-30T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-26DEC29-B46.5",
-        "event_ticker": "KXHIGHNY-26DEC29",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 29, 2026, is between 46-47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 46,
-        "cap_strike": 47,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2026-12-30T04:59:00Z",
         "status": "active"
       }
     ]
@@ -152,7 +80,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.038504600524902344,
+    "generationtime_ms": 0.03814697265625,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -163,24 +91,24 @@
     },
     "daily": {
       "time": [
-        "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "temperature_2m_max": [
-        44.3,
-        39.9
+        40.7,
+        43.2
       ]
     }
   },
   "nws": {
     "properties": {
-      "updateTime": "2026-12-29T22:02:52+00:00",
+      "updateTime": "2026-12-30T06:08:32+00:00",
       "periods": [
         {
           "isDaytime": false,
           "temperatureUnit": "F",
           "temperature": 36,
-          "startTime": "2026-12-29T18:00:00-05:00"
+          "startTime": "2026-12-30T01:00:00-05:00"
         },
         {
           "isDaytime": true,
@@ -191,7 +119,7 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 32,
+          "temperature": 31,
           "startTime": "2026-12-30T18:00:00-05:00"
         },
         {
@@ -215,7 +143,7 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 35,
+          "temperature": 36,
           "startTime": "2027-01-01T18:00:00-05:00"
         },
         {
@@ -227,7 +155,7 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 31,
+          "temperature": 30,
           "startTime": "2027-01-02T18:00:00-05:00"
         },
         {
@@ -239,25 +167,25 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 29,
+          "temperature": 28,
           "startTime": "2027-01-03T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 42,
+          "temperature": 41,
           "startTime": "2027-01-04T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 32,
+          "temperature": 30,
           "startTime": "2027-01-04T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 45,
+          "temperature": 43,
           "startTime": "2027-01-05T06:00:00-05:00"
         }
       ]
