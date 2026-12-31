@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-31T17:34:07.258159+00:00",
+  "updated_at_utc": "2026-12-31T23:55:32.253871+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
   "headline_count": 50,
-  "matched_headline_count": 19,
+  "matched_headline_count": 20,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,6 +46,116 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Wizards reportedly allowing Draymond Green to not report as potential other trade is explored",
+      "url": "https://sports.yahoo.com/nba/article/wizards-reportedly-allowing-draymond-green-to-not-report-as-potential-other-trade-is-explored-233553867.html",
+      "published_at_utc": "2026-12-31T23:34:30+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Cavs vs Clippers – Donovan Mitchell lights it up",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-clippers-223146480.html",
+      "published_at_utc": "2026-12-31T22:31:46+00:00",
+      "matched_players": [
+        "Donovan Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Cavs beat Clippers 135-123 behind Donovan Mitchell’s season-high 42 points",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-beat-clippers-135-123-222357979.html",
+      "published_at_utc": "2026-12-31T22:23:57+00:00",
+      "matched_players": [
+        "Donovan Mitchell"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors' Brandin Podziemski will reportedly miss at least 2 weeks due to oblique strain",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-brandin-podziemski-will-reportedly-miss-at-least-2-weeks-due-to-oblique-strain-221002269.html",
+      "published_at_utc": "2026-12-31T21:52:09+00:00",
+      "matched_players": [
+        "Brandin Podziemski"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg hit the Rockets with Draymond Green’s flex",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-hit-rockets-draymond-210000695.html",
+      "published_at_utc": "2026-12-31T21:00:00+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Victor Wembanyama breaks Spurs franchise record in dominant win vs. Hornets",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-breaks-spurs-franchise-record-in-dominant-win-vs-hornets-203542022.html",
+      "published_at_utc": "2026-12-31T20:35:42+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A letter to Anthony Davis, the newest Warriors big man",
+      "url": "https://sports.yahoo.com/nba/articles/letter-anthony-davis-newest-warriors-200516683.html",
+      "published_at_utc": "2026-12-31T20:05:16+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Davis expected to make his Warriors debut Saturday vs. Brooklyn",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-expected-warriors-debut-195739221.html",
+      "published_at_utc": "2026-12-31T19:57:39+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "James Harden’s current and former head coaches attribute his longevity to one thing",
+      "url": "https://sports.yahoo.com/nba/articles/james-harden-current-former-head-195339642.html",
+      "published_at_utc": "2026-12-31T19:53:39+00:00",
+      "matched_players": [
+        "James Harden"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "When will Anthony Davis make his Warriors debut? Target date emerges",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-warriors-debut-target-191509789.html",
+      "published_at_utc": "2026-12-31T19:15:09+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Is Miles Bridges making Dillon Brooks expendable?",
+      "url": "https://sports.yahoo.com/nba/articles/miles-bridges-making-dillon-brooks-171110392.html",
+      "published_at_utc": "2026-12-31T17:11:10+00:00",
+      "matched_players": [
+        "Dillon Brooks",
+        "Miles Bridges"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Initial report: Cooper Flagg likely to miss start of 2027 — here’s what Dusty May had to say",
+      "url": "https://sports.yahoo.com/nba/articles/initial-report-cooper-flagg-likely-165620191.html",
+      "published_at_utc": "2026-12-31T16:56:20+00:00",
+      "matched_players": [
+        "Cooper Flagg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Warriors’ optimism after Anthony Davis trade cooled after another starter goes down",
       "url": "https://sports.yahoo.com/nba/articles/warriors-optimism-anthony-davis-trade-162307462.html",
       "published_at_utc": "2026-12-31T16:23:07+00:00",
@@ -65,10 +175,11 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors star rookie pays tribute to Draymond Green, reveals immediate pain",
+      "title": "Warriors star rookie ‘messed up’ by Anthony Davis trade, pays tribute to Draymond Green",
       "url": "https://sports.yahoo.com/nba/articles/warriors-star-rookie-pays-tribute-160439436.html",
       "published_at_utc": "2026-12-31T16:04:39+00:00",
       "matched_players": [
+        "Anthony Davis",
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
@@ -93,6 +204,15 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
+      "title": "Warriors' Brandin Podziemski reportedly out two weeks with oblique injury",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-brandin-podziemski-reportedly-two-140035012.html",
+      "published_at_utc": "2026-12-31T14:00:35+00:00",
+      "matched_players": [
+        "Brandin Podziemski"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Warriors want Anthony Davis extension after trade. Here's what we know",
       "url": "https://sports.yahoo.com/nba/articles/anthony-davis-extension-next-warriors-135906439.html",
       "published_at_utc": "2026-12-31T13:59:06+00:00",
@@ -107,314 +227,205 @@
       "published_at_utc": "2026-12-31T13:35:36+00:00",
       "matched_players": [
         "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks made the right decision not trading for Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-made-decision-not-trading-130000287.html",
-      "published_at_utc": "2026-12-31T13:00:00+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Daniel Gafford’s development with the Mavericks has been years in the making",
-      "url": "https://sports.yahoo.com/nba/articles/daniel-gafford-development-mavericks-years-124300684.html",
-      "published_at_utc": "2026-12-31T12:43:00+00:00",
-      "matched_players": [
-        "Daniel Gafford"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Life after Draymond Green: The Warriors may be better, but they'll never be the same",
-      "url": "https://sports.yahoo.com/nba/article/life-after-draymond-green-the-warriors-may-be-better-but-theyll-never-be-the-same-072059284.html",
-      "published_at_utc": "2026-12-31T07:20:59+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Yaxel Lendeborg, Warriors grind out 106-105 victory over Rockets",
-      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-grind-106-055115763.html",
-      "published_at_utc": "2026-12-31T05:51:15+00:00",
-      "matched_players": [
-        "Yaxel Lendeborg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "76ers' VJ Edgecombe leaves loss to Suns early after hard, scary foul from Devin Booker",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-vj-edgecombe-leaves-loss-to-suns-early-after-hard-scary-foul-from-devin-booker-045649046.html",
-      "published_at_utc": "2026-12-31T04:56:49+00:00",
-      "matched_players": [
-        "Devin Booker",
-        "VJ Edgecombe"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "RJ Barrett erupts for season-high 35 points as Raptors defeat Wizards",
-      "url": "https://sports.yahoo.com/nba/articles/rj-barrett-erupts-season-high-045554509.html",
-      "published_at_utc": "2026-12-31T04:55:54+00:00",
-      "matched_players": [
-        "RJ Barrett"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis spotted at Warriors-Rockets game after blockbuster trade",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-spotted-warriors-rockets-041058468.html",
-      "published_at_utc": "2026-12-31T04:10:58+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets’ Jordan Poole heating up in return to West Coast",
-      "url": "https://sports.yahoo.com/nba/articles/nets-jordan-poole-heating-return-032109853.html",
-      "published_at_utc": "2026-12-31T03:21:09+00:00",
-      "matched_players": [
-        "Jordan Poole"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis moves in with Warriors, makes himself at home with Draymond Green’s locker",
-      "url": "https://sports.yahoo.com/nba/articles/where-warriors-trade-anthony-davis-031235189.html",
-      "published_at_utc": "2026-12-31T03:12:35+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Nets’ Mikel Brown Jr. has friendly rivalry with Kings’ rookie star",
-      "url": "https://sports.yahoo.com/nba/articles/nets-mikel-brown-jr-friendly-023213853.html",
-      "published_at_utc": "2026-12-31T02:32:13+00:00",
-      "matched_players": [
-        "Mikel Brown Jr."
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Knicks look for healthy Jordan Clarkson to provide spark for depleted bench",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-look-healthy-jordan-clarkson-014658225.html",
-      "published_at_utc": "2026-12-31T01:46:58+00:00",
-      "matched_players": [
-        "Jordan Clarkson"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How the Bucks should invite themselves to the Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/milwaukee-invite-themselves-anthony-davis-014208530.html",
-      "published_at_utc": "2026-12-31T01:42:08+00:00",
-      "matched_players": [
-        "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Could Knicks coach Mike Brown be suspended after heated referee clash?",
-      "url": "https://sports.yahoo.com/nba/articles/could-knicks-coach-mike-brown-170228950.html",
-      "published_at_utc": "2026-12-31T17:02:28+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "How the Nuggets have changed after their big trade",
-      "url": "https://sports.yahoo.com/nba/articles/nuggets-changed-big-trade-162847386.html",
-      "published_at_utc": "2026-12-31T16:28:47+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors’ optimism after Anthony Davis trade cooled after another starter goes down",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-optimism-anthony-davis-trade-162307462.html",
-      "published_at_utc": "2026-12-31T16:23:07+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Jaylen Brown regrets not coming to VJ Edgecombe's defense after hard foul: 'I gotta have my teammates' back'",
-      "url": "https://sports.yahoo.com/nba/article/jaylen-brown-regrets-not-coming-to-vj-edgecombes-defense-after-hard-foul-i-gotta-have-my-teammates-back-162103677.html",
-      "published_at_utc": "2026-12-31T16:21:03+00:00",
-      "matched_players": [
-        "Jaylen Brown",
-        "VJ Edgecombe"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors star rookie pays tribute to Draymond Green, reveals immediate pain",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-star-rookie-pays-tribute-160439436.html",
-      "published_at_utc": "2026-12-31T16:04:39+00:00",
+      "title": "Wizards reportedly allowing Draymond Green to not report as potential other trade is explored",
+      "url": "https://sports.yahoo.com/nba/article/wizards-reportedly-allowing-draymond-green-to-not-report-as-potential-other-trade-is-explored-233553867.html",
+      "published_at_utc": "2026-12-31T23:34:30+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NBA Minutes Report: Anthony Davis traded, Caleb Wilson returned, more",
-      "url": "https://sports.yahoo.com/nba/articles/nba-minutes-report-anthony-davis-155629318.html",
-      "published_at_utc": "2026-12-31T15:56:29+00:00",
+      "title": "Diving deeper into Cavs 135-123 win over Clippers: Cleveland has found an identity with starters",
+      "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-135-123-233014151.html",
+      "published_at_utc": "2026-12-31T23:30:14+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers star sits out of New Year’s Eve game at Pelicans",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-star-sits-eve-game-232207371.html",
+      "published_at_utc": "2026-12-31T23:22:07+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Player Grades: Cavs vs Clippers – Donovan Mitchell lights it up",
+      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-clippers-223146480.html",
+      "published_at_utc": "2026-12-31T22:31:46+00:00",
       "matched_players": [
-        "Anthony Davis",
-        "Caleb Wilson"
+        "Donovan Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "NFL officially hijacks Christmas Day from NBA as stunning TV viewership numbers roll in",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-officially-hijacked-christmas-day-155148175.html",
-      "published_at_utc": "2026-12-31T15:51:48+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "NBA New Year's resolutions: 1 goal for every team in 2027",
-      "url": "https://sports.yahoo.com/nba/article/nba-new-years-resolutions-1-goal-for-every-team-in-2027-153354380.html",
-      "published_at_utc": "2026-12-31T15:33:54+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "10 Takeaways from Celtics Historic Final Win of 2026 vs Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-historic-final-151637474.html",
-      "published_at_utc": "2026-12-31T15:16:37+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bill Simmons’ Kevin Durant trade idea is so, so bad",
-      "url": "https://sports.yahoo.com/nba/articles/bill-simmons-kevin-durant-trade-145306006.html",
-      "published_at_utc": "2026-12-31T14:53:06+00:00",
+      "title": "Cavs beat Clippers 135-123 behind Donovan Mitchell’s season-high 42 points",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-beat-clippers-135-123-222357979.html",
+      "published_at_utc": "2026-12-31T22:23:57+00:00",
       "matched_players": [
-        "Kevin Durant"
+        "Donovan Mitchell"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors want Anthony Davis extension after trade. Here's what we know",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-extension-next-warriors-135906439.html",
-      "published_at_utc": "2026-12-31T13:59:06+00:00",
+      "title": "Warriors' Brandin Podziemski will reportedly miss at least 2 weeks due to oblique strain",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-brandin-podziemski-will-reportedly-miss-at-least-2-weeks-due-to-oblique-strain-221002269.html",
+      "published_at_utc": "2026-12-31T21:52:09+00:00",
+      "matched_players": [
+        "Brandin Podziemski"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A December to remember",
+      "url": "https://sports.yahoo.com/nba/articles/december-remember-214922764.html",
+      "published_at_utc": "2026-12-31T21:49:22+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Knicks at Suns, December 31, 2026",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-suns-december-213519032.html",
+      "published_at_utc": "2026-12-31T21:35:19+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Kenny Atkinson has two simple New Year’s resolutions for Cavs",
+      "url": "https://sports.yahoo.com/nba/articles/kenny-atkinson-two-simple-resolutions-210000205.html",
+      "published_at_utc": "2026-12-31T21:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Game Preview: Suns face defending NBA Champion Knicks on New Year’s Eve",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-face-defending-210000875.html",
+      "published_at_utc": "2026-12-31T21:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Yaxel Lendeborg hit the Rockets with Draymond Green’s flex",
+      "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-hit-rockets-draymond-210000695.html",
+      "published_at_utc": "2026-12-31T21:00:00+00:00",
+      "matched_players": [
+        "Draymond Green",
+        "Yaxel Lendeborg"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers' $12.5 billion sale takes major step toward completion",
+      "url": "https://sports.yahoo.com/sports-business/articles/lakers-12-5-billion-sale-204032606.html",
+      "published_at_utc": "2026-12-31T20:40:32+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "San Antonio at Charlotte, Final Score: Spurs use second half surge to buzz the Hornets 115-93",
+      "url": "https://sports.yahoo.com/nba/articles/san-antonio-charlotte-final-score-203929087.html",
+      "published_at_utc": "2026-12-31T20:39:29+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "How a two-way center is offering a blueprint for the Lakers ahead of trade deadline",
+      "url": "https://sports.yahoo.com/nba/articles/two-way-center-offering-blueprint-203557105.html",
+      "published_at_utc": "2026-12-31T20:35:57+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Victor Wembanyama breaks Spurs franchise record in dominant win vs. Hornets",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-breaks-spurs-franchise-record-in-dominant-win-vs-hornets-203542022.html",
+      "published_at_utc": "2026-12-31T20:35:42+00:00",
+      "matched_players": [
+        "Victor Wembanyama"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Boston Celtics Daily Links 12/31/26",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-201939111.html",
+      "published_at_utc": "2026-12-31T20:19:39+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Preview: Nets look to close out 2026 on a strong note vs. Kings",
+      "url": "https://sports.yahoo.com/nba/articles/preview-nets-look-close-2026-201923408.html",
+      "published_at_utc": "2026-12-31T20:19:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Jeanie Buss drops litigation against siblings, Lakers announce final purchase agreement",
+      "url": "https://sports.yahoo.com/nba/articles/jeanie-buss-drops-litigation-against-200846988.html",
+      "published_at_utc": "2026-12-31T20:08:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "A letter to Anthony Davis, the newest Warriors big man",
+      "url": "https://sports.yahoo.com/nba/articles/letter-anthony-davis-newest-warriors-200516683.html",
+      "published_at_utc": "2026-12-31T20:05:16+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks 115, Jazz 111: “They definitely need a move.”",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-115-jazz-111-definitely-135202465.html",
-      "published_at_utc": "2026-12-31T13:52:02+00:00",
+      "title": "Cavs vs. Clippers game thread",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-vs-clippers-game-thread-200000663.html",
+      "published_at_utc": "2026-12-31T20:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Inside Warriors' emotional reaction to losing Draymond Green via trade",
-      "url": "https://sports.yahoo.com/nba/articles/inside-warriors-emotional-reaction-losing-133536047.html",
-      "published_at_utc": "2026-12-31T13:35:36+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics Wrapped 2026: A year nobody could have predicted",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-wrapped-2026-nobody-could-130000972.html",
-      "published_at_utc": "2026-12-31T13:00:00+00:00",
+      "title": "Kushner, Iger sign agreement to purchase Lakers for $12.5 billion",
+      "url": "https://sports.yahoo.com/nba/articles/kushner-iger-sign-agreement-purchase-195837551.html",
+      "published_at_utc": "2026-12-31T19:58:37+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Milwaukee Bucks vs. Atlanta Hawks Preview & Game Thread: New Year’s resolution – start winning",
-      "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-atlanta-hawks-130000872.html",
-      "published_at_utc": "2026-12-31T13:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Hawks made the right decision not trading for Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-made-decision-not-trading-130000287.html",
-      "published_at_utc": "2026-12-31T13:00:00+00:00",
+      "title": "Anthony Davis expected to make his Warriors debut Saturday vs. Brooklyn",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-expected-warriors-debut-195739221.html",
+      "published_at_utc": "2026-12-31T19:57:39+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Knicks' coach Mike Brown ejected after tensions flare over non-call",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-coach-mike-brown-ejected-125101923.html",
-      "published_at_utc": "2026-12-31T12:51:01+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Daniel Gafford’s development with the Mavericks has been years in the making",
-      "url": "https://sports.yahoo.com/nba/articles/daniel-gafford-development-mavericks-years-124300684.html",
-      "published_at_utc": "2026-12-31T12:43:00+00:00",
+      "title": "James Harden’s current and former head coaches attribute his longevity to one thing",
+      "url": "https://sports.yahoo.com/nba/articles/james-harden-current-former-head-195339642.html",
+      "published_at_utc": "2026-12-31T19:53:39+00:00",
       "matched_players": [
-        "Daniel Gafford"
+        "James Harden"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Open Thread: No one banked shots like Timothy Theodore Duncan",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-no-one-banked-120000390.html",
-      "published_at_utc": "2026-12-31T12:00:00+00:00",
+      "title": "Bucks at Hawks: start time, TV, streaming, radio, game thread",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-hawks-start-time-tv-193000852.html",
+      "published_at_utc": "2026-12-31T19:30:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Wizards lose to Raptors. Which is fine. If you’re wearing #SoWizards goggles.",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-lose-raptors-fine-wearing-120000669.html",
-      "published_at_utc": "2026-12-31T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Suns deliver a thrilling victory behind clutch execution",
-      "url": "https://sports.yahoo.com/nba/articles/suns-deliver-thrilling-victory-behind-120000617.html",
-      "published_at_utc": "2026-12-31T12:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "YouTube Gold: Rick Barry’s Brilliant Second Season",
-      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-rick-barry-brilliant-110600045.html",
-      "published_at_utc": "2026-12-31T11:06:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics’ December to remember wasn’t about ‘perfection,’ even though they found it",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-december-remember-wasn-t-105900837.html",
-      "published_at_utc": "2026-12-31T10:59:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
-      "url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000544.html",
-      "published_at_utc": "2026-12-31T08:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz vs New York Knicks: Recap and Final Score",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-york-knicks-074757420.html",
-      "published_at_utc": "2026-12-31T07:47:57+00:00",
-      "matched_players": [],
+      "title": "When will Anthony Davis make his Warriors debut? Target date emerges",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-warriors-debut-target-191509789.html",
+      "published_at_utc": "2026-12-31T19:15:09+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
       "source": "Yahoo Sports NBA RSS"
     }
   ]
