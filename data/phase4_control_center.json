@@ -1,53 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-31T07:25:53.359354+00:00",
+  "generated_at_utc": "2026-12-31T12:10:06.353558+00:00",
   "overall_state": "ACTION_REQUIRED",
   "feed_checks": {
     "games": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/live.json",
       "observed_at_utc": "2026-12-31T06:26:21.938819+00:00",
-      "age_minutes": 59.5,
+      "age_minutes": 343.7,
       "max_age_minutes": 120
     },
     "player_projections": {
       "state": "STALE",
       "source_path": "data/player_live.json",
       "observed_at_utc": "2026-12-23T01:07:59.596000+00:00",
-      "age_minutes": 11897.9,
+      "age_minutes": 12182.1,
       "max_age_minutes": 180
     },
     "odds": {
       "state": "STALE",
       "source_path": "data/nba_market_comparison.json",
       "observed_at_utc": "2026-12-20T22:35:16.024264+00:00",
-      "age_minutes": 14930.6,
+      "age_minutes": 15214.8,
       "max_age_minutes": 30
     },
     "injuries": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/injury_watch.json",
       "observed_at_utc": "2026-12-31T07:25:37.944695+00:00",
-      "age_minutes": 0.3,
+      "age_minutes": 284.5,
       "max_age_minutes": 240
     },
     "model_accuracy": {
       "state": "FRESH",
       "source_path": "data/model_quality_report.json",
       "observed_at_utc": "2026-12-30T19:52:07.739365+00:00",
-      "age_minutes": 693.8,
+      "age_minutes": 978.0,
       "max_age_minutes": 1440
     },
     "parlay_intelligence": {
-      "state": "FRESH",
+      "state": "STALE",
       "source_path": "data/parlay_intelligence.json",
       "observed_at_utc": "2026-12-31T06:47:46.114330+00:00",
-      "age_minutes": 38.1,
+      "age_minutes": 322.3,
       "max_age_minutes": 240
     }
   },
   "alerts": {
     "critical": [
+      {
+        "key": "games",
+        "reason": "STALE"
+      },
       {
         "key": "player_projections",
         "reason": "STALE"
@@ -57,6 +61,14 @@
       {
         "key": "odds",
         "reason": "STALE"
+      },
+      {
+        "key": "injuries",
+        "reason": "STALE"
+      },
+      {
+        "key": "parlay_intelligence",
+        "reason": "STALE"
       }
     ],
     "notifiable": true
@@ -64,7 +76,7 @@
   "injury_research_overlay": {
     "player_rows": [],
     "counts": {},
-    "source_fresh": true,
+    "source_fresh": false,
     "availability_verified": false,
     "policy": "Never change original pregame model values. Block risky research; do not assume not-listed players are healthy. Minutes sensitivity is a hypothetical proportional illustration, not a model prediction."
   },
