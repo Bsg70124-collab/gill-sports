@@ -17862,7 +17862,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2026-12-31T06:26:21.938819+00:00",
+  "last_refresh": "2026-12-31T16:26:52.733745+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -18754,6 +18754,28 @@
       ],
       "result": "win",
       "settled_at": "2026-12-31T06:26:39.501613+00:00"
+    },
+    "2026-12-31-nba-team-winners": {
+      "date": "2026-12-31",
+      "sport": "nba",
+      "locked_at": "2026-12-31T16:27:25.565705+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910227",
+          "team": "Atlanta Hawks",
+          "opponent": "Milwaukee Bucks",
+          "win_probability": 0.8579,
+          "start": "2026-12-31T20:00:00+00:00"
+        },
+        {
+          "game_id": "nba-401910232",
+          "team": "Los Angeles Lakers",
+          "opponent": "New Orleans Pelicans",
+          "win_probability": 0.7901,
+          "start": "2027-01-01T01:00:00+00:00"
+        }
+      ],
+      "result": "pending"
     }
   }
 }
