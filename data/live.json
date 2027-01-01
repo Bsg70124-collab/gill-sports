@@ -9728,9 +9728,9 @@
       "away_id": "13",
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 111.0,
+      "away_score": 116.0,
+      "completed": true
     },
     "nba-401910233": {
       "id": "nba-401910233",
@@ -9740,9 +9740,9 @@
       "away_id": "14",
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 114.0,
+      "away_score": 109.0,
+      "completed": true
     },
     "nba-401910234": {
       "id": "nba-401910234",
@@ -9752,9 +9752,9 @@
       "away_id": "18",
       "home": "Phoenix Suns",
       "away": "New York Knicks",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 121.0,
+      "away_score": 102.0,
+      "completed": true
     },
     "nfl-401873156": {
       "id": "nfl-401873156",
@@ -9764,9 +9764,9 @@
       "away_id": "33",
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
-      "home_score": null,
-      "away_score": null,
-      "completed": false
+      "home_score": 37.0,
+      "away_score": 30.0,
+      "completed": true
     },
     "nba-401910235": {
       "id": "nba-401910235",
@@ -17834,7 +17834,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-30T06:33:53.744226+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2027-01-01T12:51:23.289428+00:00",
+      "final_score": "Los Angeles Lakers 116 – New Orleans Pelicans 111"
     },
     "nba-401910233": {
       "id": "nba-401910233",
@@ -17854,7 +17856,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-30T06:33:53.744226+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2027-01-01T12:51:23.289428+00:00",
+      "final_score": "Miami Heat 109 – Oklahoma City Thunder 114"
     },
     "nba-401910234": {
       "id": "nba-401910234",
@@ -17874,7 +17878,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-30T06:33:53.744226+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2027-01-01T12:51:23.289428+00:00",
+      "final_score": "New York Knicks 102 – Phoenix Suns 121"
     },
     "nfl-401873156": {
       "id": "nfl-401873156",
@@ -17894,7 +17900,9 @@
       "model": "elo-v1",
       "k": 28,
       "locked_at": "2026-12-30T06:33:53.744226+00:00",
-      "result": "pending"
+      "result": "win",
+      "settled_at": "2027-01-01T12:51:23.289428+00:00",
+      "final_score": "Baltimore Ravens 30 – Cincinnati Bengals 37"
     },
     "nba-401910235": {
       "id": "nba-401910235",
@@ -18258,7 +18266,7 @@
     }
   },
   "errors": [],
-  "last_refresh": "2027-01-01T01:25:13.437358+00:00",
+  "last_refresh": "2027-01-01T12:51:23.289428+00:00",
   "team_parlays": {
     "2026-12-01-nba-team-winners": {
       "date": "2026-12-01",
@@ -19170,7 +19178,32 @@
           "team": "Los Angeles Lakers",
           "opponent": "New Orleans Pelicans",
           "win_probability": 0.7901,
-          "start": "2027-01-01T01:00:00+00:00"
+          "start": "2027-01-01T01:00:00+00:00",
+          "result": "win",
+          "final_score": "Los Angeles Lakers 116 – New Orleans Pelicans 111"
+        }
+      ],
+      "result": "win",
+      "settled_at": "2027-01-01T12:52:04.609049+00:00"
+    },
+    "2027-01-01-nba-team-winners": {
+      "date": "2027-01-01",
+      "sport": "nba",
+      "locked_at": "2027-01-01T12:52:04.609049+00:00",
+      "legs": [
+        {
+          "game_id": "nba-401910240",
+          "team": "Boston Celtics",
+          "opponent": "Utah Jazz",
+          "win_probability": 0.8093,
+          "start": "2027-01-02T02:30:00+00:00"
+        },
+        {
+          "game_id": "nba-401910235",
+          "team": "San Antonio Spurs",
+          "opponent": "Washington Wizards",
+          "win_probability": 0.7793,
+          "start": "2027-01-01T22:00:00+00:00"
         }
       ],
       "result": "pending"
