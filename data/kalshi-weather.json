@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2027-01-02T02:01:53.494215Z",
+  "at": "2027-01-02T09:20:41.981445Z",
   "payload": {
     "markets": [
       {
@@ -22,8 +22,8 @@
         "strike_type": "less",
         "floor_strike": null,
         "cap_strike": 40,
-        "yes_bid_dollars": "0.0200",
-        "yes_ask_dollars": "0.0300",
+        "yes_bid_dollars": "0.0100",
+        "yes_ask_dollars": "0.0200",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -34,8 +34,8 @@
         "strike_type": "between",
         "floor_strike": 46,
         "cap_strike": 47,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
+        "yes_bid_dollars": "0.0100",
+        "yes_ask_dollars": "0.0200",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -58,8 +58,8 @@
         "strike_type": "between",
         "floor_strike": 42,
         "cap_strike": 43,
-        "yes_bid_dollars": "0.6100",
-        "yes_ask_dollars": "0.6300",
+        "yes_bid_dollars": "0.6800",
+        "yes_ask_dollars": "0.6900",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -70,81 +70,9 @@
         "strike_type": "between",
         "floor_strike": 40,
         "cap_strike": 41,
-        "yes_bid_dollars": "0.3000",
-        "yes_ask_dollars": "0.3200",
+        "yes_bid_dollars": "0.2400",
+        "yes_ask_dollars": "0.2500",
         "close_time": "2027-01-03T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-T49",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is greater than 49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "greater",
-        "floor_strike": 49,
-        "cap_strike": null,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2027-01-02T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-T42",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is less than 42\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "less",
-        "floor_strike": null,
-        "cap_strike": 42,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2027-01-02T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-B48.5",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is between 48-49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 48,
-        "cap_strike": 49,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2027-01-02T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-B46.5",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is between 46-47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 46,
-        "cap_strike": 47,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2027-01-02T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-B44.5",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is between 44-45\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 44,
-        "cap_strike": 45,
-        "yes_bid_dollars": "0.9900",
-        "yes_ask_dollars": "1.0000",
-        "close_time": "2027-01-02T04:59:00Z",
-        "status": "active"
-      },
-      {
-        "ticker": "KXHIGHNY-27JAN01-B42.5",
-        "event_ticker": "KXHIGHNY-27JAN01",
-        "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Jan 1, 2027, is between 42-43\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
-        "strike_type": "between",
-        "floor_strike": 42,
-        "cap_strike": 43,
-        "yes_bid_dollars": "0.0000",
-        "yes_ask_dollars": "0.0100",
-        "close_time": "2027-01-02T04:59:00Z",
         "status": "active"
       }
     ]
@@ -152,7 +80,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.04029273986816406,
+    "generationtime_ms": 0.020623207092285156,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -163,35 +91,35 @@
     },
     "daily": {
       "time": [
-        "2027-01-01",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-03"
       ],
       "temperature_2m_max": [
-        43.4,
-        38.0
+        38.7,
+        35.9
       ]
     }
   },
   "nws": {
     "properties": {
-      "updateTime": "2027-01-02T00:21:46+00:00",
+      "updateTime": "2027-01-02T06:20:33+00:00",
       "periods": [
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 36,
-          "startTime": "2027-01-01T20:00:00-05:00"
+          "temperature": 35,
+          "startTime": "2027-01-02T01:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 42,
+          "temperature": 41,
           "startTime": "2027-01-02T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 29,
+          "temperature": 28,
           "startTime": "2027-01-02T18:00:00-05:00"
         },
         {
@@ -209,19 +137,19 @@
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 42,
+          "temperature": 43,
           "startTime": "2027-01-04T06:00:00-05:00"
         },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 31,
+          "temperature": 32,
           "startTime": "2027-01-04T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 44,
+          "temperature": 43,
           "startTime": "2027-01-05T06:00:00-05:00"
         },
         {
@@ -239,7 +167,7 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 40,
+          "temperature": 41,
           "startTime": "2027-01-06T18:00:00-05:00"
         },
         {
@@ -251,13 +179,13 @@
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 42,
+          "temperature": 41,
           "startTime": "2027-01-07T18:00:00-05:00"
         },
         {
           "isDaytime": true,
           "temperatureUnit": "F",
-          "temperature": 55,
+          "temperature": 54,
           "startTime": "2027-01-08T06:00:00-05:00"
         }
       ]
