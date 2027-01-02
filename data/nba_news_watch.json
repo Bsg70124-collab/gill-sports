@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2027-01-02T00:18:04.121412+00:00",
+  "updated_at_utc": "2027-01-02T07:16:13.733576+00:00",
   "source": "Yahoo Sports NBA RSS",
   "source_url": "https://sports.yahoo.com/nba/rss/",
   "status": "OK",
-  "headline_count": 49,
-  "matched_headline_count": 14,
+  "headline_count": 50,
+  "matched_headline_count": 17,
   "forecast_rows": 7072,
   "covered_forecast_dates": [
     "2026-11-22",
@@ -46,6 +46,126 @@
   "rotowire_reference_url": "https://www.rotowire.com/rss/",
   "matched_headlines": [
     {
+      "title": "Paul George injury update: Celtics star exits late in team's 14th straight win",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-injury-celtics-star-053204980.html",
+      "published_at_utc": "2027-01-02T05:32:04+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Mikel Brown Jr.’s production in key area puts him among NBA’s elite",
+      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-production-key-053047727.html",
+      "published_at_utc": "2027-01-02T05:30:47+00:00",
+      "matched_players": [
+        "Mikel Brown Jr."
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors miss Draymond Green at first practice post-trade: ‘Can’t possibly replace him’",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-miss-draymond-green-first-051741510.html",
+      "published_at_utc": "2027-01-02T05:17:41+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Paul George puts on a clinic in Utah, Celtics win 121-107",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-puts-clinic-utah-045750738.html",
+      "published_at_utc": "2027-01-02T04:57:50+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Paul George drops 33 points then leaves after reportedly hitting funny bone as Celtics win 14th straight",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/paul-george-drops-33-points-then-leaves-after-reportedly-hitting-funny-bone-as-celtics-win-14th-straight-052223762.html",
+      "published_at_utc": "2027-01-02T04:54:43+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Collin Murray-Boyles dunks the Raptors into a happy new year win",
+      "url": "https://sports.yahoo.com/nba/articles/collin-murray-boyles-dunks-raptors-043243847.html",
+      "published_at_utc": "2027-01-02T04:32:43+00:00",
+      "matched_players": [
+        "Collin Murray-Boyles"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Shoving match between Neemias Queta and Jaren Jackson Jr. leads to double techs in Celtics-Jazz",
+      "url": "https://sports.yahoo.com/nba/article/shoving-match-between-neemias-queta-and-jaren-jackson-jr-leads-to-double-techs-in-celtics-jazz-040019097.html",
+      "published_at_utc": "2027-01-02T04:00:19+00:00",
+      "matched_players": [
+        "Jaren Jackson Jr.",
+        "Neemias Queta"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steve Kerr, Steph Curry open up about Warriors’ secrecy surrounding Anthony Davis trade",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-steph-curry-open-032455204.html",
+      "published_at_utc": "2027-01-02T03:24:55+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "NBA suspends Kris Dunn for 'forcibly shoving' Rudy Gobert in the face",
+      "url": "https://sports.yahoo.com/nba/articles/nba-suspends-kris-dunn-forcibly-022205956.html",
+      "published_at_utc": "2027-01-02T02:22:05+00:00",
+      "matched_players": [
+        "Kris Dunn",
+        "Rudy Gobert"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nuggets guard Kris Dunn suspended 1 game for shoving Timberwolves' Rudy Gobert",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-guard-kris-dunn-suspended-1-game-for-shoving-timberwolves-rudy-gobert-030923922.html",
+      "published_at_utc": "2027-01-02T02:15:50+00:00",
+      "matched_players": [
+        "Kris Dunn",
+        "Rudy Gobert"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42",
+      "url": "https://sports.yahoo.com/nhl/breaking-news/article/lebron-james-records-second-straight-triple-double-after-becoming-eighth-player-to-appear-in-nba-game-at-age-42-032555466.html",
+      "published_at_utc": "2027-01-02T01:12:03+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green breaks silence on Warriors trade with 2-words   for Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-breaks-silence-warriors-010729871.html",
+      "published_at_utc": "2027-01-02T01:07:29+00:00",
+      "matched_players": [
+        "Draymond Green"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Anthony Davis gets real about challenges of teaming up with Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-gets-real-challenges-000256913.html",
+      "published_at_utc": "2027-01-02T00:02:56+00:00",
+      "matched_players": [
+        "Anthony Davis"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
       "title": "Where does Draymond Green suit up next: Philadelphia? Los Angeles? Washington holds on, for now.",
       "url": "https://sports.yahoo.com/nba/articles/where-does-draymond-green-suit-234703983.html",
       "published_at_utc": "2027-01-01T23:47:03+00:00",
@@ -55,7 +175,7 @@
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Cooper Flagg hurt in Mavericks win. What is playing status of NBA phenom?",
+      "title": "Cooper Flagg injury update: What is playing status of Mavericks phenom?",
       "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-hurt-mavericks-win-225447683.html",
       "published_at_utc": "2027-01-01T22:54:47+00:00",
       "matched_players": [
@@ -78,286 +198,210 @@
       "published_at_utc": "2027-01-01T21:50:06+00:00",
       "matched_players": [
         "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry’s wife Ayesha has emotional reaction to his Draymond Green farewell",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-wife-ayesha-emotional-195750330.html",
-      "published_at_utc": "2027-01-01T19:57:50+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Weekend Streamers: Dennis Schröder shining with Coby White out",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-dennis-195219769.html",
-      "published_at_utc": "2027-01-01T19:52:19+00:00",
-      "matched_players": [
-        "Coby White"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Is a Draymond Green buyout imminent? What to know following the Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/draymond-green-buyout-imminent-know-150637624.html",
-      "published_at_utc": "2027-01-01T15:06:37+00:00",
-      "matched_players": [
-        "Anthony Davis",
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg joins NBA legend in rarified Air",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-joins-nba-legend-150000436.html",
-      "published_at_utc": "2027-01-01T15:00:00+00:00",
-      "matched_players": [
-        "Cooper Flagg"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis, Mike Dunleavy both hoping for ‘long-term' Warriors partnership",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-mike-dunleavy-both-145750461.html",
-      "published_at_utc": "2027-01-01T14:57:50+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Anthony Davis shuts down Warriors injury concerns with two-word declaration",
-      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-shuts-down-warriors-140719536.html",
-      "published_at_utc": "2027-01-01T14:07:19+00:00",
-      "matched_players": [
-        "Anthony Davis"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The case for starting Sergio De Larrea",
-      "url": "https://sports.yahoo.com/nba/articles/case-starting-sergio-larrea-123300979.html",
-      "published_at_utc": "2027-01-01T12:33:00+00:00",
-      "matched_players": [
-        "Sergio de Larrea"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Open Thread: Victor Wembanyama bests George Gervin’s forty-seven year record",
-      "url": "https://sports.yahoo.com/nba/articles/open-thread-victor-wembanyama-bests-120000431.html",
-      "published_at_utc": "2027-01-01T12:00:00+00:00",
-      "matched_players": [
-        "Victor Wembanyama"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Dyson Daniels deserves a spot in the All-Star conversation",
-      "url": "https://sports.yahoo.com/nba/articles/dyson-daniels-deserves-spot-star-120000081.html",
-      "published_at_utc": "2027-01-01T12:00:00+00:00",
-      "matched_players": [
-        "Dyson Daniels"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Warriors' report card entering new year with big trade acquisition Anthony Davis",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-report-card-entering-big-111135329.html",
-      "published_at_utc": "2027-01-01T11:11:35+00:00",
-      "matched_players": [
-        "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     }
   ],
   "recent_headlines": [
     {
-      "title": "Fanatics Sportsbook Promo Code YAHOO26. Up To $1,000 In Bonuses. Start With Wake Forest vs Texas",
-      "url": "https://sports.yahoo.com/betting/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000-in-bonuses-start-with-wake-forest-vs-texas-000000300.html",
-      "published_at_utc": "2027-01-02T00:00:00+00:00",
-      "matched_players": [],
+      "title": "Paul George injury update: Celtics star exits late in team's 14th straight win",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-injury-celtics-star-053204980.html",
+      "published_at_utc": "2027-01-02T05:32:04+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Fanatics Sportsbook Promo Code YAHOO26. Iowa State vs. LSU. Get Up To $1,000 in Bonuses",
-      "url": "https://sports.yahoo.com/betting/article/fanatics-sportsbook-promo-code-yahoo26-iowa-state-vs-lsu-get-up-to-1000-in-bonuses-000000731.html",
-      "published_at_utc": "2027-01-02T00:00:00+00:00",
-      "matched_players": [],
+      "title": "Mikel Brown Jr.’s production in key area puts him among NBA’s elite",
+      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-production-key-053047727.html",
+      "published_at_utc": "2027-01-02T05:30:47+00:00",
+      "matched_players": [
+        "Mikel Brown Jr."
+      ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Where does Draymond Green suit up next: Philadelphia? Los Angeles? Washington holds on, for now.",
-      "url": "https://sports.yahoo.com/nba/articles/where-does-draymond-green-suit-234703983.html",
-      "published_at_utc": "2027-01-01T23:47:03+00:00",
+      "title": "Warriors miss Draymond Green at first practice post-trade: ‘Can’t possibly replace him’",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-miss-draymond-green-first-051741510.html",
+      "published_at_utc": "2027-01-02T05:17:41+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Lakers could get key reinforcement against Bulls",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-could-key-reinforcement-against-234355760.html",
-      "published_at_utc": "2027-01-01T23:43:55+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Bear Bachmeier recreates iconic Kobe Bryant moment for BYU-Georgia CFP clash",
-      "url": "https://sports.yahoo.com/college-football/articles/bear-bachmeier-recreates-iconic-kobe-233906774.html",
-      "published_at_utc": "2027-01-01T23:39:06+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Kristaps Porzingis fires back at Warriors GM’s ‘high and dry’ jab",
-      "url": "https://sports.yahoo.com/nba/articles/kristaps-porzingis-fires-back-warriors-232514540.html",
-      "published_at_utc": "2027-01-01T23:25:14+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-legend-fuels-scary-rumors-231924144.html",
-      "published_at_utc": "2027-01-01T23:19:24+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "CSR Weekend Warriors",
-      "url": "https://sports.yahoo.com/general/articles/csr-weekend-warriors-225700004.html",
-      "published_at_utc": "2027-01-01T22:57:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Cooper Flagg hurt in Mavericks win. What is playing status of NBA phenom?",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-hurt-mavericks-win-225447683.html",
-      "published_at_utc": "2027-01-01T22:54:47+00:00",
+      "title": "Paul George puts on a clinic in Utah, Celtics win 121-107",
+      "url": "https://sports.yahoo.com/nba/articles/paul-george-puts-clinic-utah-045750738.html",
+      "published_at_utc": "2027-01-02T04:57:50+00:00",
       "matched_players": [
-        "Cooper Flagg"
+        "Paul George"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Kristaps Porziņģis says 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health issues",
-      "url": "https://sports.yahoo.com/nba/article/kristaps-porzingis-says-it-sucks-to-hear-warriors-gm-say-he-left-them-high-and-dry-amid-health-issues-224756704.html",
-      "published_at_utc": "2027-01-01T22:47:56+00:00",
+      "title": "Paul George drops 33 points then leaves after reportedly hitting funny bone as Celtics win 14th straight",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/paul-george-drops-33-points-then-leaves-after-reportedly-hitting-funny-bone-as-celtics-win-14th-straight-052223762.html",
+      "published_at_utc": "2027-01-02T04:54:43+00:00",
+      "matched_players": [
+        "Paul George"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Stats Rundown: 3 numbers to know from the Mavericks’ 114-104 win at the Houston Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/stats-rundown-3-numbers-know-044800744.html",
+      "published_at_utc": "2027-01-02T04:48:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors GM throws $40M signing under the bus over Anthony Davis trade: ‘Left us high and dry’",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-gm-throws-40m-signing-220209832.html",
-      "published_at_utc": "2027-01-01T22:02:09+00:00",
+      "title": "Collin Murray-Boyles dunks the Raptors into a happy new year win",
+      "url": "https://sports.yahoo.com/nba/articles/collin-murray-boyles-dunks-raptors-043243847.html",
+      "published_at_utc": "2027-01-02T04:32:43+00:00",
+      "matched_players": [
+        "Collin Murray-Boyles"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Shoving match between Neemias Queta and Jaren Jackson Jr. leads to double techs in Celtics-Jazz",
+      "url": "https://sports.yahoo.com/nba/article/shoving-match-between-neemias-queta-and-jaren-jackson-jr-leads-to-double-techs-in-celtics-jazz-040019097.html",
+      "published_at_utc": "2027-01-02T04:00:19+00:00",
+      "matched_players": [
+        "Jaren Jackson Jr.",
+        "Neemias Queta"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "5 thoughts as the injury-riddled Mavericks gut out a 114-104 win at the Houston Rockets",
+      "url": "https://sports.yahoo.com/nba/articles/5-thoughts-injury-riddled-mavericks-040013129.html",
+      "published_at_utc": "2027-01-02T04:00:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "76ers 113, Bucks 101: “They were right there!”",
+      "url": "https://sports.yahoo.com/nba/articles/76ers-113-bucks-101-were-035523697.html",
+      "published_at_utc": "2027-01-02T03:55:23+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Brooklyn Nets 2026: Long rebuild, new face of the franchise",
+      "url": "https://sports.yahoo.com/nba/articles/brooklyn-nets-2026-long-rebuild-035231455.html",
+      "published_at_utc": "2027-01-02T03:52:31+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers vs. Bulls Preview: A long East Coast trip ahead",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-vs-bulls-preview-long-034621889.html",
+      "published_at_utc": "2027-01-02T03:46:21+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Pistons vs. Magic final score: Detroit executes at all levels in win",
+      "url": "https://sports.yahoo.com/nba/articles/pistons-vs-magic-final-score-032946515.html",
+      "published_at_utc": "2027-01-02T03:29:46+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Another big game for Brown as Sixers hang on to beat Bucks, complete 4-1 Disney On Ice trip",
+      "url": "https://sports.yahoo.com/nba/articles/another-big-game-brown-sixers-032551064.html",
+      "published_at_utc": "2027-01-02T03:25:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Steve Kerr, Steph Curry open up about Warriors’ secrecy surrounding Anthony Davis trade",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-steph-curry-open-032455204.html",
+      "published_at_utc": "2027-01-02T03:24:55+00:00",
       "matched_players": [
         "Anthony Davis"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "New Year, New Team? Clippers come to Toronto to kick off 2027",
-      "url": "https://sports.yahoo.com/nba/articles/team-clippers-come-toronto-kick-220000912.html",
-      "published_at_utc": "2027-01-01T22:00:00+00:00",
+      "title": "Cavs at Hornets: Preview, how to watch, odds, and injury report",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-hornets-preview-watch-odds-023000613.html",
+      "published_at_utc": "2027-01-02T02:30:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "Warriors GM reveals stunning secrecy behind Draymond Green’s exit",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-gm-reveals-stunning-secrecy-215006793.html",
-      "published_at_utc": "2027-01-01T21:50:06+00:00",
+      "title": "NBA suspends Kris Dunn for 'forcibly shoving' Rudy Gobert in the face",
+      "url": "https://sports.yahoo.com/nba/articles/nba-suspends-kris-dunn-forcibly-022205956.html",
+      "published_at_utc": "2027-01-02T02:22:05+00:00",
+      "matched_players": [
+        "Kris Dunn",
+        "Rudy Gobert"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Nuggets guard Kris Dunn suspended 1 game for shoving Timberwolves' Rudy Gobert",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-guard-kris-dunn-suspended-1-game-for-shoving-timberwolves-rudy-gobert-030923922.html",
+      "published_at_utc": "2027-01-02T02:15:50+00:00",
+      "matched_players": [
+        "Kris Dunn",
+        "Rudy Gobert"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers reveal fate of Saturday’s game against the Bulls – and whether Spectrum SportsNet battle will impact broadcast schedule",
+      "url": "https://sports.yahoo.com/sports-business/articles/lakers-reveal-fate-saturday-game-020916564.html",
+      "published_at_utc": "2027-01-02T02:09:16+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Short-handed Spurs blow out the Wizards",
+      "url": "https://sports.yahoo.com/nba/articles/short-handed-spurs-blow-wizards-020000821.html",
+      "published_at_utc": "2027-01-02T02:00:00+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Lakers confirm games will continue to be aired on Spectrum SportsNet amid legal battle over $200M-per-year deal",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-confirm-games-will-continue-to-be-aired-on-spectrum-sportsnet-amid-legal-battle-over-200m-per-year-deal-015351070.html",
+      "published_at_utc": "2027-01-02T01:53:51+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Warriors GM Dunleavy rips Kristaps Porziņģis for 'lowbrow move,' Porziņģis fires back",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-gm-dunleavy-rips-kristaps-013313951.html",
+      "published_at_utc": "2027-01-02T01:33:13+00:00",
+      "matched_players": [],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42",
+      "url": "https://sports.yahoo.com/nhl/breaking-news/article/lebron-james-records-second-straight-triple-double-after-becoming-eighth-player-to-appear-in-nba-game-at-age-42-032555466.html",
+      "published_at_utc": "2027-01-02T01:12:03+00:00",
+      "matched_players": [
+        "LeBron James"
+      ],
+      "source": "Yahoo Sports NBA RSS"
+    },
+    {
+      "title": "Draymond Green breaks silence on Warriors trade with 2-words   for Steph Curry",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-breaks-silence-warriors-010729871.html",
+      "published_at_utc": "2027-01-02T01:07:29+00:00",
       "matched_players": [
         "Draymond Green"
       ],
       "source": "Yahoo Sports NBA RSS"
     },
     {
-      "title": "It’s time for Basketball: San Antonio Spurs at Washington Wizards",
-      "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-213000917.html",
-      "published_at_utc": "2027-01-01T21:30:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Luka Doncic left the NBA in the dust in one staggering scoring category",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-left-nba-dust-212244820.html",
-      "published_at_utc": "2027-01-01T21:22:44+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Wizards vs. Spurs discussion",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-vs-spurs-discussion-210000632.html",
-      "published_at_utc": "2027-01-01T21:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Boston Celtics Daily Links 1/1/27",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-1-201428501.html",
-      "published_at_utc": "2027-01-01T20:14:28+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fanatics Sportsbook Promo Code YAHOO26. Bet BYU vs Georgia And Get Up $1,000 In Bonuses",
-      "url": "https://sports.yahoo.com/betting/article/fanatics-sportsbook-promo-code-yahoo26-bet-byu-vs-georgia-and-get-up-1000-in-bonuses-200000446.html",
-      "published_at_utc": "2027-01-01T20:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Steph Curry’s wife Ayesha has emotional reaction to his Draymond Green farewell",
-      "url": "https://sports.yahoo.com/nba/articles/steph-curry-wife-ayesha-emotional-195750330.html",
-      "published_at_utc": "2027-01-01T19:57:50+00:00",
-      "matched_players": [
-        "Draymond Green"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Fantasy Basketball Weekend Streamers: Dennis Schröder shining with Coby White out",
-      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-dennis-195219769.html",
-      "published_at_utc": "2027-01-01T19:52:19+00:00",
-      "matched_players": [
-        "Coby White"
-      ],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
-      "url": "https://sports.yahoo.com/nba/articles/edgeceombe-sixers-bucks-following-bookers-190400002.html",
-      "published_at_utc": "2027-01-01T19:04:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Utah Jazz vs Boston Celtics: Preview, start time, how to watch",
-      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-182345470.html",
-      "published_at_utc": "2027-01-01T18:23:45+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "The Suns have quite the itinerary to kick off 2027",
-      "url": "https://sports.yahoo.com/nba/articles/suns-quite-itinerary-kick-off-180000774.html",
-      "published_at_utc": "2027-01-01T18:00:00+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "New Year’s Resolutions for the Utah Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/resolutions-utah-jazz-173432823.html",
-      "published_at_utc": "2027-01-01T17:34:32+00:00",
-      "matched_players": [],
-      "source": "Yahoo Sports NBA RSS"
-    },
-    {
-      "title": "Celtics could be without 2 key players against Utah Jazz",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-could-without-2-key-165638725.html",
-      "published_at_utc": "2027-01-01T16:56:38+00:00",
+      "title": "Game Preview #36: Wolves at Pacers Discussion Thread",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-36-wolves-pacers-010000078.html",
+      "published_at_utc": "2027-01-02T01:00:00+00:00",
       "matched_players": [],
       "source": "Yahoo Sports NBA RSS"
     }
