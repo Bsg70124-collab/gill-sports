@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "at": "2027-01-01T20:55:07.649326Z",
+  "at": "2027-01-02T02:01:53.494215Z",
   "payload": {
     "markets": [
       {
@@ -22,8 +22,8 @@
         "strike_type": "less",
         "floor_strike": null,
         "cap_strike": 40,
-        "yes_bid_dollars": "0.0100",
-        "yes_ask_dollars": "0.0200",
+        "yes_bid_dollars": "0.0200",
+        "yes_ask_dollars": "0.0300",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -34,8 +34,8 @@
         "strike_type": "between",
         "floor_strike": 46,
         "cap_strike": 47,
-        "yes_bid_dollars": "0.0100",
-        "yes_ask_dollars": "0.0200",
+        "yes_bid_dollars": "0.0000",
+        "yes_ask_dollars": "0.0100",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -59,7 +59,7 @@
         "floor_strike": 42,
         "cap_strike": 43,
         "yes_bid_dollars": "0.6100",
-        "yes_ask_dollars": "0.6200",
+        "yes_ask_dollars": "0.6300",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -71,7 +71,7 @@
         "floor_strike": 40,
         "cap_strike": 41,
         "yes_bid_dollars": "0.3000",
-        "yes_ask_dollars": "0.3300",
+        "yes_ask_dollars": "0.3200",
         "close_time": "2027-01-03T04:59:00Z",
         "status": "active"
       },
@@ -152,7 +152,7 @@
   "model": {
     "latitude": 40.78858,
     "longitude": -73.9661,
-    "generationtime_ms": 0.044345855712890625,
+    "generationtime_ms": 0.04029273986816406,
     "utc_offset_seconds": -18000,
     "timezone": "America/New_York",
     "timezone_abbreviation": "GMT-5",
@@ -168,25 +168,19 @@
       ],
       "temperature_2m_max": [
         43.4,
-        37.5
+        38.0
       ]
     }
   },
   "nws": {
     "properties": {
-      "updateTime": "2027-01-01T19:34:54+00:00",
+      "updateTime": "2027-01-02T00:21:46+00:00",
       "periods": [
-        {
-          "isDaytime": true,
-          "temperatureUnit": "F",
-          "temperature": 44,
-          "startTime": "2027-01-01T15:00:00-05:00"
-        },
         {
           "isDaytime": false,
           "temperatureUnit": "F",
-          "temperature": 35,
-          "startTime": "2027-01-01T18:00:00-05:00"
+          "temperature": 36,
+          "startTime": "2027-01-01T20:00:00-05:00"
         },
         {
           "isDaytime": true,
@@ -259,6 +253,12 @@
           "temperatureUnit": "F",
           "temperature": 42,
           "startTime": "2027-01-07T18:00:00-05:00"
+        },
+        {
+          "isDaytime": true,
+          "temperatureUnit": "F",
+          "temperature": 55,
+          "startTime": "2027-01-08T06:00:00-05:00"
         }
       ]
     }
